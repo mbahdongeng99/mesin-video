@@ -4,7 +4,8 @@ import re
 from . import gemini
 from .common import items, now_wib, save_item, spend
 
-SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "field", "room"]
+SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harbor_busy", "field", "room",
+            "dense_village", "road", "city", "market", "mall", "school", "office"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "angry", "surprised", "shy", "sleep"]
@@ -74,7 +75,11 @@ STRUKTUR:
 
 SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - suasana: arahan nada narator yang ringan, mis. "tegang", "hangat", "sedih", "lega". Tempo tetap normal, jangan diperlambat.
-- setting/time/weather sesuai cerita. under_window = di luar rumah dekat jendela menyala. room = di dalam rumah.
+- setting/time/weather sesuai cerita. Pilih tempat yang hidup dan ramai, sesuaikan naskah, dan VARIASIKAN (minimal 3 tempat berbeda per part):
+  dense_village = pemukiman padat/gang kampung kota; road = jalan raya dengan motor, angkot, dan deretan toko; city = jalan kota besar dengan gedung tinggi;
+  market = pasar tradisional; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
+  village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
+  Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
