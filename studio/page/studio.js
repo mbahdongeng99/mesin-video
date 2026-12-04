@@ -305,6 +305,14 @@ window.setupShot = (sh, cast) => {
     blob.rotation.x = -Math.PI / 2; blob.position.y = 0.02; a.root.add(blob);
   });
 
+  // keep people apart: at least 1.5 m between standing characters, centred
+  const still = Object.values(actors).filter(a => (a.spec.action || "stand") !== "walk").sort((p, q) => p.root.position.x - q.root.position.x);
+  for (let i = 1; i < still.length; i++) {
+    const prev = still[i - 1].root.position, cur = still[i].root.position;
+    if (cur.x - prev.x < 1.5 && Math.abs(cur.z - prev.z) < 1.2) cur.x = prev.x + 1.5;
+  }
+  if (still.length > 1) { const mid = (still[0].root.position.x + still[still.length - 1].root.position.x) / 2;
+    if (Math.abs(mid) > 1.5) still.forEach(a => a.root.position.x -= mid - Math.sign(mid) * 1.5); }
   const aspect = W / H;
   camera = new THREE.PerspectiveCamera(sh.camera?.fov || 50, aspect, 0.1, 500);
 };
