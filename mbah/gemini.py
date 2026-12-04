@@ -112,6 +112,23 @@ def tts(model: str, text: str, voice: str, style: str) -> bytes:
     return base64.b64decode(data)
 
 
+def tts_multi(model: str, parts: list[tuple[str, str]], voice: str) -> bytes:
+    """One call, several text pieces each with its own delivery style (mood per beat)."""
+    body = {
+        "model": model,
+        "input": [{"type": "user_input", "content": [
+            {"type": "text", "text": text + "\n", "annotations": [{"type": "speech_metadata", "style": style}]}
+            for text, style in parts]}],
+        "response_format": {"type": "audio", "mime_type": "audio/wav", "sample_rate": 24000},
+        "generation_config": {"speech_config": [{"voice": voice}]},
+    }
+    res = _post(f"{BASE}/interactions", body)
+    data = _find_audio(res)
+    if not data:
+        raise RuntimeError(f"Tidak ada audio di respons TTS: {json.dumps(res)[:500]}")
+    return base64.b64decode(data)
+
+
 def _find_audio(obj):
     found = None
     if isinstance(obj, dict):

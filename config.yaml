@@ -23,6 +23,10 @@ paket_detail:
 text_model: gemini-3.8-flash
 use_batch_for_images: true      # setengah harga, hasil bisa menunggu beberapa menit-jam
 
+# Format video: "animasi" (3D dari kode, cerita inspiratif) atau "gambar" (gambar AI, dongeng)
+format: animasi
+max_videos_per_run: 2
+
 # Jumlah posting per hari (per platform)
 posts_per_day: 2
 # Jam posting (WIB) diatur di .github/workflows/publish.yml

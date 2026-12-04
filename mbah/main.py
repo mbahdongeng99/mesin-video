@@ -32,8 +32,36 @@ def _download(item) -> Path:
     return out
 
 
+def produce_animasi(cfg):
+    """3D animated stories: script -> narration -> code-drawn animation -> ready."""
+    from . import anim, story2
+    need = cfg["posts_per_day"] * cfg["buffer_days"]
+    if len(_stock()) < need:
+        made = story2.write_story(cfg)
+        print("Naskah baru:", [m["id"] for m in made])
+    done = 0
+    for it in sorted(items(), key=lambda x: (x["created"], x["part"])):
+        if it["state"] != "scripted" or it.get("format") != "animasi" or done >= cfg.get("max_videos_per_run", 2):
+            continue
+        try:
+            video = anim.build(cfg, it["beats"], it["cast"], WORK / it["id"])
+            it["duration"] = round(anim.duration(video), 1)
+            _release(it, video)
+            it["state"] = "approved" if cfg["mode"] == "otomatis" else "ready"
+            it["ready_at"] = now_wib().isoformat(timespec="seconds")
+            save_item(it)
+            done += 1
+            print("Video siap:", it["id"], it["duration"], "detik")
+        except Exception:  # noqa: BLE001
+            it.setdefault("errors", []).append(traceback.format_exc()[-1500:])
+            save_item(it)
+            traceback.print_exc()
+
+
 def produce(wait_minutes: int = 40):
     cfg = load_config()
+    if cfg.get("format") == "animasi":
+        return produce_animasi(cfg)
     need = cfg["posts_per_day"] * cfg["buffer_days"]
     # 1. write new scripts until the stock is full (and budget allows)
     while len(_stock()) < need:

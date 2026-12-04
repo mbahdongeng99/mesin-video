@@ -17,13 +17,17 @@ permissions:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: cd studio && npm install --no-audit --no-fund
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -q -r requirements.txt
       - name: Buat video
@@ -32,6 +36,7 @@ jobs:
           CF_ACCOUNT_ID: cb3aef7eb032cbf282ffedaf34acc79d   # bukan rahasia
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+          CHROME_PATH: /usr/bin/google-chrome
         run: python -m mbah.main produce "${{ inputs.wait_minutes || '15' }}"
       - name: Simpan status
         if: always()

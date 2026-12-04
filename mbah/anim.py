@@ -22,9 +22,18 @@ def duration(p: Path) -> float:
     return float(out.strip())
 
 
-def narrate(cfg, text: str, out: Path) -> Path:
-    data = gemini.tts(cfg.get("narrator_tts_model", cfg["tts_model"]), text,
-                      cfg.get("narrator_voice") or cfg["prebuilt_voice"], cfg.get("narrator_style") or cfg["voice_style"])
+def narrate(cfg, text: str, out: Path, moods: list[tuple[str, str]] | None = None) -> Path:
+    model = cfg.get("narrator_tts_model", cfg["tts_model"])
+    voice = cfg.get("narrator_voice") or cfg["prebuilt_voice"]
+    base = cfg.get("narrator_style") or cfg["voice_style"]
+    data = None
+    if moods:
+        try:
+            data = gemini.tts_multi(model, [(t, f"{base}. Untuk kalimat ini: {m}") for t, m in moods], voice)
+        except Exception as e:  # noqa: BLE001
+            print("Suara per-suasana gagal, pakai satu gaya:", str(e)[:200])
+    if data is None:
+        data = gemini.tts(model, text, voice, base)
     raw = out.with_suffix(".raw")
     raw.write_bytes(data)
     src = ["-i", str(raw)] if data[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
@@ -32,20 +41,31 @@ def narrate(cfg, text: str, out: Path) -> Path:
     return out
 
 
-def speech_segments(wav: Path, n: int) -> list[tuple[float, float]]:
-    """Find n speech segments (one per beat) using the pauses between them; falls back to None."""
+def speech_segments(wav: Path, texts: list[str]) -> list[tuple[float, float]]:
+    """Split narration into one segment per beat: expected boundaries from text length, snapped to real pauses."""
     total = duration(wav)
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav), "-af", "silencedetect=noise=-38dB:d=0.22", "-f", "null", "-"],
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav), "-af", "silencedetect=noise=-38dB:d=0.18", "-f", "null", "-"],
                        capture_output=True, text=True)
     starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
     ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-    sil = [(s, e) for s, e in zip(starts, ends) if 0.05 < s < total - 0.05]
-    # keep the n-1 longest pauses as beat boundaries
-    sil = sorted(sorted(sil, key=lambda x: x[1] - x[0], reverse=True)[: n - 1])
-    if len(sil) != n - 1:
-        return []
-    cuts = [0.0] + [(s + e) / 2 for s, e in sil] + [total]
-    return [(cuts[i], cuts[i + 1]) for i in range(n)]
+    pauses = [((a + b) / 2, b - a) for a, b in zip(starts, ends) if 0.2 < a < total - 0.2]
+    lens = [len(t) + 8 for t in texts]
+    cuts, acc, used = [0.0], 0.0, set()
+    for n in lens[:-1]:
+        acc += total * n / sum(lens)
+        best = None
+        for i, (mid, dur) in enumerate(pauses):
+            if i in used or mid <= cuts[-1] + 0.4:
+                continue
+            score = abs(mid - acc) - dur * 1.5      # prefer near + long pauses
+            if abs(mid - acc) < 2.0 and (best is None or score < best[0]):
+                best = (score, i, mid)
+        if best:
+            used.add(best[1]); cuts.append(best[2])
+        else:
+            cuts.append(max(acc, cuts[-1] + 0.5))
+    cuts.append(total)
+    return [(cuts[i], cuts[i + 1]) for i in range(len(texts))]
 
 
 def word_times(texts: list[str], segs: list[tuple[float, float]], wav: Path) -> list[dict]:
@@ -65,13 +85,16 @@ def word_times(texts: list[str], segs: list[tuple[float, float]], wav: Path) -> 
 
 
 def render(shots: list[dict], cast: dict, words: list[dict], audio: Path, out: Path, fps=24, music: Path | None = None):
+    import random
+    tracks = sorted((ROOT / 'assets' / 'music').glob('*.mp3'))
+    music = music or (random.choice(tracks) if tracks else None)
     work = out.parent
     (work / "shots.json").write_text(json.dumps(shots))
     (work / "cast.json").write_text(json.dumps(cast))
     (work / "subs.json").write_text(json.dumps(words))
     silent = work / "video_silent.mp4"
     subprocess.run(["node", str(STUDIO / "render.mjs"), str(work / "shots.json"), str(work / "cast.json"), str(silent),
-                    str(fps), "1080", "1920", str(work / "subs.json")], check=True)
+                    str(fps), "720", "1280", str(work / "subs.json")], check=True)
     total = sum(s["duration"] for s in shots)
     args = ["-i", str(silent), "-i", str(audio)]
     if music:
@@ -80,7 +103,8 @@ def render(shots: list[dict], cast: dict, words: list[dict], audio: Path, out: P
               f"[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
     else:
         af = "[1:a]loudnorm=I=-14:TP=-1.5[a]"
-    _ff([*args, "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "copy",
+    _ff([*args, "-filter_complex", f"[0:v]scale=1080:1920:flags=lanczos[v];{af}", "-map", "[v]", "-map", "[a]",
+         "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)])
     return out
 
@@ -89,16 +113,9 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8) -> Path:
     """beats: [{narasi, shot}] -> final mp4 with voice, subtitles and animation."""
     work.mkdir(parents=True, exist_ok=True)
     texts = [b["narasi"].strip() for b in beats]
-    wav = narrate(cfg, "\n".join(texts), work / "voice.wav")
-    segs = speech_segments(wav, len(texts))
-    total = duration(wav)
-    if not segs:   # fallback: split by text length
-        lens = [len(t) for t in texts]
-        acc, segs = 0.0, []
-        for n in lens:
-            d = total * n / sum(lens)
-            segs.append((acc, acc + d))
-            acc += d
+    moods = [(t, b.get("suasana", "")) for t, b in zip(texts, beats)]
+    wav = narrate(cfg, "\n".join(texts), work / "voice.wav", moods if any(m for _, m in moods) else None)
+    segs = speech_segments(wav, texts)
     words = word_times(texts, segs, wav)
     shots = []
     for i, (b, (a, e)) in enumerate(zip(beats, segs)):

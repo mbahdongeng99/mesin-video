@@ -16,7 +16,7 @@ def _next_line(item) -> str:
     return ""
 
 
-AI_NOTE = "Ilustrasi dan suara dibuat dengan bantuan AI."
+AI_NOTE = "Cerita fiksi. Naskah dan suara narator dibuat dengan bantuan AI."
 
 
 def youtube(item) -> dict:
