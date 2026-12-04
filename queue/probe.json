@@ -1,0 +1,10 @@
+{
+  "checked": "2026-12-04T10:38:01+07:00",
+  "text:gemini-3.8-flash": "ok",
+  "tts:gemini-3.8-flash-lite-tts": "ok",
+  "tts:gemini-3.8-flash-tts": "ok",
+  "tts:gemini-2.5-flash-preview-tts": "Gemini 400: {\"error\":{\"message\":\"Speech annotations are not supported for model 'gemini-2.5-flash-preview-tts'.\",\"code\":\"invalid_request\"}}",
+  "image:gemini-3.1-flash-lite-image": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q",
+  "image:gemini-3.1-flash-image": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q",
+  "image:gemini-2.5-flash-image": "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Q"
+}
