@@ -63,7 +63,8 @@ function drawFace(g, w, h, f, mouthOpen) {
   // eyes
   for (const s of [-1, 1]) {
     const x = cx + s * ex;
-    if (e === "happy" || e === "laugh") { g.lineWidth = 9 * S; g.beginPath(); g.arc(x, ey + 8 * S, 16 * S, Math.PI * 1.1, Math.PI * 1.9); g.stroke(); }
+    if (f.blink && !["happy", "laugh", "sleep"].includes(e)) { g.lineWidth = 7 * S; g.beginPath(); g.moveTo(x - 13 * S, ey + 2 * S); g.lineTo(x + 13 * S, ey + 2 * S); g.stroke(); }
+    else if (e === "happy" || e === "laugh") { g.lineWidth = 9 * S; g.beginPath(); g.arc(x, ey + 8 * S, 16 * S, Math.PI * 1.1, Math.PI * 1.9); g.stroke(); }
     else if (e === "sleep") { g.lineWidth = 8 * S; g.beginPath(); g.moveTo(x - 15 * S, ey); g.lineTo(x + 15 * S, ey); g.stroke(); }
     else { g.beginPath(); g.ellipse(x, ey, (e === "surprised" ? 13 : 11) * S, (e === "surprised" ? 17 : 14) * S, 0, 0, 7); g.fill();
       g.fillStyle = "#fff"; g.beginPath(); g.arc(x + 4 * S, ey - 5 * S, 4 * S, 0, 7); g.fill(); g.fillStyle = line; }
@@ -147,9 +148,9 @@ function makeCharacter(def) {
 
   const face = { ...def, skin, hairColor: def.age === "old" ? "#e8e8e8" : hairColor };
   let lastKey = "";
-  const setFace = (expression, mouthOpen) => {
-    const key = expression + mouthOpen; if (key === lastKey) return; lastKey = key;
-    drawFace(faceCanvas.getContext("2d"), 1024, 512, { ...face, expression }, mouthOpen); faceTex.needsUpdate = true;
+  const setFace = (expression, mouthOpen, blink = false) => {
+    const key = expression + mouthOpen + blink; if (key === lastKey) return; lastKey = key;
+    drawFace(faceCanvas.getContext("2d"), 1024, 512, { ...face, expression, blink }, mouthOpen); faceTex.needsUpdate = true;
   };
   setFace("neutral", false);
   return { root, body, legs, arms, headG, setFace, def };
@@ -281,7 +282,9 @@ function crowd(s, n, { x0 = -7, x1 = 7, z0 = -9, z1 = -2, walkers = 0.5 } = {}) 
     const a = makeCharacter(randomPerson());
     const walk = rnd() < walkers, x = x0 + rnd() * (x1 - x0), z = z0 + rnd() * (z1 - z0);
     a.root.position.set(x, 0, z);
-    a.extra = { walk, dir: rnd() < 0.5 ? 1 : -1, speed: 0.6 + rnd() * 0.6, x0, x1, phase: rnd() * 10, face: (rnd() - 0.5) * 120 };
+    a.extra = { walk, dir: rnd() < 0.5 ? 1 : -1, speed: 0.6 + rnd() * 0.6, x0, x1, phase: rnd() * 10, face: (rnd() - 0.5) * 120,
+                act: walk ? (rnd() < 0.2 ? "carry" : rnd() < 0.2 ? "phone" : "walk") : pick(["chat", "chat", "phone", "look", "wave", "idle"]) };
+    if (a.extra.act === "carry") { const bx = box(0.5, 0.4, 0.35, toon(pick(["#c8a165", "#e0c48c", "#8d6e63"])), 0.02); bx.position.set(0, 1.35, 0.5); a.body.add(bx); }
     a.setFace(pick(["neutral", "neutral", "happy", "neutral"]), false);
     a.root.rotation.y = walk ? a.extra.dir * Math.PI / 2 : a.extra.face * Math.PI / 180;
     s.add(a.root); extrasList.push(a);
@@ -296,10 +299,19 @@ function animateExtras(t) {
       const sw = Math.sin(t * 7 * e.speed + e.phase) * 0.5;
       a.legs[0].rotation.x = sw; a.legs[1].rotation.x = -sw; a.arms[0].rotation.x = -sw * 0.6; a.arms[1].rotation.x = sw * 0.6;
       a.body.position.y = Math.abs(Math.sin(t * 7 * e.speed + e.phase)) * 0.05;
+      if (e.act === "carry") a.arms.forEach(ar => ar.rotation.x = -1.2);
+      if (e.act === "phone") { a.arms[1].rotation.x = -2.4; a.arms[1].rotation.z = -0.6; }
     } else {
       a.body.position.y = Math.sin(t * 2 + e.phase) * 0.015;
+      a.body.rotation.z = Math.sin(t * 0.6 + e.phase) * 0.03;
       a.headG.rotation.y = Math.sin(t * 0.7 + e.phase) * 0.3;
-      if (e.phase > 6) a.arms[1].rotation.z = -0.4 - Math.sin(t * 3 + e.phase) * 0.25;   // chatting
+      const blink = ((t + e.phase) % 3.9) < 0.12;
+      if (e.act === "chat") { const talk = Math.sin(t * 0.8 + e.phase) > 0; a.setFace(talk ? "happy" : "neutral", talk && Math.floor(t * 8) % 2 === 0, blink);
+        if (talk) { a.arms[1].rotation.x = -0.5 - Math.max(0, Math.sin(t * 2.6 + e.phase)) * 0.6; a.headG.rotation.x = Math.sin(t * 4 + e.phase) * 0.06; } }
+      else if (e.act === "phone") { a.arms[1].rotation.x = -2.4; a.arms[1].rotation.z = -0.6; a.setFace("neutral", Math.floor(t * 6 + e.phase) % 3 === 0, blink); }
+      else if (e.act === "look") a.headG.rotation.y = Math.sin(t * 1.2 + e.phase) * 0.9;
+      else if (e.act === "wave") { a.arms[1].rotation.z = -2.4 + Math.sin(t * 8) * 0.3; a.setFace("happy", false, blink); }
+      else a.setFace("neutral", false, blink);
     }
   }
 }
@@ -520,6 +532,10 @@ window.setupShot = (sh, cast) => {
     blob.rotation.x = -Math.PI / 2; blob.position.y = 0.02; a.root.add(blob);
   });
 
+  // two people with no facing given: turn them toward each other a bit
+  const acts = Object.values(actors);
+  if (acts.length >= 2) { const sorted = [...acts].sort((p, q) => p.root.position.x - q.root.position.x);
+    sorted[0].autoFacing = 28; sorted[sorted.length - 1].autoFacing = -28; }
   // keep people apart: at least 1.5 m between standing characters, centred
   const still = Object.values(actors).filter(a => (a.spec.action || "stand") !== "walk").sort((p, q) => p.root.position.x - q.root.position.x);
   for (let i = 1; i < still.length; i++) {
@@ -539,43 +555,105 @@ function camTarget() {
   const all = Object.values(actors); if (!all.length) return new THREE.Vector3(0, 0, -1.5);
   const p = new THREE.Vector3(); all.forEach(x => p.add(x.root.position)); return p.multiplyScalar(1 / all.length);
 }
+const ease = x => x * x * (3 - 2 * x);
+const lerp = (a, b, k) => a + (b - a) * k;
+
+function resetPose(a) {
+  a.legs.forEach(l => l.rotation.set(0, 0, 0)); a.arms.forEach((ar, i) => ar.rotation.set(0, 0, (i ? 1 : -1) * 0.18));
+  a.body.rotation.set(0, 0, 0); a.headG.rotation.set(0, 0, 0); a.body.position.y = 0;
+}
+
+function animateActor(a, t, k, others) {
+  const c = a.spec, act = c.action || "stand", ph = a.phase ??= rnd() * 10;
+  const speaking = (shot.talk || []).some(w => w.id === c.id && t >= w.s && t <= w.e);
+  const other = (shot.talk || []).find(w => w.id !== c.id && t >= w.s && t <= w.e);
+  const listener = other && actors[other.id];
+  const blink = ((t + ph) % 3.7) < 0.12;
+  a.setFace(c.expression || "neutral", speaking && Math.floor(t * 8 + ph) % 2 === 0, blink);
+  resetPose(a);
+  // idle life: breathing, weight shift, glance around
+  a.body.position.y = Math.sin(t * 2.1 + ph) * 0.015;
+  a.body.rotation.z = Math.sin(t * 0.6 + ph) * 0.025;
+  a.headG.rotation.y = Math.sin(t * 0.45 + ph) * 0.25 + Math.sin(t * 1.7 + ph) * 0.05;
+  a.headG.rotation.z = Math.sin(t * 1.3 + ph) * 0.04;
+  a.arms[0].rotation.x = Math.sin(t * 1.1 + ph) * 0.06; a.arms[1].rotation.x = Math.sin(t * 1.1 + ph + 1) * 0.06;
+  // face the person you talk with
+  const baseRot = (c.facing ?? (a.autoFacing || 0)) * Math.PI / 180;
+  a.root.rotation.y = baseRot;
+  if (listener) {   // listening: turn head to the speaker, small nods
+    const dx = listener.root.position.x - a.root.position.x; a.headG.rotation.y = Math.max(-0.7, Math.min(0.7, dx * 0.35)) - baseRot * 0.5;
+    a.headG.rotation.x = Math.max(0, Math.sin(t * 2.4 + ph)) * 0.08;
+  }
+  if (speaking || act === "talk") {   // talking: alternate hand gestures, head emphasis, slight lean
+    const g1 = Math.sin(t * 2.6 + ph), g2 = Math.sin(t * 2.1 + ph + 2);
+    a.arms[1].rotation.x = -0.5 - Math.max(0, g1) * 0.7; a.arms[1].rotation.z = -0.35 - g1 * 0.15;
+    if (speaking) { a.arms[0].rotation.x = -0.3 - Math.max(0, g2) * 0.6; a.arms[0].rotation.z = 0.3 + g2 * 0.12;
+      a.headG.rotation.x = Math.sin(t * 4.2 + ph) * 0.07; a.body.rotation.x = 0.05; }
+  }
+  if (act === "walk") {
+    const from = c.x ?? a.root.position.x, to = c.to_x ?? from + 3; a.root.position.x = from + (to - from) * k;
+    a.root.rotation.y = (to > from ? 70 : -70) * Math.PI / 180;
+    const sw = Math.sin(t * 7.5 + ph) * 0.55; a.legs[0].rotation.x = sw; a.legs[1].rotation.x = -sw; a.arms[0].rotation.x = -sw * 0.7; a.arms[1].rotation.x = sw * 0.7;
+    a.body.position.y = Math.abs(Math.sin(t * 7.5 + ph)) * 0.06; a.body.rotation.x = 0.06;
+  }
+  if (act === "sit") { a.body.position.y = -0.22; a.legs.forEach(l => l.rotation.x = -1.45); a.arms.forEach(ar => { ar.rotation.x = -0.5; }); }
+  if (act === "cry") { a.headG.rotation.x = 0.3; a.body.position.y += Math.abs(Math.sin(t * 6)) * 0.02; a.arms.forEach((ar, i) => { ar.rotation.x = -1.9; ar.rotation.z = (i ? -1 : 1) * 0.5; }); }
+  if (act === "point") { a.arms[1].rotation.x = -1.5; a.arms[1].rotation.z = -0.2; }
+  if (act === "hug") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.3; ar.rotation.z = (i ? 1 : -1) * 0.6; }); }
+  if (act === "wave") { a.arms[1].rotation.x = -0.3; a.arms[1].rotation.z = -2.4 + Math.sin(t * 9) * 0.35; }
+  if (act === "look_around") { a.headG.rotation.y = Math.sin(t * 1.4 + ph) * 0.9; }
+  if (act === "phone") { a.arms[1].rotation.x = -2.4; a.arms[1].rotation.z = -0.6; a.headG.rotation.z = -0.12; }
+  if (act === "carry") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.2; ar.rotation.z = (i ? 1 : -1) * 0.25; });
+    if (!a.boxProp) { a.boxProp = box(0.6, 0.45, 0.4, toon("#c8a165"), 0.02); a.boxProp.position.set(0, 1.35, 0.55); a.body.add(a.boxProp); } }
+  if (act === "pick_up") { const bend = Math.max(0, Math.sin(Math.min(1, k * 1.6) * Math.PI));
+    a.body.rotation.x = bend * 0.8; a.legs.forEach(l => l.rotation.x = -bend * 0.3); a.arms.forEach(ar => ar.rotation.x = -bend * 1.2); a.body.position.y -= bend * 0.15; }
+  if (act === "work") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.1 + Math.sin(t * 9 + i * 2) * 0.12; }); a.headG.rotation.x = 0.15; }
+  if (act === "grip_stick" || c.prop === "stick") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
+}
+
+function frame(kind, tgt, ang, from) {
+  const dist = { wide: 15, medium: 8, two_shot: 9.5, close: 4.4, extreme_close: 3.0 }[kind] || 15;
+  const lookY = { wide: 2.9, medium: 1.9, two_shot: 1.9, close: 1.95, extreme_close: 2.0 }[kind] || 2.9;
+  let h = { wide: 2.6, medium: 2.1, two_shot: 2.2, close: 2.1, extreme_close: 2.05 }[kind] || 2.6;
+  if (from === "low") h -= 0.9; if (from === "high") h += 2.5;
+  return { dist, lookY, h, ang };
+}
 
 window.renderAt = (t, absT) => {
-  const dur = shot.duration || 4, k = Math.min(1, t / dur);
+  const dur = shot.duration || 4, k = Math.min(1, t / dur), ke = ease(k);
   updaters.forEach(u => u(t)); animateExtras(t);
-  for (const a of Object.values(actors)) {
-    const c = a.spec, act = c.action || "stand";
-    const speaking = (shot.talk || []).some(w => w.id === c.id && t >= w.s && t <= w.e);
-    const talking = act === "talk" || speaking;
-    a.setFace(c.expression || "neutral", speaking && Math.floor(t * 8) % 2 === 0);
-    a.body.position.y = Math.sin(t * 2.2 + a.root.position.x) * 0.02;
-    a.headG.rotation.z = Math.sin(t * 1.3 + a.root.position.x) * 0.04;
-    if (act === "walk") {
-      const from = c.x ?? a.root.position.x, to = c.to_x ?? from + 3; a.root.position.x = from + (to - from) * k;
-      a.root.rotation.y = (to > from ? 55 : -55) * Math.PI / 180;
-      const sw = Math.sin(t * 8) * 0.5; a.legs[0].rotation.x = sw; a.legs[1].rotation.x = -sw; a.arms[0].rotation.x = -sw * 0.6; a.arms[1].rotation.x = sw * 0.6;
-      a.body.position.y = Math.abs(Math.sin(t * 8)) * 0.06;
-    } else if (talking) { a.arms[1].rotation.z = -0.4 - Math.sin(t * 3) * 0.25; }
-    if (act === "sit") { a.body.position.y = -0.2; a.legs.forEach(l => l.rotation.x = -1.4); }
-    if (act === "cry") { a.headG.rotation.x = 0.25; a.arms.forEach((ar, i) => { ar.rotation.x = -1.9; ar.rotation.z = (i ? -1 : 1) * 0.5; }); }
-    if (act === "point") { a.arms[1].rotation.x = -1.4; }
-    if (act === "hug") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.3; ar.rotation.z = (i ? 1 : -1) * 0.6; }); }
-    if (act === "grip_stick" || c.prop === "stick") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
+  const list = Object.values(actors);
+  for (const a of list) animateActor(a, t, k, list);
+
+  const cam = shot.camera || {};
+  let kind = cam.shot || "wide", tgt = camTarget(), mv = cam.move || "push_in";
+  if (kind === "wide" && !cam.target) tgt.z = Math.min(tgt.z, -0.5);
+  let ang = (cam.angle || 0) * Math.PI / 180;
+  // dialogue coverage: while someone speaks in a 2+ person shot, cut to an over-the-shoulder on the speaker
+  const live = (shot.talk || []).find(w => t >= w.s - 0.15 && t <= w.e + 0.25);
+  const sp = live && actors[live.id];
+  const partner = sp && list.find(x => x !== sp);
+  if (sp && partner && kind !== "wide" && kind !== "extreme_close" && !cam.no_ots) {
+    const P = sp.root.position, Q = partner.root.position;
+    const side = Math.sign(Q.x - P.x) || 1, angC = sp.root.rotation.y + side * 0.22, drift = (t - live.s) * 0.05;
+    const dd = 4.3 - drift;
+    camera.position.set(P.x + Math.sin(angC) * dd, 2.25, P.z + Math.cos(angC) * dd);
+    camera.lookAt(P.x, 2.0, P.z);
+  } else {
+    if (kind === "medium" && list.length >= 2 && !cam.target) kind = "two_shot";
+    const f = frame(kind, tgt, ang, cam.from);
+    let d = f.dist, h = f.h;
+    if (mv === "push_in") d = f.dist * (1.15 - 0.15 * ke);
+    if (mv === "pull_out") d = f.dist * (1 + 0.18 * ke);
+    if (mv === "orbit") ang += (ke - 0.5) * 0.45;
+    if (mv === "pan") tgt.x += (ke - 0.5) * 3;
+    if (mv === "dolly") { tgt.x += (ke - 0.5) * 1.2; ang += (ke - 0.5) * 0.15; }
+    if (mv === "crane") h += (1 - ke) * 3.5;
+    if (mv === "follow") { const w = list.find(x => (x.spec.action || "") === "walk"); if (w) tgt.x = w.root.position.x; }
+    if (mv === "static") d += Math.sin(t * 0.5) * 0.08;        // a little handheld breathing
+    camera.position.set(tgt.x + Math.sin(ang) * d, h, tgt.z + Math.cos(ang) * d);
+    camera.lookAt(tgt.x, f.lookY, tgt.z);
   }
-  const cam = shot.camera || {}; const tgt = camTarget();
-  if ((cam.shot || "wide") === "wide" && !cam.target) tgt.z = Math.min(tgt.z, -0.5);
-  const kind = cam.shot || "wide";
-  const dist = { wide: 15, medium: 9, close: 4.6, extreme_close: 3.2 }[kind] || 15;
-  const lookY = { wide: 2.9, medium: 1.9, close: 1.9, extreme_close: 2.0 }[kind] || 2.9;
-  let d = dist, ang = (cam.angle || 0) * Math.PI / 180, h = { wide: 2.6, medium: 2.1, close: 2.1, extreme_close: 2.05 }[kind] || 2.6;
-  const mv = cam.move || "push_in";
-  if (mv === "push_in") d = dist * (1.12 - 0.12 * k);
-  if (mv === "pull_out") d = dist * (1 + 0.15 * k);
-  if (mv === "orbit") ang += (k - 0.5) * 0.35;
-  if (mv === "pan") tgt.x += (k - 0.5) * 3;
-  if (cam.from === "low") h -= 0.9; if (cam.from === "high") h += 2.5;
-  camera.position.set(tgt.x + Math.sin(ang) * d, h, tgt.z + Math.cos(ang) * d);
-  camera.lookAt(tgt.x, lookY, tgt.z);
   if (shot.shake) camera.position.x += Math.sin(t * 40) * 0.03;
   renderer.render(scene, camera);
   return composite(absT ?? t);

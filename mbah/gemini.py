@@ -16,7 +16,13 @@ def _headers():
 
 def _post(url, body, timeout=300, tries=5):
     for i in range(tries):
-        r = requests.post(url, headers=_headers(), data=json.dumps(body), timeout=timeout)
+        try:
+            r = requests.post(url, headers=_headers(), data=json.dumps(body), timeout=timeout)
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+            if i < tries - 1:
+                time.sleep(10)
+                continue
+            raise
         if r.status_code in (429, 500, 502, 503, 504) and i < tries - 1:
             time.sleep(min(60, 5 * 2 ** i))
             continue

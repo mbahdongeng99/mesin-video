@@ -9,9 +9,9 @@ SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harb
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "angry", "surprised", "shy", "sleep"]
-ACTIONS = ["stand", "talk", "walk", "sit", "cry", "point", "hug", "grip_stick"]
+ACTIONS = ["stand", "talk", "walk", "sit", "cry", "point", "hug", "grip_stick", "wave", "look_around", "phone", "carry", "pick_up", "work"]
 SHOTS = ["wide", "medium", "close", "extreme_close"]
-MOVES = ["push_in", "pull_out", "pan", "orbit", "static"]
+MOVES = ["push_in", "pull_out", "pan", "orbit", "static", "dolly", "crane", "follow"]
 HAIR = ["short", "bun", "long", "bald_sides", "none"]
 HATS = ["none", "caping", "peci", "blangkon", "kerudung"]
 AGES = ["child", "adult", "old"]
@@ -80,7 +80,8 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   market = pasar tradisional; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
   village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
   Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
-- characters: 1-3 tokoh dari cast; expression dan action sesuai momen. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
+- characters: 1-3 tokoh dari cast; expression dan action sesuai momen. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
+- camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk adegan pembuka tempat, dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
 CAST: 2-4 tokoh dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
