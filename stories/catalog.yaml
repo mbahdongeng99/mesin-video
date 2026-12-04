@@ -1,6 +1,6 @@
 # Daftar cerita. status: baru | dipakai. Mesin mengambil yang "baru" secara bergiliran genre.
 # genre: legenda | fabel | mitos | rakyat | horor-ringan | lucu
-- {judul: "Malin Kundang", asal: "Sumatra Barat", genre: legenda, status: baru}
+- {judul: "Malin Kundang", asal: "Sumatra Barat", genre: legenda, status: dipakai}
 - {judul: "Timun Mas", asal: "Jawa Tengah", genre: rakyat, status: baru}
 - {judul: "Sangkuriang", asal: "Jawa Barat", genre: legenda, status: baru}
 - {judul: "Kancil dan Buaya", asal: "Nusantara", genre: fabel, status: baru}
