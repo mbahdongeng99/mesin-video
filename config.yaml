@@ -1,9 +1,15 @@
 # Pengaturan mesin Mbah Dongeng. Ubah di sini, tidak perlu ubah kode.
 
-# Paket biaya: "hemat" atau "rekomendasi"
-paket: hemat
+# Paket biaya: "gratis" (tanpa billing Google, batas harian kecil), "hemat" atau "rekomendasi"
+paket: gratis
 
 paket_detail:
+  gratis:
+    image_model: gemini-3.1-flash-lite-image   # dicoba dulu; diganti jika tidak tersedia gratis
+    tts_model: gemini-3.8-flash-lite-tts
+    images_per_video: 6
+    use_batch_for_images: false
+    image_delay_seconds: 15
   hemat:
     image_model: gemini-3.1-flash-lite-image   # Nano Banana 2 Lite
     tts_model: gemini-3.8-flash-lite-tts

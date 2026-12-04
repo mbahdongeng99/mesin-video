@@ -1,6 +1,7 @@
 """Images (Gemini, batch or direct), Mbah's voice (Gemini TTS) and the video render (ffmpeg)."""
 import json
 import random
+import time
 import re
 import subprocess
 import wave
@@ -23,7 +24,7 @@ IMAGE_PRICE = {
 
 def price(cfg, batch: bool) -> float:
     std, bat = IMAGE_PRICE.get(cfg["image_model"], (0.07, 0.035))
-    return bat if batch else std
+    return (bat if batch else std) * cfg.get("price_factor", 1.0)
 
 
 # ---------------------------------------------------------------- reference image
@@ -93,6 +94,7 @@ def _direct_images(cfg, item, ref):
     for key, req in _requests_for(item, ref).items():
         i = int(key.split("|")[1])
         (d / f"img_{i:02d}.png").write_bytes(gemini.generate_image(cfg["image_model"], req))
+        time.sleep(cfg.get("image_delay_seconds", 0))   # free tier: few requests per minute
 
 
 def fetch_images(cfg, item) -> bool:

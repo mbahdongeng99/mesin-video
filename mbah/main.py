@@ -136,6 +136,34 @@ def publish_next():
         save_item(it)
 
 
+def probe():
+    """Check which models this API key can use (free tier or paid). Writes queue/probe.json."""
+    from . import gemini
+    from .common import QUEUE, write_json
+    import json
+    cfg = load_config()
+    out = {"checked": now_wib().isoformat(timespec="seconds")}
+    try:
+        gemini.generate_json(cfg["text_model"], "Balas JSON {\"ok\": true}", {"type": "object", "properties": {"ok": {"type": "boolean"}}})
+        out["text:" + cfg["text_model"]] = "ok"
+    except Exception as e:  # noqa: BLE001
+        out["text:" + cfg["text_model"]] = str(e)[:300]
+    for m in ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"]:
+        try:
+            gemini.tts(m, "Sugeng sonten, cucu-cucu.", cfg["prebuilt_voice"], cfg["voice_style"])
+            out["tts:" + m] = "ok"
+        except Exception as e:  # noqa: BLE001
+            out["tts:" + m] = str(e)[:300]
+    for m in ["gemini-3.1-flash-lite-image", "gemini-3.1-flash-image", "gemini-2.5-flash-image"]:
+        try:
+            gemini.generate_image(m, gemini.image_request("A small red apple on a wooden table, cartoon"))
+            out["image:" + m] = "ok"
+        except Exception as e:  # noqa: BLE001
+            out["image:" + m] = str(e)[:300]
+    write_json(QUEUE / "probe.json", out)
+    print(json.dumps(out, indent=2))
+
+
 def status():
     cfg = load_config()
     print(f"Mode: {cfg['mode']} | paket: {cfg['paket']} | biaya hari ini {spent_today():.2f} USD | bulan ini {spent_month():.2f} USD")
@@ -171,6 +199,8 @@ def main(argv):
         for i in argv[2:]:
             set_state(i, "rejected")
         write_report()
+    elif cmd == "probe":
+        probe()
     elif cmd == "voices":
         from . import gemini
         import json

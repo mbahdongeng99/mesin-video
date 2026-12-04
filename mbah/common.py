@@ -23,6 +23,8 @@ def today_wib() -> str:
 def load_config() -> dict:
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     cfg.update(cfg["paket_detail"][cfg["paket"]])
+    if cfg["paket"] == "gratis":
+        cfg["price_factor"] = 0.0
     return cfg
 
 
