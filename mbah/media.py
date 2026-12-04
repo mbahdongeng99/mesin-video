@@ -53,6 +53,14 @@ def _to_jpeg(data: bytes, dest: Path) -> None:
     im.save(dest, "JPEG", quality=90)
 
 
+def _png_to_jpeg_bytes(data: bytes) -> bytes:
+    from PIL import Image
+    import io
+    out = io.BytesIO()
+    Image.open(io.BytesIO(data)).convert("RGB").save(out, "JPEG", quality=88)
+    return out.getvalue()
+
+
 def _requests_for(item, ref: bytes) -> dict:
     reqs = {}
     for i, s in enumerate(item["scenes"]):
@@ -95,13 +103,24 @@ def _direct_images(cfg, item, ref):
     d = WORK / item["id"]
     d.mkdir(parents=True, exist_ok=True)
     if cfg.get("image_provider") == "cloudflare":
+        story_ref = None    # first story picture keeps the other characters consistent
         for i, s in enumerate(item["scenes"]):
             p = d / f"img_{i:02d}.png"
-            if p.exists():
-                continue
-            refs = [ref] if s.get("mbah_tampil") else []
-            text = ("Mbah Dongeng must look exactly like the person in image 0. " if refs else "") + s["prompt"]
-            p.write_bytes(cloudflare.generate_image(cfg["image_model"], text, refs))
+            if s.get("mbah_tampil"):
+                refs = [ref]
+                text = ("Mbah Dongeng must look exactly like the old man in image 0 (same face, white hair, mustache, "
+                        "goatee, batik blangkon, green lurik shirt). Do not copy the plain orange background or any "
+                        "circle frame: draw a full-bleed scene. " + s["prompt"])
+            elif story_ref:
+                refs = [story_ref]
+                text = ("Keep every character looking exactly the same as in image 0 (same faces, clothes, colors, "
+                        "art style), but draw a new scene. " + s["prompt"])
+            else:
+                refs, text = [], s["prompt"]
+            if not p.exists():
+                p.write_bytes(cloudflare.generate_image(cfg["image_model"], text, refs))
+            if not s.get("mbah_tampil") and story_ref is None:
+                story_ref = _png_to_jpeg_bytes(p.read_bytes())
         return
     for key, req in _requests_for(item, ref).items():
         i = int(key.split("|")[1])
@@ -158,7 +177,8 @@ def make_voice(cfg, item) -> list[float]:
         data = gemini.tts(cfg["tts_model"], text, voice, cfg["voice_style"])
         raw.write_bytes(data)
         src = ["-i", str(raw)] if data[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
-        _ff([*src, "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(full)])
+        _ff([*src, "-af", f"atempo={cfg.get('voice_speed', 1.0)}", "-ar", "24000", "-ac", "1",
+             "-c:a", "pcm_s16le", str(full)])
     total = wav_seconds(full)
     if not 10 < total < 180:
         full.unlink()

@@ -72,7 +72,7 @@ Cerita: "{story['judul']}" dari {story['asal']} (genre: {story['genre']}).
 
 ATURAN:
 1. Tentukan jumlah part: 1 jika cerita bisa diceritakan utuh dan seru dalam ±60 detik. 2 atau 3 HANYA jika ceritanya memang panjang.
-2. Setiap part: tepat {n_scenes} adegan. Total narasi per part 120-150 kata (±55-60 detik dibaca pelan). Bahasa Indonesia sederhana dan hangat, seru untuk remaja dan dewasa juga; boleh sesekali kata Jawa ringan ("le", "nduk", "monggo").
+2. Setiap part: tepat {n_scenes} adegan. Total narasi per part 85-100 kata, JANGAN lebih (±55-60 detik dibaca pelan oleh kakek). Bahasa Indonesia sederhana dan hangat, seru untuk remaja dan dewasa juga; boleh sesekali kata Jawa ringan ("le", "nduk", "monggo").
 3. Kalimat pertama part 1 = pertanyaan pemancing yang bikin penasaran dalam 2 detik, lalu Mbah menyapa singkat. JANGAN memakai pembuka yang mirip daftar ini:
 {avoid}
 4. Part 2/3 dibuka dengan rangkuman 1 kalimat cerita sebelumnya.

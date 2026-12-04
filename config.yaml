@@ -43,6 +43,7 @@ buffer_days: 1
 # Suara Mbah. Isi voice_id hasil "voice design" jika sudah dibuat; kalau kosong pakai prebuilt_voice.
 voice_id: ""
 prebuilt_voice: Gacrux
+voice_speed: 1.08        # 1.0 = asli; sedikit dipercepat supaya video ±60 detik
 voice_style: "pelan, hangat, dan lembut seperti kakek yang mendongeng untuk cucunya; sedikit logat Jawa; jeda tenang di akhir kalimat"
 
 # Platform tujuan
