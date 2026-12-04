@@ -149,7 +149,11 @@ def publish_next():
         return
     video = _download(it)
     for name in cfg["platforms"]:
-        if it["published"].get(name, {}).get("url"):
+        if it["published"].get(name, {}).get("url") or it["published"].get(name, {}).get("gagal"):
+            continue
+        fails = sum(1 for e in it.get("errors", []) if e.startswith(name + ":"))
+        if fails >= 4:      # don't let one stubborn platform block the queue
+            it["published"][name] = {"gagal": True, "url": None}
             continue
         try:
             it["published"][name] = publish.PLATFORMS[name](cfg, it, video)
@@ -158,7 +162,7 @@ def publish_next():
             it.setdefault("errors", []).append(f"{name}: {e}"[:1500])
             traceback.print_exc()
         save_item(it)
-    if all(it["published"].get(n, {}).get("url") for n in cfg["platforms"]):
+    if all(it["published"].get(n, {}).get("url") or it["published"].get(n, {}).get("gagal") for n in cfg["platforms"]):
         it["state"] = "published"
         it["published_day"] = today_wib()
         save_item(it)
