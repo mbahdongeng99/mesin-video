@@ -54,3 +54,9 @@ youtube_made_for_kids: false
 youtube_category_id: "1"   # Film & Animation
 
 watermark: "@mbahdongeng"
+
+# ---- Narator video animasi 3D (gaya cerita inspiratif) ----
+narrator_tts_model: gemini-3.8-flash-tts
+narrator_voice: Charon
+narrator_style: "narator dokumenter laki-laki bersuara berat dan dalam; bercerita dramatis dengan penekanan pada kata penting, tempo sedang, jeda dramatis di akhir kalimat; artikulasi jelas"
+narrator_speed: 1.0
