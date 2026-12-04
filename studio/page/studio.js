@@ -283,7 +283,8 @@ window.setupShot = (sh, cast) => {
   scene.add(skyDome(rainy && time === "day" ? { ...T, top: "#7d8796", bottom: "#c8ced6" } : T));
   scene.fog = new THREE.Fog(rainy ? "#8a94a6" : T.fog, 25, 120);
   if (time === "night") scene.add(stars());
-  scene.add(new THREE.AmbientLight(0xffffff, T.amb * (rainy ? 0.8 : 1)));
+  scene.add(new THREE.AmbientLight(0xffffff, T.amb * 0.55 * (rainy ? 0.8 : 1)));
+  scene.add(new THREE.HemisphereLight(time === "night" ? 0x8090c0 : 0xdfefff, time === "night" ? 0x30281f : 0x8a7050, T.amb * 0.7));
   const sun = new THREE.DirectionalLight(time === "dusk" ? 0xffc28a : 0xffffff, T.sun * (rainy ? 0.6 : 1)); sun.position.set(6, 12, 8); scene.add(sun);
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), toon("#ffffff", { map: dirtTex(T.ground) })); ground.rotation.x = -Math.PI / 2; scene.add(ground);
   scene.add(hills(time === "night" ? "#2c4a3a" : "#5f9a55"));
@@ -300,10 +301,12 @@ window.setupShot = (sh, cast) => {
     a.root.position.set(c.x ?? (i - ((sh.characters.length - 1) / 2)) * 1.6, 0, c.z ?? 0.8);
     a.root.rotation.y = (c.facing ?? 0) * Math.PI / 180;
     a.spec = c; scene.add(a.root); actors[c.id] = a;
+    const blob = new THREE.Mesh(new THREE.CircleGeometry(0.55, 24), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.22, depthWrite: false }));
+    blob.rotation.x = -Math.PI / 2; blob.position.y = 0.02; a.root.add(blob);
   });
 
   const aspect = W / H;
-  camera = new THREE.PerspectiveCamera(sh.camera?.fov || 40, aspect, 0.1, 500);
+  camera = new THREE.PerspectiveCamera(sh.camera?.fov || 50, aspect, 0.1, 500);
 };
 
 // ------------------------------------------------------------------ animate + render
@@ -319,8 +322,9 @@ window.renderAt = (t, absT) => {
   updaters.forEach(u => u(t));
   for (const a of Object.values(actors)) {
     const c = a.spec, act = c.action || "stand";
-    const talking = act === "talk" || c.talking;
-    a.setFace(c.expression || "neutral", talking && Math.floor(t * 7) % 2 === 0);
+    const speaking = (shot.talk || []).some(w => w.id === c.id && t >= w.s && t <= w.e);
+    const talking = act === "talk" || speaking;
+    a.setFace(c.expression || "neutral", speaking && Math.floor(t * 8) % 2 === 0);
     a.body.position.y = Math.sin(t * 2.2 + a.root.position.x) * 0.02;
     a.headG.rotation.z = Math.sin(t * 1.3 + a.root.position.x) * 0.04;
     if (act === "walk") {
@@ -335,15 +339,17 @@ window.renderAt = (t, absT) => {
     if (act === "hug") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.3; ar.rotation.z = (i ? 1 : -1) * 0.6; }); }
     if (act === "grip_stick" || c.prop === "stick") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
   }
-  const tgt = camTarget(); const cam = shot.camera || {};
-  const dist = { wide: 11, medium: 5.2, close: 2.6, extreme_close: 1.7 }[cam.shot || "medium"];
-  const lookY = { wide: 1.8, medium: 1.6, close: 2.0, extreme_close: 2.05 }[cam.shot || "medium"];
-  let d = dist, ang = (cam.angle || 0) * Math.PI / 180, h = { wide: 3.2, medium: 1.9, close: 2.1, extreme_close: 2.05 }[cam.shot || "medium"];
+  const cam = shot.camera || {}; const tgt = camTarget();
+  if ((cam.shot || "wide") === "wide" && !cam.target) tgt.z = Math.min(tgt.z, -0.5);
+  const kind = cam.shot || "wide";
+  const dist = { wide: 15, medium: 9, close: 4.6, extreme_close: 3.2 }[kind] || 15;
+  const lookY = { wide: 2.2, medium: 1.7, close: 1.9, extreme_close: 2.0 }[kind] || 2.2;
+  let d = dist, ang = (cam.angle || 0) * Math.PI / 180, h = { wide: 3.6, medium: 2.4, close: 2.1, extreme_close: 2.05 }[kind] || 3.6;
   const mv = cam.move || "push_in";
   if (mv === "push_in") d = dist * (1.12 - 0.12 * k);
   if (mv === "pull_out") d = dist * (1 + 0.15 * k);
   if (mv === "orbit") ang += (k - 0.5) * 0.35;
-  if (mv === "pan") tgt.x += (k - 0.5) * 2;
+  if (mv === "pan") tgt.x += (k - 0.5) * 3;
   if (cam.from === "low") h -= 0.9; if (cam.from === "high") h += 2.5;
   camera.position.set(tgt.x + Math.sin(ang) * d, h, tgt.z + Math.cos(ang) * d);
   camera.lookAt(tgt.x, lookY, tgt.z);
@@ -373,13 +379,13 @@ function composite(T) {
     let x = (W - total) / 2; const y = H * 0.74;
     line.forEach((wd, i) => {
       const active = T >= wd.s && T < wd.e + 0.02;
-      if (active) { g2.fillStyle = "#f7c948"; g2.strokeStyle = "#1f2333"; g2.lineWidth = fs * 0.09;
+      if (active) { g2.fillStyle = wd.d ? "#8fd3ff" : "#f7c948"; g2.strokeStyle = "#1f2333"; g2.lineWidth = fs * 0.09;
         roundRect(g2, x - padX, y - fs * 0.92 - padY / 2, widths[i] + padX * 2, fs * 1.18 + padY, fs * 0.22); g2.fill(); g2.stroke(); }
       g2.lineJoin = "round"; g2.lineWidth = fs * 0.2; g2.strokeStyle = "#1f2333"; g2.strokeText(wd.w, x, y);
       g2.fillStyle = "#ffffff"; g2.fillText(wd.w, x, y);
       x += widths[i] + gap;
     });
   }
-  return out2d.toDataURL("image/jpeg", 0.9);
+  return out2d.toDataURL("image/jpeg", 0.95);
 }
 window.STUDIO_READY = true;

@@ -129,6 +129,30 @@ def tts_multi(model: str, parts: list[tuple[str, str]], voice: str) -> bytes:
     return base64.b64decode(data)
 
 
+def tts_dialog(model: str, lines: list[tuple[str, str, str]], voices: dict[str, str], direction: str = "") -> bytes:
+    """Conversation in one call: lines = [(speaker, text, delivery)], voices = {speaker: voice} (max 2 speakers)."""
+    names = list(voices)
+    script = "\n".join(f"{who}: [{how}] {text}" if how else f"{who}: {text}" for who, text, how in lines)
+    intro = (f"Bacakan percakapan berikut dalam bahasa Indonesia antara {' dan '.join(names)}. "
+             f"Natural seperti orang sungguhan bicara, beri jeda singkat antar kalimat. {direction}\n\n")
+    if len(names) == 1:
+        cfg = [{"voice": voices[names[0]]}]
+        script = "\n".join(text for _, text, _ in lines)
+    else:
+        cfg = [{"speaker": n, "voice": v} for n, v in voices.items()]
+    body = {
+        "model": model,
+        "input": intro + script,
+        "response_format": {"type": "audio", "mime_type": "audio/wav", "sample_rate": 24000},
+        "generation_config": {"speech_config": cfg},
+    }
+    res = _post(f"{BASE}/interactions", body)
+    data = _find_audio(res)
+    if not data:
+        raise RuntimeError(f"Tidak ada audio di respons TTS: {json.dumps(res)[:500]}")
+    return base64.b64decode(data)
+
+
 def _find_audio(obj):
     found = None
     if isinstance(obj, dict):

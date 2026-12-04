@@ -25,7 +25,7 @@ use_batch_for_images: true      # setengah harga, hasil bisa menunggu beberapa m
 
 # Format video: "animasi" (3D dari kode, cerita inspiratif) atau "gambar" (gambar AI, dongeng)
 format: animasi
-max_videos_per_run: 2
+max_videos_per_run: 1
 
 # Jumlah posting per hari (per platform)
 posts_per_day: 2
@@ -33,7 +33,7 @@ posts_per_day: 2
 
 # review: video menunggu persetujuan Jo sebelum diposting
 # otomatis: video langsung diposting sesuai jadwal
-mode: otomatis
+mode: review
 
 # Batas biaya (USD, sebelum PPN 12%). Mesin berhenti membuat video baru kalau lewat.
 # 8.60 USD + PPN = ±9.63 USD = ±Rp 177rb per bulan (batas atas Jo: Rp 180rb).
@@ -61,6 +61,8 @@ watermark: "@mbahdongeng"
 
 # ---- Narator video animasi 3D (gaya cerita inspiratif) ----
 narrator_tts_model: gemini-3.8-flash-tts
-narrator_voice: Charon
-narrator_style: "narator dokumenter laki-laki bersuara berat dan dalam; bercerita dramatis dengan penekanan pada kata penting, tempo sedang, jeda dramatis di akhir kalimat; artikulasi jelas"
-narrator_speed: 1.0
+narrator_voice: Iapetus
+narrator_style: "laki-laki dewasa bercerita dengan suara normal dan natural, santai seperti orang ngobrol, tempo wajar agak cepat, tidak berat, tidak lambat, tidak dibuat-buat"
+narrator_speed: 1.05
+dialog_tts_model: gemini-3.8-flash-tts
+dialog_speed: 1.0

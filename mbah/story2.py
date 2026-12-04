@@ -39,6 +39,9 @@ SCHEMA = {
                     "x": {"type": "number"}, "to_x": {"type": "number"}, "facing": {"type": "number"}},
                     "required": ["id", "expression", "action"]}},
                 "camera_shot": E(SHOTS), "camera_move": E(MOVES), "camera_target": S(description="id tokoh atau kosong"),
+                "dialog_tokoh": S(description="id tokoh yang bicara di beat ini, atau kosong"),
+                "dialog_ucapan": S(description="kalimat yang diucapkan tokoh itu sendiri (tanpa tanda kutip), atau kosong"),
+                "dialog_gaya": S(description="cara bicara, mis. 'marah', 'menangis', 'berbisik', 'senang'"),
             }, "required": ["narasi", "suasana", "setting", "time", "weather", "characters", "camera_shot", "camera_move"]}},
         }, "required": ["hook", "konteks", "pertanyaan_komentar", "judul_youtube", "tags", "beats"]}},
     },
@@ -55,27 +58,49 @@ Tema bergantian: pengorbanan orang tua, kejujuran, kesabaran, balas budi, penyes
 Jangan mirip judul/tema yang sudah dipakai:
 {avoid}
 
-GAYA NARASI (dibaca narator laki-laki bersuara berat, gaya dokumenter):
+GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang bercerita ke teman):
 - Buka dengan momen paling tegang di tengah/akhir cerita (in medias res) yang bikin penasaran dalam 3 detik, lalu "Semua ini berawal..." dan mundur ke awal.
 - Kalimat pendek, berirama, mudah diikuti. Boleh pengulangan untuk efek ("deras, deras, deras").
-- Dialog ditulis dalam narasi ("Jumadi berkata, ...").
+- Ada DUA jenis suara: narator, dan suara tokoh sendiri. Ucapan tokoh JANGAN ditulis di narasi; tulis di dialog_tokoh + dialog_ucapan (diucapkan tokoh itu dengan suaranya sendiri, setelah narasi beat itu). Narasi boleh mengantar ("Pak Kasim menatap anaknya.") lalu tokoh bicara.
+- Dialog hanya dari MAKSIMAL 2 tokoh utama per part. Minimal 4 beat per part berisi dialog. Ucapan pendek dan alami, 3-14 kata.
 - Bahasa Indonesia sehari-hari yang sopan.
 
 STRUKTUR:
-- 1 part jika cerita muat ±60 detik; 2-3 part HANYA jika memang panjang. Tiap part 85-110 kata total, 7-10 beat.
+- Durasi tiap part 65-85 detik (WAJIB minimal 1 menit). Tiap part 160-200 kata (narasi + dialog), 10-13 beat.
+- 1 part jika cerita muat; 2-3 part HANYA jika memang panjang.
 - Part bukan terakhir: akhiri dengan cliffhanger + ajakan menunggu part berikutnya.
 - Part 2/3: beat pertama rangkuman 1 kalimat.
 - Beat terakhir SETIAP part: ajakan singkat like, subscribe, dan follow Mbah Dongeng (variasikan kalimatnya). Part terakhir juga menyebut pesan moral sebelum ajakan.
 
 SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
-- suasana: arahan suara, mis. "berat, pelan, tegang, jeda dramatis", "hangat dan ringan", "sedih, suara bergetar", "lega dan penuh syukur".
+- suasana: arahan nada narator yang ringan, mis. "tegang", "hangat", "sedih", "lega". Tempo tetap normal, jangan diperlambat.
 - setting/time/weather sesuai cerita. under_window = di luar rumah dekat jendela menyala. room = di dalam rumah.
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
-- camera: close/extreme_close untuk emosi, wide untuk suasana/tempat, medium untuk dialog. Variasikan.
+- camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
 CAST: 2-4 tokoh dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
 """
+
+
+def _tidy(beats):
+    """Keep the camera wide like the reference: at most 2 close shots, never back to back; dialogue from max 2 speakers."""
+    close, prev = 0, False
+    for b in beats:
+        cam = b["shot"]["camera"]
+        is_close = cam["shot"] in ("close", "extreme_close")
+        if is_close and (close >= 2 or prev):
+            cam["shot"] = "medium"; is_close = False
+        close += is_close; prev = is_close
+    speakers = {}
+    for b in beats:
+        if b.get("dialog"):
+            speakers[b["dialog"]["speaker"]] = speakers.get(b["dialog"]["speaker"], 0) + 1
+    keep = sorted(speakers, key=speakers.get, reverse=True)[:2]
+    for b in beats:
+        if b.get("dialog") and b["dialog"]["speaker"] not in keep:
+            b["narasi"] = f'{b["narasi"]} "{b["dialog"]["text"]}"'
+            del b["dialog"]
 
 
 def write_story(cfg) -> list[dict]:
@@ -84,7 +109,7 @@ def write_story(cfg) -> list[dict]:
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
     cast = {}
     for c in data["cast"]:
-        d = {k: v for k, v in c.items() if v not in ("", None, "none") and k not in ("id", "nama", "gender")}
+        d = {k: v for k, v in c.items() if v not in ("", None, "none") and k not in ("id", "nama")}
         if c.get("hat") == "kerudung":
             d["hatColor"] = c.get("scarf") or "#c96b8f"
         cast[c["id"]] = d
@@ -100,7 +125,12 @@ def write_story(cfg) -> list[dict]:
                     "camera": {"shot": b["camera_shot"], "move": b["camera_move"]}}
             if b.get("camera_target") in cast:
                 shot["camera"]["target"] = b["camera_target"]
-            beats.append({"narasi": b["narasi"], "suasana": b["suasana"], "shot": shot})
+            beat = {"narasi": b["narasi"], "suasana": b["suasana"], "shot": shot}
+            if b.get("dialog_tokoh") in cast and (b.get("dialog_ucapan") or "").strip():
+                beat["dialog"] = {"speaker": b["dialog_tokoh"], "text": b["dialog_ucapan"].strip().strip('"'),
+                                  "gaya": b.get("dialog_gaya", "")}
+            beats.append(beat)
+        _tidy(beats)
         item = {
             "id": f"{stamp}-{slug}-p{idx}", "series": f"{stamp}-{slug}", "format": "animasi",
             "judul": data["judul"], "genre": data["genre"], "moral": data["moral"],
