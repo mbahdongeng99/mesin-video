@@ -33,7 +33,7 @@ posts_per_day: 2
 
 # review: video menunggu persetujuan Jo sebelum diposting
 # otomatis: video langsung diposting sesuai jadwal
-mode: review
+mode: otomatis
 
 # Batas biaya (USD, sebelum PPN 12%). Mesin berhenti membuat video baru kalau lewat.
 # 8.60 USD + PPN = ±9.63 USD = ±Rp 177rb per bulan (batas atas Jo: Rp 180rb).
