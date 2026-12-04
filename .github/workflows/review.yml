@@ -1,0 +1,33 @@
+name: Setujui atau tolak video
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "approve atau reject"
+        required: true
+        default: approve
+      ids:
+        description: "ID video (pisahkan dengan spasi)"
+        required: true
+concurrency:
+  group: mbah-state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python -m mbah.main "${{ inputs.action }}" ${{ inputs.ids }}
+      - run: |
+          git config user.name "mbah-bot"
+          git config user.email "mbah-bot@users.noreply.github.com"
+          git add queue
+          git diff --cached --quiet && exit 0
+          git commit -qm "Review: ${{ inputs.action }}"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

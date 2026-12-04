@@ -1,0 +1,48 @@
+# Pengaturan mesin Mbah Dongeng. Ubah di sini, tidak perlu ubah kode.
+
+# Paket biaya: "hemat" atau "rekomendasi"
+paket: hemat
+
+paket_detail:
+  hemat:
+    image_model: gemini-3.1-flash-lite-image   # Nano Banana 2 Lite
+    tts_model: gemini-3.8-flash-lite-tts
+    images_per_video: 6
+  rekomendasi:
+    image_model: gemini-3.1-flash-image        # Nano Banana 2
+    tts_model: gemini-3.8-flash-tts
+    images_per_video: 10
+
+text_model: gemini-3.8-flash
+use_batch_for_images: true      # setengah harga, hasil bisa menunggu beberapa menit-jam
+
+# Jumlah posting per hari (per platform)
+posts_per_day: 2
+# Jam posting (WIB) diatur di .github/workflows/publish.yml
+
+# review: video menunggu persetujuan Jo sebelum diposting
+# otomatis: video langsung diposting sesuai jadwal
+mode: review
+
+# Batas biaya (USD, sebelum PPN 12%). Mesin berhenti membuat video baru kalau lewat.
+# 8.60 USD + PPN = ±9.63 USD = ±Rp 177rb per bulan (batas atas Jo: Rp 180rb).
+# Pemakaian normal 2 video/hari x 6 gambar = ±7.4 USD + PPN = ±Rp 155rb.
+max_usd_per_month: 8.60
+max_usd_per_day: 0.40
+
+# Stok video siap yang dijaga (hari)
+buffer_days: 2
+
+# Suara Mbah. Isi voice_id hasil "voice design" jika sudah dibuat; kalau kosong pakai prebuilt_voice.
+voice_id: ""
+prebuilt_voice: Gacrux
+voice_style: "pelan, hangat, dan lembut seperti kakek yang mendongeng untuk cucunya; sedikit logat Jawa; jeda tenang di akhir kalimat"
+
+# Platform tujuan
+platforms: [youtube, instagram, facebook]
+
+# YouTube: tandai "dibuat untuk anak" (wajib true jika konten ditujukan untuk anak-anak)
+youtube_made_for_kids: true
+youtube_category_id: "1"   # Film & Animation
+
+watermark: "@mbahdongeng"

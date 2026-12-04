@@ -1,0 +1,192 @@
+"""Command line: python -m mbah.main <produce|publish|approve|reject|status|voices|design-voice>"""
+import subprocess
+import sys
+import time
+import traceback
+from pathlib import Path
+
+from . import media, publish, story
+from .common import (WORK, get_item, items, load_config, now_wib, save_item, spent_month,
+                     spent_today, today_wib)
+
+ACTIVE = ("scripted", "images_pending", "images_done", "ready", "approved")
+
+
+def _stock():
+    return [i for i in items() if i["state"] in ACTIVE]
+
+
+def _release(item, video: Path):
+    notes = f"{item['judul']} part {item['part']}/{item['parts']}\n\n{item['hook']}"
+    subprocess.run(["gh", "release", "create", item["id"], str(video), "--title", item["id"],
+                    "--notes", notes], check=True)
+
+
+def _download(item) -> Path:
+    d = WORK / item["id"]
+    d.mkdir(parents=True, exist_ok=True)
+    out = d / "final.mp4"
+    if not out.exists():
+        subprocess.run(["gh", "release", "download", item["id"], "-p", "final.mp4", "-D", str(d), "--clobber"],
+                       check=True)
+    return out
+
+
+def produce(wait_minutes: int = 40):
+    cfg = load_config()
+    need = cfg["posts_per_day"] * cfg["buffer_days"]
+    # 1. write new scripts until the stock is full (and budget allows)
+    while len(_stock()) < need:
+        per_video = cfg["images_per_video"] * media.price(cfg, cfg.get("use_batch_for_images", True)) + 0.03
+        if spent_month() + per_video > cfg["max_usd_per_month"] or spent_today() + per_video > cfg["max_usd_per_day"]:
+            print("Batas biaya tercapai, tidak membuat naskah baru.")
+            break
+        made = story.write_script(cfg)
+        print("Naskah baru:", [m["id"] for m in made])
+        for m in made:   # start images right away
+            if not media.submit_images(cfg, m):
+                break
+    # 2. start images for any script still waiting
+    for it in items():
+        if it["state"] == "scripted":
+            if not media.submit_images(cfg, it):
+                break
+    # 3. finish everything whose images are ready
+    deadline = time.time() + wait_minutes * 60
+    while True:
+        pending = [i for i in items() if i["state"] in ("images_pending", "images_done")]
+        if not pending:
+            break
+        for it in pending:
+            try:
+                if not media.fetch_images(cfg, it):
+                    continue
+                durs = media.make_voice(cfg, it)
+                video = media.render(cfg, it, durs)
+                _release(it, video)
+                it["state"] = "approved" if cfg["mode"] == "otomatis" else "ready"
+                it["ready_at"] = now_wib().isoformat(timespec="seconds")
+                save_item(it)
+                print("Video siap:", it["id"])
+            except Exception:  # noqa: BLE001
+                it.setdefault("errors", []).append(traceback.format_exc()[-1500:])
+                save_item(it)
+                traceback.print_exc()
+        still = [i for i in items() if i["state"] == "images_pending"]
+        if not still or time.time() > deadline:
+            break
+        time.sleep(60)
+
+
+def write_report():
+    """queue/report.json: read by the daily report to Jo (budget alerts, videos to review)."""
+    from .common import QUEUE, write_json
+    cfg = load_config()
+    month = spent_month()
+    cap = cfg["max_usd_per_month"]
+    pct = round(100 * month / cap) if cap else 0
+    all_items = items()
+    write_json(QUEUE / "report.json", {
+        "updated": now_wib().isoformat(timespec="seconds"),
+        "budget": {"spent_usd_month": round(month, 2), "cap_usd_month": cap, "percent": pct,
+                   "estimate_idr_with_tax": round(month * 1.12 * 18400, -3),
+                   "level": "habis" if pct >= 97 else "mepet" if pct >= 80 else "aman"},
+        "to_review": [i["id"] for i in all_items if i["state"] == "ready"],
+        "stock_ready": len([i for i in all_items if i["state"] in ("ready", "approved")]),
+        "recent_errors": [{"id": i["id"], "error": i["errors"][-1][-300:]} for i in all_items
+                          if i.get("errors") and i["state"] not in ("published", "rejected")][:5],
+    })
+
+
+def _eligible(cfg):
+    ok_states = ("approved",) if cfg["mode"] == "review" else ("approved", "ready")
+    today = today_wib()
+    all_items = items()
+    for it in sorted(all_items, key=lambda x: (x.get("ready_at", ""), x["part"])):
+        if it["state"] not in ok_states:
+            continue
+        if it["part"] > 1:
+            prev = [p for p in all_items if p["series"] == it["series"] and p["part"] == it["part"] - 1]
+            if not prev or prev[0]["state"] != "published" or prev[0].get("published_day") == today:
+                continue          # parts go one per day, in order
+        return it
+    return None
+
+
+def publish_next():
+    cfg = load_config()
+    it = _eligible(cfg)
+    if not it:
+        print("Tidak ada video yang siap diposting.")
+        return
+    video = _download(it)
+    for name in cfg["platforms"]:
+        if it["published"].get(name, {}).get("url"):
+            continue
+        try:
+            it["published"][name] = publish.PLATFORMS[name](cfg, it, video)
+            print(name, it["published"][name])
+        except Exception as e:  # noqa: BLE001
+            it.setdefault("errors", []).append(f"{name}: {e}"[:1500])
+            traceback.print_exc()
+        save_item(it)
+    if all(it["published"].get(n, {}).get("url") for n in cfg["platforms"]):
+        it["state"] = "published"
+        it["published_day"] = today_wib()
+        save_item(it)
+
+
+def status():
+    cfg = load_config()
+    print(f"Mode: {cfg['mode']} | paket: {cfg['paket']} | biaya hari ini {spent_today():.2f} USD | bulan ini {spent_month():.2f} USD")
+    for it in sorted(items(), key=lambda x: x["created"])[-20:]:
+        links = " ".join(v.get("url", "") for v in it.get("published", {}).values())
+        print(f"{it['id']:45s} {it['state']:15s} {links}")
+
+
+def set_state(item_id: str, state: str):
+    it = get_item(item_id)
+    it["state"] = state
+    save_item(it)
+    print(item_id, "->", state)
+
+
+def main(argv):
+    cmd = argv[1] if len(argv) > 1 else "status"
+    if cmd == "produce":
+        try:
+            produce(int(argv[2]) if len(argv) > 2 else 40)
+        finally:
+            write_report()
+    elif cmd == "publish":
+        try:
+            publish_next()
+        finally:
+            write_report()
+    elif cmd == "approve":
+        for i in argv[2:]:
+            set_state(i, "approved")
+        write_report()
+    elif cmd == "reject":
+        for i in argv[2:]:
+            set_state(i, "rejected")
+        write_report()
+    elif cmd == "voices":
+        from . import gemini
+        import json
+        print(json.dumps(gemini.list_voices(language_code="id-ID"), indent=2)[:6000])
+    elif cmd == "design-voice":
+        from . import gemini
+        import json
+        print(json.dumps(gemini.design_voice(
+            "Suara kakek Jawa berusia sekitar 70 tahun, hangat, sedikit serak, pelan dan sabar, "
+            "berbicara bahasa Indonesia dengan logat Jawa yang lembut, seperti mendongeng untuk cucu.",
+            "Mbah Dongeng",
+            "Sini, le, nduk, duduk dekat Mbah. Malam ini Mbah mau cerita tentang anak yang lupa pada ibunya."),
+            indent=2))
+    else:
+        status()
+
+
+if __name__ == "__main__":
+    main(sys.argv)

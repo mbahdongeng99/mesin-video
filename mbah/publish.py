@@ -1,0 +1,113 @@
+"""Upload a finished video to YouTube Shorts, Instagram Reels and Facebook Reels."""
+import json
+import os
+import time
+from pathlib import Path
+
+import requests
+
+from . import captions
+from .common import env
+
+GRAPH = "https://graph.facebook.com/v27.0"
+PAGE_ID = "1411853605354264"
+IG_ID = "17841479803352324"
+
+
+# ---------------------------------------------------------------- YouTube
+
+def _yt_token() -> str:
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
+        "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}, timeout=30)
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
+def youtube(cfg, item, video: Path) -> dict:
+    meta = captions.youtube(item)
+    token = _yt_token()
+    body = {
+        "snippet": {"title": meta["title"], "description": meta["description"], "tags": meta["tags"],
+                    "categoryId": cfg.get("youtube_category_id", "1"), "defaultLanguage": "id",
+                    "defaultAudioLanguage": "id"},
+        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": bool(cfg.get("youtube_made_for_kids")),
+                   "containsSyntheticMedia": True, "embeddable": True},
+    }
+    size = video.stat().st_size
+    r = requests.post(
+        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
+        data=json.dumps(body), timeout=60)
+    r.raise_for_status()
+    up = r.headers["Location"]
+    with open(video, "rb") as f:
+        r = requests.put(up, headers={"Authorization": f"Bearer {token}", "Content-Type": "video/mp4"},
+                         data=f, timeout=600)
+    r.raise_for_status()
+    v = r.json()
+    status = v.get("status", {})
+    return {"id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
+            "privacy": status.get("privacyStatus"), "upload_status": status.get("uploadStatus")}
+
+
+# ---------------------------------------------------------------- Meta helpers
+
+def _graph(method, path, **kw):
+    kw.setdefault("timeout", 120)
+    params = kw.pop("params", {})
+    params["access_token"] = env("META_PAGE_TOKEN")
+    r = requests.request(method, f"{GRAPH}/{path}", params=params, **kw)
+    if r.status_code >= 400:
+        raise RuntimeError(f"Meta {r.status_code}: {r.text[:800]}")
+    return r.json()
+
+
+def _rupload(url, video: Path, extra_headers=None):
+    headers = {"Authorization": f"OAuth {env('META_PAGE_TOKEN')}", "offset": "0",
+               "file_size": str(video.stat().st_size)}
+    headers.update(extra_headers or {})
+    with open(video, "rb") as f:
+        r = requests.post(url, headers=headers, data=f, timeout=600)
+    if r.status_code >= 400:
+        raise RuntimeError(f"Upload Meta {r.status_code}: {r.text[:800]}")
+    return r.json()
+
+
+# ---------------------------------------------------------------- Instagram
+
+def instagram(cfg, item, video: Path) -> dict:
+    c = _graph("POST", f"{IG_ID}/media", data={
+        "media_type": "REELS", "upload_type": "resumable", "caption": captions.instagram(item),
+        "share_to_feed": "true"})
+    cid = c["id"]
+    uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{cid}"
+    _rupload(uri, video)
+    for _ in range(60):          # up to ~10 minutes
+        st = _graph("GET", cid, params={"fields": "status_code,status"})
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram menolak video: {st}")
+        time.sleep(10)
+    else:
+        raise RuntimeError("Instagram terlalu lama memproses video")
+    pub = _graph("POST", f"{IG_ID}/media_publish", data={"creation_id": cid})
+    info = _graph("GET", pub["id"], params={"fields": "permalink"})
+    return {"id": pub["id"], "url": info.get("permalink")}
+
+
+# ---------------------------------------------------------------- Facebook
+
+def facebook(cfg, item, video: Path) -> dict:
+    start = _graph("POST", f"{PAGE_ID}/video_reels", data={"upload_phase": "start"})
+    vid = start["video_id"]
+    _rupload(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/v27.0/{vid}", video)
+    _graph("POST", f"{PAGE_ID}/video_reels", data={
+        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+        "description": captions.facebook(item)})
+    return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+
+
+PLATFORMS = {"youtube": youtube, "instagram": instagram, "facebook": facebook}

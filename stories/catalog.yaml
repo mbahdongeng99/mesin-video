@@ -1,0 +1,41 @@
+# Daftar cerita. status: baru | dipakai. Mesin mengambil yang "baru" secara bergiliran genre.
+# genre: legenda | fabel | mitos | rakyat | horor-ringan | lucu
+- {judul: "Malin Kundang", asal: "Sumatra Barat", genre: legenda, status: baru}
+- {judul: "Timun Mas", asal: "Jawa Tengah", genre: rakyat, status: baru}
+- {judul: "Sangkuriang", asal: "Jawa Barat", genre: legenda, status: baru}
+- {judul: "Kancil dan Buaya", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Bawang Merah Bawang Putih", asal: "Riau", genre: rakyat, status: baru}
+- {judul: "Roro Jonggrang", asal: "Yogyakarta", genre: legenda, status: baru}
+- {judul: "Danau Toba", asal: "Sumatra Utara", genre: legenda, status: baru}
+- {judul: "Keong Mas", asal: "Jawa Timur", genre: rakyat, status: baru}
+- {judul: "Lutung Kasarung", asal: "Jawa Barat", genre: legenda, status: baru}
+- {judul: "Si Pitung", asal: "Betawi", genre: rakyat, status: baru}
+- {judul: "Asal Usul Banyuwangi", asal: "Jawa Timur", genre: legenda, status: baru}
+- {judul: "Kancil Mencuri Timun", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Batu Menangis", asal: "Kalimantan Barat", genre: legenda, status: baru}
+- {judul: "Jaka Tarub dan Tujuh Bidadari", asal: "Jawa Tengah", genre: mitos, status: baru}
+- {judul: "Legenda Tangkuban Perahu", asal: "Jawa Barat", genre: legenda, status: baru}
+- {judul: "Si Kabayan dan Buah Nangka", asal: "Jawa Barat", genre: lucu, status: baru}
+- {judul: "Abu Nawas dan Raja", asal: "Nusantara", genre: lucu, status: baru}
+- {judul: "Ande Ande Lumut", asal: "Jawa Timur", genre: rakyat, status: baru}
+- {judul: "Legenda Reog Ponorogo", asal: "Jawa Timur", genre: legenda, status: baru}
+- {judul: "Asal Usul Danau Ranau", asal: "Sumatra Selatan", genre: legenda, status: baru}
+- {judul: "Putri Mandalika", asal: "Nusa Tenggara Barat", genre: legenda, status: baru}
+- {judul: "La Dana dan Kerbaunya", asal: "Sulawesi Selatan", genre: lucu, status: baru}
+- {judul: "Burung Gagak dan Kendi", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Semut dan Belalang", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Legenda Nyi Roro Kidul", asal: "Jawa", genre: mitos, status: baru}
+- {judul: "Kisah Gunung Batu Hapu", asal: "Kalimantan Selatan", genre: legenda, status: baru}
+- {judul: "Si Lancang", asal: "Riau", genre: legenda, status: baru}
+- {judul: "Asal Usul Kota Surabaya", asal: "Jawa Timur", genre: legenda, status: baru}
+- {judul: "Kerbau dan Kambing", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Legenda Pulau Kemaro", asal: "Sumatra Selatan", genre: legenda, status: baru}
+- {judul: "Wewe Gombel yang Baik Hati", asal: "Jawa Tengah", genre: horor-ringan, status: baru}
+- {judul: "Kisah Jaka Tingkir", asal: "Jawa Tengah", genre: rakyat, status: baru}
+- {judul: "Kucing dan Tikus", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Legenda Situ Bagendit", asal: "Jawa Barat", genre: legenda, status: baru}
+- {judul: "Cindelaras", asal: "Jawa Timur", genre: rakyat, status: baru}
+- {judul: "Asal Usul Selat Bali", asal: "Bali", genre: legenda, status: baru}
+- {judul: "Pak Lebai Malang", asal: "Sumatra Barat", genre: lucu, status: baru}
+- {judul: "Monyet dan Kura-kura", asal: "Nusantara", genre: fabel, status: baru}
+- {judul: "Si Leungli", asal: "Jawa Barat", genre: rakyat, status: baru}
