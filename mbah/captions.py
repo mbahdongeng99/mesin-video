@@ -37,13 +37,13 @@ def youtube(item) -> dict:
     return {
         "title": title[:100],
         "description": "\n".join(lines),
-        "tags": item["tags"][:5] + ["cerita rakyat", "dongeng anak", "Mbah Dongeng"],
+        "tags": item["tags"][:5] + ["cerita rakyat", "dongeng nusantara", "Mbah Dongeng"],
     }
 
 
 def instagram(item) -> str:
     base = [_tag(t) for t in item["tags"][:3]]
-    tags = ["#mbahdongeng", "#ceritarakyat", "#dongenganak"] + base + ["#reelsindonesia"]
+    tags = ["#mbahdongeng", "#ceritarakyat", "#ceritanusantara"] + base + ["#reelsindonesia"]
     lines = [
         f"{item['hook']}{_part_label(item)}",
         item["konteks"],

@@ -41,8 +41,8 @@ voice_style: "pelan, hangat, dan lembut seperti kakek yang mendongeng untuk cucu
 # Platform tujuan
 platforms: [youtube, instagram, facebook]
 
-# YouTube: tandai "dibuat untuk anak" (wajib true jika konten ditujukan untuk anak-anak)
-youtube_made_for_kids: true
+# YouTube: "dibuat untuk anak". Jo pilih false (4 Des 2026): konten untuk keluarga umum, semua umur.
+youtube_made_for_kids: false
 youtube_category_id: "1"   # Film & Animation
 
 watermark: "@mbahdongeng"

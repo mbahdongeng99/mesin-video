@@ -8,7 +8,7 @@ from .common import ROOT, items, save_item, now_wib, spend
 CATALOG = ROOT / "stories" / "catalog.yaml"
 
 STYLE = (
-    "2D cartoon children's storybook illustration, soft warm colors, clean outlines, gentle shading, "
+    "2D cartoon storybook illustration for all ages, soft warm colors, clean outlines, gentle shading, "
     "Indonesian setting, friendly expressive characters, vertical 9:16 composition, no text, no letters, no watermark"
 )
 MBAH = (
@@ -63,13 +63,13 @@ SCHEMA = {
 def prompt_for(story: dict, n_scenes: int, recent_hooks: list[str]) -> str:
     avoid = "\n".join(f"- {h}" for h in recent_hooks) or "- (belum ada)"
     return f"""Kamu penulis naskah video pendek vertikal untuk akun "Mbah Dongeng".
-Mbah Dongeng adalah kakek Jawa yang ramah, mendongeng cerita rakyat Indonesia untuk anak dan keluarga.
+Mbah Dongeng adalah kakek Jawa yang ramah, mendongeng cerita rakyat Indonesia untuk keluarga dan penonton semua umur (bukan konten khusus anak).
 
 Cerita: "{story['judul']}" dari {story['asal']} (genre: {story['genre']}).
 
 ATURAN:
 1. Tentukan jumlah part: 1 jika cerita bisa diceritakan utuh dan seru dalam ±60 detik. 2 atau 3 HANYA jika ceritanya memang panjang.
-2. Setiap part: tepat {n_scenes} adegan. Total narasi per part 120-150 kata (±55-60 detik dibaca pelan). Bahasa Indonesia sederhana, hangat, cocok untuk anak; boleh sesekali kata Jawa ringan ("le", "nduk", "monggo").
+2. Setiap part: tepat {n_scenes} adegan. Total narasi per part 120-150 kata (±55-60 detik dibaca pelan). Bahasa Indonesia sederhana dan hangat, seru untuk remaja dan dewasa juga; boleh sesekali kata Jawa ringan ("le", "nduk", "monggo").
 3. Kalimat pertama part 1 = pertanyaan pemancing yang bikin penasaran dalam 2 detik, lalu Mbah menyapa singkat. JANGAN memakai pembuka yang mirip daftar ini:
 {avoid}
 4. Part 2/3 dibuka dengan rangkuman 1 kalimat cerita sebelumnya.
@@ -77,7 +77,7 @@ ATURAN:
 6. Part terakhir ditutup dengan pesan moral singkat dan satu pertanyaan untuk dijawab di komentar.
 6b. SETIAP part (termasuk yang bukan terakhir) diakhiri kalimat penutup Mbah yang mengajak like, subscribe, dan follow Mbah Dongeng (video ini tayang di YouTube, Instagram, dan Facebook, jadi sebut ketiganya secara natural, misalnya "like, subscribe, dan follow"). Ucapkan dengan gaya kakek yang hangat dan VARIASIKAN kalimatnya; jangan sama dengan contoh ini: "Jangan lupa like dan subscribe ya".
 7. Adegan pertama dan terakhir tiap part: mbah_tampil=true (Mbah bercerita). Adegan lain menampilkan isi cerita (mbah_tampil=false).
-8. gambar_en: deskripsi adegan dalam bahasa Inggris (siapa, sedang apa, latar, suasana, sudut kamera). Sebut nama tokoh persis seperti di daftar karakter. Tanpa tulisan di gambar. Hindari kekerasan/darah/adegan menakutkan; ramah anak.
+8. gambar_en: deskripsi adegan dalam bahasa Inggris (siapa, sedang apa, latar, suasana, sudut kamera). Sebut nama tokoh persis seperti di daftar karakter. Tanpa tulisan di gambar. Hindari kekerasan berdarah dan adegan sadis; aman untuk semua umur.
 9. karakter.visual_en: ciri visual tetap tiap tokoh (umur, pakaian, rambut, warna) supaya konsisten di semua gambar. Jangan masukkan Mbah Dongeng di daftar karakter.
 10. hook: pertanyaan pemancing untuk caption. konteks: 1 kalimat konteks. pertanyaan_komentar: pertanyaan ajakan komentar.
 11. judul_youtube: maks 55 karakter, menarik, tanpa hashtag. tags: 3-5 kata kunci tanpa tanda #.
