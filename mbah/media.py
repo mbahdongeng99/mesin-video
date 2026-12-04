@@ -7,7 +7,7 @@ import subprocess
 import wave
 from pathlib import Path
 
-from . import gemini
+from . import cloudflare, gemini
 from .common import ROOT, WORK, save_item, spend, spent_today, spent_month
 
 REF = ROOT / "assets" / "mbah_ref.jpg"
@@ -36,7 +36,10 @@ def ensure_reference(cfg) -> bytes:
     prompt = (f"{STYLE}. Character reference portrait of {MBAH}, sitting on a wooden bench on a Javanese "
               "village house porch (pendopo), telling a story with an open hand gesture, warm late-afternoon light, "
               "full upper body visible, centered")
-    img = gemini.generate_image(cfg["image_model"], gemini.image_request(prompt))
+    if cfg.get("image_provider") == "cloudflare":
+        img = cloudflare.generate_image(cfg["image_model"], prompt)
+    else:
+        img = gemini.generate_image(cfg["image_model"], gemini.image_request(prompt))
     spend(price(cfg, False), "gambar referensi Mbah")
     REF.parent.mkdir(parents=True, exist_ok=True)
     _to_jpeg(img, REF)
@@ -91,6 +94,15 @@ def submit_images(cfg, item) -> bool:
 def _direct_images(cfg, item, ref):
     d = WORK / item["id"]
     d.mkdir(parents=True, exist_ok=True)
+    if cfg.get("image_provider") == "cloudflare":
+        for i, s in enumerate(item["scenes"]):
+            p = d / f"img_{i:02d}.png"
+            if p.exists():
+                continue
+            refs = [ref] if s.get("mbah_tampil") else []
+            text = ("Mbah Dongeng must look exactly like the person in image 0. " if refs else "") + s["prompt"]
+            p.write_bytes(cloudflare.generate_image(cfg["image_model"], text, refs))
+        return
     for key, req in _requests_for(item, ref).items():
         i = int(key.split("|")[1])
         (d / f"img_{i:02d}.png").write_bytes(gemini.generate_image(cfg["image_model"], req))
@@ -123,7 +135,7 @@ def fetch_images(cfg, item) -> bool:
         except Exception as e:  # noqa: BLE001
             print(f"gambar {key} gagal: {e}")
             missing.append(i)
-    if missing:   # regenerate the few failures directly
+    if missing and cfg.get("image_provider") != "cloudflare":   # regenerate the few failures directly
         ref = ensure_reference(cfg)
         reqs = _requests_for(item, ref)
         for i in missing:
@@ -136,23 +148,29 @@ def fetch_images(cfg, item) -> bool:
 # ---------------------------------------------------------------- voice
 
 def make_voice(cfg, item) -> list[float]:
+    """One TTS call for the whole video (free tier: 10 calls/day), then split time per scene by text length."""
     d = WORK / item["id"]
     voice = cfg.get("voice_id") or cfg["prebuilt_voice"]
-    durs = []
-    for i, s in enumerate(item["scenes"]):
-        p = d / f"voice_{i:02d}.wav"
-        if not p.exists():
-            raw = d / f"voice_{i:02d}.raw"
-            data = gemini.tts(cfg["tts_model"], s["narasi"], voice, cfg["voice_style"])
-            raw.write_bytes(data)
-            src = ["-i", str(raw)] if data[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
-            _ff([*src, "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(p)])   # clean header
-        sec = wav_seconds(p)
-        if not 0.3 < sec < 45:
-            p.unlink()
-            raise RuntimeError(f"Durasi suara adegan {i} tidak wajar: {sec:.1f} detik")
-        durs.append(sec)
-    spend(0.002 * len(item["scenes"]), f"suara {item['id']}")
+    full = d / "voice_full.wav"
+    if not full.exists():
+        text = " ".join(s["narasi"].strip() for s in item["scenes"])
+        raw = d / "voice_full.raw"
+        data = gemini.tts(cfg["tts_model"], text, voice, cfg["voice_style"])
+        raw.write_bytes(data)
+        src = ["-i", str(raw)] if data[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
+        _ff([*src, "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(full)])
+    total = wav_seconds(full)
+    if not 10 < total < 180:
+        full.unlink()
+        raise RuntimeError(f"Durasi suara tidak wajar: {total:.1f} detik")
+    lens = [len(s["narasi"]) for s in item["scenes"]]
+    durs = [total * n / sum(lens) for n in lens]
+    # cut the full narration into per-scene files so the render stays the same
+    t = 0.0
+    for i, du in enumerate(durs):
+        _ff(["-i", str(full), "-ss", f"{t:.3f}", "-t", f"{du:.3f}", "-c:a", "pcm_s16le", str(d / f"voice_{i:02d}.wav")])
+        t += du
+    spend(0.002 * cfg.get("price_factor", 1.0), f"suara {item['id']}")
     return durs
 
 
@@ -233,8 +251,9 @@ def render(cfg, item, durs: list[float]) -> Path:
     rnd = random.Random(item["id"])
     clips, starts, t = [], [], 0.0
     clip_durs = []
+    single = (d / "voice_full.wav").exists()
     for i, du in enumerate(durs):
-        pad = 0.9 if i == len(durs) - 1 else 0.35
+        pad = 0.9 if i == len(durs) - 1 else (0.0 if single else 0.35)
         cd = du + pad
         frames = int(cd * FPS)
         z, x, y = rnd.choice(MOVES)
@@ -251,6 +270,9 @@ def render(cfg, item, durs: list[float]) -> Path:
         t += cd
 
     # narration track with the same padding
+    if single:
+        _ff(["-i", str(d / "voice_full.wav"), "-af", f"adelay=100|100,apad=whole_dur={sum(clip_durs)}",
+             "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", str(d / "narration.wav")])
     alist = d / "audio.txt"
     lines = []
     for i, cd in enumerate(clip_durs):
@@ -259,7 +281,8 @@ def render(cfg, item, durs: list[float]) -> Path:
              "-ar", "44100", "-ac", "2", str(padded)])
         lines.append(f"file '{padded.name}'")
     alist.write_text("\n".join(lines) + "\n")
-    _ff(["-f", "concat", "-safe", "0", "-i", str(alist), "-c", "pcm_s16le", str(d / "narration.wav")])
+    if not single:
+        _ff(["-f", "concat", "-safe", "0", "-i", str(alist), "-c", "pcm_s16le", str(d / "narration.wav")])
 
     vlist = d / "video.txt"
     vlist.write_text("\n".join(f"file '{c.name}'" for c in clips) + "\n")

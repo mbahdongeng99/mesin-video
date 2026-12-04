@@ -5,7 +5,8 @@ paket: gratis
 
 paket_detail:
   gratis:
-    image_model: gemini-3.1-flash-lite-image   # dicoba dulu; diganti jika tidak tersedia gratis
+    image_provider: cloudflare                 # gambar gratis (jatah harian Cloudflare Workers AI)
+    image_model: "@cf/black-forest-labs/flux-2-klein-4b"
     tts_model: gemini-3.8-flash-lite-tts
     images_per_video: 6
     use_batch_for_images: false
