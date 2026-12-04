@@ -1,0 +1,48 @@
+{
+  "checked": "2026-12-04T13:44:29+07:00",
+  "secret": {
+    "type": "USER",
+    "is_valid": true,
+    "scopes": [
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "granular_scopes": [
+      {
+        "scope": "pages_show_list"
+      },
+      {
+        "scope": "business_management"
+      },
+      {
+        "scope": "instagram_basic"
+      },
+      {
+        "scope": "instagram_content_publish"
+      },
+      {
+        "scope": "pages_read_engagement"
+      },
+      {
+        "scope": "pages_manage_posts"
+      }
+    ],
+    "expires_at": 0,
+    "data_access_expires_at": 1804126203,
+    "profile_id": null
+  },
+  "page": {
+    "error": {
+      "message": "(#100) Tried accessing nonexisting field (tasks)",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AT29WxyC4-C55VMtt0Qxenw"
+    }
+  },
+  "same_token": false
+}
