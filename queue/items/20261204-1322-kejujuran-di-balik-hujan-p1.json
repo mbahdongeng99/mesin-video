@@ -256,15 +256,20 @@
       "url": "https://youtube.com/shorts/VPNVeGsd68E",
       "privacy": "public",
       "upload_status": "uploaded"
+    },
+    "facebook": {
+      "id": "1976750080362706",
+      "url": "https://www.facebook.com/reel/1976750080362706"
     }
   },
-  "updated": "2026-12-04T13:45:42+07:00",
+  "updated": "2026-12-04T13:52:29+07:00",
   "duration": 70.2,
   "ready_at": "2026-12-04T13:39:59+07:00",
   "errors": [
     "instagram: Upload Meta 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
     "facebook: Meta 403: {\"error\":{\"message\":\"(#200) Subject does not have permission to post videos on this target\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Ag3NNMxECNvpjzHZ4pY5ngs\"}}",
     "instagram: [Errno 2] No such file or directory: 'ffmpeg'",
-    "facebook: [Errno 2] No such file or directory: 'ffmpeg'"
+    "facebook: [Errno 2] No such file or directory: 'ffmpeg'",
+    "instagram: Upload Meta 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   ]
 }
