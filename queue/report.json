@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:03:56+07:00",
+  "updated": "2026-12-04T14:55:59+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -8,9 +8,10 @@
     "level": "aman"
   },
   "to_review": [
-    "20261204-1322-kejujuran-di-balik-hujan-p1"
+    "20261204-1322-kejujuran-di-balik-hujan-p1",
+    "20261204-1403-sepatu-butut-dan-kasih-kakek-t-p1"
   ],
-  "stock_ready": 1,
+  "stock_ready": 2,
   "recent_errors": [
     {
       "id": "20261204-1322-kejujuran-di-balik-hujan-p1",

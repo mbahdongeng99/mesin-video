@@ -363,11 +363,13 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "ready",
   "created": "2026-12-04T14:03:43+07:00",
   "published": {},
-  "updated": "2026-12-04T14:03:56+07:00",
+  "updated": "2026-12-04T14:55:59+07:00",
   "errors": [
     "Traceback (most recent call last):\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 47, in produce_animasi\n    video = anim.build(cfg, it[\"beats\"], it[\"cast\"], WORK / it[\"id\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 171, in build\n    dwav = speak_dialog(cfg, [d for _, d in dl], cast, work / \"dialog.wav\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 156, in speak_dialog\n    raise RuntimeError(f\"Suara dialog gagal: {err}\")\nRuntimeError: Suara dialog gagal: Gemini 400: {\"error\":{\"message\":\"Multi-speaker interactions must specify a speaker for each text turn.\",\"code\":\"invalid_request\"}}\n"
-  ]
+  ],
+  "duration": 103.0,
+  "ready_at": "2026-12-04T14:55:59+07:00"
 }
