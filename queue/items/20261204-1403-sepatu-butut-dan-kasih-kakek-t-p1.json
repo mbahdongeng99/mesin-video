@@ -1,0 +1,373 @@
+{
+  "id": "20261204-1403-sepatu-butut-dan-kasih-kakek-t-p1",
+  "series": "20261204-1403-sepatu-butut-dan-kasih-kakek-t",
+  "format": "animasi",
+  "judul": "Sepatu Butut dan Kasih Kakek Tejo",
+  "genre": "Drama Haru",
+  "moral": "Kebaikan yang ditanam dengan tulus tidak akan pernah hilang, melainkan akan kembali dalam wujud bakti yang menghangatkan hati.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa pria berdasi ini tiba-tiba menangis dan bersujud di depan tukang sol tua?",
+  "konteks": "Kisah seorang kakek tukang sol sepatu yang merawat anak jalanan hingga sukses.",
+  "pertanyaan_komentar": "Pernahkah kalian membalas kebaikan orang yang dulu menolongmu saat susah? Tulis di komentar ya!",
+  "judul_youtube": "Tangis Pria Berdasi di Depan Gubuk Kakek",
+  "tags": [
+    "kisahnyata",
+    "ceritaharuhariini",
+    "inspirasikehidupan",
+    "mbahdongeng"
+  ],
+  "cast": {
+    "tejo": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#c48a58",
+      "shirt": "#5c4033",
+      "pants": "#2b2623",
+      "beard": false,
+      "hairColor": "#dedede",
+      "mustache": true,
+      "sarong": "#3e533b"
+    },
+    "surya": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d99f6e",
+      "shirt": "#1e3a5f",
+      "pants": "#1c1c1c",
+      "beard": false,
+      "hairColor": "#1a1a1a",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Di depan gubuk reot, seorang pemuda berdasi tiba-tiba bersujud di tanah basah.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "tejo",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "surya"
+        }
+      },
+      "dialog": {
+        "speaker": "surya",
+        "text": "Kakek, tolong jangan usir aku lagi.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Kakek Tejo tertegun. Ingatannya langsung melayang ke peristiwa sepuluh tahun silam.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "tejo"
+        }
+      },
+      "dialog": {
+        "speaker": "tejo",
+        "text": "Kamu... benar-benar Surya, Nak?",
+        "gaya": "gemetar"
+      }
+    },
+    {
+      "narasi": "Semua berawal di malam badai. Tejo menemukan bocah yatim piatu menggigil kelaparan di emperan jalan.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "village",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 0,
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "tejo"
+        }
+      }
+    },
+    {
+      "narasi": "Meski penghasilan menyol sepatu pas-pasan, Tejo membagi separuh makan malamnya dengan tulus.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.5
+          },
+          {
+            "id": "surya",
+            "expression": "shy",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "tejo"
+        }
+      },
+      "dialog": {
+        "speaker": "tejo",
+        "text": "Makanlah, Nak. Selama kakek hidup, kamu tidak sendiri.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Hari berganti tahun, jarum dan benang sol menjadi saksi jerih payah Tejo menyekolahkan Surya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "tejo"
+        }
+      }
+    },
+    {
+      "narasi": "Namun usai lulus, Surya pamit merantau lalu menghilang tanpa kabar bertahun-tahun.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 90,
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "surya"
+        }
+      }
+    },
+    {
+      "narasi": "Tetangga mencibir dan menyebut Surya anak yang tak tahu balas budi.",
+      "suasana": "muram",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "tejo"
+        }
+      }
+    },
+    {
+      "narasi": "Namun Kakek Tejo tabah, tetap merawat sepasang sepatu sekolah butut peninggalan Surya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "under_window",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "tejo"
+        }
+      },
+      "dialog": {
+        "speaker": "tejo",
+        "text": "Dia pasti kembali. Doa orang tua takkan pernah tersesat.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Sore ini, keajaiban tiba. Surya pulang bukan sebagai beban, melainkan pemuda yang sukses.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "tejo",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "surya"
+        }
+      },
+      "dialog": {
+        "speaker": "surya",
+        "text": "Aku berjuang siang malam hanya demi memuliakan Kakek.",
+        "gaya": "haru"
+      }
+    },
+    {
+      "narasi": "Keduanya berpelukan dalam tangis haru yang melenyapkan sepi bertahun-tahun.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "x": 0.0
+          },
+          {
+            "id": "surya",
+            "expression": "crying",
+            "action": "hug",
+            "facing": 30,
+            "x": -0.1
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "tejo"
+        }
+      },
+      "dialog": {
+        "speaker": "tejo",
+        "text": "Terima kasih sudah pulang, Nak. Kakek sangat bangga.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Ketulusan merawat anak takkan pernah sia-sia, kasih sayang selalu menemukan jalan pulang. Sukai cerita ini dan ikuti Mbah Dongeng untuk kisah bermakna lainnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tejo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "x": 0.4
+          },
+          {
+            "id": "surya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 20,
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "tejo"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-04T14:03:43+07:00",
+  "published": {},
+  "updated": "2026-12-04T14:03:56+07:00",
+  "errors": [
+    "Traceback (most recent call last):\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 47, in produce_animasi\n    video = anim.build(cfg, it[\"beats\"], it[\"cast\"], WORK / it[\"id\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 171, in build\n    dwav = speak_dialog(cfg, [d for _, d in dl], cast, work / \"dialog.wav\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 156, in speak_dialog\n    raise RuntimeError(f\"Suara dialog gagal: {err}\")\nRuntimeError: Suara dialog gagal: Gemini 400: {\"error\":{\"message\":\"Multi-speaker interactions must specify a speaker for each text turn.\",\"code\":\"invalid_request\"}}\n"
+  ]
+}

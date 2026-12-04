@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:55:21+07:00",
+  "updated": "2026-12-04T14:03:56+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -15,6 +15,10 @@
     {
       "id": "20261204-1322-kejujuran-di-balik-hujan-p1",
       "error": "instagram: Instagram menolak video: {'id': '17878717116660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+    },
+    {
+      "id": "20261204-1403-sepatu-butut-dan-kasih-kakek-t-p1",
+      "error": "home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 156, in speak_dialog\n    raise RuntimeError(f\"Suara dialog gagal: {err}\")\nRuntimeError: Suara dialog gagal: Gemini 400: {\"error\":{\"message\":\"Multi-speaker interactions must specify a speaker for each text turn.\",\"code\":\"invalid_request\"}}\n"
     }
   ]
 }
