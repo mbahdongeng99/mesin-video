@@ -6,7 +6,7 @@ import traceback
 from pathlib import Path
 
 from . import media, publish, story
-from .common import (WORK, get_item, items, load_config, now_wib, save_item, spent_month,
+from .common import (env, WORK, get_item, items, load_config, now_wib, save_item, spent_month,
                      spent_today, today_wib)
 
 ACTIVE = ("scripted", "images_pending", "images_done", "ready", "approved")
@@ -192,6 +192,26 @@ def probe():
     print(json.dumps(out, indent=2))
 
 
+def meta_probe():
+    """What the Meta token can do (type, scopes, Page tasks). Never prints the token."""
+    import json
+    import requests
+    from .common import QUEUE, write_json
+    from . import publish
+    G = publish.GRAPH
+    tok = env("META_PAGE_TOKEN")
+    out = {"checked": now_wib().isoformat(timespec="seconds")}
+    for label, t in (("secret", tok), ("page", publish._page_token())):
+        d = requests.get(f"{G}/debug_token", params={"input_token": t, "access_token": t}, timeout=60).json().get("data", {})
+        out[label] = {k: d.get(k) for k in ("type", "is_valid", "scopes", "granular_scopes", "expires_at", "data_access_expires_at", "profile_id")}
+    out["same_token"] = tok == publish._page_token()
+    out["page"] = requests.get(f"{G}/{publish.PAGE_ID}", params={"fields": "name,tasks,instagram_business_account",
+                               "access_token": publish._page_token()}, timeout=60).json()
+    out["page"].pop("access_token", None)
+    write_json(QUEUE / "meta_probe.json", out)
+    print(json.dumps(out, indent=1))
+
+
 def status():
     cfg = load_config()
     print(f"Mode: {cfg['mode']} | paket: {cfg['paket']} | biaya hari ini {spent_today():.2f} USD | bulan ini {spent_month():.2f} USD")
@@ -229,6 +249,8 @@ def main(argv):
         write_report()
     elif cmd == "probe":
         probe()
+    elif cmd == "meta-probe":
+        meta_probe()
     elif cmd == "voices":
         from . import gemini
         import json

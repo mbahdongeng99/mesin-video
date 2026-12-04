@@ -103,9 +103,9 @@ def render(shots: list[dict], cast: dict, words: list[dict], audio: Path, out: P
               f"[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
     else:
         af = "[1:a]loudnorm=I=-14:TP=-1.5[a]"
-    _ff([*args, "-filter_complex", f"[0:v]scale=1080:1920:flags=lanczos[v];{af}", "-map", "[v]", "-map", "[a]",
+    _ff([*args, "-filter_complex", f"[0:v]scale=1080:1920:flags=lanczos:out_range=tv,format=yuv420p[v];{af}", "-map", "[v]", "-map", "[a]",
          "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)])
+         "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out)])
     return out
 
 

@@ -1,6 +1,7 @@
 """Upload a finished video to YouTube Shorts, Instagram Reels and Facebook Reels."""
 import json
 import os
+import subprocess
 import time
 from pathlib import Path
 
@@ -54,10 +55,40 @@ def youtube(cfg, item, video: Path) -> dict:
 
 # ---------------------------------------------------------------- Meta helpers
 
+_PAGE_TOKEN = None
+
+
+def _page_token() -> str:
+    """The Page's own token. If META_PAGE_TOKEN is a user token, swap it for the Page token."""
+    global _PAGE_TOKEN
+    if _PAGE_TOKEN is None:
+        tok = env("META_PAGE_TOKEN")
+        try:
+            r = requests.get(f"{GRAPH}/{PAGE_ID}", params={"fields": "access_token", "access_token": tok}, timeout=60)
+            _PAGE_TOKEN = r.json().get("access_token") or tok
+        except Exception:  # noqa: BLE001
+            _PAGE_TOKEN = tok
+    return _PAGE_TOKEN
+
+
+def meta_safe(video: Path) -> Path:
+    """Re-encode to what Instagram/Facebook accept: H.264 yuv420p (TV range), AAC 48 kHz stereo."""
+    out = video.with_name(video.stem + "_meta.mp4")
+    if not out.exists():
+        r = subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(video),
+                            "-vf", "scale=1080:1920:out_range=tv,format=yuv420p", "-c:v", "libx264", "-profile:v", "high",
+                            "-level", "4.1", "-preset", "veryfast", "-crf", "20", "-r", "30", "-color_range", "tv",
+                            "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out)],
+                           capture_output=True, text=True)
+        if r.returncode:
+            raise RuntimeError("ffmpeg gagal: " + r.stderr[-800:])
+    return out
+
+
 def _graph(method, path, **kw):
     kw.setdefault("timeout", 120)
     params = kw.pop("params", {})
-    params["access_token"] = env("META_PAGE_TOKEN")
+    params["access_token"] = _page_token()
     r = requests.request(method, f"{GRAPH}/{path}", params=params, **kw)
     if r.status_code >= 400:
         raise RuntimeError(f"Meta {r.status_code}: {r.text[:800]}")
@@ -65,7 +96,7 @@ def _graph(method, path, **kw):
 
 
 def _rupload(url, video: Path, extra_headers=None):
-    headers = {"Authorization": f"OAuth {env('META_PAGE_TOKEN')}", "offset": "0",
+    headers = {"Authorization": f"OAuth {_page_token()}", "offset": "0",
                "file_size": str(video.stat().st_size)}
     headers.update(extra_headers or {})
     with open(video, "rb") as f:
@@ -78,6 +109,7 @@ def _rupload(url, video: Path, extra_headers=None):
 # ---------------------------------------------------------------- Instagram
 
 def instagram(cfg, item, video: Path) -> dict:
+    video = meta_safe(video)
     c = _graph("POST", f"{IG_ID}/media", data={
         "media_type": "REELS", "upload_type": "resumable", "caption": captions.instagram(item),
         "share_to_feed": "true"})
@@ -101,6 +133,7 @@ def instagram(cfg, item, video: Path) -> dict:
 # ---------------------------------------------------------------- Facebook
 
 def facebook(cfg, item, video: Path) -> dict:
+    video = meta_safe(video)
     start = _graph("POST", f"{PAGE_ID}/video_reels", data={"upload_phase": "start"})
     vid = start["video_id"]
     _rupload(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/v27.0/{vid}", video)
