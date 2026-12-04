@@ -1,0 +1,257 @@
+{
+  "id": "20261204-1322-kejujuran-di-balik-hujan-p1",
+  "series": "20261204-1322-kejujuran-di-balik-hujan",
+  "format": "animasi",
+  "judul": "Kejujuran di Balik Hujan",
+  "genre": "Drama Kehidupan",
+  "moral": "Kejujuran mungkin terasa berat saat kita kekurangan, namun berkahnya akan menjaga martabat dan hidup kita selamanya.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apakah kamu sanggup mengembalikan segepok uang saat perutmu sendiri kelaparan?",
+  "konteks": "Kisah kakek renta penjual sayur yang menemukan uang operasi milik warga di tengah hujan lebat.",
+  "pertanyaan_komentar": "Jika kamu di posisi Pak Kasim, apa yang akan kamu lakukan?",
+  "judul_youtube": "Uang Berceceran di Tengah Hujan Deras",
+  "tags": [
+    "kisahnyata",
+    "kejujuran",
+    "mbahdongeng",
+    "inspirasi"
+  ],
+  "cast": {
+    "kasim": {
+      "age": "old",
+      "hair": "bald_sides",
+      "hat": "caping",
+      "skin": "#dca77e",
+      "shirt": "#4a5d4e",
+      "pants": "#3f3a3a",
+      "beard": false,
+      "hairColor": "#dcdcdc",
+      "mustache": true,
+      "sarong": "#6e4a2d"
+    },
+    "doni": {
+      "age": "adult",
+      "hair": "short",
+      "skin": "#e5b88f",
+      "shirt": "#2a4d69",
+      "pants": "#1b262c",
+      "beard": false,
+      "hairColor": "#1a1a1a",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kasim gemetar menatap segepok uang basah di tangannya di tengah guyuran hujan lebat.",
+      "suasana": "berat, tegang, penuh tanda tanya",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "kasim"
+        }
+      }
+    },
+    {
+      "narasi": "Semua ini berawal saat ia menemukan tas itu di jalan becek desa, padahal perutnya sendiri perih kelaparan.",
+      "suasana": "pelan, bernuansa kilas balik, penuh iba",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 30,
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "kasim"
+        }
+      }
+    },
+    {
+      "narasi": "Kasim bisa saja mengambilnya untuk membeli beras, namun suara hatinya melarang keras.",
+      "suasana": "tegas, menyentuh, penuh perenungan",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "extreme_close",
+          "move": "static",
+          "target": "kasim"
+        }
+      }
+    },
+    {
+      "narasi": "Di ujung jalan, seorang pemuda bernama Doni menangis tersungkur mencari biaya operasi ibunya yang hilang.",
+      "suasana": "sedih mendalam, panik dan putus asa",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "doni",
+            "expression": "crying",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "doni"
+        }
+      }
+    },
+    {
+      "narasi": "Kasim melangkah mendekat dan berkata lembut, Ambillah, Nak, ini hakmu.",
+      "suasana": "hangat, bergetar, menenangkan",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "x": -0.15
+          },
+          {
+            "id": "doni",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "kasim"
+        }
+      }
+    },
+    {
+      "narasi": "Doni menangis haru lalu memeluk sang kakek tua yang basah kuyup itu dengan penuh rasa syukur.",
+      "suasana": "haru, emosional, menyentuh kalbu",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "sad",
+            "action": "hug",
+            "facing": 30,
+            "x": -0.2
+          },
+          {
+            "id": "doni",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "orbit",
+          "target": "doni"
+        }
+      }
+    },
+    {
+      "narasi": "Kejujuran Kasim terbayar lunas saat Doni dan warga bergantian merawatnya selayaknya keluarga kandung.",
+      "suasana": "lega, ceria, penuh kehangatan",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "doni",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "kasim"
+        }
+      }
+    },
+    {
+      "narasi": "Kejujuran adalah mahkota yang tak ternilai harganya. Ikuti kisah Mbah Dongeng berikutnya, sukai dan bagikan video ini!",
+      "suasana": "wibawa, tegas, ramah dan mengajak",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasim",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "kasim"
+        }
+      }
+    }
+  ],
+  "state": "ready",
+  "created": "2026-12-04T13:22:19+07:00",
+  "published": {},
+  "updated": "2026-12-04T13:39:59+07:00",
+  "duration": 70.2,
+  "ready_at": "2026-12-04T13:39:59+07:00"
+}
