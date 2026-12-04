@@ -38,7 +38,7 @@ max_usd_per_month: 8.60
 max_usd_per_day: 0.40
 
 # Stok video siap yang dijaga (hari)
-buffer_days: 2
+buffer_days: 1
 
 # Suara Mbah. Isi voice_id hasil "voice design" jika sudah dibuat; kalau kosong pakai prebuilt_voice.
 voice_id: ""
