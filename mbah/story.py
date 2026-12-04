@@ -12,8 +12,11 @@ STYLE = (
     "Indonesian setting, friendly expressive characters, vertical 9:16 composition, no text, no letters, no watermark"
 )
 MBAH = (
-    "Mbah Dongeng: a friendly elderly Javanese grandfather storyteller, white mustache, kind smiling eyes, "
-    "brown batik blangkon headwear, dark green lurik striped shirt"
+    "Mbah Dongeng: a cheerful elderly Javanese grandfather with a round friendly face, warm smile, big brown eyes, "
+    "fluffy white hair at the sides, bushy white eyebrows, thick white mustache and short white goatee, "
+    "brown-and-gold batik blangkon headwear with floral pattern, dark green vertically striped lurik shirt with a "
+    "mandarin collar; often holding an old brown leather storybook with ornate gold corners that glows warmly, "
+    "with a golden wayang kulit shadow-puppet figure and sparkles rising from its pages"
 )
 
 
