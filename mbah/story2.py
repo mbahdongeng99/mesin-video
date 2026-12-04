@@ -15,6 +15,7 @@ MOVES = ["push_in", "pull_out", "pan", "orbit", "static", "dolly", "crane", "fol
 HAIR = ["short", "bun", "long", "bald_sides", "none"]
 HATS = ["none", "caping", "peci", "blangkon", "kerudung"]
 AGES = ["child", "adult", "old"]
+PROPS = ["none", "gerobak", "sepeda", "karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"]
 
 S = lambda **kw: {"type": "string", **kw}
 E = lambda vals: {"type": "string", "enum": vals}
@@ -37,7 +38,7 @@ SCHEMA = {
                 "setting": E(SETTINGS), "time": E(TIMES), "weather": E(WEATHER),
                 "characters": {"type": "array", "items": {"type": "object", "properties": {
                     "id": S(), "expression": E(EXPR), "action": E(ACTIONS),
-                    "x": {"type": "number"}, "to_x": {"type": "number"}, "facing": {"type": "number"}},
+                    "x": {"type": "number"}, "to_x": {"type": "number"}, "facing": {"type": "number"}, "prop": E(PROPS)},
                     "required": ["id", "expression", "action"]}},
                 "camera_shot": E(SHOTS), "camera_move": E(MOVES), "camera_target": S(description="id tokoh atau kosong"),
                 "dialog_tokoh": S(description="id tokoh yang bicara di beat ini, atau kosong"),
@@ -81,6 +82,7 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
   Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
+- BARANG PENTING WAJIB TAMPIL: benda yang disebut naskah (gerobak, sepeda, karung, keranjang, ember, tas, buku, payung, handphone, kotak, tongkat) harus dipasang di "prop" tokoh yang memakainya di setiap beat terkait. Gerobak/sepeda didorong: pakai action walk + prop gerobak/sepeda. Kalau benda itu judul/inti cerita, tampilkan di sebagian besar beat.
 - camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk adegan pembuka tempat, dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 

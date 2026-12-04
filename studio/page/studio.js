@@ -608,7 +608,44 @@ function animateActor(a, t, k, others) {
   if (act === "pick_up") { const bend = Math.max(0, Math.sin(Math.min(1, k * 1.6) * Math.PI));
     a.body.rotation.x = bend * 0.8; a.legs.forEach(l => l.rotation.x = -bend * 0.3); a.arms.forEach(ar => ar.rotation.x = -bend * 1.2); a.body.position.y -= bend * 0.15; }
   if (act === "work") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.1 + Math.sin(t * 9 + i * 2) * 0.12; }); a.headG.rotation.x = 0.15; }
-  if (act === "grip_stick" || c.prop === "stick") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
+  if (c.prop && c.prop !== "none" && c.prop !== "tongkat") {
+    if (!a.propObj) { a.propObj = makeProp(c.prop); (a.propObj.userData.push ? scene : (a.arms[1])).add(a.propObj);
+      if (a.propObj.userData.hand) { a.propObj.position.set(0, -0.72, 0.05); } }
+    if (a.propObj.userData.push) {   // walk behind it, hands on the handle
+      const dir = a.root.rotation.y; const off = a.propObj.userData.offset;
+      a.propObj.position.set(a.root.position.x + Math.sin(dir) * off, 0, a.root.position.z + Math.cos(dir) * off);
+      a.propObj.rotation.y = dir - Math.PI / 2;
+      a.arms.forEach(ar => { ar.rotation.x = -1.25; }); a.body.rotation.x = 0.12;
+    }
+  }
+  if (act === "grip_stick" || c.prop === "stick" || c.prop === "tongkat") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
+}
+
+// props a character holds or pushes (named in the script)
+function makeProp(kind) {
+  const g = new THREE.Group();
+  if (kind === "gerobak") {   // street-food cart, pushed in front
+    const body = box(1.5, 0.8, 0.8, toon("#c0392b")); body.position.y = 0.95; g.add(body);
+    const glass = box(1.3, 0.55, 0.6, toon("#d6eaf8", { transparent: true, opacity: 0.6 }), 0.015); glass.position.y = 1.65; g.add(glass);
+    const roof = box(1.7, 0.08, 1.0, toon("#f1c40f")); roof.position.y = 2.15; g.add(roof);
+    for (const x of [-0.7, 0.7]) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.6, 6), toon("#555")); p.position.set(x, 1.85, 0.35); g.add(p); }
+    for (const z of [-0.45, 0.45]) { const w = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 0.08, 16), toon("#333")), 0.02); w.rotation.x = Math.PI / 2; w.position.set(0.3, 0.32, z); g.add(w); }
+    const handle = box(0.08, 0.08, 0.9, toon("#6d4c41"), 0.01); handle.position.set(-1.0, 1.05, 0); g.add(handle);
+    g.userData.push = true; g.userData.offset = 1.25;
+  } else if (kind === "sepeda") {
+    for (const x of [-0.55, 0.55]) { const w = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.33, 0.04, 6, 18), toon("#222")), 0.01); w.position.set(x, 0.35, 0); g.add(w); }
+    const fr = box(1.1, 0.06, 0.06, toon("#2980b9"), 0.01); fr.position.y = 0.6; g.add(fr); g.userData.push = true; g.userData.offset = 0.6;
+  } else {
+    const m = { karung: () => withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.32, 10, 8), toon("#e8dcc0")), 0.02),
+      keranjang: () => withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.2, 0.3, 12), toon("#b07a3a")), 0.02),
+      ember: () => withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.16, 0.32, 12), toon("#2e86c1")), 0.02),
+      tas: () => box(0.35, 0.3, 0.12, toon("#5d4037")), buku: () => box(0.3, 0.05, 0.4, toon("#c0392b")),
+      payung: () => { const u = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.8, 0.35, 12, 1, true), toon("#8e44ad", { side: THREE.DoubleSide })), 0.02); u.position.y = 0.9; return u; },
+      handphone: () => box(0.08, 0.15, 0.02, toon("#111"), 0.005), kotak: () => box(0.55, 0.42, 0.4, toon("#c8a165")) }[kind];
+    if (m) g.add(m());
+    g.userData.hand = true;
+  }
+  return g;
 }
 
 function frame(kind, tgt, ang, from) {
