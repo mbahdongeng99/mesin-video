@@ -100,7 +100,7 @@ def _rupload(url, video: Path, extra_headers=None):
                "file_size": str(video.stat().st_size)}
     headers.update(extra_headers or {})
     with open(video, "rb") as f:
-        r = requests.post(url, headers=headers, data=f, timeout=600)
+        r = requests.post(url, headers=headers, data=f.read(), timeout=600)
     if r.status_code >= 400:
         raise RuntimeError(f"Upload Meta {r.status_code}: {r.text[:800]}")
     return r.json()
@@ -108,14 +108,26 @@ def _rupload(url, video: Path, extra_headers=None):
 
 # ---------------------------------------------------------------- Instagram
 
+def _ig_container(item, **extra) -> str:
+    return _graph("POST", f"{IG_ID}/media", data={
+        "media_type": "REELS", "caption": captions.instagram(item), "share_to_feed": "true", **extra})["id"]
+
+
 def instagram(cfg, item, video: Path) -> dict:
     video = meta_safe(video)
-    c = _graph("POST", f"{IG_ID}/media", data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": captions.instagram(item),
-        "share_to_feed": "true"})
-    cid = c["id"]
-    uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{cid}"
-    _rupload(uri, video)
+    try:
+        cid = _ig_container(item, upload_type="resumable")
+        _rupload(f"https://rupload.facebook.com/ig-api-upload/v27.0/{cid}", video,
+                 {"Content-Type": "application/octet-stream"})
+    except RuntimeError as e:
+        # Fallback: let Instagram fetch the copy already posted on the Facebook Page.
+        fb = (item.get("published") or {}).get("facebook", {}).get("id")
+        if not fb:
+            raise
+        src = _graph("GET", fb, params={"fields": "source"}).get("source")
+        if not src:
+            raise RuntimeError(f"{e} (dan video FB belum punya source)") from e
+        cid = _ig_container(item, video_url=src)
     for _ in range(60):          # up to ~10 minutes
         st = _graph("GET", cid, params={"fields": "status_code,status"})
         if st.get("status_code") == "FINISHED":
