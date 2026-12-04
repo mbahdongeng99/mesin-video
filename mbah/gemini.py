@@ -129,22 +129,16 @@ def tts_multi(model: str, parts: list[tuple[str, str]], voice: str) -> bytes:
     return base64.b64decode(data)
 
 
-def tts_dialog(model: str, lines: list[tuple[str, str, str]], voices: dict[str, str], direction: str = "") -> bytes:
+def tts_dialog(model: str, lines: list[tuple[str, str, str]], voices: dict[str, str]) -> bytes:
     """Conversation in one call: lines = [(speaker, text, delivery)], voices = {speaker: voice} (max 2 speakers)."""
-    names = list(voices)
-    script = "\n".join(f"{who}: [{how}] {text}" if how else f"{who}: {text}" for who, text, how in lines)
-    intro = (f"Bacakan percakapan berikut dalam bahasa Indonesia antara {' dan '.join(names)}. "
-             f"Natural seperti orang sungguhan bicara, beri jeda singkat antar kalimat. {direction}\n\n")
-    if len(names) == 1:
-        cfg = [{"voice": voices[names[0]]}]
-        script = "\n".join(text for _, text, _ in lines)
-    else:
-        cfg = [{"speaker": n, "voice": v} for n, v in voices.items()]
     body = {
         "model": model,
-        "input": intro + script,
+        "input": [{"type": "user_input", "content": [
+            {"type": "text", "text": f"{who}: {text}\n",
+             "annotations": [{"type": "speech_metadata", "speaker": who, **({"style": how} if how else {})}]}
+            for who, text, how in lines]}],
         "response_format": {"type": "audio", "mime_type": "audio/wav", "sample_rate": 24000},
-        "generation_config": {"speech_config": cfg},
+        "generation_config": {"speech_config": [{"speaker": n, "voice": v} for n, v in voices.items()]},
     }
     res = _post(f"{BASE}/interactions", body)
     data = _find_audio(res)

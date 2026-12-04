@@ -134,26 +134,47 @@ def _decode(data: bytes, out: Path, speed=1.0):
     return out
 
 
-def speak_dialog(cfg, lines: list[dict], cast: dict, out: Path) -> Path:
-    """lines = [{speaker, text, gaya}] -> one wav with every line, voices per character (max 2 speakers)."""
+def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple[bytes, float, float]]:
+    """lines = [{speaker, text, gaya}] -> per line (pcm, start, end): each character has its own voice."""
     speakers = list(dict.fromkeys(l["speaker"] for l in lines))
     voices, used = {}, set()
     for sp in speakers:
         c = cast.get(sp, {})
         opts = VOICES.get((c.get("gender", "male"), c.get("age", "adult")), ["Puck"])
         v = next((o for o in opts if o not in used and o != cfg.get("narrator_voice")), opts[0])
-        used.add(v); voices[sp.capitalize()] = v
-    hints = "; ".join(f"{sp.capitalize()} {AGE_HINT.get(cast.get(sp, {}).get('age', 'adult'))}" for sp in speakers)
-    tl = [(l["speaker"].capitalize(), l["text"], l.get("gaya", "")) for l in lines]
-    err = None
-    for model in [cfg.get("dialog_tts_model", "gemini-3.8-flash-tts"), cfg.get("narrator_tts_model"), cfg.get("tts_model")]:
-        if not model:
-            continue
+        used.add(v); voices[sp] = v
+    hint = lambda sp: AGE_HINT.get(cast.get(sp, {}).get("age", "adult"))
+    models = [m for m in dict.fromkeys([cfg.get("dialog_tts_model"), cfg.get("narrator_tts_model"), cfg.get("tts_model")]) if m]
+    speed = cfg.get("dialog_speed", 1.0)
+    # 1) one call for the whole conversation (two speakers)
+    if 1 < len(speakers) <= 2:
         try:
-            return _decode(gemini.tts_dialog(model, tl, voices, hints), out, cfg.get("dialog_speed", 1.0))
+            tl = [(l["speaker"].capitalize(), l["text"], ", ".join(x for x in (hint(l["speaker"]), l.get("gaya")) if x)) for l in lines]
+            wav = _decode(gemini.tts_dialog(models[0], tl, {k.capitalize(): v for k, v in voices.items()}), work / "dialog.wav", speed)
+            segs = speech_segments(wav, [l["text"] for l in lines])
+            pcm = _pcm(wav)
+            return [(pcm, a, e) for a, e in segs]
         except Exception as e:  # noqa: BLE001
-            err = e; print("Suara dialog gagal di", model, str(e)[:200])
-    raise RuntimeError(f"Suara dialog gagal: {err}")
+            print("Dialog 2 suara sekaligus gagal, pakai per tokoh:", str(e)[:300])
+    # 2) one call per character, each line its own piece
+    out = [None] * len(lines)
+    for sp in speakers:
+        idx = [i for i, l in enumerate(lines) if l["speaker"] == sp]
+        parts = [(lines[i]["text"], f"{hint(sp)}, bicara natural. {lines[i].get('gaya', '')}") for i in idx]
+        err = None
+        for m in models:
+            try:
+                wav = _decode(gemini.tts_multi(m, parts, voices[sp]), work / f"dialog_{sp}.wav", speed)
+                break
+            except Exception as e:  # noqa: BLE001
+                err = e; print("Suara tokoh gagal di", m, str(e)[:200])
+        else:
+            raise RuntimeError(f"Suara dialog gagal: {err}")
+        segs = speech_segments(wav, [lines[i]["text"] for i in idx])
+        pcm = _pcm(wav)
+        for i, (a, e) in zip(idx, segs):
+            out[i] = (pcm, a, e)
+    return out
 
 
 def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=61.0) -> Path:
@@ -166,12 +187,10 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     npcm = _pcm(wav)
 
     dl = [(i, b["dialog"]) for i, b in enumerate(beats) if (b.get("dialog") or {}).get("text")]
-    dsegs, dpcm = {}, b""
+    dsegs = {}
     if dl:
-        dwav = speak_dialog(cfg, [d for _, d in dl], cast, work / "dialog.wav")
-        segs = speech_segments(dwav, [d["text"] for _, d in dl])
-        dsegs = {i: seg for (i, _), seg in zip(dl, segs)}
-        dpcm = _pcm(dwav)
+        pieces = speak_dialog(cfg, [d for _, d in dl], cast, work)
+        dsegs = {i: p for (i, _), p in zip(dl, pieces)}
 
     SR = 44100
     cut = lambda pcm, a, b: pcm[int(a * SR) * 2:int(b * SR) * 2]
@@ -185,7 +204,7 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
             words.append({**w, "s": round(w["s"] + t0, 3), "e": round(w["e"] + t0, 3)})
         s = dict(b["shot"]); s["talk"] = []
         if i in dsegs:
-            d = b["dialog"]; da, de = dsegs[i]
+            d = b["dialog"]; dpcm, da, de = dsegs[i]
             timeline += gap
             ds = len(timeline) / 2 / SR
             timeline += cut(dpcm, da, de)
