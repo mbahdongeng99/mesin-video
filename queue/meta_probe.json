@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T13:44:29+07:00",
+  "checked": "2026-12-06T06:51:52+07:00",
   "secret": {
     "type": "USER",
     "is_valid": true,
@@ -41,7 +41,7 @@
       "message": "(#100) Tried accessing nonexisting field (tasks)",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AT29WxyC4-C55VMtt0Qxenw"
+      "fbtrace_id": "ApL64-t4KlGtr2tP5Cb-jdE"
     }
   },
   "same_token": false
