@@ -363,7 +363,7 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-04T14:03:43+07:00",
   "published": {
     "youtube": {
@@ -375,6 +375,10 @@
     "facebook": {
       "id": "1172833735495450",
       "url": "https://www.facebook.com/reel/1172833735495450"
+    },
+    "instagram": {
+      "gagal": true,
+      "url": null
     }
   },
   "updated": "2026-12-06T00:49:37+07:00",
@@ -384,5 +388,6 @@
     "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ALCYRKJE42MRjsUSurf5AZF\"}}"
   ],
   "duration": 103.0,
-  "ready_at": "2026-12-04T14:55:59+07:00"
+  "ready_at": "2026-12-04T14:55:59+07:00",
+  "published_day": "2026-12-04"
 }
