@@ -1,0 +1,380 @@
+{
+  "id": "20261206-0201-kejujuran-tukang-tambal-ban-p1",
+  "series": "20261206-0201-kejujuran-tukang-tambal-ban",
+  "format": "animasi",
+  "judul": "Kejujuran Tukang Tambal Ban",
+  "genre": "Drama Inspiratif",
+  "moral": "Kejujuran sejati tidak akan pernah goyah oleh kemiskinan dan selalu melahirkan rasa hormat yang abadi.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Berapa harga sebuah kejujuran saat perut sedang kelaparan?",
+  "konteks": "Seorang kakek penambal ban mengayuh sepeda berkilo-kilometer demi mengembalikan tas penting milik pengendara yang lupa membayar.",
+  "pertanyaan_komentar": "Jika kalian berada di posisi Pak Surya, apa yang akan kalian lakukan?",
+  "judul_youtube": "Keringat Kejujuran Pak Surya Bikin Terharu!",
+  "tags": [
+    "kisah nyata",
+    "inspirasi",
+    "kejujuran",
+    "mbah dongeng",
+    "drama kehidupan"
+  ],
+  "cast": {
+    "surya": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#c68642",
+      "shirt": "#4a5568",
+      "pants": "#2d3748",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#cbd5e0",
+      "mustache": true
+    },
+    "danu": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0ac69",
+      "shirt": "#2b6cb0",
+      "pants": "#1a202c",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#1a202c",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Pak Surya diteriaki di lobi gedung mewah. Tangannya yang berlumuran oli gemetar mendekap tas hitam.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "surya"
+        }
+      }
+    },
+    {
+      "narasi": "Danu tertegun melihat sosok tua kurus itu berdiri terengah-engah di hadapannya.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          },
+          {
+            "id": "surya",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Bapak? Kenapa bisa sampai ke sini?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal pagi tadi di jalan raya yang bising dan panas terik.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Ban motor Danu meletus saat hendak rapat penting. Pemuda itu panik luar biasa.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "prop": "tas",
+            "x": 1
+          },
+          {
+            "id": "surya",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Cepat ya Pak, karir saya taruhannya!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Pak Surya memompa sekuat tenaga. Tangan rentanya bekerja cekatan tanpa banyak bicara.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "surya"
+        }
+      }
+    },
+    {
+      "narasi": "Selesai ditambal, Danu langsung melesat pergi. Tas kantornya yang sarat uang dan dokumen tertinggal.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "surprised",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "surya"
+        }
+      }
+    },
+    {
+      "narasi": "Orang warung menyuruh Pak Surya menyimpannya, tapi sang kakek menggeleng tegas.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "surya"
+        }
+      },
+      "dialog": {
+        "speaker": "surya",
+        "text": "Bukan hak saya. Pemuda itu pasti panik.",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Pak Surya mengayuh sepeda tuanya delapan kilometer menembus terik jalanan kota.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 90,
+            "prop": "sepeda",
+            "x": -2.5,
+            "to_x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "surya"
+        }
+      }
+    },
+    {
+      "narasi": "Di lobi kantor, ia menyerahkan tas itu utuh tanpa meminta imbalan sepeser pun.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "surya"
+        }
+      },
+      "dialog": {
+        "speaker": "surya",
+        "text": "Ini tas Mas. Tadi ketinggalan di bengkel.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Mata Danu berkaca-kaca menatap pria tua yang bahkan belum ia bayar jasanya.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "surya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Maafkan saya Pak, terima kasih banyak.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Kejujuran sejati tidak ternilai harganya. Bagikan kisah ini dan subscribe Mbah Dongeng untuk cerita menyentuh lainnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "surya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "surya"
+        }
+      }
+    }
+  ],
+  "state": "approved",
+  "created": "2026-12-06T02:01:24+07:00",
+  "published": {},
+  "updated": "2026-12-06T02:25:33+07:00",
+  "cek_naskah": [
+    "cocok"
+  ],
+  "duration": 80.8,
+  "ready_at": "2026-12-06T02:25:33+07:00"
+}

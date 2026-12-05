@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:50:54+07:00",
+  "updated": "2026-12-06T02:25:33+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -8,7 +8,7 @@
     "level": "aman"
   },
   "to_review": [],
-  "stock_ready": 1,
+  "stock_ready": 2,
   "recent_errors": [
     {
       "id": "20261204-1530-keringat-terakhir-gerobak-bapa-p1",
