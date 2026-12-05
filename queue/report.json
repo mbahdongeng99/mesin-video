@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:49:37+07:00",
+  "updated": "2026-12-06T00:50:54+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -8,15 +8,11 @@
     "level": "aman"
   },
   "to_review": [],
-  "stock_ready": 2,
+  "stock_ready": 1,
   "recent_errors": [
     {
-      "id": "20261204-1403-sepatu-butut-dan-kasih-kakek-t-p1",
-      "error": "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ALCYRKJE42MRjsUSurf5AZF\"}}"
-    },
-    {
       "id": "20261204-1530-keringat-terakhir-gerobak-bapa-p1",
-      "error": "-video/mesin-video/work/20261204-1530-keringat-terakhir-gerobak-bapa-p1/final.mp4', '--title', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '--notes', 'Keringat Terakhir Gerobak Bapak part 1/1\\n\\nMengapa anak ini menangis histeris di samping gerobak hancur?']' returned non-zero exit status 1.\n"
+      "error": "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AiXXSf5cc4wwjmvh9OMoeA1\"}}"
     }
   ]
 }

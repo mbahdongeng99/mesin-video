@@ -371,14 +371,23 @@
   ],
   "state": "approved",
   "created": "2026-12-04T15:30:04+07:00",
-  "published": {},
-  "updated": "2026-12-05T23:49:02+07:00",
+  "published": {
+    "youtube": {
+      "id": "nrt51QJQ8bo",
+      "url": "https://youtube.com/shorts/nrt51QJQ8bo",
+      "privacy": "public",
+      "upload_status": "uploaded"
+    }
+  },
+  "updated": "2026-12-06T00:50:54+07:00",
   "duration": 91.8,
   "ready_at": "2026-12-05T23:49:02+07:00",
   "cek_naskah": [
     "cocok"
   ],
   "errors": [
-    "Traceback (most recent call last):\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 58, in produce_animasi\n    _release(it, video)\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 21, in _release\n    subprocess.run([\"gh\", \"release\", \"create\", item[\"id\"], str(video), \"--title\", item[\"id\"],\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['gh', 'release', 'create', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '/home/runner/work/mesin-video/mesin-video/work/20261204-1530-keringat-terakhir-gerobak-bapa-p1/final.mp4', '--title', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '--notes', 'Keringat Terakhir Gerobak Bapak part 1/1\\n\\nMengapa anak ini menangis histeris di samping gerobak hancur?']' returned non-zero exit status 1.\n"
+    "Traceback (most recent call last):\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 58, in produce_animasi\n    _release(it, video)\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 21, in _release\n    subprocess.run([\"gh\", \"release\", \"create\", item[\"id\"], str(video), \"--title\", item[\"id\"],\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['gh', 'release', 'create', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '/home/runner/work/mesin-video/mesin-video/work/20261204-1530-keringat-terakhir-gerobak-bapa-p1/final.mp4', '--title', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '--notes', 'Keringat Terakhir Gerobak Bapak part 1/1\\n\\nMengapa anak ini menangis histeris di samping gerobak hancur?']' returned non-zero exit status 1.\n",
+    "facebook: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AMqdg46AfBjko4bnmdegkYj\"}}",
+    "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AiXXSf5cc4wwjmvh9OMoeA1\"}}"
   ]
 }
