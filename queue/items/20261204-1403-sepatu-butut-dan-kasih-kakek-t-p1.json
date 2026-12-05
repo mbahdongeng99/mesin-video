@@ -377,10 +377,11 @@
       "url": "https://www.facebook.com/reel/1172833735495450"
     }
   },
-  "updated": "2026-12-04T15:08:10+07:00",
+  "updated": "2026-12-06T00:49:37+07:00",
   "errors": [
     "Traceback (most recent call last):\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 47, in produce_animasi\n    video = anim.build(cfg, it[\"beats\"], it[\"cast\"], WORK / it[\"id\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 171, in build\n    dwav = speak_dialog(cfg, [d for _, d in dl], cast, work / \"dialog.wav\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/anim.py\", line 156, in speak_dialog\n    raise RuntimeError(f\"Suara dialog gagal: {err}\")\nRuntimeError: Suara dialog gagal: Gemini 400: {\"error\":{\"message\":\"Multi-speaker interactions must specify a speaker for each text turn.\",\"code\":\"invalid_request\"}}\n",
-    "instagram: Instagram menolak video: {'id': '17878731030660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+    "instagram: Instagram menolak video: {'id': '17878731030660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}",
+    "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ALCYRKJE42MRjsUSurf5AZF\"}}"
   ],
   "duration": 103.0,
   "ready_at": "2026-12-04T14:55:59+07:00"

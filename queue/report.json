@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:49:02+07:00",
+  "updated": "2026-12-06T00:49:37+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -12,7 +12,7 @@
   "recent_errors": [
     {
       "id": "20261204-1403-sepatu-butut-dan-kasih-kakek-t-p1",
-      "error": "instagram: Instagram menolak video: {'id': '17878731030660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+      "error": "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"ALCYRKJE42MRjsUSurf5AZF\"}}"
     },
     {
       "id": "20261204-1530-keringat-terakhir-gerobak-bapa-p1",
