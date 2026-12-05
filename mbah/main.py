@@ -43,6 +43,15 @@ def produce_animasi(cfg):
     for it in sorted(items(), key=lambda x: (x["created"], x["part"])):
         if it["state"] != "scripted" or it.get("format") != "animasi" or done >= cfg.get("max_videos_per_run", 2):
             continue
+        from . import cek_naskah
+        cek_naskah.fix(it["beats"], it.get("judul", ""))
+        masalah = cek_naskah.problems(it["beats"], it.get("judul", ""))
+        it["cek_naskah"] = masalah or ["cocok"]
+        if masalah:            # Jo's rule: never post a video whose animation misses what the script says
+            it["state"] = "perlu_perbaikan"
+            save_item(it)
+            print("Naskah vs animasi tidak cocok:", masalah)
+            continue
         try:
             video = anim.build(cfg, it["beats"], it["cast"], WORK / it["id"])
             it["duration"] = round(anim.duration(video), 1)

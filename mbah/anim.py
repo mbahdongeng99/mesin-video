@@ -84,7 +84,7 @@ def word_times(texts: list[str], segs: list[tuple[float, float]], wav: Path) -> 
     return words
 
 
-def render(shots: list[dict], cast: dict, words: list[dict], audio: Path, out: Path, fps=24, music: Path | None = None):
+def render(shots: list[dict], cast: dict, words: list[dict], audio: Path, out: Path, fps=30, music: Path | None = None):
     import random
     tracks = sorted((ROOT / 'assets' / 'music').glob('*.mp3'))
     music = music or (random.choice(tracks) if tracks else None)

@@ -1,0 +1,114 @@
+"""Script vs. scene check (Jo's rule: every object, action and place named in the script must be on screen).
+
+fix(beats, judul) repairs what it can; problems(beats, judul) lists what is still missing.
+"""
+import re
+
+PROPS = {  # word in the script -> prop
+    "gerobak": "gerobak", "sepeda": "sepeda", "karung": "karung", "keranjang": "keranjang", "bakul": "keranjang",
+    "ember": "ember", "tas": "tas", "ransel": "tas", "buku": "buku", "payung": "payung", "ponsel": "handphone",
+    "handphone": "handphone", "hp": "handphone", "telepon": "handphone", "kotak": "kotak", "kardus": "kotak",
+    "paket": "kotak", "tongkat": "tongkat",
+}
+ACTIONS = {  # word -> action
+    "mendorong": "walk", "berjalan": "walk", "melangkah": "walk", "pulang": "walk", "pergi": "walk",
+    "duduk": "sit", "menangis": "cry", "terisak": "cry", "memeluk": "hug", "dipeluk": "hug", "menunjuk": "point",
+    "melambai": "wave", "menelepon": "phone", "memungut": "pick_up", "mengambil": "pick_up", "memikul": "carry",
+    "membawa": "carry", "mengangkat": "carry", "bekerja": "work", "mengetik": "work", "celingukan": "look_around",
+}
+PLACES = {  # word -> allowed settings
+    "pasar": {"market"}, "jalan raya": {"road", "city"}, "kota": {"city", "road"}, "mall": {"mall"},
+    "sekolah": {"school"}, "kantor": {"office"}, "pelabuhan": {"harbor", "harbor_busy"}, "dermaga": {"harbor", "harbor_busy"},
+    "pantai": {"seaside", "harbor"}, "laut": {"seaside", "harbor", "harbor_busy"}, "warung": {"warung", "road", "dense_village"},
+    "sawah": {"field"}, "kebun": {"field"}, "gang": {"dense_village"}, "kampung": {"village", "dense_village", "house_front"},
+}
+CARRY = {"karung", "keranjang", "kotak", "ember"}
+
+
+def _words(text):
+    return re.findall(r"[a-z]+", text.lower())
+
+
+def _text(b):
+    return (b.get("narasi", "") + " " + (b.get("dialog") or {}).get("text", "")).lower()
+
+
+def _main_char(b):
+    chars = b["shot"].get("characters") or []
+    return chars[0] if chars else None
+
+
+def _owner(beats, prop):
+    """Who uses the object: the person named where it is pushed/carried, else where it is mentioned, else the most seen."""
+    verbs = {"mendorong", "membawa", "memikul", "mengayuh", "menuntun", "memegang"}
+    for need_verb in (True, False):
+        for b in beats:
+            ws = set(_words(_text(b)))
+            if not any(PROPS.get(w) == prop for w in ws) or (need_verb and not ws & verbs):
+                continue
+            named = [c["id"] for c in b["shot"].get("characters") or [] if c["id"].lower() in ws]
+            if named:
+                return named[0]
+    counts = {}
+    for b in beats:
+        for c in b["shot"].get("characters") or []:
+            counts[c["id"]] = counts.get(c["id"], 0) + 1
+    return max(counts, key=counts.get) if counts else None
+
+
+def fix(beats, judul=""):
+    core = {PROPS[w] for w in _words(judul) if w in PROPS}
+    owners = {p: _owner(beats, p) for p in core}
+    for b in beats:
+        t = _text(b); ws = set(_words(t)); chars = b["shot"].get("characters") or []
+        props = [PROPS[w] for w in ws if w in PROPS]
+        c = None
+        for p in props + list(core):
+            c = next((x for x in chars if x["id"] == owners.get(p)), None)
+            if c:
+                break
+        c = c or _main_char(b)
+        if not c:
+            continue
+        if not props and core and b["shot"].get("setting") not in ("room", "mall", "office"):
+            props = [p for p in core if owners.get(p) == c["id"]]   # the title object stays with its owner
+        if props and c.get("prop", "none") in ("none", None, ""):
+            c["prop"] = props[0]
+        acts = [ACTIONS[w] for w in ws if w in ACTIONS]
+        if "mendorong" in ws and c.get("prop") in ("gerobak", "sepeda"):
+            c["action"] = "walk"
+        elif acts and c.get("action", "stand") in ("stand", "talk"):
+            c["action"] = acts[0]
+        if c.get("action") == "walk" and "to_x" not in c:
+            c["x"] = c.get("x", -2.5); c["to_x"] = c["x"] + 4
+        if c.get("prop") in CARRY and c.get("action") in ("stand", "talk", "walk") and "mendorong" not in ws:
+            c.setdefault("carry_prop", True)
+        for word, ok in PLACES.items():
+            if word in t and b["shot"].get("setting") not in ok and not re.search(r"\b(dari|ke|menuju)\s+" + word, t):
+                b["shot"]["setting"] = sorted(ok)[0]
+                break
+    return beats
+
+
+def problems(beats, judul=""):
+    out = []
+    shown = set()
+    for i, b in enumerate(beats, 1):
+        t = _text(b); ws = set(_words(t))
+        chars = b["shot"].get("characters") or []
+        have_props = {c.get("prop") for c in chars}
+        shown |= have_props
+        for w in ws:
+            if w in PROPS and PROPS[w] not in have_props:
+                out.append(f"adegan {i}: '{w}' disebut tapi tidak tampil")
+        if "mendorong" in ws and not any(c.get("action") == "walk" and c.get("prop") in ("gerobak", "sepeda") for c in chars):
+            out.append(f"adegan {i}: 'mendorong' tidak terlihat")
+        for word, ok in PLACES.items():
+            if word in t and b["shot"].get("setting") not in ok and not re.search(r"\b(dari|ke|menuju)\s+" + word, t):
+                out.append(f"adegan {i}: tempat '{word}' tidak sesuai latar")
+    core = {PROPS[w] for w in _words(judul) if w in PROPS}
+    for p in core:
+        n = sum(1 for b in beats if any(c.get("prop") == p for c in b["shot"].get("characters") or []))
+        if n < len(beats) / 2:
+            out.append(f"'{p}' (inti cerita) hanya tampil di {n} dari {len(beats)} adegan")
+    return out

@@ -1,11 +1,11 @@
 """Original inspirational stories with a moral, written as animated beats for the 3D studio."""
 import re
 
-from . import gemini
+from . import cek_naskah, gemini
 from .common import items, now_wib, save_item, spend
 
 SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harbor_busy", "field", "room",
-            "dense_village", "road", "city", "market", "mall", "school", "office"]
+            "dense_village", "road", "city", "market", "mall", "school", "office", "warung"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "angry", "surprised", "shy", "sleep"]
@@ -28,7 +28,7 @@ SCHEMA = {
             "id": S(description="huruf kecil tanpa spasi"), "nama": S(), "age": E(AGES), "gender": E(["male", "female"]),
             "hair": E(HAIR), "hat": E(HATS), "mustache": {"type": "boolean"}, "beard": {"type": "boolean"},
             "skin": S(description="hex, contoh #e2b38a"), "hairColor": S(description="hex"), "shirt": S(description="hex"),
-            "pants": S(description="hex"), "sarong": S(description="hex atau kosong"), "scarf": S(description="hex atau kosong"),
+            "pants": S(description="hex"), "batik": {"type": "boolean"}, "sarong": S(description="hex atau kosong"), "scarf": S(description="hex atau kosong"),
         }, "required": ["id", "nama", "age", "gender", "hair", "hat", "skin", "shirt", "pants"]}},
         "parts": {"type": "array", "items": {"type": "object", "properties": {
             "hook": S(), "konteks": S(), "pertanyaan_komentar": S(), "judul_youtube": S(),
@@ -78,7 +78,7 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - suasana: arahan nada narator yang ringan, mis. "tegang", "hangat", "sedih", "lega". Tempo tetap normal, jangan diperlambat.
 - setting/time/weather sesuai cerita. Pilih tempat yang hidup dan ramai, sesuaikan naskah, dan VARIASIKAN (minimal 3 tempat berbeda per part):
   dense_village = pemukiman padat/gang kampung kota; road = jalan raya dengan motor, angkot, dan deretan toko; city = jalan kota besar dengan gedung tinggi;
-  market = pasar tradisional; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
+  market = pasar tradisional; warung = warung kelontong dengan rak toples; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
   village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
   Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
@@ -86,7 +86,7 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk adegan pembuka tempat, dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
-CAST: 2-4 tokoh dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
+CAST: 2-4 tokoh. Sebagian tokoh boleh memakai baju batik (batik=true). dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
 """
 
@@ -139,6 +139,7 @@ def write_story(cfg) -> list[dict]:
                                   "gaya": b.get("dialog_gaya", "")}
             beats.append(beat)
         _tidy(beats)
+        cek_naskah.fix(beats, data["judul"])
         item = {
             "id": f"{stamp}-{slug}-p{idx}", "series": f"{stamp}-{slug}", "format": "animasi",
             "judul": data["judul"], "genre": data["genre"], "moral": data["moral"],
