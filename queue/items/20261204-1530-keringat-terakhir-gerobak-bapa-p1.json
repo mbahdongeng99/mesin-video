@@ -56,7 +56,8 @@
             "expression": "crying",
             "action": "cry",
             "facing": 0,
-            "x": 0
+            "x": 0,
+            "prop": "gerobak"
           }
         ],
         "camera": {
@@ -91,7 +92,8 @@
             "expression": "sad",
             "action": "stand",
             "facing": -30,
-            "x": 0.8
+            "x": 0.8,
+            "prop": "gerobak"
           }
         ],
         "camera": {
@@ -120,7 +122,8 @@
             "expression": "worried",
             "action": "stand",
             "facing": -30,
-            "x": 0.7
+            "x": 0.7,
+            "prop": "gerobak"
           }
         ],
         "camera": {
@@ -148,7 +151,8 @@
             "expression": "sad",
             "action": "talk",
             "facing": -30,
-            "x": 0.5
+            "x": 0.5,
+            "prop": "gerobak"
           },
           {
             "id": "adi",
@@ -183,7 +187,9 @@
             "expression": "worried",
             "action": "walk",
             "facing": 0,
-            "x": -2.0000000000000005e-16
+            "x": -2.0000000000000005e-16,
+            "prop": "gerobak",
+            "to_x": 4.0
           }
         ],
         "camera": {
@@ -206,7 +212,8 @@
             "expression": "worried",
             "action": "stand",
             "facing": 0,
-            "x": 0
+            "x": 0,
+            "prop": "gerobak"
           }
         ],
         "camera": {
@@ -262,7 +269,8 @@
             "expression": "happy",
             "action": "wave",
             "facing": -30,
-            "x": -1.2
+            "x": -1.2,
+            "prop": "gerobak"
           },
           {
             "id": "adi",
@@ -297,7 +305,9 @@
             "expression": "surprised",
             "action": "walk",
             "facing": -30,
-            "x": 1.0000000000000002e-16
+            "x": 1.0000000000000002e-16,
+            "prop": "gerobak",
+            "to_x": 4.0
           }
         ],
         "camera": {
@@ -362,7 +372,13 @@
   "state": "scripted",
   "created": "2026-12-04T15:30:04+07:00",
   "published": {},
-  "updated": "2026-12-04T16:21:20+07:00",
-  "duration": 93.2,
-  "ready_at": "2026-12-04T16:21:20+07:00"
+  "updated": "2026-12-05T22:24:53+07:00",
+  "duration": 96.9,
+  "ready_at": "2026-12-04T16:21:20+07:00",
+  "cek_naskah": [
+    "cocok"
+  ],
+  "errors": [
+    "Traceback (most recent call last):\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 58, in produce_animasi\n    _release(it, video)\n  File \"/home/runner/work/mesin-video/mesin-video/mbah/main.py\", line 21, in _release\n    subprocess.run([\"gh\", \"release\", \"create\", item[\"id\"], str(video), \"--title\", item[\"id\"],\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['gh', 'release', 'create', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '/home/runner/work/mesin-video/mesin-video/work/20261204-1530-keringat-terakhir-gerobak-bapa-p1/final.mp4', '--title', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '--notes', 'Keringat Terakhir Gerobak Bapak part 1/1\\n\\nMengapa anak ini menangis histeris di samping gerobak hancur?']' returned non-zero exit status 1.\n"
+  ]
 }

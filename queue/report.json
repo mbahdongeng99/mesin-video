@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:21:20+07:00",
+  "updated": "2026-12-05T22:24:53+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -7,14 +7,16 @@
     "estimate_idr_with_tax": 0.0,
     "level": "aman"
   },
-  "to_review": [
-    "20261204-1530-keringat-terakhir-gerobak-bapa-p1"
-  ],
-  "stock_ready": 2,
+  "to_review": [],
+  "stock_ready": 1,
   "recent_errors": [
     {
       "id": "20261204-1403-sepatu-butut-dan-kasih-kakek-t-p1",
       "error": "instagram: Instagram menolak video: {'id': '17878731030660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+    },
+    {
+      "id": "20261204-1530-keringat-terakhir-gerobak-bapa-p1",
+      "error": "-video/mesin-video/work/20261204-1530-keringat-terakhir-gerobak-bapa-p1/final.mp4', '--title', '20261204-1530-keringat-terakhir-gerobak-bapa-p1', '--notes', 'Keringat Terakhir Gerobak Bapak part 1/1\\n\\nMengapa anak ini menangis histeris di samping gerobak hancur?']' returned non-zero exit status 1.\n"
     }
   ]
 }
