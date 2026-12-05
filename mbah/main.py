@@ -18,8 +18,10 @@ def _stock():
 
 def _release(item, video: Path):
     notes = f"{item['judul']} part {item['part']}/{item['parts']}\n\n{item['hook']}"
-    subprocess.run(["gh", "release", "create", item["id"], str(video), "--title", item["id"],
-                    "--notes", notes], check=True)
+    r = subprocess.run(["gh", "release", "create", item["id"], str(video), "--title", item["id"],
+                        "--notes", notes])
+    if r.returncode:   # release already exists (re-render): replace the video in it
+        subprocess.run(["gh", "release", "upload", item["id"], str(video), "--clobber"], check=True)
 
 
 def _download(item) -> Path:
