@@ -1,0 +1,625 @@
+{
+  "id": "20261206-1617-sepeda-tua-penjual-roti-p1",
+  "series": "20261206-1617-sepeda-tua-penjual-roti",
+  "format": "animasi",
+  "judul": "Sepeda Tua Penjual Roti",
+  "genre": "Drama Kehidupan",
+  "moral": "Rezeki yang paling berkah lahir dari kejujuran dan keringat halal, bukan dari mengambil hak orang lain.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Tas berisi uang puluhan juta tertinggal di boncengan sepeda tua!",
+  "konteks": "Kisah Pak Salim, penjual roti keliling yang memilih mengayuh sepedanya menembus hujan demi mengembalikan tas milik pelanggan.",
+  "pertanyaan_komentar": "Kalau kalian menemukan uang sebanyak itu dalam keadaan terjepit, apa yang akan kalian lakukan?",
+  "judul_youtube": "Ujian Kejujuran Sepeda Tua Pak Salim",
+  "tags": [
+    "mbahdongeng",
+    "ceritakehidupan",
+    "kejujuran",
+    "kisahharu"
+  ],
+  "cast": {
+    "pak_salim": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#d49b6a",
+      "shirt": "#8c7355",
+      "pants": "#2b2b2b",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#e0e0e0",
+      "mustache": true
+    },
+    "deni": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e2b38a",
+      "shirt": "#1d5c96",
+      "pants": "#1a2530",
+      "batik": true,
+      "beard": false,
+      "hairColor": "#1f1f1f",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Pria berdasi itu mencengkeram stang sepeda butut sambil menahan tangis haru di tengah jalan raya yang bising.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "crying",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "pak_salim",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "sepeda",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "deni"
+        }
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Bapak beneran kayuh sepeda sejauh ini cuma buat balikin ini?",
+        "gaya": "gemetar dan haru"
+      }
+    },
+    {
+      "narasi": "Pak Salim hanya tersenyum tipis sambil mengusap peluh di keningnya. Semua ini berawal dari pagi yang sibuk di sudut pasar.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": -2.073401569477e-312,
+            "to_x": 4.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Kring, kring, kring. Suara bel sepeda tua Pak Salim selalu menyapa pembeli roti tawarnya.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 15,
+            "prop": "sepeda",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "pak_salim"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_salim",
+        "text": "Roti angetnya mas, monggo baru matang dari oven.",
+        "gaya": "ramah bersahabat"
+      }
+    },
+    {
+      "narasi": "Seorang pemuda rapi tampak terburu-buru menghampirinya dekat warung langganan.",
+      "suasana": "normal",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -1.5
+          },
+          {
+            "id": "pak_salim",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "sepeda",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Bungkus dua roti gandum ya Pak, saya buru-buru ada rapat.",
+        "gaya": "tergesa-gesa"
+      }
+    },
+    {
+      "narasi": "Sambil melayani dengan cekatan, Pak Salim menyadari pemuda itu sangat sibuk memeriksa ponselnya.",
+      "suasana": "normal",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "happy",
+            "action": "work",
+            "facing": -30,
+            "prop": "sepeda",
+            "x": 0.5
+          },
+          {
+            "id": "deni",
+            "expression": "worried",
+            "action": "phone",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Setelah menyerahkan uang pas, pemuda itu langsung melangkah pergi mengejar taksi.",
+      "suasana": "normal",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 90,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "pak_salim",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": -60,
+            "prop": "sepeda",
+            "x": 0.8,
+            "to_x": 4.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Saat hendak merapikan keranjang, mata tua Pak Salim terbelalak melihat sebuah tas kerja tertinggal di jok belakang sepedanya.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "surprised",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0.2,
+            "prop2": "tas"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "pak_salim"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_salim",
+        "text": "Ya ampun tas anak muda tadi ketinggalan!",
+        "gaya": "kaget dan cemas"
+      }
+    },
+    {
+      "narasi": "Dari celah tas yang terbuka, terlihat tumpukan uang kertas tebal bersanding dengan berkas kantor.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "pak_salim"
+        }
+      }
+    },
+    {
+      "narasi": "Uang itu lebih dari cukup untuk memperbaiki gubuknya yang bocor atau membeli sepeda motor baru.",
+      "suasana": "hening",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "sad",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Namun hati nuraninya menolak keras bisikan jahat yang sempat melintas.",
+      "suasana": "tegas",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_salim",
+        "text": "Ini bukan hak saya. Pasti orangnya sedang panik mencari.",
+        "gaya": "mantap pada diri sendiri"
+      }
+    },
+    {
+      "narasi": "Melihat kartu identitas di dalam tas, Pak Salim mengetahui kantor tempat pemuda itu bekerja.",
+      "suasana": "tekad",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Jaraknya sangat jauh di pusat kota besar. Tanpa ragu, Pak Salim mulai mengayuh sepedanya sekuat tenaga.",
+      "suasana": "perjuangan",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 90,
+            "prop": "sepeda",
+            "x": -2.2,
+            "to_x": 1.7999999999999998
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "pak_salim"
+        }
+      }
+    },
+    {
+      "narasi": "Hujan deras mendadak turun mengguyur jalanan kota, membasahi tubuh rentanya.",
+      "suasana": "dramatis",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 90,
+            "prop": "sepeda",
+            "x": -1.2,
+            "to_x": 2.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Salim rela membuka jas hujan usangnya demi membungkus tas berharga itu agar tidak rusak.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Dua jam mengayuh tanpa henti, ia akhirnya tiba di depan gedung perkantoran megah.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 45,
+            "prop": "sepeda",
+            "x": -1.8,
+            "to_x": 2.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Di sana, Deni tampak mondar-mandir histeris karena uang setoran proyek kantornya hilang.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "crying",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Habis riwayat saya kalau uang ini nggak ketemu.",
+        "gaya": "frustrasi putus asa"
+      }
+    },
+    {
+      "narasi": "Pak Salim menghampiri dengan nafas tersengal dan menyodorkan tas yang masih terbungkus rapi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -0.8
+          },
+          {
+            "id": "deni",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_salim",
+        "text": "Ini tas Nak Deni, semuanya utuh tanpa kurang serupiah pun.",
+        "gaya": "lembut penuh ketulusan"
+      }
+    },
+    {
+      "narasi": "Deni tersungkur sujud syukur dan memeluk pria tua berhati emas itu dengan mata basah.",
+      "suasana": "mengharukan",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "crying",
+            "action": "hug",
+            "facing": 0,
+            "prop": "tas",
+            "x": -0.2
+          },
+          {
+            "id": "pak_salim",
+            "expression": "happy",
+            "action": "hug",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Ya Allah terima kasih banyak Pak, Bapak sudah menyelamatkan hidup saya!",
+        "gaya": "menangis bersyukur"
+      }
+    },
+    {
+      "narasi": "Sebagai rasa syukur, Deni memborong seluruh roti dan membiayai modal warung roti impian Pak Salim.",
+      "suasana": "bahagia",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -0.7
+          },
+          {
+            "id": "deni",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Kejujuran mungkin menguji kesabaran kita di saat sulit, tapi ia selalu membuahkan berkah yang tak ternilai harganya. Jangan lupa like, subscribe, dan ikuti terus kisah bermakna dari Mbah Dongeng ya!",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_salim",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-06T16:17:41+07:00",
+  "published": {},
+  "updated": "2026-12-06T16:17:41+07:00",
+  "cek_naskah": [
+    "adegan 7: 'keranjang' disebut tapi tidak tampil",
+    "adegan 17: 'tas' disebut tapi tidak tampil"
+  ]
+}

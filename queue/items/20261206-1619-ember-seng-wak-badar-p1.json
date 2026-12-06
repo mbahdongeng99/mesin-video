@@ -1,0 +1,658 @@
+{
+  "id": "20261206-1619-ember-seng-wak-badar-p1",
+  "series": "20261206-1619-ember-seng-wak-badar",
+  "format": "animasi",
+  "judul": "Ember Seng Wak Badar",
+  "genre": "Drama Kehidupan",
+  "moral": "Kebaikan tulus yang disemai di masa sulit kelak akan berbuah kemuliaan dan pertolongan tak terduga.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa pria berdasi ini bersujud di depan penjual ikan tua?",
+  "konteks": "Kisah penjual ikan sederhana yang tulus menolong anak yatim dan menuai balas budi mengharukan bertahun-tahun kemudian.",
+  "pertanyaan_komentar": "Pernahkah kamu ditolong oleh orang yang tak pernah mengharap imbalan?",
+  "judul_youtube": "Ember Seng Wak Badar: Air Mata di Pasar Becek",
+  "tags": [
+    "kisah mengharukan",
+    "balas budi",
+    "mbah dongeng",
+    "inspirasi"
+  ],
+  "cast": {
+    "badar": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "caping",
+      "skin": "#c68642",
+      "shirt": "#3d5a80",
+      "pants": "#293241",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#ffffff",
+      "mustache": true,
+      "sarong": "#1f2421"
+    },
+    "fikri": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d49b6a",
+      "shirt": "#2b2d42",
+      "pants": "#8d99ae",
+      "batik": true,
+      "beard": false,
+      "hairColor": "#1a1a1a",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Pagi itu di pasar, seisi ember seng milik Wak Badar tumpah berantakan di tanah becek.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 0,
+            "prop": "ember",
+            "x": 0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Lelaki tua itu hanya bisa bersimpuh memunguti ikan sambil menahan tangis. Semua ini berawal dari sepuluh tahun yang lalu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "crying",
+            "action": "pick_up",
+            "facing": 30,
+            "prop": "ember",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "badar"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Tolong jangan rampas modal saya, Pak.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Setiap fajar, Wak Badar memikul ember seng berisi ikan basah dari dermaga yang riuh.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": -30,
+            "prop": "ember",
+            "x": -2.5,
+            "to_x": 1.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Di tepi jalan kampung, ia selalu berhenti di depan gubuk reyot anak yatim bernama Fikri.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "ember",
+            "x": -1,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Fikri, bawa ikan ini untuk lauk makanmu.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Fikri yang kelaparan menatap ember tua itu dengan mata berbinar dan ragu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "ember",
+            "x": -1,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "fikri",
+        "text": "Tapi saya tidak punya uang, Wak.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Wak Badar tersenyum tulus sambil menepuk pundak kurus anak itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "ember",
+            "x": -0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "badar"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Ambil saja, yang penting kamu tidak lapar belajar.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Fikri menerima ikan itu dengan bungkuk hormat yang dalam.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "ember",
+            "x": -1,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "fikri",
+        "text": "Terima kasih banyak atas kebaikan Wak Badar.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Malam hari, Wak Badar menghitung recehan di baskom dengan perut melilit perih.",
+      "suasana": "hening",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "ember",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Sedikit rezeki hari ini tetap penuh berkah.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bertahun-tahun Wak Badar setia mengisi perut anak itu tanpa meminta imbalan sepeser pun.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 30,
+            "prop": "ember",
+            "x": -1.5,
+            "to_x": 2.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Suatu sore, Fikri berpamitan dengan tas ransel usang untuk merantau ke kota.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "ember",
+            "x": -1,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "sad",
+            "action": "talk",
+            "facing": -30,
+            "prop": "tas",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "fikri",
+        "text": "Doakan saya kuliah di kota ya, Wak.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Wak Badar menyelipkan sisa uang jajanya ke saku baju Fikri.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "ember",
+            "x": -0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "fikri"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Kejarlah cita-citamu, jadilah orang berguna bagi sesama.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Waktu berlalu cepat, Wak Badar menua dan pasar digusur pengelola baru yang kejam.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "ember",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Tubuh rentanya terjatuh di genangan air saat embernya ditendang penagih sewa lapak.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 30,
+            "prop": "ember",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Ampun, beri saya waktu sehari lagi.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiba-tiba sebuah mobil hitam berhenti dan seorang pria berdasi bergegas turun.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "fikri",
+            "expression": "worried",
+            "action": "walk",
+            "facing": -30,
+            "prop": "none",
+            "x": 2.5,
+            "to_x": 6.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Pria mapan itu langsung bersujud memeluk kaki Wak Badar tanpa mempedulikan lumpur.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "prop": "ember",
+            "x": -0.5
+          },
+          {
+            "id": "fikri",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "fikri",
+        "text": "Wak Badar! Ini saya, Fikri, anakmu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Air mata Wak Badar tumpah bercampur rintik hujan saat menatap wajah di hadapannya.",
+      "suasana": "terharu",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "crying",
+            "action": "walk",
+            "facing": 0,
+            "prop": "ember",
+            "x": 0,
+            "to_x": 4,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "badar"
+        }
+      },
+      "dialog": {
+        "speaker": "badar",
+        "text": "Fikri? Kamu benar-benar sudah pulang, Nak?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Fikri memungut ember penyok itu dan melunasi seluruh kios pasar untuk Wak Badar.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "pick_up",
+            "facing": 30,
+            "prop": "ember",
+            "x": -1
+          },
+          {
+            "id": "fikri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "ember",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "fikri",
+        "text": "Ember ini yang menghidupi masa depan saya dulu.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kini Wak Badar tak lagi bersusah payah, ia hidup tenang didampingi Fikri yang berbakti.",
+      "suasana": "bahagia",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "ember",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "fikri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "fikri",
+        "text": "Sekarang giliran saya menjaga Wak sampai tua.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kebaikan tulus takkan pernah sia-sia, ia akan pulang membawa kebahagiaan. Like, subscribe, dan ikuti Mbah Dongeng untuk kisah bermakna berikutnya!",
+      "suasana": "lega",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "badar",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "ember",
+            "x": -0.5
+          },
+          {
+            "id": "fikri",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-06T16:19:22+07:00",
+  "published": {},
+  "updated": "2026-12-06T16:20:02+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}
