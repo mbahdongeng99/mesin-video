@@ -1,0 +1,78 @@
+{
+  "id": "20261206-0720-keranjang-jahit-mbak-asih-p1",
+  "series": "20261206-0720-keranjang-jahit-mbak-asih",
+  "format": "animasi",
+  "judul": "Keranjang Jahit Mbak Asih",
+  "genre": "Drama Keluarga",
+  "moral": "Pengorbanan tulus seorang saudara adalah pelita di tengah gelapnya kemiskinan yang kelak berbuah kemuliaan.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa pemuda ini tega membuang ijazah sarjananya ke jalanan?",
+  "konteks": "Kisah haru perjuangan seorang kakak penjahit keliling yang mengorbankan masa mudanya demi menguliahkan adik semata wayang.",
+  "pertanyaan_komentar": "Pernahkah kamu merasakan pengorbanan luar biasa dari saudaramu sendiri?",
+  "judul_youtube": "Air Mata Sarjana di Kaki Kakak Penjahit",
+  "tags": [
+    "mbahdongeng",
+    "ceritainspiratif",
+    "pengorbanan",
+    "kasihsayangkeluarga"
+  ],
+  "cast": {
+    "asih": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#e2b38a",
+      "shirt": "#e76f51",
+      "pants": "#264653",
+      "batik": true,
+      "beard": false,
+      "mustache": false
+    },
+    "fajar": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d4a373",
+      "shirt": "#2a9d8f",
+      "pants": "#1d3557",
+      "batik": false,
+      "beard": false,
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Fajar mendadak melempar map ijazahnya ke aspal panas. Air matanya tumpah melihat telapak kaki kakaknya yang berdarah tanpa sandal.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "talk",
+            "x": -1.2588371305459311e+281,
+            "prop": "keranjang",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "pan"
+        }
+      }
+    }
+  ],
+  "state": "approved",
+  "created": "2026-12-06T07:20:47+07:00",
+  "published": {},
+  "updated": "2026-12-06T07:21:38+07:00",
+  "cek_naskah": [
+    "cocok"
+  ],
+  "duration": 8.9,
+  "ready_at": "2026-12-06T07:21:38+07:00"
+}
