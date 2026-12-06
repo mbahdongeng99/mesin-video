@@ -47,7 +47,13 @@ def narrate(cfg, text: str, out: Path, moods: list[tuple[str, str]] | None = Non
         except Exception as e:  # noqa: BLE001
             print("Suara per-suasana gagal, pakai satu gaya:", str(e)[:200])
     if data is None:
-        data = gemini.tts(model, text, voice, base)
+        try:
+            data = gemini.tts(model, text, voice, base)
+        except Exception as e:  # noqa: BLE001  daily free quota used up: the lighter TTS model has its own quota
+            if "429" not in str(e) or model == cfg["tts_model"]:
+                raise
+            print("Kuota TTS habis, pakai model cadangan:", cfg["tts_model"])
+            data = gemini.tts(cfg["tts_model"], text, voice, base)
     raw = out.with_suffix(".raw")
     raw.write_bytes(data)
     src = ["-i", str(raw)] if data[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
