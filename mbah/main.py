@@ -48,6 +48,7 @@ def produce_animasi(cfg):
         from . import cek_naskah
         cek_naskah.fix(it["beats"], it.get("judul", ""))
         cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
+        cek_naskah.inserts(it["beats"], it.get("judul", ""))
         masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
         it["cek_naskah"] = masalah or ["cocok"]
         if masalah:            # Jo's rule: never post a video whose animation misses what the script says

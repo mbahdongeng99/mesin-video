@@ -8,7 +8,7 @@ SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harb
             "dense_village", "road", "city", "market", "mall", "school", "office", "warung"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
-EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "angry", "surprised", "shy", "sleep"]
+EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "nervous", "angry", "surprised", "shy", "calm", "determined", "sleep"]
 ACTIONS = ["stand", "talk", "walk", "sit", "cry", "point", "hug", "grip_stick", "wave", "look_around", "phone", "carry", "pick_up", "work"]
 SHOTS = ["wide", "medium", "close", "extreme_close"]
 MOVES = ["push_in", "pull_out", "pan", "orbit", "static", "dolly", "crane", "follow"]

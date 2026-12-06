@@ -7,7 +7,43 @@ const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffe
 renderer.setPixelRatio(1);
 renderer.setSize(W, H);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 document.body.appendChild(renderer.domElement);
+
+// ink outlines on EVERYTHING (not only characters): edges found in the depth buffer, drawn as dark lines
+const RT = new THREE.WebGLRenderTarget(W, H, { samples: 0, depthTexture: new THREE.DepthTexture(W, H) });
+RT.texture.colorSpace = THREE.SRGBColorSpace;
+const INK = new THREE.ShaderMaterial({
+  uniforms: { tColor: { value: RT.texture }, tDepth: { value: RT.depthTexture }, near: { value: 0.1 }, far: { value: 500 },
+    px: { value: new THREE.Vector2(1 / W, 1 / H) }, ink: { value: new THREE.Color(0x1f2333) }, thick: { value: W / 300 } },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
+  fragmentShader: `
+    uniform sampler2D tColor, tDepth; uniform float near, far, thick; uniform vec2 px; uniform vec3 ink; varying vec2 vUv;
+    float viewZ(vec2 uv){ float d = texture2D(tDepth, uv).x; return (near * far) / ((far - near) * d - far) * -1.0; }
+    void main(){
+      vec4 c = texture2D(tColor, vUv);
+      float z = viewZ(vUv); float iz = 1.0 / z; float e = 0.0;
+      for (int k = 1; k <= 3; k++) {
+        vec2 o = px * thick * float(k) * 0.5;
+        float l = 1.0/viewZ(vUv - vec2(o.x,0.)), r = 1.0/viewZ(vUv + vec2(o.x,0.));
+        float u = 1.0/viewZ(vUv + vec2(0.,o.y)), d = 1.0/viewZ(vUv - vec2(0.,o.y));
+        float lap = abs(l + r + u + d - 4.0 * iz) / iz;
+        float jump = max(max(abs(l - iz), abs(r - iz)), max(abs(u - iz), abs(d - iz))) / iz;
+        e = max(e, max(smoothstep(0.05, 0.12, lap), smoothstep(0.12, 0.25, jump)));
+      }
+      e *= 1.0 - smoothstep(30.0, 90.0, z);          // far things: no lines, like the fog
+      gl_FragColor = vec4(mix(c.rgb, ink, e * 0.92), 1.0);
+      #include <colorspace_fragment>
+    }`,
+  depthTest: false, depthWrite: false,
+});
+const inkScene = new THREE.Scene(); inkScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), INK));
+const inkCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+function renderInked() {
+  renderer.setRenderTarget(RT); renderer.render(scene, camera);
+  renderer.setRenderTarget(null); INK.uniforms.near.value = camera.near; INK.uniforms.far.value = camera.far;
+  renderer.render(inkScene, inkCam);
+}
 
 let scene, camera, shot, actors = {}, updaters = [];
 
@@ -74,13 +110,16 @@ function drawFace(g, w, h, f, mouthOpen) {
     const x = cx + s * ex;
     if (f.blink && !["happy", "laugh", "sleep"].includes(e)) { g.lineWidth = 7 * S; g.beginPath(); g.moveTo(x - 13 * S, ey + 2 * S); g.lineTo(x + 13 * S, ey + 2 * S); g.stroke(); }
     else if (e === "happy" || e === "laugh") { g.lineWidth = 9 * S; g.beginPath(); g.arc(x, ey + 8 * S, 16 * S, Math.PI * 1.1, Math.PI * 1.9); g.stroke(); }
+    else if (e === "calm") { g.lineWidth = 8 * S; g.beginPath(); g.arc(x, ey - 6 * S, 15 * S, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); }
     else if (e === "sleep") { g.lineWidth = 8 * S; g.beginPath(); g.moveTo(x - 15 * S, ey); g.lineTo(x + 15 * S, ey); g.stroke(); }
     else { g.beginPath(); g.ellipse(x, ey, (e === "surprised" ? 13 : 11) * S, (e === "surprised" ? 17 : 14) * S, 0, 0, 7); g.fill();
-      g.fillStyle = "#fff"; g.beginPath(); g.arc(x + 4 * S, ey - 5 * S, 4 * S, 0, 7); g.fill(); g.fillStyle = line; }
+      g.fillStyle = "#fff"; g.beginPath(); g.arc(x + 4 * S, ey - 5 * S, 4 * S, 0, 7); g.fill(); g.fillStyle = line;
+      if (e === "determined") { g.fillStyle = f.skin; g.fillRect(x - 16 * S, ey - 20 * S, 32 * S, 13 * S); g.fillStyle = line;
+        g.lineWidth = 6 * S; g.beginPath(); g.moveTo(x - 15 * S, ey - 7 * S); g.lineTo(x + 15 * S, ey - 7 * S); g.stroke(); } }
   }
   // brows: inner end up = sad/worried, inner end down = angry
   g.lineWidth = 8 * S;
-  const lift = { sad: 12, crying: 14, worried: 10, angry: -12 }[e] || 0;
+  const lift = { sad: 12, crying: 14, worried: 10, nervous: 12, angry: -12, determined: -7 }[e] || 0;
   const by = ey - ({ surprised: 52, happy: 44, laugh: 46 }[e] || 40) * S;
   for (const s of [-1, 1]) {
     const x = cx + s * ex;
@@ -94,12 +133,18 @@ function drawFace(g, w, h, f, mouthOpen) {
   if (mouthOpen) { g.fillStyle = "#6b2230"; g.beginPath(); g.ellipse(cx, my, 20 * S, (e === "surprised" ? 22 : 15) * S, 0, 0, 7); g.fill(); g.stroke(); }
   else if (e === "happy" || e === "laugh") { g.beginPath(); g.arc(cx, my - 14 * S, 26 * S, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); }
   else if (["sad", "crying", "worried"].includes(e)) { g.beginPath(); g.arc(cx, my + 18 * S, 22 * S, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke(); }
+  else if (e === "nervous") { g.lineWidth = 6 * S; g.beginPath(); for (let i = 0; i <= 6; i++) g.lineTo(cx - 24 * S + i * 8 * S, my + (i % 2 ? -5 : 5) * S); g.stroke(); }
+  else if (e === "calm") { g.beginPath(); g.arc(cx, my - 8 * S, 16 * S, 0.2 * Math.PI, 0.8 * Math.PI); g.stroke(); }
+  else if (e === "determined") { g.beginPath(); g.moveTo(cx - 18 * S, my + 2 * S); g.quadraticCurveTo(cx + 4 * S, my + 6 * S, cx + 20 * S, my - 6 * S); g.stroke(); }
   else if (e === "angry") { g.beginPath(); g.moveTo(cx - 22 * S, my + 4 * S); g.lineTo(cx + 22 * S, my - 2 * S); g.stroke(); }
   else if (e === "surprised") { g.beginPath(); g.arc(cx, my, 12 * S, 0, 7); g.stroke(); }
   else { g.beginPath(); g.moveTo(cx - 16 * S, my); g.lineTo(cx + 16 * S, my); g.stroke(); }
   // tears / sweat / blush
   if (e === "crying" || e === "sad") { g.fillStyle = "#5bb7ff"; for (const s of [-1, 1]) { const x = cx + s * (ex + 8 * S); g.beginPath(); g.moveTo(x, ey + 22 * S); g.quadraticCurveTo(x + 12 * S, ey + 50 * S, x, ey + 56 * S); g.quadraticCurveTo(x - 12 * S, ey + 50 * S, x, ey + 22 * S); g.fill(); if (e === "sad") break; } }
-  if (e === "worried") { g.fillStyle = "#7cc6ff"; g.beginPath(); g.ellipse(cx + 125 * S, ey - 40 * S, 9 * S, 14 * S, 0, 0, 7); g.fill(); }
+  if (e === "worried" || e === "nervous") {   // big outlined sweat drop, comic style
+    const x = cx + 120 * S, y = ey - 70 * S; g.fillStyle = "#7cc6ff"; g.strokeStyle = line; g.lineWidth = 5 * S;
+    g.beginPath(); g.moveTo(x, y - 26 * S); g.quadraticCurveTo(x + 20 * S, y + 6 * S, x, y + 16 * S); g.quadraticCurveTo(x - 20 * S, y + 6 * S, x, y - 26 * S); g.fill(); g.stroke();
+    g.fillStyle = "rgba(255,255,255,0.8)"; g.beginPath(); g.ellipse(x - 5 * S, y + 2 * S, 3 * S, 6 * S, 0.3, 0, 7); g.fill(); }
   if (e === "happy" || e === "laugh" || e === "shy") { g.fillStyle = "rgba(255,110,110,0.35)"; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(cx + s * 110 * S, cy + 40 * S, 24 * S, 13 * S, 0, 0, 7); g.fill(); } }
   if (f.age === "old") { g.strokeStyle = "rgba(60,40,30,0.35)"; g.lineWidth = 3 * S; for (const s of [-1, 1]) { g.beginPath(); g.arc(cx + s * (ex + 30 * S), ey, 14 * S, s > 0 ? -0.6 : Math.PI - 0.6, s > 0 ? 0.6 : Math.PI + 0.6); g.stroke(); } }
 }
@@ -116,7 +161,7 @@ function makeCharacter(def) {
   const legs = [];
   for (const s of [-1, 1]) {
     const leg = new THREE.Group(); leg.position.set(0.14 * s, 0.75, 0);
-    const m = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.75, 8), legMat)); m.position.y = -0.37; leg.add(m);
+    const m = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.07, 0.75, 12), legMat)); m.position.y = -0.37; leg.add(m);
     body.add(leg); legs.push(leg);
   }
   // torso (pill)
@@ -129,8 +174,8 @@ function makeCharacter(def) {
   const arms = [];
   for (const s of [-1, 1]) {
     const arm = new THREE.Group(); arm.position.set(0.3 * s, 1.45, 0);
-    const m = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.62, 8), toon("#2b2b35"))); m.position.y = -0.31; arm.add(m);
-    const hand = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.07, 12, 10), toon(skin))); hand.position.y = -0.64; arm.add(hand);
+    const m = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.068, 0.06, 0.62, 12), toon(def.sleeve || def.shirt || "#5f7a3a"))); m.position.y = -0.31; arm.add(m);
+    const hand = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.085, 12, 10), toon(skin))); hand.position.y = -0.66; arm.add(hand);
     arm.rotation.z = 0.18 * s; body.add(arm); arms.push(arm);
   }
   // head
@@ -552,6 +597,8 @@ window.setupShot = (sh, cast) => {
   scene.add(new THREE.AmbientLight(0xffffff, T.amb * 0.55 * (rainy ? 0.8 : 1)));
   scene.add(new THREE.HemisphereLight(time === "night" ? 0x8090c0 : 0xdfefff, time === "night" ? 0x30281f : 0x8a7050, T.amb * 0.7));
   const sun = new THREE.DirectionalLight(time === "dusk" ? 0xffc28a : 0xffffff, T.sun * (rainy ? 0.6 : 1)); sun.position.set(6, 12, 8); scene.add(sun);
+  sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0008; sun.shadow.normalBias = 0.02;
+  Object.assign(sun.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, near: 1, far: 60 }); sun.shadow.radius = 3;
   const paved = ["road", "city", "mall", "office", "school"].includes(sh.setting);
   const grassy = ["village", "field", "house_front", "under_window", "warung"].includes(sh.setting) && !rainy;
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), toon("#ffffff", { map: paved ? tileTex(time === "night" ? "#5f6266" : "#c9c6bf", time === "night" ? "#56595d" : "#bcb8b0", 8) : dirtTex(grassy ? (time === "night" ? "#2f4a2c" : "#7fae4e") : T.ground) }));
@@ -589,6 +636,8 @@ window.setupShot = (sh, cast) => {
   }
   if (still.length > 1) { const mid = (still[0].root.position.x + still[still.length - 1].root.position.x) / 2;
     if (Math.abs(mid) > 1.5) still.forEach(a => a.root.position.x -= mid - Math.sign(mid) * 1.5); }
+  scene.traverse(o => { if (o.isMesh && o.material && !o.material.isMeshBasicMaterial) {
+    o.receiveShadow = true; o.castShadow = o !== ground && !(o.geometry?.type || "").startsWith("Plane"); } });
   const aspect = W / H;
   camera = new THREE.PerspectiveCamera(sh.camera?.fov || 50, aspect, 0.1, 500);
 };
@@ -689,12 +738,33 @@ function makeProp(kind) {
     for (const x of [-0.55, 0.55]) { const w = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.33, 0.04, 6, 18), toon("#222")), 0.01); w.position.set(x, 0.35, 0); g.add(w); }
     const fr = box(1.1, 0.06, 0.06, toon("#2980b9"), 0.01); fr.position.y = 0.6; g.add(fr); g.userData.push = true; g.userData.offset = 0.6;
   } else {
-    const m = { karung: () => withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.32, 10, 8), toon("#e8dcc0")), 0.02),
-      keranjang: () => withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.2, 0.3, 12), toon("#b07a3a")), 0.02),
-      ember: () => withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.16, 0.32, 12), toon("#2e86c1")), 0.02),
+    const m = { karung: () => {   // burlap sack: woven texture, tied neck, printed label
+        const s = new THREE.Group();
+        const pts = [[0, -0.3], [0.26, -0.29], [0.33, -0.15], [0.33, 0.08], [0.27, 0.22], [0.12, 0.3], [0.07, 0.33], [0, 0.33]].map(([x, y]) => new THREE.Vector2(x, y));
+        const tex = canvasTex(256, 256, (g, w, h) => { g.fillStyle = "#e3d3ad"; g.fillRect(0, 0, w, h);
+          for (let i = 0; i < w; i += 6) { g.fillStyle = "rgba(120,95,55,0.25)"; g.fillRect(i, 0, 2, h); g.fillRect(0, i, w, 2); }
+          g.fillStyle = "#b03a2e"; g.font = "bold 26px sans-serif"; g.textAlign = "center"; g.fillText("BERAS", w * 0.25, h * 0.55); g.fillRect(w * 0.17, h * 0.59, w * 0.16, 4); });
+        s.add(new THREE.Mesh(new THREE.LatheGeometry(pts, 20), toon("#ffffff", { map: tex })));
+        const tie = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.022, 6, 14), toon("#7a5a2e")); tie.rotation.x = Math.PI / 2; tie.position.y = 0.3; s.add(tie);
+        const tuft = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.12, 8), toon("#d8c79e")); tuft.position.y = 0.39; s.add(tuft);
+        return s; },
+      keranjang: () => { const s = new THREE.Group();
+        const tex = canvasTex(256, 128, (g, w, h) => { g.fillStyle = "#b07a3a"; g.fillRect(0, 0, w, h);
+          for (let y = 0; y < h; y += 12) for (let x = (y / 12) % 2 * 10; x < w; x += 20) { g.fillStyle = "#8a5a24"; g.fillRect(x, y, 10, 10); } });
+        s.add(new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.2, 0.3, 16, 1, true), toon("#ffffff", { map: tex, side: THREE.DoubleSide })));
+        const rim = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.025, 6, 20), toon("#7a4f1e")); rim.rotation.x = Math.PI / 2; rim.position.y = 0.15; s.add(rim);
+        const h = new THREE.Mesh(new THREE.TorusGeometry(0.26, 0.02, 6, 20, Math.PI), toon("#7a4f1e")); h.position.y = 0.15; s.add(h); return s; },
+      ember: () => { const s = new THREE.Group();   // tin bucket: ribs, rim, wire handle
+        s.add(new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.16, 0.32, 18, 1, true), toon("#9fb4c4", { side: THREE.DoubleSide })));
+        const bottom = new THREE.Mesh(new THREE.CircleGeometry(0.16, 18), toon("#7f93a3")); bottom.rotation.x = -Math.PI / 2; bottom.position.y = -0.16; s.add(bottom);
+        for (const y of [-0.06, 0.06]) { const r = new THREE.Mesh(new THREE.TorusGeometry(0.18 + y * 0.12, 0.012, 6, 20), toon("#7f93a3")); r.rotation.x = Math.PI / 2; r.position.y = y; s.add(r); }
+        const rim = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.018, 6, 22), toon("#c9d6df")); rim.rotation.x = Math.PI / 2; rim.position.y = 0.16; s.add(rim);
+        const h = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.01, 6, 20, Math.PI), toon("#555")); h.position.y = 0.16; s.add(h); return s; },
       tas: () => box(0.35, 0.3, 0.12, toon("#5d4037")), buku: () => box(0.3, 0.05, 0.4, toon("#c0392b")),
       payung: () => { const u = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.8, 0.35, 12, 1, true), toon("#8e44ad", { side: THREE.DoubleSide })), 0.02); u.position.y = 0.9; return u; },
-      handphone: () => box(0.08, 0.15, 0.02, toon("#111"), 0.005), kotak: () => box(0.55, 0.42, 0.4, toon("#c8a165")) }[kind];
+      handphone: () => box(0.08, 0.15, 0.02, toon("#111"), 0.005), kotak: () => { const s = new THREE.Group(); s.add(box(0.55, 0.42, 0.4, toon("#c8a165")));   // cardboard box with tape
+        const tape = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.425, 0.405), toon("#e8d9a8")); s.add(tape);
+        const lbl = new THREE.Mesh(new THREE.PlaneGeometry(0.2, 0.12), toon("#f5f0e6")); lbl.position.set(0.15, 0.05, 0.201); s.add(lbl); return s; } }[kind];
     if (m) g.add(m());
     g.userData.hand = true;
   }
@@ -723,7 +793,14 @@ window.renderAt = (t, absT) => {
   const live = (shot.talk || []).find(w => t >= w.s - 0.15 && t <= w.e + 0.25);
   const sp = live && actors[live.id];
   const partner = sp && list.find(x => x !== sp);
-  if (sp && partner && kind !== "wide" && kind !== "extreme_close" && !cam.no_ots) {
+  const ia = kind === "insert" && (actors[cam.target] || list.find(x => x.propObj));
+  if (ia && ia.propObj) {   // close-up of the key object (bell, sack, bucket...): big in frame, slow push in
+    const P = new THREE.Vector3(); ia.propObj.getWorldPosition(P);
+    if (ia.propObj.userData.push) P.y += 0.9;
+    const r = ia.root.rotation.y + 0.35, dd = (ia.propObj.userData.push ? 3.2 : 1.55) * (1.12 - 0.12 * ke);
+    camera.position.set(P.x + Math.sin(r) * dd, P.y + 0.75, P.z + Math.cos(r) * dd);
+    camera.lookAt(P.x, P.y - 0.38, P.z);   // object sits in the upper middle, clear of the subtitles
+  } else if (sp && partner && kind !== "wide" && kind !== "extreme_close" && kind !== "insert" && !cam.no_ots) {
     const P = sp.root.position, Q = partner.root.position;
     const side = Math.sign(Q.x - P.x) || 1, angC = sp.root.rotation.y + side * 0.22, drift = (t - live.s) * 0.05;
     const dd = 4.3 - drift;
@@ -745,7 +822,7 @@ window.renderAt = (t, absT) => {
     camera.lookAt(tgt.x, f.lookY, tgt.z);
   }
   if (shot.shake) camera.position.x += Math.sin(t * 40) * 0.03;
-  renderer.render(scene, camera);
+  renderInked();
   return composite(absT ?? t);
 };
 
@@ -755,7 +832,7 @@ const g2 = out2d.getContext("2d");
 let SUBS = [];   // [{w, s, e}] absolute seconds, grouped into lines of <= 4 words
 window.setSubs = (words) => {
   SUBS = []; let line = [];
-  words.forEach((wd, i) => { line.push(wd); const end = /[.!?,;:]$/.test(wd.w) || line.length >= 3 || i === words.length - 1;
+  words.forEach((wd, i) => { line.push(wd); const end = /[.!?,;:]$/.test(wd.w) || line.length >= 2 || i === words.length - 1;
     if (end) { SUBS.push(line); line = []; } });
 };
 function roundRect(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
@@ -763,23 +840,22 @@ function composite(T) {
   g2.drawImage(renderer.domElement, 0, 0);
   const line = SUBS.find(l => T >= l[0].s - 0.05 && T < l[l.length - 1].e + 0.15);
   if (line) {
-    let fs = Math.round(W * 0.064), widths, total, gap, padX, padY;
+    let fs = Math.round(W * 0.088), widths, total, gap, padX, padY;
     for (;;) {
-      g2.font = `800 ${fs}px "Nunito","Poppins","DejaVu Sans",sans-serif`;
-      gap = fs * 0.35; padX = fs * 0.22; padY = fs * 0.16;
+      g2.font = `900 ${fs}px "Nunito","Poppins","DejaVu Sans",sans-serif`;
+      gap = fs * 0.3; padX = fs * 0.22; padY = fs * 0.16;
       widths = line.map(l => g2.measureText(l.w).width);
       total = widths.reduce((a, b) => a + b, 0) + gap * (line.length - 1) + padX * 2;
       if (total <= W * 0.88 || fs <= W * 0.036) break;
       fs -= 2;
     }
     total -= padX * 2;
-    let x = (W - total) / 2; const y = H * 0.74;
+    let x = (W - total) / 2; const y = H * 0.7;
     line.forEach((wd, i) => {
       const active = T >= wd.s && T < wd.e + 0.02;
-      if (active) { g2.fillStyle = wd.d ? "#8fd3ff" : "#f7c948"; g2.strokeStyle = "#1f2333"; g2.lineWidth = fs * 0.09;
-        roundRect(g2, x - padX, y - fs * 0.92 - padY / 2, widths[i] + padX * 2, fs * 1.18 + padY, fs * 0.22); g2.fill(); g2.stroke(); }
-      g2.lineJoin = "round"; g2.lineWidth = fs * 0.2; g2.strokeStyle = "#1f2333"; g2.strokeText(wd.w, x, y);
-      g2.fillStyle = "#ffffff"; g2.fillText(wd.w, x, y);
+      // big white words with a thick dark edge (no box); the word being spoken turns yellow (blue for a character's line)
+      g2.lineJoin = "round"; g2.lineWidth = fs * 0.24; g2.strokeStyle = "#141826"; g2.strokeText(wd.w, x, y);
+      g2.fillStyle = active ? (wd.d ? "#9fdcff" : "#ffd84a") : "#ffffff"; g2.fillText(wd.w, x, y);
       x += widths[i] + gap;
     });
   }

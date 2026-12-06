@@ -126,6 +126,28 @@ def name_problems(beats, judul="", cast_ids=()):
     return out
 
 
+def inserts(beats, judul="", most=3):
+    """Close-up 'insert' shots of the key objects (like the reference videos): the first time an object is
+    named, show it big. At most `most` per video, never back to back, never on a dialogue beat."""
+    have = sum(1 for b in beats if b["shot"].get("camera", {}).get("shot") == "insert")
+    shown, last = set(), -9
+    for i, b in enumerate(beats):
+        if have >= most:
+            break
+        if i == 0 or b.get("dialog") or i - last < 3:
+            continue
+        ws = set(_words(_text(b)))
+        for w in ws:
+            p = PROPS.get(w)
+            if not p or p in shown or p == "tongkat":
+                continue
+            c = next((x for x in b["shot"].get("characters") or [] if p in (x.get("prop"), x.get("prop2"))), None)
+            if c:
+                b["shot"]["camera"] = {"shot": "insert", "move": "push_in", "target": c["id"], "prop": p}
+                shown.add(p); last = i; have += 1
+                break
+
+
 def fix_names(beats, judul="", cast_ids=()):
     """Replace near-miss spellings of a cast name with the real one, in narration and dialogue."""
     for msg in name_problems(beats, judul, cast_ids):
