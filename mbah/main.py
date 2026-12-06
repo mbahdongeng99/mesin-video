@@ -154,13 +154,10 @@ def _eligible(cfg):
     return None
 
 
-def publish_next():
-    cfg = load_config()
-    it = _eligible(cfg)
-    if not it:
-        print("Tidak ada video yang siap diposting.")
-        return
+def _post_item(cfg, it) -> bool:
+    """Post one item to every platform it still needs. True if something new went live."""
     video = _download(it)
+    posted = False
     for name in cfg["platforms"]:
         if it["published"].get(name, {}).get("url") or it["published"].get(name, {}).get("gagal"):
             continue
@@ -170,6 +167,7 @@ def publish_next():
             continue
         try:
             it["published"][name] = publish.PLATFORMS[name](cfg, it, video)
+            posted = True
             print(name, it["published"][name])
         except Exception as e:  # noqa: BLE001
             it.setdefault("errors", []).append(f"{name}: {e}"[:1500])
@@ -179,6 +177,30 @@ def publish_next():
         it["state"] = "published"
         it["published_day"] = today_wib()
         save_item(it)
+    return posted
+
+
+def ready_stock():
+    return [i for i in items() if i["state"] in ("approved", "ready") and i.get("format") == "animasi"]
+
+
+def publish_next():
+    """Every slot must post a video: take the next ready one; if it fails everywhere, take the next from stock."""
+    cfg = load_config()
+    tried = set()
+    for _ in range(6):
+        it = _eligible(cfg)
+        if not it or it["id"] in tried:
+            break
+        tried.add(it["id"])
+        if _post_item(cfg, it):
+            print(f"STOK SIAP TAYANG: {len(ready_stock())} video")
+            return
+        if it["state"] != "published":       # posting failed on every platform: park it, use the next one
+            it["state"] = "gagal_posting"
+            save_item(it)
+    print("SLOT KOSONG: tidak ada video yang berhasil diposting!")
+    raise SystemExit(1)                     # failed run -> GitHub emails the account owner
 
 
 def probe():
@@ -251,6 +273,11 @@ def main(argv):
             produce(int(argv[2]) if len(argv) > 2 else 40)
         finally:
             write_report()
+        n = len(ready_stock())
+        print(f"STOK SIAP TAYANG: {n} video")
+        if n < 2:
+            print("PERINGATAN: stok video siap tayang kurang dari 2!")
+            raise SystemExit(1)
     elif cmd == "publish":
         try:
             publish_next()

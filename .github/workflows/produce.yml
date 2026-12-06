@@ -1,9 +1,7 @@
 name: Buat video
 on:
   schedule:
-    - cron: "10 18 * * *"   # 01:10 WIB: tulis cerita + mulai gambar
-    - cron: "10 21 * * *"   # 04:10 WIB: selesaikan yang masih menunggu
-    - cron: "10 1 * * *"    # 08:10 WIB: cadangan
+    - cron: "10 */3 * * *"   # tiap 3 jam: jaga stok 4 video siap tayang
   workflow_dispatch:
     inputs:
       wait_minutes:
