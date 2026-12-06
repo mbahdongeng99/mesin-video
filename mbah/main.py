@@ -259,6 +259,13 @@ def meta_probe():
     out["page"] = requests.get(f"{G}/{publish.PAGE_ID}", params={"fields": "name,tasks,instagram_business_account",
                                "access_token": publish._page_token()}, timeout=60).json()
     out["page"].pop("access_token", None)
+    pt = publish._page_token()
+    out["page_status"] = requests.get(f"{G}/{publish.PAGE_ID}", params={"fields": "is_published,link,verification_status,fan_count",
+                                      "access_token": pt}, timeout=60).json()
+    out["videos"] = requests.get(f"{G}/{publish.PAGE_ID}/videos", params={"fields": "id,title,created_time,published,status,permalink_url,privacy",
+                                 "limit": 25, "access_token": pt}, timeout=60).json()
+    out["posts"] = requests.get(f"{G}/{publish.PAGE_ID}/posts", params={"fields": "id,created_time,permalink_url,is_published",
+                                "limit": 10, "access_token": pt}, timeout=60).json()
     write_json(QUEUE / "meta_probe.json", out)
     print(json.dumps(out, indent=1))
 
