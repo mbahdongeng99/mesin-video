@@ -1,0 +1,586 @@
+{
+  "id": "20261206-2030-baskom-plastik-mak-inem-p1",
+  "series": "20261206-2030-baskom-plastik-mak-inem",
+  "format": "animasi",
+  "judul": "Baskom Plastik Mak Inem",
+  "genre": "Drama Keluarga",
+  "moral": "Kasih sayang dan pengorbanan seorang ibu tulus tanpa batas, tak layak ditukar dengan rasa gengsi sesaat.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Sanggupkah kamu berpura-pura tak mengenali ibumu sendiri di depan rekan kerjamu?",
+  "konteks": "Kisah Bagus yang dibutakan gengsi kota hingga melukai hati ibunya yang berjualan gorengan keliling demi mengantarkan uang wisuda.",
+  "pertanyaan_komentar": "Pernahkah kamu merasa malu dengan pekerjaan orang tuamu lalu menyesal seumur hidup?",
+  "judul_youtube": "Baskom Plastik Mak Inem | Dongeng Menyentuh Hati",
+  "tags": [
+    "mbahdongeng",
+    "kisahharu",
+    "kasihibu",
+    "inspirasi",
+    "penyesalan"
+  ],
+  "cast": {
+    "mak_inem": {
+      "age": "old",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#d79b6d",
+      "shirt": "#8c4a3e",
+      "pants": "#42312d",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#silver",
+      "mustache": false,
+      "sarong": "#42312d",
+      "scarf": "#bca37f"
+    },
+    "bagus": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0a97a",
+      "shirt": "#1d5c63",
+      "pants": "#2b2b2b",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#1a1a1a",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Di depan lobi gedung mentereng, pemuda itu menepis baskom plastik gorengan hingga isinya berserakan di aspal panas.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "angry",
+            "action": "point",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "mak_inem",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "keranjang",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Pergi Mak! Jangan bikin Bagus malu di kantor!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari sebuah gang sempit di pelosok kota, tempat Mak Inem menyalakan kompor sejak subuh buta.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 0,
+            "prop": "keranjang",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "mak_inem"
+        }
+      }
+    },
+    {
+      "narasi": "Dengan baskom plastik merah di pundak renta, ia menyusuri pasar menjajakan gorengan hangat demi rupiah recehan.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "keranjang",
+            "x": -2.0,
+            "to_x": 2.0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "mak_inem"
+        }
+      },
+      "dialog": {
+        "speaker": "mak_inem",
+        "text": "Gorengan hangat, renyah dan gurih, monggo dibeli!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Setiap lembar uang lusuh ia kumpulkan rapi ke dalam kaleng biskuit untuk biaya kuliah Bagus, anak semata wayangnya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 10,
+            "prop": "kotak",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mak_inem"
+        }
+      },
+      "dialog": {
+        "speaker": "mak_inem",
+        "text": "Bagus harus jadi sarjana, jangan susah seperti emak.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Kini Bagus telah lulus dan magang di kantor megah, mengenakan kemeja rapi layaknya orang berpunya.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "bagus"
+        }
+      }
+    },
+    {
+      "narasi": "Namun gengsi perlahan mengikis rasa syukur pemuda itu terhadap asal-usulnya yang papa.",
+      "suasana": "murung",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 0,
+            "prop": "handphone",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Semua temanku anak orang kaya, aku malu mengakuinya.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Suatu siang terik, Mak Inem nekat berjalan kaki belasan kilometer mengantar amplop uang sewa kontrakan Bagus yang tertinggal.",
+      "suasana": "lelah",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 15,
+            "prop": "keranjang",
+            "x": -1.0,
+            "to_x": 3.0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "mak_inem"
+        }
+      },
+      "dialog": {
+        "speaker": "mak_inem",
+        "text": "Kasihan Bagus kalau sampai diusir pemilik kamar.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Tiba di pelataran kantor bertingkat, Mak Inem tersenyum melihat sosok putranya keluar bersama rombongan rekan kerja.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 25,
+            "prop": "keranjang",
+            "x": 1.2
+          },
+          {
+            "id": "bagus",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -25,
+            "prop": "tas",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mak_inem"
+        }
+      },
+      "dialog": {
+        "speaker": "mak_inem",
+        "text": "Bagus, Nak! Ini uang sewa kamarmu ketinggalan!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Bukannya menyambut, Bagus panik setengah mati melihat tatapan heran teman-temannya pada perempuan tua berkeranjang gorengan itu.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "angry",
+            "action": "walk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8,
+            "to_x": 3.2
+          },
+          {
+            "id": "mak_inem",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "keranjang",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Siapa kamu? Jangan asal ngaku-ngaku jadi ibuku!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Tangan Bagus menyentak keras baskom plastik yang dipeluk ibunya hingga jatuh berkeping.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "crying",
+            "action": "cry",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.6
+          },
+          {
+            "id": "bagus",
+            "expression": "angry",
+            "action": "stand",
+            "facing": 20,
+            "prop": "tas",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "mak_inem"
+        }
+      },
+      "dialog": {
+        "speaker": "mak_inem",
+        "text": "Gusti... ini emakmu sendiri, Le...",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Tanpa menoleh lagi, Bagus bergegas masuk ke dalam gedung, meninggalkan ibunya yang terbungkuk memunguti recehan.",
+      "suasana": "pilu",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "sad",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "mak_inem"
+        }
+      }
+    },
+    {
+      "narasi": "Malam harinya di kamar sewa, Bagus menemukan sebuah amplop terselip di bawah pintu beserta surat bertuliskan tangan goyah.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "surprised",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagus"
+        }
+      }
+    },
+    {
+      "narasi": "Dalam surat itu tertulis maaf dari Mak Inem karena bajunya yang kotor telah mencoreng nama baik sang putra.",
+      "suasana": "terpukul",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Ya Tuhan, betapa durhakanya aku pada emak!",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Bagus berlari kencang menerobos gang gelap menuju rumah bambu ibunya sambil mendekap sisa pecahan baskom itu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "x": -2.0,
+            "to_x": 2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "bagus"
+        }
+      }
+    },
+    {
+      "narasi": "Di depan pintu reyot, ia bersimpuh mencium kaki ibunya yang sedang mengoles minyak pada luka lecetnya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "mak_inem",
+            "expression": "crying",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Ampuni Bagus Mak, Bagus khilaf dan sangat berdosa!",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Mak Inem justru memeluk erat kepala anaknya, memaafkan segenap perih tanpa setitik pun dendam.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mak_inem",
+            "expression": "happy",
+            "action": "hug",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.3
+          },
+          {
+            "id": "bagus",
+            "expression": "crying",
+            "action": "hug",
+            "facing": 20,
+            "prop": "none",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "mak_inem"
+        }
+      },
+      "dialog": {
+        "speaker": "mak_inem",
+        "text": "Sudah Le, doa emak selalu menyertai setiap langkahmu.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Kemuliaan hidup sejati bukan dari pandangan manusia, melainkan dari baktimu memuliakan orang tua. Yuk dukung Mbah Dongeng dengan like dan subscribe channel ini!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "keranjang",
+            "x": -1.0,
+            "to_x": 3.0,
+            "carry_prop": true
+          },
+          {
+            "id": "mak_inem",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "bagus"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-06T20:30:14+07:00",
+  "published": {},
+  "updated": "2026-12-06T20:30:53+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}

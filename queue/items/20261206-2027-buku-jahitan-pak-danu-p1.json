@@ -1,0 +1,509 @@
+{
+  "id": "20261206-2027-buku-jahitan-pak-danu-p1",
+  "series": "20261206-2027-buku-jahitan-pak-danu",
+  "format": "animasi",
+  "judul": "Buku Jahitan Pak Danu",
+  "genre": "Drama Kehidupan",
+  "moral": "Kebaikan tulus tanpa pamrih tidak akan pernah hilang, melainkan kembali dalam wujud kemuliaan hidup yang tak ternilai.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa seorang dokter sukses tiba-tiba bersujud di kaki pemulung tua yang lusuh?",
+  "konteks": "Pertemuan tak sengaja antara seorang dokter spesialis dan pemulung tua yang pernah menyokong sekolahnya dengan buku bekas.",
+  "pertanyaan_komentar": "Pernahkah kalian dibantu oleh orang yang sama sekali tidak mengharapkan imbalan?",
+  "judul_youtube": "Buku Jahitan Pemulung Antar Anak Jadi Dokter",
+  "tags": [
+    "mbahdongeng",
+    "ceritapendek",
+    "kisahharu",
+    "inspirasi",
+    "pengorbanan"
+  ],
+  "cast": {
+    "danu": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#c68642",
+      "shirt": "#4a5568",
+      "pants": "#2d3748",
+      "beard": false,
+      "mustache": true
+    },
+    "arief": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d99b66",
+      "shirt": "#1a365d",
+      "pants": "#2a4365",
+      "beard": false,
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Di lobi rumah sakit megah, pria berjas mewah tiba-tiba bersujud di kaki pemulung tua.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.5
+          },
+          {
+            "id": "arief",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arief"
+        }
+      },
+      "dialog": {
+        "speaker": "arief",
+        "text": "Bapak, akhirnya saya menemukan orang yang menyelamatkan hidup saya!",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal lima belas tahun lalu di sudut gang sempit yang berdebu.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "prop": "tas",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "danu"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Danu melihat Arief kecil menangis di warung karena tidak mampu membeli buku.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "sad",
+            "action": "cry",
+            "facing": 30,
+            "prop": "buku",
+            "x": -0.8
+          },
+          {
+            "id": "arief",
+            "expression": "crying",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Jangan menangis Nak, teruslah belajar biar bapak yang carikan buku.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Saban petang di pasar, Pak Danu memilah tumpukan kardus mencari kertas yang layak.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "market",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "neutral",
+            "action": "pick_up",
+            "facing": 20,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "danu"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Danu menjahit lembaran bekas itu rapi lalu memberikannya kepada Arief.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "buku",
+            "x": -0.7
+          },
+          {
+            "id": "arief",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Buku ini bekas, tapi cita-citamu harus tetap setinggi langit.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Arief mendekap erat buku itu dengan mata berkaca-kaca penuh tekad baja.",
+      "suasana": "bersemangat",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arief",
+            "expression": "crying",
+            "action": "talk",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "arief"
+        }
+      },
+      "dialog": {
+        "speaker": "arief",
+        "text": "Aku janji Pak, aku akan jadi dokter dan membanggakan Bapak.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Semangat belajar yang membara mengantar Arief meraih beasiswa kedokteran ke ibu kota.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arief",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "tas",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "arief"
+        }
+      }
+    },
+    {
+      "narasi": "Sejak kepergiannya, kabar Arief hilang ditelan waktu dan menyisakan rindu di hati Danu.",
+      "suasana": "sepi",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "danu"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Danu kian menua, menyusuri jalanan kota ditemani tas lusuh berisi buku kenangan.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 15,
+            "prop": "tas",
+            "x": -1.8,
+            "to_x": 2.2,
+            "prop2": "buku"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "danu"
+        }
+      }
+    },
+    {
+      "narasi": "Hingga di trotoar jalan raya, tubuh renta Pak Danu ambruk tak sadarkan diri.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "danu"
+        }
+      }
+    },
+    {
+      "narasi": "Seorang dokter muda menolongnya lalu tertegun melihat tulisan di dalam tas lusuh.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "sleep",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.4
+          },
+          {
+            "id": "arief",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": -30,
+            "prop": "buku",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "arief"
+        }
+      },
+      "dialog": {
+        "speaker": "arief",
+        "text": "Buku bertuliskan nama saya ini, ini pasti Pak Danu!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Di ruang rumah sakit, dokter itu menangis memeluk tangan Pak Danu yang kasar.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arief",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -20,
+            "prop": "buku",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "arief"
+        }
+      },
+      "dialog": {
+        "speaker": "arief",
+        "text": "Bertahun-tahun saya mencari Bapak untuk membalas semua budi ini.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Pak Danu tersenyum lemah dengan linangan air mata haru yang menetes perlahan.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "arief",
+            "expression": "crying",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Melihatmu sukses sudah cukup membahagiakan bapak, Nak.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Arief memboyong Pak Danu ke rumah mewahnya, merawat sang penolong layaknya ayah kandung.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "buku",
+            "x": -0.8,
+            "to_x": 3.2
+          },
+          {
+            "id": "arief",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "arief"
+        }
+      }
+    },
+    {
+      "narasi": "Kebaikan tulus tanpa pamrih akan selalu berbuah kemuliaan hidup. Mari sukai video ini dan ikuti Mbah Dongeng untuk kisah menyentuh lainnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "buku",
+            "x": -0.5
+          },
+          {
+            "id": "arief",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "danu"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-06T20:27:07+07:00",
+  "published": {},
+  "updated": "2026-12-06T20:27:07+07:00",
+  "cek_naskah": [
+    "adegan 4: 'kardus' disebut tapi tidak tampil"
+  ]
+}
