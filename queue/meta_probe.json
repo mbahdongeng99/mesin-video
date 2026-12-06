@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T06:51:52+07:00",
+  "checked": "2026-12-06T22:41:18+07:00",
   "secret": {
     "type": "USER",
     "is_valid": true,
@@ -41,8 +41,224 @@
       "message": "(#100) Tried accessing nonexisting field (tasks)",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "ApL64-t4KlGtr2tP5Cb-jdE"
+      "fbtrace_id": "A_6hgJolfcxchOfQxdVaL_F"
     }
   },
-  "same_token": false
+  "same_token": false,
+  "page_status": {
+    "is_published": true,
+    "link": "https://www.facebook.com/1411853605354264",
+    "verification_status": "not_verified",
+    "fan_count": 0,
+    "id": "1411853605354264"
+  },
+  "videos": {
+    "data": [
+      {
+        "id": "1352498950316312",
+        "title": "Beban Karung Wak Rustam",
+        "created_time": "2026-12-06T13:12:18+0000",
+        "published": true,
+        "status": {
+          "video_status": "ready",
+          "uploading_phase": {
+            "status": "complete"
+          },
+          "processing_phase": {
+            "status": "complete"
+          },
+          "publishing_phase": {
+            "status": "complete",
+            "publish_status": "published",
+            "publish_time": "2026-12-06T13:12:18+0000"
+          }
+        },
+        "permalink_url": "/reel/1352498950316312/",
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Publik",
+          "friends": "",
+          "networks": "",
+          "value": "EVERYONE"
+        }
+      },
+      {
+        "id": "1149476401022228",
+        "title": "Keringat Kejujuran Pak Surya Bikin Terharu!",
+        "created_time": "2026-12-06T08:27:23+0000",
+        "published": true,
+        "status": {
+          "video_status": "ready",
+          "uploading_phase": {
+            "status": "complete"
+          },
+          "processing_phase": {
+            "status": "complete"
+          },
+          "publishing_phase": {
+            "status": "complete",
+            "publish_status": "published",
+            "publish_time": "2026-12-06T08:27:23+0000"
+          }
+        },
+        "permalink_url": "/reel/1149476401022228/",
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Publik",
+          "friends": "",
+          "networks": "",
+          "value": "EVERYONE"
+        }
+      },
+      {
+        "id": "1175611658248791",
+        "title": "Kotak Kayu Paman Jaya: Pengorbanan Tak Ternilai",
+        "created_time": "2026-12-06T05:04:34+0000",
+        "published": true,
+        "status": {
+          "video_status": "ready",
+          "uploading_phase": {
+            "status": "complete"
+          },
+          "processing_phase": {
+            "status": "complete"
+          },
+          "publishing_phase": {
+            "status": "complete",
+            "publish_status": "published",
+            "publish_time": "2026-12-06T05:04:34+0000"
+          }
+        },
+        "permalink_url": "/reel/1175611658248791/",
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Publik",
+          "friends": "",
+          "networks": "",
+          "value": "EVERYONE"
+        }
+      },
+      {
+        "id": "1179715527842444",
+        "created_time": "2026-12-05T23:54:23+0000",
+        "published": true,
+        "status": {
+          "video_status": "ready",
+          "uploading_phase": {
+            "status": "complete",
+            "bytes_transferred": 19478781
+          },
+          "processing_phase": {
+            "status": "complete"
+          },
+          "publishing_phase": {
+            "status": "complete",
+            "publish_status": "published",
+            "publish_time": "2026-12-05T23:54:23+0000"
+          },
+          "copyright_check_status": {
+            "status": "complete",
+            "matches_found": false
+          }
+        },
+        "permalink_url": "/reel/1179715527842444/",
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Publik",
+          "friends": "",
+          "networks": "",
+          "value": "EVERYONE"
+        }
+      },
+      {
+        "id": "1172833735495450",
+        "created_time": "2026-12-04T08:07:00+0000",
+        "published": true,
+        "status": {
+          "video_status": "ready",
+          "uploading_phase": {
+            "status": "complete",
+            "bytes_transferred": 22732266
+          },
+          "processing_phase": {
+            "status": "complete"
+          },
+          "publishing_phase": {
+            "status": "complete",
+            "publish_status": "published",
+            "publish_time": "2026-12-04T08:07:00+0000"
+          },
+          "copyright_check_status": {
+            "status": "complete",
+            "matches_found": false
+          }
+        },
+        "permalink_url": "/reel/1172833735495450/",
+        "privacy": {
+          "allow": "",
+          "deny": "",
+          "description": "Publik",
+          "friends": "",
+          "networks": "",
+          "value": "EVERYONE"
+        }
+      }
+    ],
+    "paging": {
+      "cursors": {
+        "before": "QVFIVEZAfalRrMWxZAaGpYVWlrMmNFVWR1Q0t0WDk2QXhqYlRWci1zRm5iUU1iZAVpuWUNEXzB0NUtUZAnNiNEdDbDJpMU9FeFMyVkFLbm9FTUs5eTdtTEppRVlB",
+        "after": "QVFIVHR6R1RfMUZAWOUM4Yi00MkxUbWJsYXVpeEl5X0hIRFZAxRnRzaXVZAZAS13cDR6REg3b0MyYXBaTzBWaWM0azJsYnJHSEVkS2VuUFNKa1JuREpzSi0yU2ZAn"
+      }
+    }
+  },
+  "posts": {
+    "data": [
+      {
+        "id": "1411853605354264_122105545953565569",
+        "created_time": "2026-12-06T13:13:26+0000",
+        "permalink_url": "https://www.facebook.com/reel/1352498950316312/",
+        "is_published": true
+      },
+      {
+        "id": "1411853605354264_122105323131565569",
+        "created_time": "2026-12-06T08:28:29+0000",
+        "permalink_url": "https://www.facebook.com/reel/1149476401022228/",
+        "is_published": true
+      },
+      {
+        "id": "1411853605354264_122105168439565569",
+        "created_time": "2026-12-06T05:05:48+0000",
+        "permalink_url": "https://www.facebook.com/reel/1175611658248791/",
+        "is_published": true
+      },
+      {
+        "id": "1411853605354264_122104979931565569",
+        "created_time": "2026-12-06T00:00:20+0000",
+        "permalink_url": "https://www.facebook.com/122105687193565569/posts/122104979931565569?substory_index=3236410573209809",
+        "is_published": true
+      },
+      {
+        "id": "1411853605354264_122104974585565569",
+        "created_time": "2026-12-05T23:55:01+0000",
+        "permalink_url": "https://www.facebook.com/reel/1179715527842444/",
+        "is_published": true
+      },
+      {
+        "id": "1411853605354264_122103330981565569",
+        "created_time": "2026-12-04T08:07:44+0000",
+        "permalink_url": "https://www.facebook.com/reel/1172833735495450/",
+        "is_published": true
+      }
+    ],
+    "paging": {
+      "cursors": {
+        "before": "QVFIVHFMS2xsZAmVMeEFfdEZANM1N1c3dvVFZA1LThMMjdhNWlLLXhYemxyOEpnd3gtQ1owaUhQLUlfaHlOZAkw4TFlkSjVva0xhTEhXSjktclpPLVZAIenZAEbDhWaXg1Q0o2RThpXy0tNmJpMlc0MmxPQ3NPVW5SQXkyaldVNU9sSWpSRURWMG42N1NsTVRWM2lCMjlxTWhfSjVZANlo2LVVPcVBKNk93N3AwTEJvUVoyUGRNMlZAWejBvMlRVYXZAxRUx0UWFuZATBUY3ZAYMmlOMllaVjZAWcFdWb1poU1RjWE9NVWJ6alhNZA3UycE9MYXVWVDdsQ05pSjNDdUM4bW1XaGlmTkJiSWJDWVlRZAVVWZAGhwRlc4NjJZAVGMzRmlPSXNkMnp3N1VDMkdPVDF0ZA0U4cFNWOTVkelN2SW0tdXpJNDh6Ni0wcFB1UG9nLVFiaXBkZAFRwLUMwRkdUZAGQwcC0tMm5Pc3pubFBfakF0TndtQTBmSnhsSWJZAeG9wdk5hWE5SbjFXb3RydWJRXzNBSGpyWUFxZA1VUbjJ2RHhyU0R0YUlveHFUNlF2VjFEQ0puWkZA1aTdTWUN0cWt4Qmc1OGRaRW5CSmRCeWtWVjZAvd3ZAjY1lQaGhJdzh4WjByV211SWZAwZAElFSHhKRk1NQzgtblJVblBqRTJ5aDRINkNBVjNDd3RKZA2YtZAzZAnWmRXRVRiWnRqUXNhUXlrTUJQT25BZAzdiV2dKbUR1VDZAnejR1bXBDUFZA4OWJTWXQ0TnBKSnJ6Q0xJZAHQ5Y1ZA1NwZDZD",
+        "after": "QVFIVGcwUm9qN2tuY3dxZAEt2UUFLbmZASWl9IRkxhNmlwSThZAN2NjZAEZAWOXVmRTFJODF6S1hkY3dCdmxTcEFzMjN2MjM1YmlSMWZASeFBxRWZArcDhXV095N245eHQ3RTlobTcyd00zejZALUGc4OUpWLVV1QnFvX285TnAyQkRqcUJtU2ZAzTFJCVFptaWpKUC13V09fTHdIdTZA2ajdqeUg2cUJJWVVpb21qNkpTQUhXWGRGRGgzWkoyMF9ZAVTJpclpJTWpPdDBvN3lxMUNKWUZASazFxdF82TDRrdFY2Ykh2cXVDMGQzaXVCTXhSNVVoU3NRT2cxeDhuTF9mbmFZAM0tfSHlHWEdvNWRqNk5wb2FPWFFCYVRZAYTF4cy1VMjJRZAktCOTRxNEVMWm1xeWYwTVdSTC1UQ3REQ2NVdlVPQjN5dlV5QkVITVlTR1hmRTdyZAUxBU2tEdDBSYlJwZAnFxWkJWN2NNZAndRRVkyUTNZAc2JVLWFSaGJmUTd5QUw3SEstcW1UVzRlNHcta2V3UGtvbm42N3BfT3NaTFZAOMDh0UDdGZA1BVMG1icVhhNFZAoZAW9mZAm5KNExiZAU1rNXA3QV95eGJhWWF5TkZA6aU9QLVpibVA3NzZA3OVc5a3kyY2VXQThvcmJyNFR0MEU5MmNxb1dXQVVPcWp5WVRnbTFtOF9CRlNlREV6cy1ERDdQdVhxNkw4R0ZA3eTFGUHp5b0lGRVkzckFWMHhMM2U5QUE1cHpVd1psTVhNV0dPOU9wSk5HdWl1NVQyN1VPLQZDZD"
+      }
+    }
+  }
 }
