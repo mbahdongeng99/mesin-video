@@ -64,11 +64,11 @@ GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang ber
 - Buka dengan momen paling tegang di tengah/akhir cerita (in medias res) yang bikin penasaran dalam 3 detik, lalu "Semua ini berawal..." dan mundur ke awal.
 - Kalimat pendek, berirama, mudah diikuti. Boleh pengulangan untuk efek ("deras, deras, deras").
 - Ada DUA jenis suara: narator, dan suara tokoh sendiri. Ucapan tokoh JANGAN ditulis di narasi; tulis di dialog_tokoh + dialog_ucapan (diucapkan tokoh itu dengan suaranya sendiri, setelah narasi beat itu). Narasi boleh mengantar ("Pak Kasim menatap anaknya.") lalu tokoh bicara.
-- Dialog hanya dari MAKSIMAL 2 tokoh utama per part. Minimal 4 beat per part berisi dialog. Ucapan pendek dan alami, 3-14 kata.
+- Dialog hanya dari MAKSIMAL 2 tokoh utama per part. Minimal 8 beat per part berisi dialog. Ucapan pendek dan alami, 3-14 kata.
 - Bahasa Indonesia sehari-hari yang sopan.
 
 STRUKTUR:
-- Durasi tiap part 65-85 detik (WAJIB minimal 1 menit). Tiap part 160-200 kata (narasi + dialog), 10-13 beat.
+- Durasi tiap part 2,5-3 menit (150-175 detik, TIDAK BOLEH lebih dari 3 menit). Tiap part 340-400 kata (narasi + dialog), 20-26 beat. Cerita lebih lengkap: konflik, perjuangan, titik balik, dan akhir yang menyentuh.
 - 1 part jika cerita muat; 2-3 part HANYA jika memang panjang.
 - Part bukan terakhir: akhiri dengan cliffhanger + ajakan menunggu part berikutnya.
 - Part 2/3: beat pertama rangkuman 1 kalimat.
@@ -127,7 +127,7 @@ def write_story(cfg) -> list[dict]:
     made = []
     for idx, p in enumerate(parts, start=1):
         beats = []
-        for b in p["beats"][:12]:
+        for b in p["beats"][:28]:
             chars = [c for c in b.get("characters", []) if c["id"] in cast][:3]
             shot = {"setting": b["setting"], "time": b["time"], "weather": b["weather"], "characters": chars,
                     "camera": {"shot": b["camera_shot"], "move": b["camera_move"]}}

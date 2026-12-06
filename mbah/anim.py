@@ -177,14 +177,19 @@ def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple[b
     return out
 
 
-def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=61.0) -> Path:
+def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=None, max_seconds=None) -> Path:
     """beats: [{narasi, suasana, shot, dialog?:{speaker,text,gaya}}] -> final mp4 (narrator + character voices)."""
     work.mkdir(parents=True, exist_ok=True)
     texts = [b["narasi"].strip() for b in beats]
     moods = [(t, b.get("suasana", "")) for t, b in zip(texts, beats)]
-    wav = narrate(cfg, "\n".join(texts), work / "voice.wav", moods if any(m for _, m in moods) else None)
-    nsegs = speech_segments(wav, texts)
-    npcm = _pcm(wav)
+    nsegs, npcms = [], []
+    for c0 in range(0, len(texts), 12):
+        ct, cm = texts[c0:c0 + 12], moods[c0:c0 + 12]
+        w = narrate(cfg, "\n".join(ct), work / f"voice{c0}.wav", cm if any(m for _, m in cm) else None)
+        pc = _pcm(w)
+        for seg in speech_segments(w, ct):
+            nsegs.append(seg); npcms.append(pc)
+    wav = w
 
     dl = [(i, b["dialog"]) for i, b in enumerate(beats) if (b.get("dialog") or {}).get("text")]
     dsegs = {}
@@ -199,7 +204,7 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     for i, b in enumerate(beats):
         t0 = len(timeline) / 2 / SR
         a, e = nsegs[i]
-        timeline += cut(npcm, a, e)
+        timeline += cut(npcms[i], a, e)
         for w in word_times([texts[i]], [(0, e - a)], wav):
             words.append({**w, "s": round(w["s"] + t0, 3), "e": round(w["e"] + t0, 3)})
         s = dict(b["shot"]); s["talk"] = []
@@ -220,8 +225,12 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     raw = work / "timeline.pcm"; raw.write_bytes(bytes(timeline))
     total = len(timeline) / 2 / SR
     stretch = 1.0
+    min_seconds = min_seconds or cfg.get("min_seconds", 61.0)
+    max_seconds = max_seconds or cfg.get("max_seconds", 178.0)
     if total < min_seconds:            # too short: slow everything a little (never below 0.9x)
         stretch = max(0.9, total / min_seconds)
+    elif total > max_seconds:          # too long for Shorts: speed up a little (at most 1.12x)
+        stretch = min(1.12, total / max_seconds)
     audio = work / "voice_pad.wav"
     _ff(["-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", str(raw), "-af", f"atempo={stretch}", "-c:a", "pcm_s16le", str(audio)])
     if stretch != 1.0:

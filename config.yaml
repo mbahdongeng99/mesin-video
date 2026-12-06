@@ -66,3 +66,6 @@ narrator_style: "laki-laki dewasa bercerita dengan suara normal dan natural, san
 narrator_speed: 1.05
 dialog_tts_model: gemini-3.8-flash-tts
 dialog_speed: 1.0
+# Durasi video (detik): YouTube Shorts maksimal 3 menit
+min_seconds: 150
+max_seconds: 178

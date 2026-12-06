@@ -155,14 +155,18 @@ def instagram(cfg, item, video: Path) -> dict:
 # ---------------------------------------------------------------- Facebook
 
 def facebook(cfg, item, video: Path) -> dict:
+    """Regular Page video (Reels via API are capped at 90 s)."""
     video = meta_safe(video)
-    start = _graph("POST", f"{PAGE_ID}/video_reels", data={"upload_phase": "start"})
-    vid = start["video_id"]
-    _rupload(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/v27.0/{vid}", video)
-    _graph("POST", f"{PAGE_ID}/video_reels", data={
-        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-        "description": captions.facebook(item)})
-    return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+    title = (item.get("judul_youtube") or item["judul"])[:100]
+    with open(video, "rb") as f:
+        r = requests.post(f"https://graph-video.facebook.com/v27.0/{PAGE_ID}/videos",
+                          params={"access_token": _page_token()},
+                          data={"title": title, "description": captions.facebook(item), "published": "true"},
+                          files={"source": (video.name, f, "video/mp4")}, timeout=900)
+    if r.status_code >= 400:
+        raise RuntimeError(f"Meta {r.status_code}: {r.text[:800]}")
+    vid = r.json()["id"]
+    return {"id": vid, "url": f"https://www.facebook.com/{PAGE_ID}/videos/{vid}"}
 
 
 PLATFORMS = {"youtube": youtube, "instagram": instagram, "facebook": facebook}
