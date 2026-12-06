@@ -725,18 +725,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-06T18:30:00+07:00",
   "published": {
     "facebook": {
       "id": "1175611658248791",
       "url": "https://www.facebook.com/1411853605354264/videos/1175611658248791",
       "catatan": "sudah tayang dari item asli"
+    },
+    "youtube": {
+      "id": "LWDFF0AL7Jk",
+      "url": "https://youtube.com/shorts/LWDFF0AL7Jk",
+      "privacy": "public",
+      "upload_status": "uploaded"
     }
   },
-  "updated": "2026-12-06T12:04:42+07:00",
+  "updated": "2026-12-06T18:44:28+07:00",
   "duration": 192.8,
   "ready_at": "2026-12-06T14:20:00+07:00",
   "video_from": "20261206-1041-kotak-kayu-paman-jaya-p1",
-  "errors": []
+  "errors": [],
+  "published_day": "2026-12-06"
 }
