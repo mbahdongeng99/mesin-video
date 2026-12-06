@@ -1,0 +1,697 @@
+{
+  "id": "20261206-1815-tas-lusuh-pak-harun-p1",
+  "series": "20261206-1815-tas-lusuh-pak-harun",
+  "format": "animasi",
+  "judul": "Tas Lusuh Pak Harun",
+  "genre": "Drama Kehidupan",
+  "moral": "Kemuliaan hati dan kejujuran sejati tidak dapat dinilai dari lusuhnya rupa seseorang.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa kakek pemulung ini dipukuli warga padahal ia baru saja menyelamatkan tas berharga?",
+  "konteks": "Seorang kakek penderita asma dituduh mencuri dompet pedagang pasar karena tas lusuhnya yang menggembung.",
+  "pertanyaan_komentar": "Pernahkah kamu salah menilai seseorang hanya dari penampilannya?",
+  "judul_youtube": "Tas Lusuh Pak Harun Meneteskan Air Mata",
+  "tags": [
+    "kisah nyata",
+    "inspirasi",
+    "mbah dongeng",
+    "kejujuran",
+    "drama kehidupan"
+  ],
+  "cast": {
+    "harun": {
+      "age": "old",
+      "gender": "male",
+      "hair": "short",
+      "hat": "peci",
+      "skin": "#c8956d",
+      "shirt": "#61707d",
+      "pants": "#383d42",
+      "batik": false,
+      "beard": true,
+      "hairColor": "#e0e0e0",
+      "mustache": true
+    },
+    "bayu": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#dfab7c",
+      "shirt": "#9e2a2b",
+      "pants": "#2b303a",
+      "batik": true,
+      "beard": false,
+      "hairColor": "#1c1c1c",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Tubuh renta Pak Harun tersungkur di aspal, memeluk erat tas lusuhnya di tengah bentakan warga.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "bayu",
+            "expression": "angry",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Buka tas itu sekarang!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Pak Harun meringis menahan sakit. Semua bermula satu jam lalu di riuhnya pasar pagi.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "bayu",
+            "expression": "angry",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Tolong dengarkan kakek dulu...",
+        "gaya": "memelas"
+      }
+    },
+    {
+      "narasi": "Pagi itu, Pak Harun mencari upah angkut barang sambil menyandang tas lusuhnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "prop": "tas",
+            "x": -2.0,
+            "to_x": 2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Di kios sembako, Bayu sedang sibuk menghitung uang setoran. Pak Harun mendekat menawarkan bantuan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "shy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -1.2,
+            "to_x": 2.8
+          },
+          {
+            "id": "bayu",
+            "expression": "angry",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Pergi! Jangan bikin uang saya tercecer!",
+        "gaya": "ketus"
+      }
+    },
+    {
+      "narasi": "Pak Harun tersenyum lalu mundur perlahan. Bagi kakek tua ini, penolakan sudah biasa.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "walk",
+            "facing": -30,
+            "prop": "tas",
+            "x": -1.5,
+            "to_x": 2.5
+          },
+          {
+            "id": "bayu",
+            "expression": "neutral",
+            "action": "work",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Baik, Mas. Semoga dagangannya laris.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Tiba-tiba seorang copet menyambar tas uang Bayu di meja lalu kabur secepat kilat.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "cry",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "harun",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "tas",
+            "x": -1.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Copet! Tolong, uang toko saya diambil!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Tanpa ragu, Pak Harun memaksakan kaki tuanya berlari mengejar pencuri itu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -2.0,
+            "to_x": 2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "harun"
+        }
+      }
+    },
+    {
+      "narasi": "Di gang sempit, Pak Harun berhasil menerjang si pencuri hingga jatuh terkapar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "angry",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Kembalikan! Itu bukan hakmu!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Pencuri itu menendang dada Pak Harun keras-keras, membuang dompet curian, lalu kabur.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "harun"
+        }
+      }
+    },
+    {
+      "narasi": "Sambil menahan nyeri, Pak Harun memungut dompet itu ke dalam tas lusuhnya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Alhamdulillah... uang Mas Bayu aman.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Kembali ke jalan raya, Bayu dan warga justru langsung mengepung Pak Harun.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": -1.0
+          },
+          {
+            "id": "bayu",
+            "expression": "angry",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Kamu komplotannya kan? Tasmu menggembung!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Pak Harun didorong tersungkur. Orang-orang bersorak menuduhnya tanpa mau mendengarkan.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "bayu",
+            "expression": "angry",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Tunggu dulu, Mas Bayu...",
+        "gaya": "memelas"
+      }
+    },
+    {
+      "narasi": "Mereka menyeret kakek itu ke warung. Bayu merampas tas lusuh itu dan menumpahkan isinya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "angry",
+            "action": "work",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          },
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.9
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Biar semua orang tahu belangmu!",
+        "gaya": "membentak"
+      }
+    },
+    {
+      "narasi": "Semua terdiam kaku. Di meja tergeletak dompet tebal Bayu dan pecahan botol obat asma.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.9
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      }
+    },
+    {
+      "narasi": "Bayu memeriksa dompetnya yang masih utuh, lalu melihat pecahan obat berlumuran darah.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "pick_up",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.9
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Uang saya utuh... obat apa ini?",
+        "gaya": "gemetar"
+      }
+    },
+    {
+      "narasi": "Pak Harun terbatuk memegangi dada yang sesak sambil tersenyum tulus tanpa dendam.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.9
+          },
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "dolly",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Tadi terinjak copet... kakek cuma mengembalikan.",
+        "gaya": "terbata"
+      }
+    },
+    {
+      "narasi": "Seketika tangis Bayu pecah. Pemuda itu bersimpuh memeluk kaki Pak Harun penuh sesal.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": -0.4
+          },
+          {
+            "id": "harun",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.9
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Maafkan saya, Kek! Saya sungguh berdosa pada Kakek!",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Pak Harun mengelus pundak Bayu dengan hangat. Kejujuran tidak butuh pengakuan kemewahan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.9
+          },
+          {
+            "id": "bayu",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "harun"
+        }
+      },
+      "dialog": {
+        "speaker": "harun",
+        "text": "Tidak apa-apa, Mas. Yang penting amanah.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Jangan pernah menilai ketulusan dari rupa yang lusuh. Dukung terus Mbah Dongeng dengan like dan subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "harun",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "tas",
+            "x": -0.5
+          },
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-06T18:15:18+07:00",
+  "published": {},
+  "updated": "2026-12-06T18:15:52+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}
