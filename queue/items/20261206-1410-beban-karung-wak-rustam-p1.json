@@ -687,11 +687,13 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-06T14:10:20+07:00",
   "published": {},
-  "updated": "2026-12-06T14:12:11+07:00",
+  "updated": "2026-12-06T14:20:48+07:00",
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 154.7,
+  "ready_at": "2026-12-06T14:20:48+07:00"
 }
