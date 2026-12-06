@@ -57,6 +57,8 @@ def produce_animasi(cfg):
         try:
             video = anim.build(cfg, it["beats"], it["cast"], WORK / it["id"])
             it["duration"] = round(anim.duration(video), 1)
+            if it["duration"] < cfg.get("min_seconds", 61) * 0.85:
+                raise RuntimeError(f"Video terlalu pendek: {it['duration']} detik")
             _release(it, video)
             it["state"] = "approved" if cfg["mode"] == "otomatis" else "ready"
             it["ready_at"] = now_wib().isoformat(timespec="seconds")

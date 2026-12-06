@@ -113,7 +113,15 @@ def _tidy(beats):
 
 def write_story(cfg) -> list[dict]:
     recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in sorted(items(), key=lambda x: x["created"])][-20:]
-    data = gemini.generate_json(cfg["text_model"], prompt(recent), SCHEMA)
+    min_beats = 15 if cfg.get("min_seconds", 61) >= 120 else 8
+    for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
+        data = gemini.generate_json(cfg["text_model"], prompt(recent), SCHEMA)
+        parts = data.get("parts") or []
+        if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
+            break
+        print("Naskah terlalu pendek, ulang:", [len(p.get("beats") or []) for p in parts])
+    else:
+        raise RuntimeError("Naskah selalu terlalu pendek")
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
     cast = {}
     for c in data["cast"]:

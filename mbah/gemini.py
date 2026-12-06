@@ -43,6 +43,7 @@ def generate_json(model: str, prompt: str, schema: dict, temperature=1.0) -> dic
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": temperature,
+            "maxOutputTokens": 32768,
             "responseMimeType": "application/json",
             "responseSchema": schema,
         },
