@@ -725,8 +725,22 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "published",
   "created": "2026-12-06T10:41:41+07:00",
-  "published": {},
-  "updated": "2026-12-06T10:41:41+07:00"
+  "published": {
+    "youtube": {
+      "id": "t3ppJxbXVBw",
+      "url": "https://youtube.com/shorts/t3ppJxbXVBw",
+      "privacy": "public",
+      "upload_status": "uploaded"
+    },
+    "facebook": {
+      "id": "1175611658248791",
+      "url": "https://www.facebook.com/1411853605354264/videos/1175611658248791"
+    }
+  },
+  "updated": "2026-12-06T12:04:42+07:00",
+  "duration": 192.8,
+  "ready_at": "2026-12-06T12:03:39+07:00",
+  "published_day": "2026-12-06"
 }

@@ -369,7 +369,7 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-04T15:30:04+07:00",
   "published": {
     "youtube": {
@@ -383,7 +383,7 @@
       "url": "https://www.facebook.com/reel/1179715527842444"
     }
   },
-  "updated": "2026-12-06T07:04:35+07:00",
+  "updated": "2026-12-06T12:03:40+07:00",
   "duration": 91.8,
   "ready_at": "2026-12-05T23:49:02+07:00",
   "cek_naskah": [
@@ -395,5 +395,6 @@
     "instagram: Meta 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AiXXSf5cc4wwjmvh9OMoeA1\"}}",
     "instagram: Instagram menolak video: {'id': '17879212863660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}",
     "instagram: Instagram menolak video: {'id': '17879214009660112', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
-  ]
+  ],
+  "published_day": "2026-12-06"
 }
