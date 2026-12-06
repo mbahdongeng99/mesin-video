@@ -106,8 +106,39 @@ def fix(beats, judul=""):
     return beats
 
 
-def problems(beats, judul=""):
+HONOR = r"(?:Pak|Bu|Wak|Mbak|Mas|Kak|Mbah|Paman|Bibi|Om|Tante|Nenek|Kakek|Bang|Ustaz|Bapak|Ibu|Mak|Abah|Teh|Kang|Uda|Uni|Bli|Cak|Ning)"
+
+
+def name_problems(beats, judul="", cast_ids=()):
+    """Same person must keep one name (no Karli/Kardi/Karbi): a name that is a near-miss of a cast name is a typo."""
+    import difflib
+    known = {c.lower() for c in cast_ids}
+    texts = [judul] + [b.get("narasi", "") + " " + (b.get("dialog") or {}).get("text", "") for b in beats]
+    seen = set()
+    for t in texts:
+        seen |= {m.lower() for m in re.findall(HONOR + r"\s+([A-Z][a-z]{2,})", t or "")}
+        seen |= {w.lower() for w in re.findall(r"\b([A-Z][a-z]{2,})\b", t or "")}
     out = []
+    for n in sorted(seen - known):
+        for k in known:
+            if len(k) >= 3 and n not in k and k not in n and difflib.SequenceMatcher(None, n, k).ratio() >= 0.75:
+                out.append(f"nama tidak konsisten: '{n.title()}' mirip tokoh '{k.title()}'")
+    return out
+
+
+def fix_names(beats, judul="", cast_ids=()):
+    """Replace near-miss spellings of a cast name with the real one, in narration and dialogue."""
+    for msg in name_problems(beats, judul, cast_ids):
+        bad, good = re.findall(r"'([^']+)'", msg)[:2]
+        pat = re.compile(r"\b" + re.escape(bad) + r"\b")
+        for b in beats:
+            b["narasi"] = pat.sub(good, b.get("narasi", ""))
+            if b.get("dialog"):
+                b["dialog"]["text"] = pat.sub(good, b["dialog"].get("text", ""))
+
+
+def problems(beats, judul="", cast_ids=()):
+    out = name_problems(beats, judul, cast_ids)
     shown = set()
     for i, b in enumerate(beats, 1):
         t = _text(b); ws = set(_words(t))

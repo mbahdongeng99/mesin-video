@@ -23,7 +23,8 @@ def pick_new(cfg):
                       key=lambda x: (x["created"], x["part"]))
         for it in todo:
             cek_naskah.fix(it["beats"], it.get("judul", ""))
-            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""))
+            cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
+            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
             if masalah:                      # Jo's rule: no video when animation misses the script
                 it["state"], it["cek_naskah"] = "perlu_perbaikan", masalah
                 save_item(it)
@@ -47,7 +48,8 @@ def prep(item_id):
         return
     it = get_item(item_id)
     cek_naskah.fix(it["beats"], it.get("judul", ""))
-    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""))
+    cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
+    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
     if masalah:
         raise SystemExit(f"Naskah vs animasi tidak cocok: {masalah}")
     os.environ["PREP_ONLY"] = "1"
