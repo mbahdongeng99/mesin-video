@@ -73,6 +73,7 @@ def finish(item_id, n):
     anim._ff(["-f", "concat", "-safe", "0", "-i", str(w / "parts.txt"), "-c", "copy", str(silent)])
     shots = json.loads((w / "shots.json").read_text())
     out = anim.mux(shots, silent, Path(meta["audio"]), w / "final.mp4", Path(meta["music"]) if meta["music"] else None)
+    anim.fit_shorts(out, cfg.get("shorts_limit", 175.0))
     it = get_item(item_id)
     it["duration"] = round(anim.duration(out), 1)
     if it["duration"] < cfg.get("min_seconds", 61) * 0.85:

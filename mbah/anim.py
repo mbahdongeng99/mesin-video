@@ -23,6 +23,28 @@ def duration(p: Path) -> float:
     return float(out.strip())
 
 
+def fit_shorts(p: Path, limit: float = 175.0) -> Path:
+    """Hard rule for YouTube Shorts: 9:16 and at most `limit` seconds (2:55). Speed up a long video, never post >3:00."""
+    wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                         "-of", "csv=p=0", str(p)], capture_output=True, text=True, check=True).stdout.strip()
+    w, h = (int(x) for x in wh.split(",")[:2])
+    if w * 16 != h * 9:
+        raise RuntimeError(f"Rasio bukan 9:16: {w}x{h}")
+    d = duration(p)
+    if d <= limit:
+        return p
+    f = d / (limit - 1.0)
+    if f > 1.3:
+        raise RuntimeError(f"Video {d:.1f} detik terlalu panjang untuk Shorts (perlu dipercepat {f:.2f}x)")
+    tmp = p.with_name(p.stem + "_fit.mp4")
+    _ff(["-i", str(p), "-filter_complex", f"[0:v]setpts=PTS/{f:.4f}[v];[0:a]atempo={f:.4f}[a]",
+         "-map", "[v]", "-map", "[a]", "-r", "30", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(tmp)])
+    tmp.replace(p)
+    print(f"Dipercepat {f:.3f}x: {d:.1f} -> {duration(p):.1f} detik")
+    return p
+
+
 def narrate(cfg, text: str, out: Path, moods: list[tuple[str, str]] | None = None) -> Path:
     model = cfg.get("narrator_tts_model", cfg["tts_model"])
     voice = cfg.get("narrator_voice") or cfg["prebuilt_voice"]

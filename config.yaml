@@ -68,4 +68,5 @@ dialog_tts_model: gemini-3.8-flash-tts
 dialog_speed: 1.0
 # Durasi video (detik): YouTube Shorts maksimal 3 menit
 min_seconds: 150
-max_seconds: 178
+max_seconds: 172
+shorts_limit: 175     # batas keras YouTube Shorts (2:55), dipercepat otomatis bila lewat

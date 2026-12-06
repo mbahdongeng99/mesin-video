@@ -56,6 +56,7 @@ def produce_animasi(cfg):
             continue
         try:
             video = anim.build(cfg, it["beats"], it["cast"], WORK / it["id"])
+            anim.fit_shorts(video, cfg.get("shorts_limit", 175.0))
             it["duration"] = round(anim.duration(video), 1)
             if it["duration"] < cfg.get("min_seconds", 61) * 0.85:
                 raise RuntimeError(f"Video terlalu pendek: {it['duration']} detik")
@@ -157,6 +158,15 @@ def _eligible(cfg):
 def _post_item(cfg, it) -> bool:
     """Post one item to every platform it still needs. True if something new went live."""
     video = _download(it)
+    if it.get("format") == "animasi":      # last line of defence: never upload >2:55 or non-9:16 (must stay a Short)
+        from . import anim
+        try:
+            anim.fit_shorts(video, cfg.get("shorts_limit", 175.0))
+        except Exception as e:  # noqa: BLE001  too long/wrong ratio: skip it, the next video takes the slot
+            it.setdefault("errors", []).append(f"shorts: {e}"[:500])
+            save_item(it)
+            print("Dilewati:", e)
+            return False
     posted = False
     for name in cfg["platforms"]:
         if it["published"].get(name, {}).get("url") or it["published"].get(name, {}).get("gagal"):
