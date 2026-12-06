@@ -24,24 +24,15 @@ def duration(p: Path) -> float:
 
 
 def fit_shorts(p: Path, limit: float = 175.0) -> Path:
-    """Hard rule for YouTube Shorts: 9:16 and at most `limit` seconds (2:55). Speed up a long video, never post >3:00."""
+    """Hard rule for YouTube Shorts: 9:16 and at most `limit` seconds (2:55). Never post >3:00."""
     wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                          "-of", "csv=p=0", str(p)], capture_output=True, text=True, check=True).stdout.strip()
     w, h = (int(x) for x in wh.split(",")[:2])
     if w * 16 != h * 9:
         raise RuntimeError(f"Rasio bukan 9:16: {w}x{h}")
     d = duration(p)
-    if d <= limit:
-        return p
-    f = d / (limit - 1.0)
-    if f > 1.3:
-        raise RuntimeError(f"Video {d:.1f} detik terlalu panjang untuk Shorts (perlu dipercepat {f:.2f}x)")
-    tmp = p.with_name(p.stem + "_fit.mp4")
-    _ff(["-i", str(p), "-filter_complex", f"[0:v]setpts=PTS/{f:.4f}[v];[0:a]atempo={f:.4f}[a]",
-         "-map", "[v]", "-map", "[a]", "-r", "30", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(tmp)])
-    tmp.replace(p)
-    print(f"Dipercepat {f:.3f}x: {d:.1f} -> {duration(p):.1f} detik")
+    if d > limit:   # Jo: never speed a video up to fit; a too-long video is not posted (shorter script instead)
+        raise RuntimeError(f"Video {d:.1f} detik lewat batas Shorts {limit:.0f} detik")
     return p
 
 
@@ -257,10 +248,11 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     stretch = 1.0
     min_seconds = min_seconds or cfg.get("min_seconds", 61.0)
     max_seconds = max_seconds or cfg.get("max_seconds", 178.0)
-    if total < min_seconds:            # too short: slow everything a little (never below 0.9x)
-        stretch = max(0.9, total / min_seconds)
-    elif total > max_seconds:          # too long for Shorts: speed up a little (at most 1.12x)
-        stretch = min(1.15, total / max_seconds)
+    # Jo: tempo must feel natural, not too fast or too slow -> only a barely audible nudge (+-3%)
+    if total < min_seconds:
+        stretch = max(0.97, total / min_seconds)
+    elif total > max_seconds:
+        stretch = min(1.03, total / max_seconds)
     audio = work / "voice_pad.wav"
     _ff(["-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", str(raw), "-af", f"atempo={stretch}", "-c:a", "pcm_s16le", str(audio)])
     if stretch != 1.0:

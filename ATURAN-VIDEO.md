@@ -14,7 +14,8 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
 - Kamera lebih lebar. Close-up hanya untuk momen emosional. Saat dialog kamera pindah ke tokoh yang bicara.
 - Latar ramai dan hidup, ada figuran dan kendaraan. Tempat disesuaikan dengan naskah dan tidak selalu kampung sepi.
 - Tokoh bergerak hidup: bernapas, berkedip, gestur saat bicara, menoleh ke lawan bicara.
-- Shorts: durasi 2,5 menit sampai maksimal 2:55, vertikal 9:16 (1080x1920). Lewat 2:55 dipercepat otomatis.
+- Shorts: durasi sekitar 2 menit (2:00-2:30), vertikal 9:16 (1080x1920), maksimal 2:55.
+- Tempo wajar: JANGAN mempercepat video untuk mengejar durasi. Kalau kepanjangan, naskahnya yang dipendekkan.
 - Video biasa (lebih dari 3 menit, bukan Shorts): wajib horizontal 16:9 (1920x1080), jangan vertikal.
 - Subtitle tidak boleh terpotong di pinggir layar.
 - Mode otomatis menyala: 2 video per hari tayang otomatis (11:15 dan 19:15 WIB), tanpa review.

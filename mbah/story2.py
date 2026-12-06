@@ -64,11 +64,11 @@ GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang ber
 - Buka dengan momen paling tegang di tengah/akhir cerita (in medias res) yang bikin penasaran dalam 3 detik, lalu "Semua ini berawal..." dan mundur ke awal.
 - Kalimat pendek, berirama, mudah diikuti. Boleh pengulangan untuk efek ("deras, deras, deras").
 - Ada DUA jenis suara: narator, dan suara tokoh sendiri. Ucapan tokoh JANGAN ditulis di narasi; tulis di dialog_tokoh + dialog_ucapan (diucapkan tokoh itu dengan suaranya sendiri, setelah narasi beat itu). Narasi boleh mengantar ("Pak Kasim menatap anaknya.") lalu tokoh bicara.
-- Dialog hanya dari MAKSIMAL 2 tokoh utama per part. Minimal 8 beat per part berisi dialog. Ucapan pendek dan alami, 3-14 kata.
+- Dialog hanya dari MAKSIMAL 2 tokoh utama per part. Minimal 6 beat per part berisi dialog. Ucapan pendek dan alami, 3-14 kata.
 - Bahasa Indonesia sehari-hari yang sopan.
 
 STRUKTUR:
-- Durasi tiap part 2,5-3 menit (150-175 detik, TIDAK BOLEH lebih dari 3 menit). Tiap part 300-350 kata (narasi + dialog, JANGAN lebih dari 350), 18-22 beat. Cerita lebih lengkap: konflik, perjuangan, titik balik, dan akhir yang menyentuh.
+- Durasi tiap part sekitar 2 menit (120-150 detik, tempo bicara wajar). Tiap part 240-280 kata (narasi + dialog, JANGAN lebih dari 280), 14-18 beat. Cerita lebih lengkap: konflik, perjuangan, titik balik, dan akhir yang menyentuh.
 - 1 part jika cerita muat; 2-3 part HANYA jika memang panjang.
 - Part bukan terakhir: akhiri dengan cliffhanger + ajakan menunggu part berikutnya.
 - Part 2/3: beat pertama rangkuman 1 kalimat.
@@ -113,7 +113,7 @@ def _tidy(beats):
 
 def write_story(cfg) -> list[dict]:
     recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in sorted(items(), key=lambda x: x["created"])][-20:]
-    min_beats = 15 if cfg.get("min_seconds", 61) >= 120 else 8
+    min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
         data = gemini.generate_json(cfg["text_model"], prompt(recent), SCHEMA)
         parts = data.get("parts") or []
