@@ -113,30 +113,40 @@ def _ig_container(item, **extra) -> str:
         "media_type": "REELS", "caption": captions.instagram(item), "share_to_feed": "true", **extra})["id"]
 
 
+def _ig_wait(cid) -> None:
+    for _ in range(60):          # up to ~10 minutes
+        st = _graph("GET", cid, params={"fields": "status_code,status"})
+        if st.get("status_code") == "FINISHED":
+            return
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram menolak video: {st}")
+        time.sleep(10)
+    raise RuntimeError("Instagram terlalu lama memproses video")
+
+
+def _ig_from_facebook(item, err) -> str:
+    """Let Instagram fetch the copy already posted on the Facebook Page."""
+    fb = (item.get("published") or {}).get("facebook", {}).get("id")
+    if not fb:
+        raise err
+    src = _graph("GET", fb, params={"fields": "source"}).get("source")
+    if not src:
+        raise RuntimeError(f"{err} (dan video FB belum punya source)") from err
+    cid = _ig_container(item, video_url=src)
+    _ig_wait(cid)
+    return cid
+
+
 def instagram(cfg, item, video: Path) -> dict:
     video = meta_safe(video)
     try:
         cid = _ig_container(item, upload_type="resumable")
         _rupload(f"https://rupload.facebook.com/ig-api-upload/v27.0/{cid}", video,
                  {"Content-Type": "application/octet-stream"})
+        _ig_wait(cid)
     except RuntimeError as e:
-        # Fallback: let Instagram fetch the copy already posted on the Facebook Page.
-        fb = (item.get("published") or {}).get("facebook", {}).get("id")
-        if not fb:
-            raise
-        src = _graph("GET", fb, params={"fields": "source"}).get("source")
-        if not src:
-            raise RuntimeError(f"{e} (dan video FB belum punya source)") from e
-        cid = _ig_container(item, video_url=src)
-    for _ in range(60):          # up to ~10 minutes
-        st = _graph("GET", cid, params={"fields": "status_code,status"})
-        if st.get("status_code") == "FINISHED":
-            break
-        if st.get("status_code") in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram menolak video: {st}")
-        time.sleep(10)
-    else:
-        raise RuntimeError("Instagram terlalu lama memproses video")
+        # Upload rejected or processing failed (e.g. code 2207076): retry from the Facebook copy.
+        cid = _ig_from_facebook(item, e)
     pub = _graph("POST", f"{IG_ID}/media_publish", data={"creation_id": cid})
     info = _graph("GET", pub["id"], params={"fields": "permalink"})
     return {"id": pub["id"], "url": info.get("permalink")}
