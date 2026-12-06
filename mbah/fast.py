@@ -10,8 +10,40 @@ from .common import WORK, get_item, load_config, now_wib, save_item
 from .main import _release
 
 
+def pick_new(cfg):
+    """Scheduled run: keep the stock full. Write a story if needed and return the next script to render ('' = none)."""
+    from . import story2
+    from .common import items
+    need = cfg["posts_per_day"] * cfg["buffer_days"]
+    ready = [i for i in items() if i["state"] == "approved"]
+    if len(ready) >= need:
+        return ""
+    for _ in range(3):
+        todo = sorted((i for i in items() if i["state"] == "scripted" and i.get("format") == "animasi"),
+                      key=lambda x: (x["created"], x["part"]))
+        for it in todo:
+            cek_naskah.fix(it["beats"], it.get("judul", ""))
+            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""))
+            if masalah:                      # Jo's rule: no video when animation misses the script
+                it["state"], it["cek_naskah"] = "perlu_perbaikan", masalah
+                save_item(it)
+                continue
+            return it["id"]
+        story2.write_story(cfg)
+    return ""
+
+
 def prep(item_id):
     cfg = load_config()
+    if item_id in ("", "baru"):
+        item_id = pick_new(cfg)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write(f"id={item_id}\n")
+    print("Item:", item_id or "(stok penuh)")
+    if not item_id:
+        return
     it = get_item(item_id)
     cek_naskah.fix(it["beats"], it.get("judul", ""))
     masalah = cek_naskah.problems(it["beats"], it.get("judul", ""))
@@ -52,7 +84,7 @@ def finish(item_id, n):
 
 
 if __name__ == "__main__":
-    cmd, item = sys.argv[1], sys.argv[2]
+    cmd, item = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else "")
     if cmd == "prep":
         prep(item)
     elif cmd == "part":

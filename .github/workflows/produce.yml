@@ -1,7 +1,6 @@
 name: Buat video
+# produksi terjadwal pindah ke render cepat (fast.yml); ini hanya manual
 on:
-  schedule:
-    - cron: "10 */3 * * *"   # tiap 3 jam: jaga stok 4 video siap tayang
   workflow_dispatch:
     inputs:
       wait_minutes:

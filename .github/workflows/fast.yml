@@ -1,10 +1,12 @@
 name: Render cepat (paralel) + posting
 on:
+  schedule:
+    - cron: "20 */2 * * *"   # tiap 2 jam: isi stok (render paralel ~20 menit)
   workflow_dispatch:
     inputs:
       item:
-        description: "id video"
-        required: true
+        description: "id video (kosong/baru = naskah baru)"
+        default: "baru"
       parts:
         description: "jumlah bagian paralel"
         default: "10"
@@ -12,7 +14,7 @@ on:
         description: "langsung posting (ya/tidak)"
         default: "ya"
 concurrency:
-  group: fast-${{ inputs.item }}
+  group: fast-${{ inputs.item || 'baru' }}
   cancel-in-progress: false
 permissions:
   contents: write
@@ -24,21 +26,34 @@ jobs:
     timeout-minutes: 60
     outputs:
       idx: ${{ steps.m.outputs.idx }}
+      id: ${{ steps.p.outputs.id }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt
-      - env:
+      - id: p
+        env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m mbah.fast prep "${{ inputs.item }}"
+        run: python -m mbah.fast prep "${{ inputs.item || 'baru' }}"
       - id: m
-        run: echo "idx=$(python -c "import json;print(json.dumps(list(range(int('${{ inputs.parts }}')))))")" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@v4
-        with: { name: prep, path: "work/${{ inputs.item }}", retention-days: 2 }
+        run: echo "idx=$(python -c "import json;print(json.dumps(list(range(int('${{ inputs.parts || '10' }}')))))")" >> "$GITHUB_OUTPUT"
+      - name: Simpan naskah
+        if: always()
+        run: |
+          git config user.name "mbah-bot"
+          git config user.email "mbah-bot@users.noreply.github.com"
+          git add queue stories || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Naskah ${{ steps.p.outputs.id }}"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - if: steps.p.outputs.id != ''
+        uses: actions/upload-artifact@v4
+        with: { name: prep, path: "work/${{ steps.p.outputs.id }}", retention-days: 2 }
   part:
     needs: prep
+    if: needs.prep.outputs.id != ''
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -55,12 +70,12 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -q -r requirements.txt
       - uses: actions/download-artifact@v4
-        with: { name: prep, path: "work/${{ inputs.item }}" }
-      - run: python -m mbah.fast part "${{ inputs.item }}" ${{ matrix.i }} ${{ inputs.parts }}
+        with: { name: prep, path: "work/${{ needs.prep.outputs.id }}" }
+      - run: python -m mbah.fast part "${{ needs.prep.outputs.id }}" ${{ matrix.i }} ${{ inputs.parts || '10' }}
       - uses: actions/upload-artifact@v4
-        with: { name: "part${{ matrix.i }}", path: "work/${{ inputs.item }}/part${{ matrix.i }}.mp4", retention-days: 2 }
+        with: { name: "part${{ matrix.i }}", path: "work/${{ needs.prep.outputs.id }}/part${{ matrix.i }}.mp4", retention-days: 2 }
   finish:
-    needs: part
+    needs: [prep, part]
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -70,12 +85,12 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt
       - uses: actions/download-artifact@v4
-        with: { path: "work/${{ inputs.item }}", merge-multiple: true }
+        with: { path: "work/${{ needs.prep.outputs.id }}", merge-multiple: true }
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git pull -q --rebase origin main || true
-          python -m mbah.fast finish "${{ inputs.item }}" ${{ inputs.parts }}
+          python -m mbah.fast finish "${{ needs.prep.outputs.id }}" ${{ inputs.parts || '10' }}
       - name: Posting
         if: inputs.post == 'ya'
         env:
@@ -92,5 +107,5 @@ jobs:
           git config user.email "mbah-bot@users.noreply.github.com"
           git add queue
           git diff --cached --quiet && exit 0
-          git commit -qm "Render cepat ${{ inputs.item }}"
+          git commit -qm "Render cepat ${{ needs.prep.outputs.id }}"
           for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 5; done
