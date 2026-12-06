@@ -1,0 +1,61 @@
+"""Split rendering across parallel GitHub jobs: prep (voices + scene plan), part i/n, finish (join, release)."""
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+from . import anim, cek_naskah
+from .common import WORK, get_item, load_config, now_wib, save_item
+from .main import _release
+
+
+def prep(item_id):
+    cfg = load_config()
+    it = get_item(item_id)
+    cek_naskah.fix(it["beats"], it.get("judul", ""))
+    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""))
+    if masalah:
+        raise SystemExit(f"Naskah vs animasi tidak cocok: {masalah}")
+    os.environ["PREP_ONLY"] = "1"
+    anim.build(cfg, it["beats"], it["cast"], WORK / item_id)
+    it["cek_naskah"] = ["cocok"]
+    save_item(it)
+
+
+def part(item_id, i, n):
+    w = WORK / item_id
+    meta = json.loads((w / "prep.json").read_text())
+    env = {**os.environ, "PART_I": str(i), "PART_N": str(n)}
+    subprocess.run(["node", str(anim.STUDIO / "render.mjs"), str(w / "shots.json"), str(w / "cast.json"),
+                    str(w / f"part{i}.mp4"), str(meta["fps"]), "1080", "1920", str(w / "subs.json")], check=True, env=env)
+
+
+def finish(item_id, n):
+    cfg = load_config()
+    w = WORK / item_id
+    meta = json.loads((w / "prep.json").read_text())
+    (w / "parts.txt").write_text("".join(f"file 'part{i}.mp4'\n" for i in range(n)))
+    silent = w / "video_silent.mp4"
+    anim._ff(["-f", "concat", "-safe", "0", "-i", str(w / "parts.txt"), "-c", "copy", str(silent)])
+    shots = json.loads((w / "shots.json").read_text())
+    out = anim.mux(shots, silent, Path(meta["audio"]), w / "final.mp4", Path(meta["music"]) if meta["music"] else None)
+    it = get_item(item_id)
+    it["duration"] = round(anim.duration(out), 1)
+    if it["duration"] < cfg.get("min_seconds", 61) * 0.85:
+        raise SystemExit(f"Video terlalu pendek: {it['duration']}")
+    _release(it, out)
+    it["state"] = "approved"
+    it["ready_at"] = now_wib().isoformat(timespec="seconds")
+    save_item(it)
+    print("Video siap:", item_id, it["duration"])
+
+
+if __name__ == "__main__":
+    cmd, item = sys.argv[1], sys.argv[2]
+    if cmd == "prep":
+        prep(item)
+    elif cmd == "part":
+        part(item, int(sys.argv[3]), int(sys.argv[4]))
+    else:
+        finish(item, int(sys.argv[3]))

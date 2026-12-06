@@ -1,0 +1,96 @@
+name: Render cepat (paralel) + posting
+on:
+  workflow_dispatch:
+    inputs:
+      item:
+        description: "id video"
+        required: true
+      parts:
+        description: "jumlah bagian paralel"
+        default: "10"
+      post:
+        description: "langsung posting (ya/tidak)"
+        default: "ya"
+concurrency:
+  group: fast-${{ inputs.item }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  CHROME_PATH: /usr/bin/google-chrome
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      idx: ${{ steps.m.outputs.idx }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m mbah.fast prep "${{ inputs.item }}"
+      - id: m
+        run: echo "idx=$(python -c "import json;print(json.dumps(list(range(int('${{ inputs.parts }}')))))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: prep, path: "work/${{ inputs.item }}", retention-days: 2 }
+  part:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        i: ${{ fromJSON(needs.prep.outputs.idx) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: cd studio && npm install --no-audit --no-fund
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { name: prep, path: "work/${{ inputs.item }}" }
+      - run: python -m mbah.fast part "${{ inputs.item }}" ${{ matrix.i }} ${{ inputs.parts }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "part${{ matrix.i }}", path: "work/${{ inputs.item }}/part${{ matrix.i }}.mp4", retention-days: 2 }
+  finish:
+    needs: part
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { path: "work/${{ inputs.item }}", merge-multiple: true }
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q --rebase origin main || true
+          python -m mbah.fast finish "${{ inputs.item }}" ${{ inputs.parts }}
+      - name: Posting
+        if: inputs.post == 'ya'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python -m mbah.main publish
+      - name: Simpan status
+        if: always()
+        run: |
+          git config user.name "mbah-bot"
+          git config user.email "mbah-bot@users.noreply.github.com"
+          git add queue
+          git diff --cached --quiet && exit 0
+          git commit -qm "Render cepat ${{ inputs.item }}"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 5; done

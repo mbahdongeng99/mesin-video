@@ -40,7 +40,12 @@ const ff = spawn("ffmpeg", ["-y", "-loglevel", "error", "-f", "image2pipe", "-fr
 const subsFile = process.argv[8];
 if (subsFile) await page.evaluate(w => window.setSubs(w), JSON.parse(fs.readFileSync(subsFile, "utf8")));
 const t0 = Date.now(); let frames = 0; let abs = 0;
-for (const shot of shots) {
+// optional split: PART_I of PART_N, contiguous shot ranges with about equal frame counts
+const PI = Number(process.env.PART_I ?? -1), PN = Number(process.env.PART_N ?? 0);
+const counts = shots.map(s => Math.round((s.duration || 4) * FPS)), totalF = counts.reduce((a, b) => a + b, 0);
+let acc = 0; const owner = counts.map(c => { const mid = acc + c / 2; acc += c; return PN ? Math.min(PN - 1, Math.floor(mid / totalF * PN)) : 0; });
+for (const [si, shot] of shots.entries()) {
+  if (PN && owner[si] !== PI) { abs += counts[si] / FPS; continue; }
   await page.evaluate(([s, c]) => window.setupShot(s, c), [shot, cast]);
   const n = Math.round((shot.duration || 4) * FPS);
   for (let i = 0; i < n; i++) {

@@ -1,5 +1,6 @@
 """Animated 3D video: narration timing, word-by-word subtitles, render with the code-drawn studio."""
 import json
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -93,8 +94,15 @@ def render(shots: list[dict], cast: dict, words: list[dict], audio: Path, out: P
     (work / "cast.json").write_text(json.dumps(cast))
     (work / "subs.json").write_text(json.dumps(words))
     silent = work / "video_silent.mp4"
+    if os.environ.get("PREP_ONLY"):           # split rendering: stop here, parts are rendered elsewhere
+        (work / "prep.json").write_text(json.dumps({"audio": str(audio), "fps": fps, "music": str(music) if music else None}))
+        return None
     subprocess.run(["node", str(STUDIO / "render.mjs"), str(work / "shots.json"), str(work / "cast.json"), str(silent),
                     str(fps), "1080", "1920", str(work / "subs.json")], check=True)
+    return mux(shots, silent, audio, out, music)
+
+
+def mux(shots, silent: Path, audio: Path, out: Path, music: Path | None = None):
     total = sum(s["duration"] for s in shots)
     args = ["-i", str(silent), "-i", str(audio)]
     if music:
