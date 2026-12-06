@@ -51,7 +51,7 @@ voice_speed: 1.08        # 1.0 = asli; sedikit dipercepat supaya video ±60 deti
 voice_style: "pelan, hangat, dan lembut seperti kakek yang mendongeng untuk cucunya; sedikit logat Jawa; jeda tenang di akhir kalimat"
 
 # Platform tujuan
-platforms: [youtube, facebook, instagram]
+platforms: [youtube, facebook]
 
 # YouTube: "dibuat untuk anak". Jo pilih false (4 Des 2026): konten untuk keluarga umum, semua umur.
 youtube_made_for_kids: false
