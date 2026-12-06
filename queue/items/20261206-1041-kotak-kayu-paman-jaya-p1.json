@@ -1,0 +1,737 @@
+{
+  "id": "20261206-1041-kotak-kayu-paman-jaya-p1",
+  "series": "20261206-1041-kotak-kayu-paman-jaya",
+  "format": "animasi",
+  "judul": "Kotak Kayu Paman Jaya",
+  "genre": "Drama Keluarga",
+  "moral": "Jangan pernah merasa malu dengan orang tua yang membesarkanmu dalam kesederhanaan, sebab di balik baju lusuhnya tersimpan cinta yang rela bertaruh nyawa.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa pemuda ini menangis histeris memeluk kakek pemulung di depan kantor mewahnya?",
+  "konteks": "Kisah tentang seorang keponakan yang sempat malu mengakui pamannya yang sederhana, hingga sebuah pengorbanan membuka matanya.",
+  "pertanyaan_komentar": "Pernahkah kalian merasa malu dengan kesederhanaan keluarga sendiri?",
+  "judul_youtube": "Kotak Kayu Paman Jaya: Pengorbanan Tak Ternilai",
+  "tags": [
+    "kisah nyata",
+    "pengorbanan paman",
+    "kisah haru",
+    "mbah dongeng",
+    "inspirasi hidup"
+  ],
+  "cast": {
+    "jaya": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "caping",
+      "skin": "#8d5524",
+      "shirt": "#4a5568",
+      "pants": "#2d3748",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#e2e8f0",
+      "mustache": true,
+      "scarf": "#cbd5e0"
+    },
+    "rian": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#c68642",
+      "shirt": "#2b6cb0",
+      "pants": "#1a202c",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#1a202c",
+      "mustache": false
+    },
+    "hendra": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e2b38a",
+      "shirt": "#9b2c2c",
+      "pants": "#2d3748",
+      "batik": true,
+      "beard": false,
+      "hairColor": "#2d3748",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Di depan gedung kantor yang megah, teriakan histeris Rian membelah kepanikan saat balok kayu besar menghantam tubuh seorang kakek tua.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 30,
+            "prop": "tas",
+            "x": 0.5
+          },
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Paman, bertahanlah paman! Tolong panggil ambulans sekarang juga!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari rasa malu Rian pada pekerjaan paman yang telah merawatnya sejak ia kehilangan kedua orang tuanya.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 0,
+            "prop": "kotak",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Sejak belasan tahun lalu, Paman Jaya berkeliling gang sempit menjajakan jasa servis perkakas kayu demi menyekolahkan Rian.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "rian",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "jaya"
+        }
+      },
+      "dialog": {
+        "speaker": "jaya",
+        "text": "Bawalah uang saku ini, Rian. Kejarlah impianmu setinggi mungkin.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kini Rian telah diterima bekerja di kantor konsultan kota, mengenakan kemeja rapi dan sepatu mengkilap.",
+      "suasana": "normal",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "worried",
+            "action": "walk",
+            "facing": -30,
+            "prop": "tas",
+            "x": -0.5
+          },
+          {
+            "id": "jaya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Paman jangan antar aku naik sepeda itu. Aku naik angkot saja.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Rian merasa canggung dengan sepeda tua berkarat dan kotak perkakas pamannya yang sering dipandang sebelah mata oleh tetangga.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Di hari pertamanya, Rian langsung disibukkan dengan dokumen tender penting yang menjadi penentu status masa percobaannya di kantor.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "worried",
+            "action": "work",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "hendra",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "hendra"
+        }
+      }
+    },
+    {
+      "narasi": "Siang itu, Paman Jaya sengaja mengayuh sepedanya berkilo-kilo meter ke kantor Rian hanya untuk membawakan bekal makan siang.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.5,
+            "to_x": 4.5,
+            "carry_prop": true
+          },
+          {
+            "id": "rian",
+            "expression": "angry",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Kenapa paman nekat datang ke sini? Teman-temanku melihat semuanya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dengan senyum bergetar, Paman Jaya menyembunyikan tangannya yang kasar ke balik celana lusuhnya.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "work",
+            "facing": 30,
+            "prop": "kotak",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "jaya"
+        }
+      },
+      "dialog": {
+        "speaker": "jaya",
+        "text": "Maafkan paman, nak. Paman hanya takut perutmu kosong saat bekerja.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Paman Jaya berbalik pulang dengan langkah berat, menuntun sepedanya menjauh tanpa pernah mengeluarkan sepatah kata bantahan.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "walk",
+            "facing": -90,
+            "prop": "sepeda",
+            "x": 1.5,
+            "to_x": 5.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "jaya"
+        }
+      }
+    },
+    {
+      "narasi": "Keesokan harinya, mendung pekat menggelayut di atas kota saat jam makan siang tiba.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "crane",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Gawat, berkas rancangan tender itu tertinggal di atas meja kontrakan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di rumah kontrakan mereka, Paman Jaya yang sedang merapikan kamar menemukan map biru tebal itu tergeletak di dekat pintu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "worried",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "jaya"
+        }
+      }
+    },
+    {
+      "narasi": "Ia teringat betapa keras Rian begadang semalaman demi kertas-kertas tersebut, kertas yang menentukan masa depan anak asuhnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "worried",
+            "action": "carry",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "jaya"
+        }
+      },
+      "dialog": {
+        "speaker": "jaya",
+        "text": "Aku harus segera mengantarnya, ini mimpi Rian yang sedang dipertaruhkan.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Hujan badai menggila di jalan raya saat Paman Jaya mengayuh sepedanya sekuat tenaga melawan angin kencang.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "worried",
+            "action": "walk",
+            "facing": -30,
+            "prop": "sepeda",
+            "x": 0,
+            "to_x": 4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "jaya"
+        }
+      }
+    },
+    {
+      "narasi": "Sementara itu di halaman kantor, kanopi renovasi berderit keras tertiup angin kencang tepat saat Rian berjalan panik di bawahnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 0,
+            "prop": "payung",
+            "x": 0.5
+          },
+          {
+            "id": "jaya",
+            "expression": "worried",
+            "action": "walk",
+            "facing": -30,
+            "prop": "kotak",
+            "x": -1.5,
+            "to_x": 2.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "jaya"
+        }
+      },
+      "dialog": {
+        "speaker": "jaya",
+        "text": "Awas nak, menjauh dari sana sekarang juga!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Brak! Tiang penyangga kayu runtuh seketika, namun tubuh ringkih Paman Jaya melompat menolak tubuh Rian ke samping.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "hug",
+            "facing": 30,
+            "prop": "kotak",
+            "x": 0
+          },
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "jaya"
+        }
+      }
+    },
+    {
+      "narasi": "Kayu balok berat menghantam punggung sang paman, meremukkan kotak kayu perkakas yang selalu didekapnya erat-erat.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Paman, bangun paman! Maafkan aku paman, kumohon buka matamu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di sela rintihan nafasnya yang berat, tangan Paman Jaya yang bergetar mengeluarkan bungkusan plastik dari dalam kotak kayunya yang patah.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.3,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "jaya"
+        }
+      },
+      "dialog": {
+        "speaker": "jaya",
+        "text": "Kertasmu aman, nak. Paman jaga jangan sampai kena air hujan.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Air mata Rian mengalir deras, runtuh sudah rasa malu dan gengsi di depan semua rekan kerja yang kini menyaksikan pengorbanan itu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "crying",
+            "action": "hug",
+            "facing": 30,
+            "prop": "none",
+            "x": 0.2
+          },
+          {
+            "id": "jaya",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Paman adalah orang tuaku yang paling hebat di dunia ini.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pak Hendra dan staf kantor segera bergegas mengangkat reruntuhan balok dan memapah Paman Jaya menuju ambulans.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "hendra",
+            "expression": "worried",
+            "action": "work",
+            "facing": -30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "rian",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "hendra"
+        }
+      }
+    },
+    {
+      "narasi": "Sebulan berselang, Rian duduk setia merawat pamannya yang mulai pulih di teras kontrakan mereka yang asri.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Aku sudah buatkan kotak kayu baru untuk paman beristirahat tenang.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kasih sayang orang tua tak dinilai dari kemewahan pakaiannya, melainkan dari tulusnya pengorbanan tanpa pamrih. Jangan lupa sukai video ini, tinggalkan komentar, dan ikuti Mbah Dongeng untuk kisah berhikmah lainnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.3
+          },
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-06T10:41:41+07:00",
+  "published": {},
+  "updated": "2026-12-06T10:41:41+07:00",
+  "cek_naskah": [
+    "adegan 4: tempat 'kota' tidak sesuai latar",
+    "adegan 5: 'kotak' disebut tapi tidak tampil",
+    "adegan 19: tempat 'gang' tidak sesuai latar"
+  ]
+}
