@@ -668,6 +668,9 @@ function animateActor(a, t, k, others) {
       }
     }
   }
+  if (c.prop2 && c.prop2 !== "none") {
+    if (!a.prop2Obj) { a.prop2Obj = makeProp(c.prop2); a.arms[0].add(a.prop2Obj); a.prop2Obj.position.set(0, -0.72, 0.05); }
+  }
   if (act === "grip_stick" || c.prop === "stick" || c.prop === "tongkat") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
 }
 

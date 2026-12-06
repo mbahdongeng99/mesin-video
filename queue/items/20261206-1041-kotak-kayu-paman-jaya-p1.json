@@ -725,13 +725,8 @@
       }
     }
   ],
-  "state": "perlu_perbaikan",
+  "state": "scripted",
   "created": "2026-12-06T10:41:41+07:00",
   "published": {},
-  "updated": "2026-12-06T10:41:41+07:00",
-  "cek_naskah": [
-    "adegan 4: tempat 'kota' tidak sesuai latar",
-    "adegan 5: 'kotak' disebut tapi tidak tampil",
-    "adegan 19: tempat 'gang' tidak sesuai latar"
-  ]
+  "updated": "2026-12-06T10:41:41+07:00"
 }

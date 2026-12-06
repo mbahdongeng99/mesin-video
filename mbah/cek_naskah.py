@@ -56,6 +56,14 @@ def _owner(beats, prop):
     return max(counts, key=counts.get) if counts else None
 
 
+def _places(t):
+    return [(w, ok) for w, ok in PLACES.items()
+            if re.search(r"\b" + w + r"\b", t) and not re.search(r"\b(dari|ke|menuju)\s+" + w + r"\b", t)]
+
+
+HAND = {"karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"}
+
+
 def fix(beats, judul=""):
     core = {PROPS[w] for w in _words(judul) if w in PROPS}
     owners = {p: _owner(beats, p) for p in core}
@@ -83,10 +91,18 @@ def fix(beats, judul=""):
             c["x"] = c.get("x", -2.5); c["to_x"] = c["x"] + 4
         if c.get("prop") in CARRY and c.get("action") in ("stand", "talk", "walk") and "mendorong" not in ws:
             c.setdefault("carry_prop", True)
-        for word, ok in PLACES.items():
-            if word in t and b["shot"].get("setting") not in ok and not re.search(r"\b(dari|ke|menuju)\s+" + word, t):
-                b["shot"]["setting"] = sorted(ok)[0]
-                break
+        pl = _places(t)
+        if pl and not any(b["shot"].get("setting") in ok for _, ok in pl):
+            b["shot"]["setting"] = sorted(pl[0][1])[0]
+        # a second object in the same scene: other person holds it, or the same person's free hand
+        for extra in props[1:]:
+            if any(x.get("prop") == extra or x.get("prop2") == extra for x in chars):
+                continue
+            free = next((x for x in chars if x.get("prop", "none") in ("none", None, "")), None)
+            if free:
+                free["prop"] = extra
+            elif extra in HAND:
+                c["prop2"] = extra
     return beats
 
 
@@ -96,16 +112,16 @@ def problems(beats, judul=""):
     for i, b in enumerate(beats, 1):
         t = _text(b); ws = set(_words(t))
         chars = b["shot"].get("characters") or []
-        have_props = {c.get("prop") for c in chars}
+        have_props = {c.get("prop") for c in chars} | {c.get("prop2") for c in chars}
         shown |= have_props
         for w in ws:
             if w in PROPS and PROPS[w] not in have_props:
                 out.append(f"adegan {i}: '{w}' disebut tapi tidak tampil")
         if "mendorong" in ws and not any(c.get("action") == "walk" and c.get("prop") in ("gerobak", "sepeda") for c in chars):
             out.append(f"adegan {i}: 'mendorong' tidak terlihat")
-        for word, ok in PLACES.items():
-            if word in t and b["shot"].get("setting") not in ok and not re.search(r"\b(dari|ke|menuju)\s+" + word, t):
-                out.append(f"adegan {i}: tempat '{word}' tidak sesuai latar")
+        pl = _places(t)
+        if pl and not any(b["shot"].get("setting") in ok for _, ok in pl):
+            out.append(f"adegan {i}: tempat '{pl[0][0]}' tidak sesuai latar")
     core = {PROPS[w] for w in _words(judul) if w in PROPS}
     for p in core:
         n = sum(1 for b in beats if any(c.get("prop") == p for c in b["shot"].get("characters") or []))
