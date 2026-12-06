@@ -1,0 +1,509 @@
+{
+  "id": "20261206-2210-tongkat-bambu-kakek-kasan-p1",
+  "series": "20261206-2210-tongkat-bambu-kakek-kasan",
+  "format": "animasi",
+  "judul": "Tongkat Bambu Kakek Kasan",
+  "genre": "Drama Inspiratif",
+  "moral": "Kejujuran dan ketulusan orang kecil adalah harta paling mulia yang tak ternilai harganya.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa direktur muda ini bersujud di depan kakek pengemis bertongkat bambu?",
+  "konteks": "Seorang kakek juru parkir miskin menempuh ratusan kilometer demi mengembalikan arloji yang tertinggal sepuluh tahun lalu.",
+  "pertanyaan_komentar": "Apakah kamu masih sanggup menjaga kejujuran saat hidupmu serba kekurangan?",
+  "judul_youtube": "Kakek Bertongkat Bambu Mengguncang Gedung Megah",
+  "tags": [
+    "mbahdongeng",
+    "kisahharu",
+    "balasbudi",
+    "kejujuran",
+    "inspiratif"
+  ],
+  "cast": {
+    "kasan": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#c68642",
+      "shirt": "#4a5568",
+      "pants": "#2d3748",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#cbd5e0",
+      "mustache": true
+    },
+    "reza": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d2996e",
+      "shirt": "#1a365d",
+      "pants": "#171923",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#1a202c",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Tubuh kakek tua itu terhempas kasar di atas lantai marmer gedung megah perkantoran. Tongkat bambunya terlepas dan patah terinjak orang.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "kasan"
+        }
+      }
+    },
+    {
+      "narasi": "Orang-orang di lobi berbisik mencibir, menatap jijik pakaian compang-camping sang kakek renta yang terduduk lemas.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "prop": "tongkat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "kasan"
+        }
+      }
+    },
+    {
+      "narasi": "Kegaduhan mendadak hening saat pintu lift terbuka lebar. Sang direktur muda berjas rapi melangkah keluar dengan langkah tergesa.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": -30,
+            "prop": "none",
+            "x": 2.5
+          },
+          {
+            "id": "kasan",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "reza"
+        }
+      }
+    },
+    {
+      "narasi": "Begitu menatap wajah keriput yang bersimbah peluh itu, napas sang direktur seketika tercekat.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "kasan",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Kakek Kasan? Benarkah ini Kakek?",
+        "gaya": "terkejut"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal sepuluh tahun silam di sudut jalanan kota yang dingin. Dingin, sepi, menusuk tulang.",
+      "suasana": "dingin",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "x": -2.5
+          },
+          {
+            "id": "kasan",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tongkat",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Reza kala itu hanyalah perantau miskin yang tiga hari kelaparan hingga tubuhnya limbung di emperan.",
+      "suasana": "pilu",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "kasan",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tongkat",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Tolong, saya sangat lapar dan kehabisan ongkos.",
+        "gaya": "memelas"
+      }
+    },
+    {
+      "narasi": "Pak Kasan, juru parkir tua bertongkat bambu, tersenyum hangat lalu merogoh uang receh di sakunya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "tongkat",
+            "x": 0.8
+          },
+          {
+            "id": "reza",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kasan"
+        }
+      },
+      "dialog": {
+        "speaker": "kasan",
+        "text": "Makanlah, Nak. Jangan pernah biarkan perutmu kosong.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Tak cuma makanan hangat, Kakek Kasan bahkan merelakan simpanan terakhirnya demi ongkos wawancara Reza.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "kasan",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tongkat",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Saya berjanji kelak akan membalas semua kebaikan Kakek.",
+        "gaya": "bersumpah"
+      }
+    },
+    {
+      "narasi": "Namun malam itu, arloji tua peninggalan almarhum ayah Reza tak sengaja terjatuh dan tertinggal di jalanan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "surprised",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "tongkat",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kasan"
+        }
+      }
+    },
+    {
+      "narasi": "Bertahun-tahun mencari jejak Reza, Kakek Kasan akhirnya berhasil menempuh ratusan kilometer menuju kantor megah ini.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          },
+          {
+            "id": "reza",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "kasan"
+        }
+      }
+    },
+    {
+      "narasi": "Dari balik baju lusuhnya, tangan renta itu mengulurkan arloji tua yang terbungkus saputangan bersih.",
+      "suasana": "menyentuh",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          },
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "kasan"
+        }
+      },
+      "dialog": {
+        "speaker": "kasan",
+        "text": "Ini milikmu, Nak. Kakek takut mati sebelum mengembalikannya.",
+        "gaya": "tulus"
+      }
+    },
+    {
+      "narasi": "Air mata Reza tumpah seketika di hadapan seluruh staf kantor yang tertegun membisu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.2
+          },
+          {
+            "id": "kasan",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Kakek adalah pahlawan hidup saya. Sekarang tinggallah bersama saya.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Hari itu juga, sang juru parkir sebatang kara dijemput menuju kehidupan baru yang penuh kehormatan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "kasan",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "kasan"
+        }
+      }
+    },
+    {
+      "narasi": "Kejujuran dan ketulusan orang kecil adalah harta paling mulia yang tak ternilai harganya. Jangan lupa like, bagikan, dan subscribe Mbah Dongeng ya!",
+      "suasana": "lega",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kasan",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "tongkat",
+            "x": -0.5
+          },
+          {
+            "id": "reza",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-06T22:10:54+07:00",
+  "published": {},
+  "updated": "2026-12-06T22:11:23+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}
