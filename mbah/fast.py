@@ -18,7 +18,7 @@ def pick_new(cfg):
     ready = [i for i in items() if i["state"] == "approved"]
     if len(ready) >= need:
         return ""
-    for _ in range(3):
+    for attempt in range(4):
         todo = sorted((i for i in items() if i["state"] == "scripted" and i.get("format") == "animasi"),
                       key=lambda x: (x["created"], x["part"]))
         for it in todo:
@@ -29,7 +29,8 @@ def pick_new(cfg):
                 save_item(it)
                 continue
             return it["id"]
-        story2.write_story(cfg)
+        if attempt < 3:
+            story2.write_story(cfg)
     return ""
 
 
