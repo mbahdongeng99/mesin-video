@@ -515,8 +515,9 @@
             "expression": "sad",
             "action": "talk",
             "facing": 30,
-            "prop": "none",
-            "x": -0.8
+            "prop": "karung",
+            "x": -0.8,
+            "carry_prop": true
           },
           {
             "id": "dani",
@@ -689,5 +690,8 @@
   "state": "scripted",
   "created": "2026-12-06T14:10:20+07:00",
   "published": {},
-  "updated": "2026-12-06T14:10:20+07:00"
+  "updated": "2026-12-06T14:12:11+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
 }
