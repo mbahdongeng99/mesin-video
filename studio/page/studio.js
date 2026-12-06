@@ -636,7 +636,8 @@ window.setupShot = (sh, cast) => {
   }
   if (still.length > 1) { const mid = (still[0].root.position.x + still[still.length - 1].root.position.x) / 2;
     if (Math.abs(mid) > 1.5) still.forEach(a => a.root.position.x -= mid - Math.sign(mid) * 1.5); }
-  scene.traverse(o => { if (o.isMesh && o.material && !o.material.isMeshBasicMaterial) {
+  scene.traverse(o => { if ((o.isLine || o.isPoints) && o.material) o.material.depthWrite = false;   // rain/birds/stars: no ink outlines
+    if (o.isMesh && o.material && !o.material.isMeshBasicMaterial) {
     o.receiveShadow = true; o.castShadow = o !== ground && !(o.geometry?.type || "").startsWith("Plane"); } });
   const aspect = W / H;
   camera = new THREE.PerspectiveCamera(sh.camera?.fov || 50, aspect, 0.1, 500);
