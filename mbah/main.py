@@ -29,7 +29,7 @@ def _download(item) -> Path:
     d.mkdir(parents=True, exist_ok=True)
     out = d / "final.mp4"
     if not out.exists():
-        subprocess.run(["gh", "release", "download", item["id"], "-p", "final.mp4", "-D", str(d), "--clobber"],
+        subprocess.run(["gh", "release", "download", item.get("video_from", item["id"]), "-p", "final.mp4", "-D", str(d), "--clobber"],
                        check=True)
     return out
 
