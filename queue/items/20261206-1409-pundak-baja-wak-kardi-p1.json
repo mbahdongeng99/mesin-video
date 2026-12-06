@@ -1,0 +1,685 @@
+{
+  "id": "20261206-1409-pundak-baja-wak-kardi-p1",
+  "series": "20261206-1409-pundak-baja-wak-kardi",
+  "format": "animasi",
+  "judul": "Pundak Baja Wak Kardi",
+  "genre": "Drama Inspiratif",
+  "moral": "Janji tulus dan pengorbanan tanpa pamrih demi masa depan anak yatim akan selalu berbuah kemuliaan hidup.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa ribuan pasang mata menatap haru pada seorang kuli panggul lusuh di panggung wisuda mewah?",
+  "konteks": "Seorang kuli panggul pelabuhan membuktikan baktinya merawat anak sahabat hingga menjadi sarjana terbaik.",
+  "pertanyaan_komentar": "Pernahkah kalian melihat orang yang rela berkorban segalanya demi janji persahabatan?",
+  "judul_youtube": "Air Mata Kuli Pelabuhan di Panggung Wisuda",
+  "tags": [
+    "kisah nyata",
+    "inspiratif",
+    "pengorbanan",
+    "viral",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "kardi": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "caping",
+      "skin": "#b27a4b",
+      "shirt": "#4a5568",
+      "pants": "#2d3748",
+      "batik": false,
+      "beard": true,
+      "mustache": true
+    },
+    "fajar": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#c68642",
+      "shirt": "#1e3a8a",
+      "pants": "#111827",
+      "batik": false,
+      "beard": false,
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Ribuan mata menatap kaget ke pintu aula megah. Seorang kuli tua memeluk karung lusuh.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "worried",
+            "action": "hug",
+            "facing": 0,
+            "prop": "karung",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "kardi"
+        }
+      }
+    },
+    {
+      "narasi": "Semua ini berawal sepuluh tahun lalu saat Kardi berjanji menjaga anak sahabatnya yang tiada.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 30,
+            "prop": "karung",
+            "x": -2e-17,
+            "to_x": 4.0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "kardi"
+        }
+      }
+    },
+    {
+      "narasi": "Pagi petang Kardi memikul beban berat di pelabuhan.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 30,
+            "prop": "karung",
+            "x": -1
+          },
+          {
+            "id": "fajar",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tas",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "kardi",
+        "text": "Nak, kamu harus jadi orang sukses kelak.",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Fajar kecil memegang pundak sang kuli dengan pilu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "talk",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          },
+          {
+            "id": "kardi",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Pundak Paman berdarah lagi, aku berhenti saja.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Kardi menggeleng tegas di depan gubuk bambu mereka.",
+      "suasana": "tegas",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "fajar",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "kardi",
+        "text": "Selama paman bernapas, sekolahmu tak boleh putus.",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Tahun berganti tahun, Kardi terus bekerja keras tanpa memedulikan rasa sakit di pinggangnya.",
+      "suasana": "lelah",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 0,
+            "prop": "karung",
+            "x": -1.5,
+            "to_x": 2.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "kardi"
+        }
+      }
+    },
+    {
+      "narasi": "Malam itu Kardi menyerahkan simpanan kucel dari balik kasur.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "fajar",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "buku",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "kardi",
+        "text": "Ini biaya kuliahmu, daftarlah esok pagi.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Fajar menatap lembaran uang penuh keringat itu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "talk",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "kardi",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Paman, ini uang makan paman berbulan-bulan.",
+        "gaya": "bergetar"
+      }
+    },
+    {
+      "narasi": "Berbekal doa sang kuli, anak itu pun melangkah merantau ke kota.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "tas",
+            "x": -1,
+            "to_x": 3
+          },
+          {
+            "id": "kardi",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "fajar"
+        }
+      }
+    },
+    {
+      "narasi": "Empat tahun berselang, ponsel Kardi berdering di jalanan kota.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "surprised",
+            "action": "phone",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Paman, cepat datang ke aula kampus sekarang.",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Kardi yang sedang memanggul karung mendadak sangat cemas.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "kardi",
+        "text": "Tunggu paman, paman segera ke sana, Nak.",
+        "gaya": "cemas"
+      }
+    },
+    {
+      "narasi": "Membawa karung oleh-oleh singkong, Kardi berlari terengah-engah mencari tempat wisuda itu.",
+      "suasana": "tergesa-gesa",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 0,
+            "prop": "karung",
+            "x": -1.5,
+            "to_x": 2.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "kardi"
+        }
+      }
+    },
+    {
+      "narasi": "Satpam gedung menghadang langkah Kardi di depan pintu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "prop": "karung",
+            "x": -1,
+            "carry_prop": true
+          },
+          {
+            "id": "fajar",
+            "expression": "angry",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Jangan usir dia, dia orang tua saya!",
+        "gaya": "berteriak"
+      }
+    },
+    {
+      "narasi": "Ruangan wisuda mendadak senyap menatap kuli itu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "shy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "karung",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "walk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "kardi",
+        "text": "Maafkan paman, baju paman sangat kotor, Nak.",
+        "gaya": "malu"
+      }
+    },
+    {
+      "narasi": "Fajar berlari turun panggung dan langsung bersimpuh di lantai.",
+      "suasana": "sangat sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "cry",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.2
+          },
+          {
+            "id": "kardi",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Tanpa peluhmu, aku bukan siapa-siapa sekarang.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Seluruh isi ruangan berdiri memberi tepuk tangan paling meriah dengan haru.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.3
+          },
+          {
+            "id": "kardi",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "kardi"
+        }
+      }
+    },
+    {
+      "narasi": "Fajar mengalungkan selendang sarjananya ke leher kuli tua itu.",
+      "suasana": "sangat haru",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.2
+          },
+          {
+            "id": "kardi",
+            "expression": "crying",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Keberhasilan ini milik pundak paman yang perkasa.",
+        "gaya": "tulus"
+      }
+    },
+    {
+      "narasi": "Kardi mendekap erat Fajar dengan mata berlinang air mata.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "crying",
+            "action": "hug",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.1
+          },
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "hug",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "kardi"
+        }
+      },
+      "dialog": {
+        "speaker": "kardi",
+        "text": "Janji paman pada mendiang ayahmu telah lunas.",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Janji tulus yang ditebus kerja keras akan selalu berbuah kemuliaan. Jangan lupa like, subscribe, dan ikuti Mbah Dongeng.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kardi",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.4
+          },
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-06T14:09:27+07:00",
+  "published": {},
+  "updated": "2026-12-06T14:09:27+07:00",
+  "cek_naskah": [
+    "adegan 11: 'karung' disebut tapi tidak tampil"
+  ]
+}

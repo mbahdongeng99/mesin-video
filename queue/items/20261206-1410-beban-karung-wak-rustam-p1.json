@@ -1,0 +1,693 @@
+{
+  "id": "20261206-1410-beban-karung-wak-rustam-p1",
+  "series": "20261206-1410-beban-karung-wak-rustam",
+  "format": "animasi",
+  "judul": "Beban Karung Wak Rustam",
+  "genre": "Drama Kehidupan",
+  "moral": "Pengorbanan sejati tidak butuh pengakuan, karena ketulusan janji melampaui beratnya beban hidup.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa kuli tua ini rela dihina pelit demi anak sahabatnya?",
+  "konteks": "Wak Rustam menanggung rahasia besar di balik punggung bungkuknya demi masa depan anak yatim.",
+  "pertanyaan_komentar": "Pernahkah kamu berkorban demi janji kepada orang yang sudah tiada?",
+  "judul_youtube": "Beban Karung Wak Rustam",
+  "tags": [
+    "kisahnyata",
+    "mbahdongeng",
+    "haru",
+    "inspirasi",
+    "pengorbanan"
+  ],
+  "cast": {
+    "rustam": {
+      "age": "old",
+      "gender": "male",
+      "hair": "short",
+      "hat": "peci",
+      "skin": "#9b6943",
+      "shirt": "#4a5568",
+      "pants": "#2d3748",
+      "batik": false,
+      "beard": true,
+      "hairColor": "#cbd5e1",
+      "mustache": true,
+      "scarf": "#94a3b8"
+    },
+    "dani": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#b07d56",
+      "shirt": "#1d4ed8",
+      "pants": "#1e293b",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#0f172a",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Dani tersungkur di lantai semen sambil memeluk sebuah amplop cokelat kusam.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dani",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dani"
+        }
+      },
+      "dialog": {
+        "speaker": "dani",
+        "text": "Ternyata selama ini Wak memikul semuanya sendiri.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari dinginnya subuh di pasar induk yang becek.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 45,
+            "prop": "karung",
+            "x": -2.5786523955601275e-14,
+            "to_x": 3.9999999999999742,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Punggung Wak Rustam yang ringkih kembali menggendong karung beras seberat lima puluh kilo.",
+      "suasana": "berat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "sad",
+            "action": "carry",
+            "facing": 0,
+            "prop": "karung",
+            "x": -0.8
+          },
+          {
+            "id": "dani",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rustam"
+        }
+      }
+    },
+    {
+      "narasi": "Dani yang membantu di pasar merasa iba melihat tubuh tua itu terus dipaksa.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dani",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -40,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "rustam",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 40,
+            "prop": "karung",
+            "x": -0.8,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "dani"
+        }
+      },
+      "dialog": {
+        "speaker": "dani",
+        "text": "Istirahat dulu, Wak. Punggungmu sudah gemetar.",
+        "gaya": "cemas"
+      }
+    },
+    {
+      "narasi": "Namun orang tua itu hanya menggeleng dan menyeka peluh di dahinya.",
+      "suasana": "tegar",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": 30,
+            "prop": "karung",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "dani",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "rustam",
+        "text": "Satu karung lagi, Le. Hari masih panjang.",
+        "gaya": "tenang"
+      }
+    },
+    {
+      "narasi": "Banyak pedagang mencibir Wak Rustam sebagai orang tua kikir yang rakus upah.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "sad",
+            "action": "walk",
+            "facing": 45,
+            "prop": "karung",
+            "x": -1.5,
+            "to_x": 2.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "rustam"
+        }
+      }
+    },
+    {
+      "narasi": "Sebab tiap makan siang, ia cuma memakan sepotong ubi rebus dingin.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 20,
+            "prop": "karung",
+            "x": -0.5
+          },
+          {
+            "id": "dani",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -20,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "dani",
+        "text": "Untuk apa Wak kumpulkan uang sampai menahan lapar begini?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Wak Rustam hanya tersenyum tipis tanpa menjawab sepatah kata pun.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "karung",
+            "x": -0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "dani",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "rustam",
+        "text": "Nanti kamu juga tahu, Le.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Sore itu, hujan deras mengguyur jalanan gang sempit dekat pasar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 45,
+            "prop": "karung",
+            "x": -1,
+            "to_x": 3,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Langkah kaki Wak Rustam terpeleset lumpur, tubuh rentanya ambruk bersama karung beras.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "karung",
+            "x": -0.5
+          },
+          {
+            "id": "dani",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": -45,
+            "prop": "none",
+            "x": 2.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "dani",
+        "text": "Wak Rustam! Ya Allah, bertahanlah Wak!",
+        "gaya": "berteriak panik"
+      }
+    },
+    {
+      "narasi": "Dani membopong kakek itu menuju rumah petak sederhananya di ujung gang.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "dense_village",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "dani",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 45,
+            "prop": "none",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "dani"
+        }
+      }
+    },
+    {
+      "narasi": "Di atas bale bambu, nafas Wak Rustam tersengal menahan sakit di dadanya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "dani",
+            "expression": "worried",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rustam"
+        }
+      }
+    },
+    {
+      "narasi": "Dengan tangan gemetar, sang kakek menunjuk tas kain lusuh di sudut meja.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "neutral",
+            "action": "point",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "dani",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "rustam",
+        "text": "Ambil tas itu, Dani. Buka amplop di dalamnya.",
+        "gaya": "berbisik lemah"
+      }
+    },
+    {
+      "narasi": "Saat membuka isi amplop, mata Dani langsung berkaca-kaca membaca surat tebusan itu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dani",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.5
+          },
+          {
+            "id": "rustam",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "extreme_close",
+          "move": "static",
+          "target": "dani"
+        }
+      },
+      "dialog": {
+        "speaker": "dani",
+        "text": "Ini pelunasan utang rumah sakit almarhum bapak saya?",
+        "gaya": "terisak kaget"
+      }
+    },
+    {
+      "narasi": "Tiga tahun lalu, ayah Dani meninggal dan ijazah sekolah Dani tertahan sebagai jaminan utang.",
+      "suasana": "pilu",
+      "shot": {
+        "setting": "school",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "dani",
+            "expression": "crying",
+            "action": "sit",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "rustam",
+        "text": "Aku sudah berjanji pada bapakmu sebelum dia tiada.",
+        "gaya": "tulus"
+      }
+    },
+    {
+      "narasi": "Dani menangis sejadi-jadinya dan mencium telapak tangan kasar sahabat ayahnya itu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dani",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "rustam",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "dani",
+        "text": "Maafkan Dani, Wak. Dani sempat mengira Wak pelit.",
+        "gaya": "penuh haru"
+      }
+    },
+    {
+      "narasi": "Kini Dani bisa mengambil ijazahnya dan melamar pekerjaan yang layak di kota.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dani",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "tas",
+            "x": 0,
+            "to_x": 4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "dani"
+        }
+      }
+    },
+    {
+      "narasi": "Wak Rustam berdiri tegak di depan lorong pasar, memandang pemuda itu dengan bangga.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "karung",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "rustam"
+        }
+      },
+      "dialog": {
+        "speaker": "rustam",
+        "text": "Terbanglah tinggi, Le. Beban bapakmu sudah lunas.",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Kebaikan yang tulus tak pernah meminta puji, ia bekerja dalam senyap demi menepati janji.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "happy",
+            "action": "work",
+            "facing": 0,
+            "prop": "karung",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "rustam"
+        }
+      }
+    },
+    {
+      "narasi": "Ketulusan hati selalu abadi. Tekan suka, langganan, dan ikuti Mbah Dongeng untuk cerita bermakna lainnya.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "house_front",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rustam",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "karung",
+            "x": -0.5
+          },
+          {
+            "id": "dani",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-06T14:10:20+07:00",
+  "published": {},
+  "updated": "2026-12-06T14:10:20+07:00"
+}

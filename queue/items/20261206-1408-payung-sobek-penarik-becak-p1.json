@@ -1,0 +1,695 @@
+{
+  "id": "20261206-1408-payung-sobek-penarik-becak-p1",
+  "series": "20261206-1408-payung-sobek-penarik-becak",
+  "format": "animasi",
+  "judul": "Payung Sobek Penarik Becak",
+  "genre": "Drama Kehidupan",
+  "moral": "Kebaikan yang ditanam dengan tulus tanpa pamrih kelak akan kembali menjadi penolong saat kita berada di titik terendah.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa kakek penarik becak ini rela menggigil kehujanan demi tas milik orang asing?",
+  "konteks": "Pengorbanan tulus Pak Karyo menyelamatkan masa depan seorang pemuda di tengah badai.",
+  "pertanyaan_komentar": "Pernahkah kebaikan kecil yang kamu lakukan dibalas berkali lipat di kemudian hari?",
+  "judul_youtube": "Payung Sobek Penarik Becak",
+  "tags": [
+    "kisahnyata",
+    "inspirasi",
+    "kebaikantanpapamrih",
+    "haru"
+  ],
+  "cast": {
+    "pakkaryo": {
+      "age": "old",
+      "gender": "male",
+      "hair": "short",
+      "hat": "caping",
+      "skin": "#b87333",
+      "shirt": "#3d5a80",
+      "pants": "#293241",
+      "batik": false,
+      "beard": false,
+      "mustache": true
+    },
+    "bagus": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0ac69",
+      "shirt": "#98c1d9",
+      "pants": "#1d3557",
+      "batik": false,
+      "beard": false,
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Pak Karyo menggigil basah kuyup di trotoar jalan raya, memeluk erat tas kerja milik seorang pemuda asing. Napas kakek tua itu terengah di balik derasnya hujan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.8
+          },
+          {
+            "id": "bagus",
+            "expression": "surprised",
+            "action": "hug",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "pakkaryo"
+        }
+      },
+      "dialog": {
+        "speaker": "pakkaryo",
+        "text": "Tenang Mas, berkas pentingmu aman di dalam plastik ini.",
+        "gaya": "terengah"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari sore kelabu di sudut pasar induk yang riuh. Pak Karyo duduk sabar menanti penumpang yang tak kunjung datang.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Langit mendadak gelap gulita disusul petir yang menyambar kencang. Hujan deras tumpah seketika, membubarkan kerumunan pasar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 0,
+            "prop": "payung",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Dari kejauhan, seorang pemuda berlari panik sambil mendekap ranselnya erat-erat. Pemuda itu tersandung di depan warung dan jatuh terkapar.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Tolong, dokumen beasiswa saya tidak boleh basah!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Pak Karyo bergegas menghampiri pemuda malang itu tanpa memedulikan tubuhnya sendiri. Ia memayungi Bagus dengan payung usangnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "prop": "payung",
+            "x": -1.5
+          },
+          {
+            "id": "bagus",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "pakkaryo"
+        }
+      },
+      "dialog": {
+        "speaker": "pakkaryo",
+        "text": "Ayo naik becak saya, Mas, biar saya antar.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Genangan air di jalan raya semakin meninggi menenggelamkan roda becak. Kakek tua itu terpaksa turun dan mendorong becak sekuat tenaga.",
+      "suasana": "berat",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 45,
+            "prop": "none",
+            "x": -1.2
+          },
+          {
+            "id": "bagus",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Tiba-tiba angin puting merobek payung terpal becak hingga patah. Air hujan langsung menghujam Bagus dan tas ranselnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.2
+          },
+          {
+            "id": "pakkaryo",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Pak, berkas saya bisa hancur semua!",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Tanpa ragu, Pak Karyo melepas baju luarnya dan membungkus tas Bagus rapat-rapat. Kulit keriput sang kakek bergetar hebat dihantam dingin malam.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 30,
+            "prop": "tas",
+            "x": -0.5
+          },
+          {
+            "id": "bagus",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "pakkaryo"
+        }
+      },
+      "dialog": {
+        "speaker": "pakkaryo",
+        "text": "Biar badan saya yang basah, masa depanmu jangan.",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Mereka akhirnya tiba di pelataran gedung universitas di pusat kota. Bagus memeriksa tasnya dengan tangan gemetar penuh harap.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "city",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "pick_up",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.6
+          },
+          {
+            "id": "pakkaryo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Semuanya selamat, Pak! Terima kasih banyak!",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Bagus merogoh kantong celananya dan menyodorkan selembar uang sepuluh ribu rupiah. Matanya berkaca-kaca menatap uang kusut itu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "city",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "payung",
+            "x": 0.5
+          },
+          {
+            "id": "pakkaryo",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Maaf Pak, uang saya cuma tersisa segini.",
+        "gaya": "merendah"
+      }
+    },
+    {
+      "narasi": "Pak Karyo menggeleng pelan dan menolak uang itu dengan senyum tulus. Ia menepuk pundak Bagus dengan penuh kasih sayang.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "bagus",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "payung",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "pakkaryo"
+        }
+      },
+      "dialog": {
+        "speaker": "pakkaryo",
+        "text": "Simpan buat makanmu, Mas. Kejarlah cita-citamu sampai jadi.",
+        "gaya": "hangat"
+      }
+    },
+    {
+      "narasi": "Bagus tertegun memandangi punggung rapuh itu mengayuh becak menjauh. Ia bersumpah takkan pernah melupakan jasa sang kakek.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "city",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Tiga tahun telah berlalu sejak malam badai itu. Kini Pak Karyo semakin ringkih dan becak tuanya telah rusak parah tak bisa dipakai.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "pakkaryo"
+        }
+      }
+    },
+    {
+      "narasi": "Kakek tua itu duduk termenung di samping warung pasar menatap jalanan yang sibuk. Beras di rumahnya telah habis tak tersisa.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "pakkaryo"
+        }
+      },
+      "dialog": {
+        "speaker": "pakkaryo",
+        "text": "Gusti, beri hamba kekuatan mencari sesuap nasi hari ini.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Sebuah mobil hitam mengilap tiba-tiba menepi di depan warung. Seorang pria muda berpakaian rapi melangkah turun dengan tergesa-gesa.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": -30,
+            "prop": "payung",
+            "x": 1.5,
+            "to_x": 5.5
+          },
+          {
+            "id": "pakkaryo",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "bagus"
+        }
+      }
+    },
+    {
+      "narasi": "Pria itu langsung berlutut di tanah merangkul kaki Pak Karyo yang terbelalak kaget. Tatapan mata pemuda itu basah oleh air mata kerinduan.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "hug",
+            "facing": -30,
+            "prop": "payung",
+            "x": 0.2
+          },
+          {
+            "id": "pakkaryo",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Pak Karyo, ini saya, anak yang tasnya bapak selamatkan.",
+        "gaya": "haru"
+      }
+    },
+    {
+      "narasi": "Dada Pak Karyo bergetar kencang saat menyadari siapa pemuda gagah di depannya. Rupanya Bagus kini telah menjadi insinyur sukses.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "crying",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          },
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "payung",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "pakkaryo"
+        }
+      },
+      "dialog": {
+        "speaker": "pakkaryo",
+        "text": "Ya Allah, kamu sudah sukses, Nak...",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Bagus menyerahkan sebuah kunci toko kelontong baru di tepi pasar beserta gerobak motor untuk Pak Karyo. Ia berjanji merawat sang kakek selamanya.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "gerobak",
+            "x": 0.4
+          },
+          {
+            "id": "pakkaryo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bagus"
+        }
+      },
+      "dialog": {
+        "speaker": "bagus",
+        "text": "Mulai hari ini, Bapak dan Ibu istirahat, giliran saya berbakti.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Warga pasar yang menyaksikan peristiwa itu menitikkan air mata haru. Doa dan keikhlasan kakek penarik becak itu akhirnya terjawab indah.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "bagus",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "payung",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Kebaikan yang ditanam dengan tulus tidak akan pernah lenyap ditelan waktu. Jangan lupa like, subscribe, dan follow Mbah Dongeng untuk kisah menyentuh lainnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pakkaryo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-06T14:08:15+07:00",
+  "published": {},
+  "updated": "2026-12-06T14:08:15+07:00",
+  "cek_naskah": [
+    "adegan 6: 'mendorong' tidak terlihat",
+    "adegan 7: 'payung' disebut tapi tidak tampil",
+    "'payung' (inti cerita) hanya tampil di 8 dari 20 adegan"
+  ]
+}
