@@ -238,7 +238,7 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     if total < min_seconds:            # too short: slow everything a little (never below 0.9x)
         stretch = max(0.9, total / min_seconds)
     elif total > max_seconds:          # too long for Shorts: speed up a little (at most 1.12x)
-        stretch = min(1.12, total / max_seconds)
+        stretch = min(1.15, total / max_seconds)
     audio = work / "voice_pad.wav"
     _ff(["-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", str(raw), "-af", f"atempo={stretch}", "-c:a", "pcm_s16le", str(audio)])
     if stretch != 1.0:

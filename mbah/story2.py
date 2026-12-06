@@ -68,7 +68,7 @@ GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang ber
 - Bahasa Indonesia sehari-hari yang sopan.
 
 STRUKTUR:
-- Durasi tiap part 2,5-3 menit (150-175 detik, TIDAK BOLEH lebih dari 3 menit). Tiap part 340-400 kata (narasi + dialog), 20-26 beat. Cerita lebih lengkap: konflik, perjuangan, titik balik, dan akhir yang menyentuh.
+- Durasi tiap part 2,5-3 menit (150-175 detik, TIDAK BOLEH lebih dari 3 menit). Tiap part 300-350 kata (narasi + dialog, JANGAN lebih dari 350), 18-22 beat. Cerita lebih lengkap: konflik, perjuangan, titik balik, dan akhir yang menyentuh.
 - 1 part jika cerita muat; 2-3 part HANYA jika memang panjang.
 - Part bukan terakhir: akhiri dengan cliffhanger + ajakan menunggu part berikutnya.
 - Part 2/3: beat pertama rangkuman 1 kalimat.
