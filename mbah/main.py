@@ -215,6 +215,47 @@ def publish_next():
     raise SystemExit(1)                     # failed run -> GitHub emails the account owner
 
 
+SLOTS_UTC = ((4, 15), (12, 15))     # 11:15 and 19:15 WIB
+
+
+def publish_slot():
+    """GitHub cron often starts late (once 77 min). Several early crons call this: the first one waits until the slot
+    time and posts; the others see the slot is done and stop. A slot is never posted twice."""
+    import datetime as dt
+    import json
+    from .common import QUEUE
+    now = dt.datetime.now(dt.timezone.utc)
+    cands = []
+    for day in (now.date() - dt.timedelta(days=1), now.date()):
+        for h, m in SLOTS_UTC:
+            t = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc)
+            if t - dt.timedelta(minutes=75) <= now <= t + dt.timedelta(hours=5):
+                cands.append(t)
+    if not cands:
+        print("Tidak ada slot dekat sekarang.")
+        return
+    slot = min(cands, key=lambda t: abs((t - now).total_seconds()))
+    key = slot.strftime("%Y-%m-%dT%H:%M")
+    f = QUEUE / "slots.json"
+    done = json.loads(f.read_text()) if f.exists() else {}
+    if key in done:
+        print("Slot", key, "sudah diposting:", done[key])
+        return
+    wait = (slot - now).total_seconds()
+    if wait > 0:
+        print(f"Menunggu {wait / 60:.0f} menit sampai slot {key} UTC")
+        time.sleep(wait)
+    before = {i["id"] for i in items() if i["state"] == "published"}
+    try:
+        publish_next()
+    finally:
+        new = [i["id"] for i in items() if i["state"] == "published" and i["id"] not in before]
+        if new:              # nothing posted: leave the slot open so a backup cron retries it
+            done[key] = new[0]
+            f.write_text(json.dumps(done, indent=1))
+        write_report()
+
+
 def probe():
     """Check which models this API key can use (free tier or paid). Writes queue/probe.json."""
     from . import gemini
@@ -297,6 +338,8 @@ def main(argv):
         if n < 2:
             print("PERINGATAN: stok video siap tayang kurang dari 2!")
             raise SystemExit(1)
+    elif cmd == "publish-slot":
+        publish_slot()
     elif cmd == "publish":
         try:
             publish_next()
