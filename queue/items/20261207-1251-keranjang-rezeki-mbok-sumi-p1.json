@@ -1,0 +1,493 @@
+{
+  "id": "20261207-1251-keranjang-rezeki-mbok-sumi-p1",
+  "series": "20261207-1251-keranjang-rezeki-mbok-sumi",
+  "format": "animasi",
+  "judul": "Keranjang Rezeki Mbok Sumi",
+  "genre": "Drama Haru",
+  "moral": "Ketulusan memaafkan dan pertolongan tulus mampu mengubah takdir seseorang menuju kemuliaan hidup.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa bos sukses bersujud di depan nenek penjual sayur keliling?",
+  "konteks": "Pertemuan haru seorang pengusaha sukses dengan pedagang sayur tua yang dulu melindunginya dari amukan massa saat mencuri karena lapar.",
+  "pertanyaan_komentar": "Pernahkah kebaikan orang asing mengubah hidupmu selamanya?",
+  "judul_youtube": "Bos Sukses Sujud di Kaki Penjual Sayur Pasar",
+  "tags": [
+    "mbahdongeng",
+    "kisahharu",
+    "ceritainspiratif",
+    "motivasihidup"
+  ],
+  "cast": {
+    "mbok_sumi": {
+      "age": "old",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#c49a6c",
+      "shirt": "#5c3a21",
+      "pants": "#2e221b",
+      "batik": true,
+      "hairColor": "#dedede"
+    },
+    "adi": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d4a373",
+      "shirt": "#1e3a8a",
+      "pants": "#1f2937",
+      "batik": false,
+      "hairColor": "#1a1a1a"
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Di tengah riuhnya pasar becek, seorang pria berdasi tiba-tiba berlutut memeluk kaki keriput seorang nenek tua.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "surprised",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": -0.5
+          },
+          {
+            "id": "adi",
+            "expression": "crying",
+            "action": "cry",
+            "prop": "keranjang",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "adi"
+        }
+      }
+    },
+    {
+      "narasi": "Orang-orang ternganga heran melihat pemuda sukses itu meneteskan air mata.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "crying",
+            "action": "talk",
+            "prop": "keranjang",
+            "x": 0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "mbok_sumi",
+            "expression": "surprised",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "adi"
+        }
+      },
+      "dialog": {
+        "speaker": "adi",
+        "text": "Mbok, ini saya... anak pencuri sepuluh tahun lalu.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal sepuluh tahun silam, saat pasar ini masih membakar amarah warga.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "worried",
+            "action": "look_around",
+            "prop": "keranjang",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Kala itu, Adi yang kelaparan nekat menyambar dompet pedagang dan lari terbirit-birit.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "nervous",
+            "action": "walk",
+            "prop": "keranjang",
+            "x": -2.5,
+            "to_x": 1.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "adi"
+        }
+      }
+    },
+    {
+      "narasi": "Terpojok di gang sempit, Adi gemetar ketakutan saat warga berteriak memburu maling.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "crying",
+            "action": "cry",
+            "prop": "keranjang",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "adi"
+        }
+      },
+      "dialog": {
+        "speaker": "adi",
+        "text": "Tolong, ampuni saya! Saya hanya lapar!",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Mbok Sumi yang lewat memanggul keranjangnya langsung menarik tubuh anak itu ke balik punggungnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": -0.4
+          },
+          {
+            "id": "adi",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": 0.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "mbok_sumi"
+        }
+      },
+      "dialog": {
+        "speaker": "mbok_sumi",
+        "text": "Berhenti! Dia anak saya, jangan ada yang main hakim sendiri!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Setelah warga bubar, Mbok Sumi membawa Adi ke warung dan membelikannya sepiring nasi hangat.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "calm",
+            "action": "sit",
+            "prop": "keranjang",
+            "x": -0.8
+          },
+          {
+            "id": "adi",
+            "expression": "sad",
+            "action": "sit",
+            "prop": "keranjang",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "mbok_sumi",
+        "text": "Makanlah, Nak. Jangan pernah mencuri lagi demi perutmu.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Sambil menelan air mata, Adi berjanji tak akan pernah lagi menyentuh barang haram.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "crying",
+            "action": "talk",
+            "prop": "keranjang",
+            "x": 0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "mbok_sumi",
+            "expression": "calm",
+            "action": "sit",
+            "prop": "keranjang",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "adi"
+        }
+      },
+      "dialog": {
+        "speaker": "adi",
+        "text": "Saya janji, Mbok... saya akan jadi orang jujur.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Mbok Sumi bahkan merogoh upah sayurnya yang pas-pasan ke dalam genggaman tangan Adi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "keranjang",
+            "x": -0.6
+          },
+          {
+            "id": "adi",
+            "expression": "sad",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": 0.6,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mbok_sumi"
+        }
+      },
+      "dialog": {
+        "speaker": "mbok_sumi",
+        "text": "Ini ongkos ke kota. Cari kerja halal di sana.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Sepuluh tahun berganti, Mbok Sumi tetap setia menjajakan sayuran dengan keranjang anyamannya.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "calm",
+            "action": "walk",
+            "prop": "keranjang",
+            "x": -1.2,
+            "to_x": 2.8,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "mbok_sumi",
+          "prop": "keranjang"
+        }
+      }
+    },
+    {
+      "narasi": "Hingga hari itu tiba, seorang pria berkemeja rapi menghentikan langkah renta sang nenek.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "happy",
+            "action": "walk",
+            "prop": "keranjang",
+            "x": 1.8,
+            "to_x": 5.8,
+            "carry_prop": true
+          },
+          {
+            "id": "mbok_sumi",
+            "expression": "surprised",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Nenek tua itu mengusap wajah Adi yang kini telah menjadi pengusaha sukses di ibu kota.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mbok_sumi",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "keranjang",
+            "x": -0.4
+          },
+          {
+            "id": "adi",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": 0.4,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "mbok_sumi"
+        }
+      },
+      "dialog": {
+        "speaker": "mbok_sumi",
+        "text": "Gusti mberkahi, kamu benar-benar menepati janjimu, Le.",
+        "gaya": "terharu"
+      }
+    },
+    {
+      "narasi": "Adi menggenggam keranjang usang itu, berjanji memboyong sang nenek hidup bahagia bersamanya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "determined",
+            "action": "talk",
+            "prop": "keranjang",
+            "x": 0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "mbok_sumi",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "adi"
+        }
+      },
+      "dialog": {
+        "speaker": "adi",
+        "text": "Sekarang giliran saya merawat Mbok selamanya.",
+        "gaya": "yakin"
+      }
+    },
+    {
+      "narasi": "Ketulusan memaafkan dan sebutir kebaikan mampu menyelamatkan masa depan seseorang dari jurang kehancuran. Suka kisah ini? Yuk like, subscribe, dan ikuti Mbah Dongeng untuk cerita bermakna lainnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "adi",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": 0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "mbok_sumi",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "keranjang",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-07T12:51:22+07:00",
+  "published": {},
+  "updated": "2026-12-07T12:54:29+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}

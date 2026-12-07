@@ -1,0 +1,527 @@
+{
+  "id": "20261207-1247-kotak-perkakas-mas-yanto-p1",
+  "series": "20261207-1247-kotak-perkakas-mas-yanto",
+  "format": "animasi",
+  "judul": "Kotak Perkakas Mas Yanto",
+  "genre": "Drama Kehidupan",
+  "moral": "Kebaikan tulus tanpa pamrih adalah benih berkah yang kelak akan tumbuh menolong kita di saat paling terpuruk.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apakah pertolongan tulus tanpa pamrih bisa menyelamatkan hidup kita bertahun-tahun kemudian?",
+  "konteks": "Kisah seorang montir keliling yang menolong pemuda terlunta-lunta hingga menuai pertolongan tak terduga.",
+  "pertanyaan_komentar": "Pernahkah kamu ditolong oleh orang asing di saat paling sulit? Tulis ceritamu di kolom komentar ya!",
+  "judul_youtube": "Kotak Perkakas Mas Yanto dan Balas Budi",
+  "tags": [
+    "kisahnyata",
+    "inspiratif",
+    "mbahdongeng",
+    "kebaikantulus",
+    "drama"
+  ],
+  "cast": {
+    "yanto": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "hat": "peci",
+      "skin": "#d29b73",
+      "shirt": "#4a6b82",
+      "pants": "#333333",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#1a1a1a",
+      "mustache": true
+    },
+    "ardi": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e8bc98",
+      "shirt": "#8b0000",
+      "pants": "#2c3e50",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#222222",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Air mata Yanto tumpah di teras rumah sakit. Ia mendekap kotak perkakas lusuhnya, tak berdaya ditagih biaya operasi istri tercinta.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "yanto"
+        }
+      },
+      "dialog": {
+        "speaker": "yanto",
+        "text": "Tolong, Pak, saya jaminkan kotak perkakas ini.",
+        "gaya": "menangis"
+      }
+    },
+    {
+      "narasi": "Tiba-tiba seorang pria berdasi merangkul pundaknya. Semua ini berawal dari sebuah malam dingin lima tahun silam.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "ardi",
+            "expression": "determined",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "ardi"
+        }
+      },
+      "dialog": {
+        "speaker": "ardi",
+        "text": "Biar saya lunasi semua biaya operasinya sekarang, Mas!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Malam itu, jalanan kota diguyur hujan sangat deras. Mas Yanto baru saja mengayuh sepeda tua hendak pulang.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -2.5,
+            "to_x": 1.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "yanto"
+        }
+      }
+    },
+    {
+      "narasi": "Di tepi jalan basah, seorang pemuda kurus duduk termenung di dekat motor tuanya yang mendadak mogok.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "ardi",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "ardi"
+        }
+      }
+    },
+    {
+      "narasi": "Yanto lekas berhenti lalu meletakkan kotak perkakas andalannya di aspal.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "to_x": 3.2,
+            "carry_prop": true
+          },
+          {
+            "id": "ardi",
+            "expression": "sad",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "yanto"
+        }
+      },
+      "dialog": {
+        "speaker": "yanto",
+        "text": "Kenapa motornya, Mas? Biar saya periksa dulu ya.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Pemuda bernama Ardi itu menggeleng pasrah sambil menatap dompetnya yang kosong.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "ardi",
+            "expression": "crying",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "ardi"
+        }
+      },
+      "dialog": {
+        "speaker": "ardi",
+        "text": "Saya baru kena copet, Mas, tidak punya uang.",
+        "gaya": "putus asa"
+      }
+    },
+    {
+      "narasi": "Yanto tersenyum ramah dan langsung membuka kotak perkakasnya tanpa ragu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "happy",
+            "action": "work",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.6
+          },
+          {
+            "id": "ardi",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "yanto"
+        }
+      },
+      "dialog": {
+        "speaker": "yanto",
+        "text": "Ongkos pikir belakangan, yang penting Mas bisa pulang.",
+        "gaya": "tulus"
+      }
+    },
+    {
+      "narasi": "Mereka menepi di warung tutup. Berjam-jam tangan Yanto belepotan oli dingin demi memperbaiki rantai yang patah.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "determined",
+            "action": "work",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "ardi",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "yanto"
+        }
+      }
+    },
+    {
+      "narasi": "Setelah mesin menyala kembali, Yanto justru menyodorkan selembar uang saku terakhirnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "ardi",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "yanto"
+        }
+      },
+      "dialog": {
+        "speaker": "yanto",
+        "text": "Ini buat beli bensin dan makan malam sampeyan.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Ardi terisak haru sembari menggenggam jemari kasar montir keliling itu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "calm",
+            "action": "cry",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "ardi",
+            "expression": "crying",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "ardi"
+        }
+      },
+      "dialog": {
+        "speaker": "ardi",
+        "text": "Suatu hari nanti, saya pasti membalas kebaikan Mas.",
+        "gaya": "terharu"
+      }
+    },
+    {
+      "narasi": "Waktu pun berganti, Ardi merantau hingga berhasil mendirikan bengkel besar di pusat kota metropolitan.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ardi",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": -2.0,
+            "to_x": 2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "ardi"
+        }
+      }
+    },
+    {
+      "narasi": "Tak disangka, takdir mempertemukan mereka kembali di rumah sakit saat Yanto di ujung keputusasaan.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.6,
+            "carry_prop": true
+          },
+          {
+            "id": "ardi",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "ardi"
+        }
+      },
+      "dialog": {
+        "speaker": "ardi",
+        "text": "Kebaikan Mas dulu menyelamatkan masa depan saya.",
+        "gaya": "sungguh-sungguh"
+      }
+    },
+    {
+      "narasi": "Operasi sang istri berhasil dan tangis duka Yanto berganti sujud syukur.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.3,
+            "carry_prop": true
+          },
+          {
+            "id": "ardi",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "pull_out",
+          "target": "yanto"
+        }
+      },
+      "dialog": {
+        "speaker": "yanto",
+        "text": "Terima kasih banyak, Nak Ardi, Allah membalasmu.",
+        "gaya": "bergetar penuh syukur"
+      }
+    },
+    {
+      "narasi": "Kebaikan tulus takkan pernah sia-sia karena pertolongan Tuhan selalu tepat waktu. Sukai video ini dan ikuti kisah Mbah Dongeng selanjutnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "yanto",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "ardi",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out",
+          "target": "yanto"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-07T12:47:55+07:00",
+  "published": {},
+  "updated": "2026-12-07T12:47:55+07:00",
+  "cek_naskah": [
+    "adegan 3: 'sepeda' disebut tapi tidak tampil"
+  ]
+}
