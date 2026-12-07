@@ -1,0 +1,569 @@
+{
+  "id": "20261208-0257-kotak-kue-mang-jaja-p1",
+  "series": "20261208-0257-kotak-kue-mang-jaja",
+  "format": "animasi",
+  "judul": "Kotak Kue Mang Jaja",
+  "genre": "Drama Kehidupan",
+  "moral": "Kebaikan tulus yang disemai di masa sulit takkan pernah sia-sia, melainkan berbuah keselamatan dan kemuliaan hidup.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa pria berjas mewah ini histeris memeluk kakek penjual kue di jalan?",
+  "konteks": "Pertemuan tak sengaja antara seorang pengusaha sukses dengan pedagang tua yang pernah menyelamatkan nyawanya.",
+  "pertanyaan_komentar": "Pernahkah kebaikan orang asing menyelamatkan hidupmu di saat terpuruk?",
+  "judul_youtube": "Balas Budi Kotak Kue Usang Mang Jaja",
+  "tags": [
+    "mbahdongeng",
+    "kisahharu",
+    "balasbudi",
+    "inspirasikehidupan",
+    "ceritapendek"
+  ],
+  "cast": {
+    "jaja": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#d19f78",
+      "shirt": "#5c6bc0",
+      "pants": "#424242",
+      "batik": false,
+      "beard": false,
+      "hairColor": "#b0bec5",
+      "mustache": true
+    },
+    "bima": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e2b38a",
+      "shirt": "#37474f",
+      "pants": "#263238",
+      "batik": true,
+      "beard": false,
+      "hairColor": "#212121",
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Seorang kakek terkapar di trotoar jalan ramai dengan kotak dagangan pecah berantakan.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "bima",
+            "expression": "crying",
+            "action": "hug",
+            "facing": 30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Mang Jaja! Bertahanlah, Mang! Ini Bima!",
+        "gaya": "histeris"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal sepuluh tahun lalu, saat Mang Jaja masih keliling memikul kuenya.",
+      "suasana": "nostalgia",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -2.5,
+            "to_x": 1.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "jaja"
+        }
+      }
+    },
+    {
+      "narasi": "Sore itu dingin menggigit. Di depan emperan warung, seorang pemuda duduk lunglai menahan lapar.",
+      "suasana": "iba",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "bima"
+        }
+      }
+    },
+    {
+      "narasi": "Bima baru saja tertipu dan sudah tiga hari tidak makan sesuap pun.",
+      "suasana": "getir",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Perutku sakit sekali, apakah aku sanggup bertahan hidup?",
+        "gaya": "lemas"
+      }
+    },
+    {
+      "narasi": "Mang Jaja yang melintas lekas menaruh kotak kuenya dan memberikan sepotong roti.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "bima",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "jaja"
+        }
+      },
+      "dialog": {
+        "speaker": "jaja",
+        "text": "Makanlah, Nak. Jangan biarkan lapar mematahkan semangatmu.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Sambil berlinang air mata, Bima memakan roti itu dengan sangat lahap.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "crying",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "jaja",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Terima kasih, Paman. Kelak pasti akan kubayar semua ini.",
+        "gaya": "terharu"
+      }
+    },
+    {
+      "narasi": "Mang Jaja tersenyum hangat dan menepuk bahu pemuda malang itu.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "bima",
+            "expression": "calm",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "jaja"
+        }
+      },
+      "dialog": {
+        "speaker": "jaja",
+        "text": "Tak usah dipikirkan. Cukup jadilah orang sukses yang baik hati.",
+        "gaya": "tenang"
+      }
+    },
+    {
+      "narasi": "Waktu berlalu cepat. Bima bekerja keras tanpa lelah hingga sukses menjadi pengusaha.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": -2,
+            "to_x": 2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "bima"
+        }
+      }
+    },
+    {
+      "narasi": "Suatu sore, mobil mewah Bima terhenti karena ada kerumunan kecelakaan di jalan raya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "bima"
+        }
+      }
+    },
+    {
+      "narasi": "Langkah Bima membeku saat melihat serpihan kotak kue usang yang amat ia kenal.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bima",
+          "prop": "kotak"
+        }
+      }
+    },
+    {
+      "narasi": "Bima menerobos warga dan histeris melihat kakek penolongnya terbaring bersimbah darah.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "worried",
+            "action": "phone",
+            "facing": 30,
+            "prop": "handphone",
+            "x": 0.5
+          },
+          {
+            "id": "jaja",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Cepat bawa mobilku, kita selamatkan paman ini sekarang!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Di rumah sakit mewah, Bima setia menemani hingga sang kakek siuman.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "calm",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "jaja"
+        }
+      }
+    },
+    {
+      "narasi": "Mang Jaja menatap bingung pria di samping ranjangnya.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "bima",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "jaja"
+        }
+      },
+      "dialog": {
+        "speaker": "jaja",
+        "text": "Siapa kamu, Nak? Kenapa mau menolong kakek miskin sepertiku?",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Bima menggenggam tangan keriput itu dengan penuh rasa hormat.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "jaja",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Aku anak kelaparan yang paman selamatkan sepuluh tahun lalu.",
+        "gaya": "tulus"
+      }
+    },
+    {
+      "narasi": "Kini Bima membelikan toko roti megah agar Mang Jaja hidup tenang.",
+      "suasana": "bahagia",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.5
+          },
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane",
+          "target": "jaja"
+        }
+      }
+    },
+    {
+      "narasi": "Kebaikan tulus selalu berbuah kemuliaan. Yuk like dan subscribe akun Mbah Dongeng sekarang!",
+      "suasana": "penutup",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "jaja",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.4,
+            "carry_prop": true
+          },
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "bima"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-08T02:57:59+07:00",
+  "published": {},
+  "updated": "2026-12-08T02:58:31+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}

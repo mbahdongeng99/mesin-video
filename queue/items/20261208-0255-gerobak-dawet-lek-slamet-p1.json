@@ -1,0 +1,517 @@
+{
+  "id": "20261208-0255-gerobak-dawet-lek-slamet-p1",
+  "series": "20261208-0255-gerobak-dawet-lek-slamet",
+  "format": "animasi",
+  "judul": "Gerobak Dawet Lek Slamet",
+  "genre": "Drama Kehidupan",
+  "moral": "Ketulusan menolong dan merawat sesama tanpa pamrih akan melahirkan berkah kemuliaan yang tak ternilai harganya.",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa pria kaya bermobil mewah ini tiba-tiba bersujud di depan gerobak dawet tua?",
+  "konteks": "Kisah haru penjual dawet miskin yang rela berkorban membesarkan anak yatim telantar.",
+  "pertanyaan_komentar": "Pernahkah kebaikan tulus yang kamu beri kembali menolongmu di saat tak terduga?",
+  "judul_youtube": "Air Mata di Balik Gerobak Dawet Lek Slamet",
+  "tags": [
+    "kisah nyata",
+    "inspirasi kehidupan",
+    "mbah dongeng",
+    "balas budi"
+  ],
+  "cast": {
+    "slamet": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "hat": "peci",
+      "skin": "#c68642",
+      "shirt": "#3b5360",
+      "pants": "#1f2937",
+      "batik": false,
+      "beard": false,
+      "mustache": true
+    },
+    "reza": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0ac69",
+      "shirt": "#1e3a5f",
+      "pants": "#0f172a",
+      "batik": false,
+      "beard": false,
+      "mustache": false
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Di tengah pasar ramai, pria perlente tiba-tiba bersujud di depan gerobak dawet Lek Slamet.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.8
+          },
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "cry",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "slamet"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Lek Slamet, tolong terima sembah terima kasih saya ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Suasana pasar hening seketika. Semua keajaiban ini berawal sepuluh tahun silam di gang perkampungan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.8
+          },
+          {
+            "id": "reza",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "slamet",
+        "text": "Berdirilah anak muda, kenapa bersujud di depanku?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Waktu itu, Reza kecil meringkuk kedinginan di emperan warung kumuh tanpa keluarga.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "crane",
+          "target": "reza"
+        }
+      }
+    },
+    {
+      "narasi": "Lek Slamet yang pulang mendorong gerobak dawet langsung berhenti dan menyodorkan bungkusan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.7,
+            "to_x": 3.3
+          },
+          {
+            "id": "reza",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "slamet"
+        }
+      },
+      "dialog": {
+        "speaker": "slamet",
+        "text": "Makanlah nasi ini, Nak, jangan biarkan perutmu kelaparan.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Reza menatap gemetar nasi hangat itu dengan mata basah menahan malu.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          },
+          {
+            "id": "slamet",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Tapi saya tidak punya uang sepeser pun, Paman.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Lek Slamet tersenyum teduh lalu merangkul pundak kurus bocah sebatang kara itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "happy",
+            "action": "hug",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.2
+          },
+          {
+            "id": "reza",
+            "expression": "sad",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "slamet",
+        "text": "Kebaikan yang ikhlas tidak pernah menuntut bayaran, makanlah.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Sejak malam itu, Lek Slamet bekerja membanting tulang demi menyekolahkan Reza.",
+      "suasana": "penuh semangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "slamet"
+        }
+      }
+    },
+    {
+      "narasi": "Di kamar sempit, Reza giat belajar di samping gerobak dawet tua pamannya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 0,
+            "prop": "buku",
+            "x": -0.5
+          },
+          {
+            "id": "slamet",
+            "expression": "happy",
+            "action": "work",
+            "facing": 30,
+            "prop": "ember",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Aku berjanji akan mengangkat derajat Paman suatu hari nanti.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Reza akhirnya lolos beasiswa kuliah arsitektur di ibu kota dengan gemilang.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.6
+          },
+          {
+            "id": "reza",
+            "expression": "happy",
+            "action": "carry",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "slamet"
+        }
+      },
+      "dialog": {
+        "speaker": "slamet",
+        "text": "Kejarlah cita-citamu, Le, doa paman selalu menyertaimu.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bertahun-tahun terlewati, Lek Slamet tetap setia berjualan tanpa pernah berharap balasan apa pun.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -1.2,
+            "to_x": 2.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "slamet"
+        }
+      }
+    },
+    {
+      "narasi": "Hingga sore itu, sebuah sedan mewah berhenti tepat di samping gerobak dawetnya.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "prop": "gerobak",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "slamet",
+          "prop": "gerobak"
+        }
+      }
+    },
+    {
+      "narasi": "Pria berjas rapi keluar menghampiri dan langsung mendekap tubuh rapuh sang penjual dawet.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "reza",
+            "expression": "crying",
+            "action": "hug",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          },
+          {
+            "id": "slamet",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.3,
+            "to_x": 3.7
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "reza"
+        }
+      },
+      "dialog": {
+        "speaker": "reza",
+        "text": "Ini aku Reza, Lek! Aku pulang untuk merawat Paman!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Lek Slamet menangis haru mendapati anak angkatnya kini telah menjadi orang sukses.",
+      "suasana": "bahagia",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 30,
+            "prop": "gerobak",
+            "x": -0.4
+          },
+          {
+            "id": "reza",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "slamet"
+        }
+      },
+      "dialog": {
+        "speaker": "slamet",
+        "text": "Alhamdulillah Gusti, kau telah menjadi orang yang sangat mulia!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Ketulusan merawat sesama takkan pernah sia-sia, melainkan berbuah kemuliaan abadi. Tekan tombol like dan subscribe akun Mbah Dongeng untuk kisah penuh hikmah berikutnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "slamet",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "gerobak",
+            "x": -0.4
+          },
+          {
+            "id": "reza",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-08T02:55:16+07:00",
+  "published": {},
+  "updated": "2026-12-08T02:55:16+07:00",
+  "cek_naskah": [
+    "adegan 8: 'gerobak' disebut tapi tidak tampil"
+  ]
+}
