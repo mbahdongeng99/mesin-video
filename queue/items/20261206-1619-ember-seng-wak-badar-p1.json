@@ -650,13 +650,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-06T16:19:22+07:00",
-  "published": {},
-  "updated": "2026-12-06T23:06:44+07:00",
+  "published": {
+    "youtube": {
+      "id": "7_XNDuHgrnM",
+      "url": "https://youtube.com/shorts/7_XNDuHgrnM",
+      "privacy": "public",
+      "upload_status": "uploaded"
+    },
+    "facebook": {
+      "id": "1534053398637684",
+      "url": "https://www.facebook.com/1411853605354264/videos/1534053398637684"
+    }
+  },
+  "updated": "2026-12-07T12:34:40+07:00",
   "cek_naskah": [
     "cocok"
   ],
   "duration": 156.3,
-  "ready_at": "2026-12-06T23:06:44+07:00"
+  "ready_at": "2026-12-06T23:06:44+07:00",
+  "published_day": "2026-12-07"
 }
