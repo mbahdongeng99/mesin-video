@@ -1,0 +1,447 @@
+{
+  "id": "20261208-2045-kenapa-mata-selalu-ngantuk-mes-p1",
+  "series": "20261208-2045-kenapa-mata-selalu-ngantuk-mes",
+  "format": "animasi",
+  "judul": "Kenapa Mata Selalu Ngantuk Meski Seharian Tidur?",
+  "genre": "edukasi",
+  "moral": "Kualitas tidur yang buruk membuat tubuh lelah sepanjang hari; jaga jam tidur agar pikiran segar dan tubuh sehat.",
+  "format_konten": "edukasi",
+  "topik_no": 71,
+  "topik": "Pentingnya kualitas tidur dan cara mengatasi insomnia",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa badan tetap lelah padahal sudah tidur delapan jam?",
+  "konteks": "Tono kebingungan karena selalu mengantuk di kelas meskipun merasa sudah tidur semalaman penuh.",
+  "pertanyaan_komentar": "Pukul berapa biasanya kalian mulai tidur malam?",
+  "judul_youtube": "Kenapa Sering Ngantuk Padahal Sudah Tidur Cukup?",
+  "thumb_teks": [
+    "SUDAH TIDUR",
+    "KOK MASIH",
+    "NGANTUK?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "tidur",
+    "kesehatan",
+    "tips",
+    "edukasi"
+  ],
+  "cast": {
+    "tono": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#3b82f6",
+      "pants": "#1e3a8a",
+      "hairColor": "#111827",
+      "outfit": "seragam_smp"
+    },
+    "doktersiti": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#fcd34d",
+      "shirt": "#ffffff",
+      "pants": "#047857",
+      "glasses": true,
+      "hairColor": "#1f2937",
+      "outfit": "dokter",
+      "skirt": true
+    },
+    "__objects": {
+      "otak": {
+        "nama": "Model Otak Manusia",
+        "kata": [
+          "otak",
+          "pikiran"
+        ],
+        "skala": "kecil",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.4
+            ],
+            "c": "#f472b6",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.5,
+              0.3,
+              0.4
+            ],
+            "c": "#db2777",
+            "p": [
+              0,
+              -0.1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "klinik": {
+        "nama": "Klinik Sehat",
+        "langit": "#e0f2fe",
+        "tanah": "#bae6fd",
+        "dalam_ruangan": true,
+        "dinding": "#f8fafc",
+        "jumlah": 1,
+        "benda": []
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kenapa mata terus mengantuk padahal rasanya sudah tidur lama?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "tono"
+        }
+      }
+    },
+    {
+      "narasi": "Tono menguap lebar di kelas, menatap bukunya dengan mata sayu.",
+      "suasana": "lelah",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "tono",
+        "text": "Duh, padahal aku sudah tidur semalaman, tapi kok tetap ngantuk ya?",
+        "gaya": "lemas"
+      }
+    },
+    {
+      "narasi": "Tono berjalan lesu sepulang sekolah menuju klinik kesehatan terdekat.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 30,
+            "prop": "tas",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "tono"
+        }
+      }
+    },
+    {
+      "narasi": "Ia bertemu Dokter Siti yang sedang tersenyum ramah di depan ruangannya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "doktersiti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Dokter Siti mendengarkan keluhan Tono dengan penuh perhatian.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "doktersiti",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "tono",
+        "text": "Dok, kenapa tidur lama tapi bangunnya tetap tidak segar?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Dokter Siti mengambil model otak kecil dan menjelaskan alasannya.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "doktersiti",
+            "expression": "happy",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "obj:otak",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "doktersiti",
+          "prop": "obj:otak"
+        }
+      }
+    },
+    {
+      "narasi": "Dokter Siti menjelaskan bahwa kualitas tidur jauh lebih penting dari durasi.",
+      "suasana": "jelas",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "doktersiti",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": 0,
+            "prop": "obj:otak",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "doktersiti",
+        "text": "Bukan cuma soal lama waktu tidur, Tono. Kualitas tidurnya juga harus diperhatikan.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Tono mendengarkan dengan seksama penjelasan sang dokter.",
+      "suasana": "paham",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "doktersiti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "tono",
+        "text": "Oh begitu ya Dok, lalu bagaimana caranya agar tidur kita berkualitas?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Dokter Siti memberikan tips sederhana untuk mengatasi gangguan tidur.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "doktersiti",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "doktersiti",
+        "text": "Kurangi main ponsel sebelum tidur dan buat jadwal istirahat yang teratur.",
+        "gaya": "menasehati"
+      }
+    },
+    {
+      "narasi": "Tono mengangguk paham dan berterima kasih kepada Dokter Siti.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "doktersiti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Tidurlah yang cukup dan berkualitas agar tubuh kembali bugar setiap hari.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan fakta menarik lainnya, subscribe Mbah Dongeng ya!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-08T20:45:41+07:00",
+  "published": {},
+  "updated": "2026-12-08T20:46:21+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}
