@@ -568,7 +568,7 @@
       "privacy": "public",
       "upload_status": "uploaded",
       "komentar": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"detai",
-      "thumbnail": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you"
+      "thumbnail": "ok"
     },
     "facebook": {
       "id": "1186168317274777",
@@ -576,7 +576,7 @@
       "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AD3OHFw-w3iTymu9oD7RB47\"}}"
     }
   },
-  "updated": "2026-12-08T19:15:31+07:00",
+  "updated": "2026-12-08T19:37:26+07:00",
   "cek_naskah": [
     "cocok"
   ],
