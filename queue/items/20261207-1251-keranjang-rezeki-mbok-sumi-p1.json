@@ -483,14 +483,14 @@
       }
     }
   ],
-  "state": "tahan",
+  "state": "approved",
   "created": "2026-12-07T12:51:22+07:00",
   "published": {},
-  "updated": "2026-12-08T10:28:46+07:00",
+  "updated": "2026-12-08T10:40:27+07:00",
   "cek_naskah": [
     "cocok"
   ],
-  "duration": 128.1,
-  "ready_at": "2026-12-07T13:04:42+07:00",
+  "duration": 120.3,
+  "ready_at": "2026-12-08T10:40:27+07:00",
   "catatan": "Ditahan 8 Des: dialog dibuat dengan cara lama (label nama bisa terbaca, subtitle perkiraan). Render ulang dulu."
 }
