@@ -1,0 +1,107 @@
+{
+  "taken": "2026-12-09T06:37:31+07:00",
+  "youtube": {
+    "channel": {
+      "subscribers": 12,
+      "views": 8463,
+      "videos": 10
+    },
+    "videos": {
+      "q3fkENOwqNw": {
+        "title": "Kenapa Bos Kaya Ini Peluk Kakek Penjual Kue? #Shorts",
+        "published": "2026-12-08T12:15:35Z",
+        "duration_s": 114,
+        "privacy": "public",
+        "views": 1206,
+        "likes": 24,
+        "comments": 1
+      },
+      "JzltwHgfVsQ": {
+        "title": "Bos Sukses Sujud di Kaki Penjual Sayur Pasar #Shorts",
+        "published": "2026-12-08T04:15:33Z",
+        "duration_s": 121,
+        "privacy": "public",
+        "views": 1179,
+        "likes": 18,
+        "comments": 1
+      },
+      "corcOPqO48c": {
+        "title": "Tas Lusuh Pak Harun Meneteskan Air Mata #Shorts",
+        "published": "2026-12-07T12:15:35Z",
+        "duration_s": 158,
+        "privacy": "public",
+        "views": 1134,
+        "likes": 15,
+        "comments": 0
+      },
+      "7_XNDuHgrnM": {
+        "title": "Ember Seng Wak Badar: Air Mata di Pasar Becek #Shorts",
+        "published": "2026-12-07T05:34:27Z",
+        "duration_s": 157,
+        "privacy": "public",
+        "views": 1174,
+        "likes": 32,
+        "comments": 0
+      },
+      "V26zUZfDutg": {
+        "title": "Beban Karung Wak Rustam #Shorts",
+        "published": "2026-12-06T13:12:10Z",
+        "duration_s": 155,
+        "privacy": "public",
+        "views": 1211,
+        "likes": 23,
+        "comments": 0
+      },
+      "LWDFF0AL7Jk": {
+        "title": "Kotak Kayu Paman Jaya: Pengorbanan Tak Ternilai #Shorts",
+        "published": "2026-12-06T11:45:02Z",
+        "duration_s": 175,
+        "privacy": "public",
+        "views": 3,
+        "likes": 1,
+        "comments": 0
+      },
+      "wNoOkhrXaic": {
+        "title": "Keringat Kejujuran Pak Surya Bikin Terharu! #Shorts",
+        "published": "2026-12-06T08:27:26Z",
+        "duration_s": 81,
+        "privacy": "public",
+        "views": 1263,
+        "likes": 13,
+        "comments": 0
+      },
+      "t3ppJxbXVBw": {
+        "title": "Kotak Kayu Paman Jaya: Pengorbanan Tak Ternilai #Shorts",
+        "published": "2026-12-06T05:04:21Z",
+        "duration_s": 193,
+        "privacy": "public",
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
+      "nrt51QJQ8bo": {
+        "title": "Penyesalan Terbesar Anak Penjual Bakso Keliling #Shorts",
+        "published": "2026-12-05T17:51:09Z",
+        "duration_s": 92,
+        "privacy": "public",
+        "views": 1203,
+        "likes": 17,
+        "comments": 0
+      },
+      "FxUZSa23fS8": {
+        "title": "Tangis Pria Berdasi di Depan Gubuk Kakek #Shorts",
+        "published": "2026-12-04T08:06:47Z",
+        "duration_s": 104,
+        "privacy": "public",
+        "views": 1294,
+        "likes": 20,
+        "comments": 0
+      }
+    }
+  },
+  "errors": {
+    "youtube_analytics": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 953686685186 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=953686685186 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"error",
+    "facebook_page": "400: {\"message\": \"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"AzWALEO6GPPDPKZrITIpW1B\"}",
+    "facebook": "400: {\"message\": \"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"A-9a3G7mOQUbtSN2s2eQEEa\"}"
+  }
+}
