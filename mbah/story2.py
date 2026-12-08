@@ -210,7 +210,7 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   + kawah merah menyala + asap abu-abu bulat; jantung = 2 bola merah + kerucut merah terbalik; bola sepak = bola putih + bola-bola kecil hitam).
   Di tiap beat: "objek" = id benda yang tampil; tokoh yang memegang benda kecil isi "pegang"; tokoh yang naik kendaraan isi "naik".
   Benda yang disebut naskah WAJIB tampil di beat itu.
-- camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk adegan pembuka tempat, dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
+- camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk memperkenalkan tempat (JANGAN di beat pertama: beat pertama langsung tokoh dan konfliknya), dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
 CAST: 2-4 tokoh, beragam (balita, anak, remaja/teen, dewasa muda, orang tua; laki-laki dan perempuan; badan biasa/kurus/gemuk; warna kulit
@@ -241,6 +241,12 @@ Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, 
 
 def _tidy(beats):
     """Keep the camera wide like the reference: at most 2 close shots, never back to back; dialogue from max 2 speakers."""
+    if beats:      # hook: the first beat opens on the characters, never a slow establishing shot (FB data: viewers leave at ~10 s)
+        cam0 = beats[0]["shot"]["camera"]
+        if cam0.get("move") in ("crane", "pan"):
+            cam0["move"] = "push_in"
+        if cam0.get("shot") == "wide":
+            cam0["shot"] = "medium"
     close, prev = 0, False
     for b in beats:
         cam = b["shot"]["camera"]

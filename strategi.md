@@ -16,3 +16,7 @@ Berlaku: 9 - 15 Des 2026. Dasar: laporan 8 Des (semua Shorts mentok 1,1-1,3 rb v
    dengan perkenalan tokoh. Jawaban/twist baru muncul di 20 persen terakhir video supaya orang menonton sampai habis.
 5. JUDUL. Hindari kata "menangis", "air mata", "bersujud", "terharu" di judul minggu ini (sudah terlalu sering); pakai pola
    "Kenapa ...?", "Apa jadinya kalau ...", "Ternyata ...", atau angka.
+6. RETENSI 10 DETIK PERTAMA (data Facebook 8 Des: rata-rata orang hanya menonton 6-13 detik dari video 2 menit, 5-11 persen).
+   Beat 1-3 adalah penentu: beat pertama langsung tokoh dengan ekspresi kuat di tengah konflik (bukan pemandangan tempat), beat 2-3
+   menambah ketegangan atau pertanyaan baru, perkenalan tokoh dan latar belakang baru boleh setelah detik 15. Setiap 15-20 detik ada
+   kejadian baru atau info baru supaya penonton tidak menggeser.
