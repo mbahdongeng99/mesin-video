@@ -1139,18 +1139,20 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-08T14:49:11+07:00",
   "published": {},
-  "updated": "2026-12-08T15:06:58+07:00",
+  "updated": "2026-12-08T15:18:07+07:00",
   "cek_naskah": [
     "cocok"
   ],
-  "duration": 119.4,
+  "duration": 115.0,
   "thumb_teks": [
     "GUNUNG MELETUS",
     "PAKAI BUMBU",
     "DAPUR?"
   ],
-  "thumb_label": "KOK BISA?"
+  "thumb_label": "KOK BISA?",
+  "thumb_t": 25.92,
+  "ready_at": "2026-12-08T15:18:07+07:00"
 }
