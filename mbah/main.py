@@ -374,6 +374,23 @@ def main(argv):
         res = {i: publish.comment_existing(get_item(i)) for i in argv[2:]}
         write_json(QUEUE / "uji_komentar.json", res)
         print(json.dumps(res, indent=1, ensure_ascii=False))
+    elif cmd == "thumbnail":         # set the packaging thumbnail on already published videos
+        import json
+        from . import kemasan
+        from .common import QUEUE, write_json
+        res = {}
+        for i in argv[2:]:
+            it = get_item(i)
+            try:
+                video = _download(it)
+                th = kemasan.thumbnail(it, video, video.parent / "thumb.jpg", video.parent / "thumb_frame.png")
+                res[i] = publish.thumbnail_existing(it, th)
+                it.setdefault("published", {}).setdefault("youtube", {})["thumbnail"] = res[i]
+                save_item(it)
+            except Exception as e:  # noqa: BLE001
+                res[i] = str(e)[:300]
+        write_json(QUEUE / "uji_thumbnail.json", res)
+        print(json.dumps(res, indent=1, ensure_ascii=False))
     elif cmd == "probe":
         probe()
     elif cmd == "meta-probe":

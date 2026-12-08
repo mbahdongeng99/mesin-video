@@ -5,6 +5,9 @@ on:
       item:
         description: "id video yang sudah tayang (boleh beberapa, pisah spasi)"
         required: true
+      aksi:
+        description: "komentar atau thumbnail"
+        default: "komentar"
 concurrency:
   group: mbah-state
   cancel-in-progress: false
@@ -19,17 +22,23 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
+      - if: inputs.aksi == 'thumbnail'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           ITEMS: ${{ inputs.item }}
-        run: python -m mbah.main komentar $ITEMS
-      - run: |
+          AKSI: ${{ inputs.aksi || 'komentar' }}
+        run: python -m mbah.main "$AKSI" $ITEMS
+      - env:
+          AKSI: ${{ inputs.aksi || 'komentar' }}
+        run: |
           git config user.name "mbah-bot"
           git config user.email "mbah-bot@users.noreply.github.com"
           git add queue
           git diff --cached --quiet && exit 0
-          git commit -qm "Uji komentar"
+          git commit -qm "Uji $AKSI"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

@@ -203,6 +203,17 @@ def facebook(cfg, item, video: Path, thumb: Path | None = None) -> dict:
 PLATFORMS = {"youtube": youtube, "instagram": instagram, "facebook": facebook}
 
 
+def thumbnail_existing(item, thumb) -> str:
+    """Set the custom thumbnail on an item that is already live on YouTube."""
+    yt = (item.get("published") or {}).get("youtube") or {}
+    if not yt.get("id"):
+        return "belum tayang di YouTube"
+    t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={yt['id']}",
+                      headers={"Authorization": f"Bearer {_yt_token()}", "Content-Type": "image/jpeg"},
+                      data=Path(thumb).read_bytes(), timeout=120)
+    return "ok" if t.ok else f"{t.status_code}: {t.text[:300]}"
+
+
 def comment_existing(item) -> dict:
     """Post Mbah's question as a comment on an item that is already live (test of the comment permissions)."""
     out = {}
