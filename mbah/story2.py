@@ -79,12 +79,36 @@ def pick_format(recent_formats: list[str]) -> str:
     return min(FORMATS, key=lambda f: (last.count(f), max([i for i, x in enumerate(last) if x == f] or [-1])))
 
 
-def prompt(recent: list[str], fmt: str = "inspiratif") -> str:
+SENSITIF = """TOPIK SENSITIF (kesehatan, mental, keuangan, zat berbahaya): fakta harus benar menurut pengetahuan umum yang
+diterima ahli, bahasa aman untuk semua umur, beri saran umum saja, tidak menyebut merek/produk, tidak menyarankan membeli
+investasi tertentu, dan sarankan menghubungi tenaga ahli (dokter, psikolog, konselor keuangan) bila perlu."""
+
+
+def pick_topic(done: list[dict]):
+    """Jo's topic bank (topics.yaml): the active topic used least, preferring a format different from the last video."""
+    import yaml
+    from .common import ROOT
+    f = ROOT / "topics.yaml"
+    if not f.exists():
+        return None
+    bank = [t for t in yaml.safe_load(f.read_text()) if t.get("status") == "aktif"]
+    used = {}
+    for i in done:
+        if i.get("topik_no"):
+            used[i["topik_no"]] = used.get(i["topik_no"], 0) + 1
+    last_fmt = next((i.get("format_konten") for i in reversed(done) if i.get("format_konten")), None)
+    last_seen = {i.get("topik_no"): k for k, i in enumerate(done) if i.get("topik_no")}
+    return min(bank, key=lambda t: (used.get(t["no"], 0), t["format"] == last_fmt, last_seen.get(t["no"], -1), (t["no"] * 37) % 101))
+
+
+def prompt(recent: list[str], fmt: str = "inspiratif", topic: dict | None = None) -> str:
     avoid = "\n".join(f"- {t}" for t in recent) or "- (belum ada)"
     return f"""Kamu penulis video pendek viral untuk akun "Mbah Dongeng" (YouTube Shorts, Reels).
 Buat SATU naskah ORISINAL (bukan dongeng terkenal). Latar Indonesia sehari-hari (desa, kota, pasar, sekolah, pelabuhan,
 perantauan). Tokoh BERAGAM usia, gender, dan profesi; jangan selalu bapak/ibu tua dan anaknya.
 {FORMATS[fmt]}
+{f"TOPIK WAJIB video ini: {topic['topik']}." + (f" Arahan: {topic['catatan']}." if topic.get('catatan') else "") + " Kemas topik ini jadi cerita bergaya Mbah Dongeng dengan tokoh beragam, dan peragakan hanya dengan tempat, orang, dan benda yang tersedia." if topic else ""}
+{SENSITIF if topic and "SENSITIF" in (topic.get("catatan") or "") else ""}
 Jangan mirip judul/tema yang sudah dipakai:
 {avoid}
 
@@ -142,11 +166,12 @@ def _tidy(beats):
 def write_story(cfg) -> list[dict]:
     done = sorted(items(), key=lambda x: x["created"])
     recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in done][-20:]
-    fmt = pick_format([i.get("format_konten", "inspiratif") for i in done])
-    print("Format konten:", fmt)
+    topic = pick_topic(done)
+    fmt = topic["format"] if topic and topic["format"] in FORMATS else pick_format([i.get("format_konten", "inspiratif") for i in done])
+    print("Format konten:", fmt, "| topik:", topic and topic["topik"])
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
-        data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt), SCHEMA)
+        data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), SCHEMA)
         parts = data.get("parts") or []
         if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
             break
@@ -182,6 +207,7 @@ def write_story(cfg) -> list[dict]:
         item = {
             "id": f"{stamp}-{slug}-p{idx}", "series": f"{stamp}-{slug}", "format": "animasi",
             "judul": data["judul"], "genre": data["genre"], "moral": data["moral"], "format_konten": fmt,
+            **({"topik_no": topic["no"], "topik": topic["topik"]} if topic else {}),
             "part": idx, "parts": len(parts), "hook": p["hook"], "konteks": p["konteks"],
             "pertanyaan_komentar": p["pertanyaan_komentar"], "judul_youtube": p["judul_youtube"][:60],
             "tags": p["tags"][:5], "cast": cast, "beats": beats,

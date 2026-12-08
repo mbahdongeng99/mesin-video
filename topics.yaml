@@ -1,0 +1,488 @@
+# Bank topik dari Jo (8 Des 2026). status: aktif | nanti (butuh visual baru) | lewati (tidak cocok short otomatis)
+- 'no': 1
+  topik: Cara kerja organ tubuh manusia
+  format: edukasi
+  status: nanti
+  catatan: butuh visual organ
+- 'no': 2
+  topik: Fenomena alam dan bencana (gunung meletus, tsunami, gerhana)
+  format: edukasi
+  status: nanti
+  catatan: butuh visual gunung/tsunami/gerhana
+- 'no': 3
+  topik: Sistem tata surya dan luar angkasa
+  format: edukasi
+  status: nanti
+  catatan: butuh visual planet
+- 'no': 4
+  topik: Evolusi dan kehidupan dinosaurus
+  format: edukasi
+  status: nanti
+  catatan: butuh visual dinosaurus
+- 'no': 5
+  topik: Cara kerja mesin dan kendaraan
+  format: edukasi
+  status: aktif
+  catatan: peragakan di jalan/bengkel dengan motor, angkot, gerobak
+- 'no': 6
+  topik: Penjelasan teknologi AI dan robotika
+  format: edukasi
+  status: nanti
+  catatan: butuh visual robot
+- 'no': 7
+  topik: Cara kerja internet dan algoritma media sosial
+  format: edukasi
+  status: aktif
+  catatan: peragakan dengan handphone
+- 'no': 8
+  topik: Sejarah peradaban kuno
+  format: edukasi
+  status: nanti
+  catatan: butuh latar kuno
+- 'no': 9
+  topik: Biografi penemu dan ilmuwan dunia
+  format: edukasi
+  status: nanti
+  catatan: butuh latar sejarah
+- 'no': 10
+  topik: Sejarah di balik benda sehari-hari
+  format: edukasi
+  status: aktif
+  catatan: 'pilih benda yang ada: payung, sepeda, ember, buku, tas, handphone'
+- 'no': 11
+  topik: Fakta unik hewan dan tumbuhan
+  format: edukasi
+  status: nanti
+  catatan: butuh visual hewan
+- 'no': 12
+  topik: Perbandingan ukuran benda di alam semesta
+  format: edukasi
+  status: nanti
+  catatan: butuh visual luar angkasa
+- 'no': 13
+  topik: Penjelasan teori fisika dan kimia dasar
+  format: edukasi
+  status: aktif
+  catatan: peragakan dengan benda sehari-hari
+- 'no': 14
+  topik: Eksperimen sains berbahaya dalam bentuk simulasi
+  format: edukasi
+  status: lewati
+  catatan: berisiko ditiru penonton
+- 'no': 15
+  topik: Mitologi Yunani, Nordik, atau Nusantara
+  format: hiburan
+  status: nanti
+  catatan: butuh tokoh mitos
+- 'no': 16
+  topik: Geografi dan fakta negara-negara di dunia
+  format: edukasi
+  status: nanti
+  catatan: butuh peta/latar negara
+- 'no': 17
+  topik: Belajar bahasa asing untuk pemula
+  format: edukasi
+  status: aktif
+  catatan: percakapan di pasar, sekolah, kota
+- 'no': 18
+  topik: Belajar membaca, berhitung, dan mengenal warna (anak-anak)
+  format: edukasi
+  status: aktif
+  catatan: anak dan guru di sekolah/pasar
+- 'no': 19
+  topik: Lagu anak-anak interaktif
+  format: hiburan
+  status: lewati
+  catatan: suara tidak bisa bernyanyi
+- 'no': 20
+  topik: Eksperimen pikiran (thought experiment) filosofis
+  format: edukasi
+  status: aktif
+  catatan: diskusi tokoh di warung/sekolah
+- 'no': 21
+  topik: Sketsa komedi situasi (sitcom)
+  format: lucu
+  status: aktif
+- 'no': 22
+  topik: Parodi film, game, atau tren viral
+  format: lucu
+  status: lewati
+  catatan: hak cipta
+- 'no': 23
+  topik: Cerita horor dan kisah misteri
+  format: kejutan
+  status: nanti
+  catatan: butuh visual hantu; misteri tanpa hantu boleh lewat topik 25
+- 'no': 24
+  topik: Legenda urban (urban legend)
+  format: kejutan
+  status: nanti
+  catatan: butuh visual makhluk
+- 'no': 25
+  topik: Cerita detektif dan pemecahan teka-teki
+  format: kejutan
+  status: aktif
+- 'no': 26
+  topik: Petualangan fantasi dan sihir
+  format: hiburan
+  status: nanti
+  catatan: butuh efek sihir
+- 'no': 27
+  topik: Kisah fiksi ilmiah (sci-fi) dan perjalanan waktu
+  format: hiburan
+  status: nanti
+  catatan: butuh visual sci-fi
+- 'no': 28
+  topik: Drama romantis singkat
+  format: inspiratif
+  status: aktif
+  catatan: sopan, untuk umum
+- 'no': 29
+  topik: Cerita rakyat dan dongeng Nusantara
+  format: hiburan
+  status: nanti
+  catatan: butuh tokoh legenda
+- 'no': 30
+  topik: Fabel (cerita hewan dengan pesan moral)
+  format: hiburan
+  status: nanti
+  catatan: butuh tokoh hewan
+- 'no': 31
+  topik: Cerita relatable kehidupan sekolah dan kuliah
+  format: lucu
+  status: aktif
+- 'no': 32
+  topik: Keluh kesah kehidupan pekerja kantoran
+  format: lucu
+  status: aktif
+- 'no': 33
+  topik: Momen canggung (awkward moments) sehari-hari
+  format: lucu
+  status: aktif
+- 'no': 34
+  topik: Animasi stickman bertarung (fight scene)
+  format: hiburan
+  status: lewati
+  catatan: bukan gaya kanal
+- 'no': 35
+  topik: Animasi looping estetik untuk musik lo-fi
+  format: hiburan
+  status: lewati
+  catatan: bukan cerita
+- 'no': 36
+  topik: Video lirik lagu (kinetic typography)
+  format: hiburan
+  status: lewati
+  catatan: hak cipta lagu
+- 'no': 37
+  topik: Video klip musik resmi
+  format: hiburan
+  status: lewati
+  catatan: bukan cerita
+- 'no': 38
+  topik: Visualisasi cerita dari utas (thread) atau forum online
+  format: kejutan
+  status: aktif
+  catatan: cerita rekaan bergaya utas, bukan kisah nyata orang
+- 'no': 39
+  topik: Komedi gelap (dark comedy)
+  format: lucu
+  status: lewati
+  catatan: kurang aman untuk penonton umum
+- 'no': 40
+  topik: Parodi karakter superhero
+  format: lucu
+  status: lewati
+  catatan: hak cipta
+- 'no': 41
+  topik: Explainer video aplikasi atau software
+  format: edukasi
+  status: lewati
+  catatan: iklan
+- 'no': 42
+  topik: Profil perusahaan (company profile)
+  format: edukasi
+  status: lewati
+  catatan: iklan
+- 'no': 43
+  topik: Simulasi arsitektur dan tur properti 3D
+  format: edukasi
+  status: lewati
+  catatan: iklan
+- 'no': 44
+  topik: Demonstrasi perakitan dan cara pakai produk
+  format: edukasi
+  status: lewati
+  catatan: iklan
+- 'no': 45
+  topik: Iklan produk makanan dan minuman
+  format: edukasi
+  status: lewati
+  catatan: iklan
+- 'no': 46
+  topik: Iklan layanan masyarakat (ILM)
+  format: inspiratif
+  status: aktif
+  catatan: 'pesan sosial: antre, buang sampah, lalu lintas'
+- 'no': 47
+  topik: Video panduan keselamatan kerja (K3)
+  format: edukasi
+  status: aktif
+  catatan: di pasar, pelabuhan, jalan
+- 'no': 48
+  topik: Materi onboarding karyawan baru
+  format: edukasi
+  status: lewati
+  catatan: khusus perusahaan
+- 'no': 49
+  topik: Presentasi laporan keuangan dan statistik tahunan
+  format: edukasi
+  status: lewati
+  catatan: khusus perusahaan
+- 'no': 50
+  topik: Video pitching untuk mencari investor startup
+  format: edukasi
+  status: lewati
+  catatan: khusus perusahaan
+- 'no': 51
+  topik: Kampanye penggalangan dana (crowdfunding)
+  format: edukasi
+  status: lewati
+  catatan: khusus kampanye
+- 'no': 52
+  topik: Video undangan pernikahan atau acara digital
+  format: edukasi
+  status: lewati
+  catatan: khusus acara
+- 'no': 53
+  topik: Intro dan outro untuk kanal YouTube
+  format: edukasi
+  status: lewati
+  catatan: bukan cerita
+- 'no': 54
+  topik: Bumpers atau transisi logo merek (logo reveal)
+  format: edukasi
+  status: lewati
+  catatan: bukan cerita
+- 'no': 55
+  topik: Simulasi prosedur medis atau operasi
+  format: edukasi
+  status: lewati
+  catatan: terlalu sensitif
+- 'no': 56
+  topik: Simulasi hukum dan rekonstruksi kejadian
+  format: edukasi
+  status: lewati
+  catatan: terlalu sensitif
+- 'no': 57
+  topik: Panduan layanan pelanggan (customer service FAQ)
+  format: edukasi
+  status: lewati
+  catatan: khusus perusahaan
+- 'no': 58
+  topik: Promosi event, konser, atau festival
+  format: edukasi
+  status: lewati
+  catatan: iklan
+- 'no': 59
+  topik: Kampanye peduli lingkungan dan daur ulang
+  format: inspiratif
+  status: aktif
+- 'no': 60
+  topik: Edukasi keamanan siber (cybersecurity) di kantor
+  format: edukasi
+  status: aktif
+  catatan: penipuan lewat handphone, kata sandi
+- 'no': 61
+  topik: Cara mengatasi stres, cemas (anxiety), dan burnout
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 62
+  topik: Pengenalan berbagai tipe kepribadian (MBTI, Introvert/Ekstrovert)
+  format: edukasi
+  status: aktif
+- 'no': 63
+  topik: Penjelasan gangguan kesehatan mental
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 64
+  topik: Tips membangun kebiasaan baik (atomic habits)
+  format: edukasi
+  status: aktif
+- 'no': 65
+  topik: Cara mengatasi kebiasaan menunda-nunda (procrastination)
+  format: lucu
+  status: aktif
+- 'no': 66
+  topik: Teknik manajemen waktu dan fokus belajar
+  format: edukasi
+  status: aktif
+- 'no': 67
+  topik: Tips komunikasi efektif dan public speaking
+  format: edukasi
+  status: aktif
+- 'no': 68
+  topik: Cara menghadapi orang toxic dan manipulasi psikologis
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 69
+  topik: Bahasa tubuh (body language) dan mikroekspresi
+  format: edukasi
+  status: aktif
+  catatan: tokoh punya ekspresi wajah
+- 'no': 70
+  topik: Manfaat meditasi dan mindfulness
+  format: edukasi
+  status: aktif
+- 'no': 71
+  topik: Pentingnya kualitas tidur dan cara mengatasi insomnia
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 72
+  topik: Dampak kecanduan gawai dan media sosial
+  format: edukasi
+  status: aktif
+  catatan: pakai handphone
+- 'no': 73
+  topik: Panduan nutrisi dan pola makan sehat
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF; pasar, warung
+- 'no': 74
+  topik: Cara kerja sistem imun melawan virus dan bakteri
+  format: edukasi
+  status: nanti
+  catatan: butuh visual sel/virus
+- 'no': 75
+  topik: Panduan pertolongan pertama pada kecelakaan (P3K)
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 76
+  topik: Gerakan peregangan (stretching) dan olahraga ringan di rumah
+  format: edukasi
+  status: nanti
+  catatan: butuh animasi gerakan olahraga
+- 'no': 77
+  topik: Edukasi kesehatan reproduksi
+  format: edukasi
+  status: lewati
+  catatan: kurang cocok untuk penonton anak di kanal umum
+- 'no': 78
+  topik: Bahaya merokok, alkohol, dan narkoba
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF; tanpa memperagakan pemakaian
+- 'no': 79
+  topik: Tips menjaga kesehatan mata dan postur tubuh
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF; handphone, buku
+- 'no': 80
+  topik: Kisah inspiratif bangkit dari kegagalan
+  format: inspiratif
+  status: aktif
+- 'no': 81
+  topik: Cara mengatur anggaran gaji bulanan
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 82
+  topik: Penjelasan dasar investasi (saham, reksa dana, emas, kripto)
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF; konsep saja, bukan saran beli
+- 'no': 83
+  topik: Bahaya pinjaman online ilegal dan judi online
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 84
+  topik: Tips menabung dan menyiapkan dana darurat
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 85
+  topik: Penjelasan konsep inflasi, pajak, dan asuransi
+  format: edukasi
+  status: aktif
+  catatan: SENSITIF
+- 'no': 86
+  topik: Cara memulai bisnis kecil dari nol
+  format: inspiratif
+  status: aktif
+  catatan: warung, gerobak, pasar
+- 'no': 87
+  topik: Tips memasak dan resep makanan praktis
+  format: edukasi
+  status: nanti
+  catatan: butuh dapur dan alat masak
+- 'no': 88
+  topik: Life hacks untuk pekerjaan rumah tangga
+  format: edukasi
+  status: aktif
+  catatan: ember, rumah
+- 'no': 89
+  topik: Panduan merawat hewan peliharaan (kucing, anjing, ikan)
+  format: edukasi
+  status: nanti
+  catatan: butuh tokoh hewan
+- 'no': 90
+  topik: Tips berkebun di lahan sempit
+  format: edukasi
+  status: aktif
+  catatan: kebun, ember, depan rumah
+- 'no': 91
+  topik: Fakta dan sejarah di balik cabang olahraga populer
+  format: edukasi
+  status: nanti
+  catatan: butuh lapangan dan bola
+- 'no': 92
+  topik: Penjelasan aturan main dalam olahraga atau permainan papan
+  format: edukasi
+  status: nanti
+  catatan: butuh lapangan/papan permainan
+- 'no': 93
+  topik: Lore atau alur cerita di balik video game terkenal
+  format: hiburan
+  status: lewati
+  catatan: hak cipta
+- 'no': 94
+  topik: Tips dan trik bermain game tertentu
+  format: hiburan
+  status: lewati
+  catatan: hak cipta
+- 'no': 95
+  topik: Ulasan (review) buku dalam bentuk ringkasan visual
+  format: edukasi
+  status: lewati
+  catatan: hak cipta
+- 'no': 96
+  topik: Rekomendasi film atau serial televisi
+  format: hiburan
+  status: lewati
+  catatan: hak cipta
+- 'no': 97
+  topik: Fakta menarik di balik dunia mode (fashion)
+  format: edukasi
+  status: aktif
+  catatan: pasar, mall, batik
+- 'no': 98
+  topik: Panduan dasar fotografi dan videografi
+  format: edukasi
+  status: aktif
+  catatan: pakai handphone
+- 'no': 99
+  topik: Etika berinternet dan jejak digital
+  format: edukasi
+  status: aktif
+  catatan: pakai handphone
+- 'no': 100
+  topik: Prediksi tren gaya hidup dan teknologi masa depan
+  format: edukasi
+  status: aktif
+  catatan: kota, mall, handphone
