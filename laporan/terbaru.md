@@ -50,4 +50,18 @@ _Belum ada data minggu lalu, jadi kolom "+Minggu ini" baru terisi mulai laporan 
 
 ## Evaluasi dan strategi minggu depan
 
-_(diisi Claude setiap Senin pagi setelah membaca angka di atas)_
+**Evaluasi (laporan pertama, 8 Des)**
+- Tujuh Shorts mentok di kisaran 1,1 sampai 1,3 rb views. Polanya rata sekali: YouTube mengetes tiap video ke ±1 rb penonton, tapi belum ada yang lolos ke dorongan berikutnya. Biasanya ini tanda penonton awal menggeser sebelum video selesai. Angka retensinya baru bisa dipastikan setelah YouTube Analytics aktif.
+- Like 1 sampai 2,7% dari views (terbaik: Ember Seng Wak Badar, 32 like). Komentar hampir nol, jadi pertanyaan di akhir video belum memancing orang menjawab.
+- Subscriber 10 dari 8,6 rb views (0,1%). Wajar untuk channel baru, tapi perlu alasan untuk subscribe (misalnya seri atau tokoh tetap).
+- Dua video Kotak Kayu Paman Jaya hanya 1 dan 3 views. Versi pertama 3:13 (lewat 3 menit, jadi tidak dihitung Shorts) dan versi kedua adalah upload ulang video yang sama, yang biasanya tidak didorong YouTube.
+- Lima dari sepuluh video memakai pola yang sama: "bos/pria berdasi menangis atau bersujud di depan orang tua miskin". Terlalu mirip, penonton dan algoritma sulit membedakan.
+- Dugaan (belum pasti, selisihnya kecil): video yang lebih pendek (81 dan 104 detik) sedikit di atas yang 2,5 menit.
+- Facebook: 0 pengikut dan like hampir nol. Jumlah putar Reels belum bisa dibaca sampai izin `read_insights` ditambahkan.
+
+**Strategi minggu depan (14 sampai 20 Des)**
+1. Uji durasi: separuh video 60 sampai 90 detik, separuh tetap ±2 menit. Minggu depan kita bandingkan views dan rata-rata tonton.
+2. Topik "Kenapa...?" dan "Apa jadinya..." yang mulai tayang minggu ini (gunung meletus dari bumbu dapur, tiga kata sakti, mata ngantuk) kita pantau: kalau tembus di atas 1,3 rb, porsinya dinaikkan.
+3. Pola "bos bersujud/menangis di depan orang miskin" maksimal 1 kali per minggu.
+4. Pertanyaan komentar dibuat gampang dijawab, berupa pilihan: "Kalau kamu jadi Pak Salim, kembalikan atau simpan? Tulis A atau B".
+5. Jangan pernah upload ulang video yang sudah tayang.
