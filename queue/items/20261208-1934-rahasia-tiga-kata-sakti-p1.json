@@ -1,0 +1,522 @@
+{
+  "id": "20261208-1934-rahasia-tiga-kata-sakti-p1",
+  "series": "20261208-1934-rahasia-tiga-kata-sakti",
+  "format": "animasi",
+  "judul": "Rahasia Tiga Kata Sakti",
+  "genre": "Inspiratif",
+  "moral": "Kata maaf, tolong, dan terima kasih adalah kunci kesantunan yang mampu meruntuhkan ego dan mempererat persahabatan sejati.",
+  "format_konten": "inspiratif",
+  "topik_no": 112,
+  "topik": "Cerita edukasi sopan santun dan empati (pentingnya kata maaf, tolong, dan terima kasih)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa tak ada teman yang sudi membantunya?",
+  "konteks": "Arga menyadari betapa hancurnya persahabatan ketika kata tolong, maaf, dan terima kasih dilupakan.",
+  "pertanyaan_komentar": "Kapan terakhir kali kamu mengucapkan tiga kata ajaib ini kepada sahabatmu?",
+  "judul_youtube": "Ternyata Tiga Kata Ini Punya Kekuatan Ajaib!",
+  "thumb_teks": [
+    "TIGA KATA",
+    "PERUBAH NASIB"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "edukasi anak",
+    "sopan santun",
+    "tiga kata ajaib",
+    "kisah inspiratif",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "arga": {
+      "age": "child",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#d49b6a",
+      "shirt": "#ffffff",
+      "pants": "#b22222",
+      "hairColor": "#1a1a1a",
+      "outfit": "seragam_sd"
+    },
+    "bimo": {
+      "age": "child",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0a97a",
+      "shirt": "#ffffff",
+      "pants": "#b22222",
+      "glasses": true,
+      "hairColor": "#222222",
+      "outfit": "seragam_sd"
+    },
+    "burini": {
+      "age": "adult",
+      "gender": "female",
+      "hat": "kerudung",
+      "skin": "#c58f68",
+      "shirt": "#2e8b57",
+      "pants": "#4a7051",
+      "batik": true,
+      "hairColor": "#000000",
+      "outfit": "pedagang",
+      "skirt": true,
+      "hatColor": "#c96b8f"
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Arga tertunduk lesu di samping miniatur robotnya yang hancur berkeping-keping.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "crying",
+            "action": "sit",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Tak ada satu pun kawan yang sudi mendekat menolongnya. Semua ini berawal dari kesombongan Arga sendiri.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "sad",
+            "action": "look_around",
+            "x": 0.5
+          },
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "stand",
+            "x": -1.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Tadi pagi di kelas, Arga merebut lem perekat dari tangan Bimo dengan kasar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "angry",
+            "action": "talk",
+            "x": 0.3
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Serahkan lemnya, punyaku jauh lebih penting sekarang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bimo mengalah pelan, menunduk sabar meski hatinya terluka oleh bentakan Arga.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "sad",
+            "action": "talk",
+            "x": -0.8
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "work",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Biasakan bicara baik-baik, Arga, jangan asal merebut.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siang harinya di warung Bu Rini, Arga membanting uang koin begitu saja di etalase.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "nervous",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "burini",
+            "expression": "neutral",
+            "action": "work",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Rini tersenyum ramah, menyodorkan pesanan sambil menepuk lembut bahu bocah itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "burini",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.8
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "stand",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Rini berpesan bahwa setinggi apa pun kepintaran, adab tetaplah mahkota utama manusia.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "burini",
+            "expression": "calm",
+            "action": "talk",
+            "x": 0.8
+          },
+          {
+            "id": "arga",
+            "expression": "shy",
+            "action": "look_around",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Namun Arga mengabaikan nasihat itu dan berjalan pongah menyusuri jalanan gang desa.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "determined",
+            "action": "walk",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Petaka tiba saat robot kardus kebanggaan Arga jatuh terinjak hingga remuk berantakan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "talk",
+            "x": 0.2,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "crane"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Gawat, waktu penilaian tinggal sepuluh menit lagi!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arga panik memandangi teman-temannya, namun mereka hanya membisu dan enggan menghiraukannya.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "look_around",
+            "x": 0.2
+          },
+          {
+            "id": "bimo",
+            "expression": "calm",
+            "action": "stand",
+            "x": -1.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Sadar akan kekhilafannya, Arga menundukkan kepala dan melangkah menghampiri Bimo dengan gemetar.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "crying",
+            "action": "walk",
+            "x": -0.6,
+            "to_x": 3.4
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "arga"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Bimo, tolong bantu aku, dan maafkan semua kesalahanku.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mendengar ketulusan itu, senyum Bimo merekah dan ia segera meraih potongan kardus yang patah.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "talk",
+            "x": -1.2,
+            "prop": "kotak",
+            "carry_prop": true
+          },
+          {
+            "id": "arga",
+            "expression": "calm",
+            "action": "stand",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Tentu, ayo kita rakit lagi sampai selesai bersama-sama.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Jari-jemari mereka bekerja gesit merekatkan kembali rangka robot dengan penuh kegembiraan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "laugh",
+            "action": "work",
+            "x": -0.8
+          },
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "work",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Saat robot berdiri kokoh, mata Arga berkaca-kaca menyadari betapa indahnya kebaikan hati.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.2
+          },
+          {
+            "id": "bimo",
+            "expression": "laugh",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Terima kasih banyak, Bimo, kamu sahabat yang sangat baik.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiga kata ajaib, maaf, tolong, dan terima kasih, sanggup meluluhkan keangkuhan serta merekatkan jiwa.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.2
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "wave",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Ingat pesan Mbah, hiasi lisanmu dengan santun, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "jump",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-08T19:34:55+07:00",
+  "published": {},
+  "updated": "2026-12-08T19:35:49+07:00",
+  "cek_naskah": [
+    "cocok"
+  ]
+}
