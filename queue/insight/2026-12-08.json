@@ -1,5 +1,5 @@
 {
-  "taken": "2026-12-08T21:09:52+07:00",
+  "taken": "2026-12-08T21:11:46+07:00",
   "youtube": {
     "channel": {
       "subscribers": 10,
@@ -12,8 +12,8 @@
         "published": "2026-12-08T12:15:35Z",
         "duration_s": 114,
         "privacy": "public",
-        "views": 140,
-        "likes": 4,
+        "views": 148,
+        "likes": 6,
         "comments": 1
       },
       "JzltwHgfVsQ": {
@@ -181,7 +181,7 @@
   },
   "errors": {
     "youtube_analytics": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 953686685186 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=953686685186 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"error",
-    "facebook_video_insights": "403: {\"message\": \"(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)\", \"type\": \"OAuthException\", \"code\": 200, \"fbtrace_id\": \"AOgMgCJ0PqUT0lEtkb6Nbrx\"}",
-    "facebook_page_insights": "400: {\"message\": \"(#100) The value must be a valid insights metric\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"AcPKjniU-lNZdQJT1ywWb8R\"}"
+    "facebook_video_insights": "403: {\"message\": \"(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)\", \"type\": \"OAuthException\", \"code\": 200, \"fbtrace_id\": \"Aw70_1buIXU7T8zQGkI6SdP\"}",
+    "facebook_page_insights": "400: {\"message\": \"(#100) The value must be a valid insights metric\", \"type\": \"OAuthException\", \"code\": 100, \"fbtrace_id\": \"Ag7PyVlHTD4fBDsPzehfBBb\"}"
   }
 }
