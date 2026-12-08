@@ -145,14 +145,19 @@ def facebook(errors) -> dict:
     for v in vids.values():
         v["views"] = v.get("fb_reels_total_plays") or v.get("blue_reels_play_count")
     out["videos"] = vids
-    try:
-        since = int((now_wib() - dt.timedelta(days=28)).timestamp())
-        pi = _fb_get(f"{publish.PAGE_ID}/insights", metric="page_follows,page_impressions_unique,page_video_views",
-                     period="day", since=since)
-        out["page_daily"] = {m["name"]: {x["end_time"][:10]: x["value"] for x in m.get("values", [])}
-                             for m in pi.get("data", [])}
-    except Exception as e:  # noqa: BLE001
-        _err(errors, "facebook_page_insights", e)
+    since = int((now_wib() - dt.timedelta(days=28)).timestamp())
+    daily, first_err = {}, None
+    for metric in ("page_follows", "page_video_views", "page_impressions_unique", "page_views_total"):
+        try:
+            pi = _fb_get(f"{publish.PAGE_ID}/insights", metric=metric, period="day", since=since)
+            for m in pi.get("data", []):
+                daily[m["name"]] = {x["end_time"][:10]: x["value"] for x in m.get("values", [])}
+        except Exception as e:  # noqa: BLE001
+            first_err = first_err or e
+    if daily:
+        out["page_daily"] = daily
+    elif first_err:
+        _err(errors, "facebook_page_insights", first_err)
     return out
 
 
@@ -196,6 +201,17 @@ def _item_index():
     return idx
 
 
+HARI = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
+BULAN = ["", "Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
+
+
+def _tgl(d, jam=True):
+    if not d:
+        return ""
+    t = f"{HARI[d.weekday()]} {d.day} {BULAN[d.month]}"
+    return t + (d.strftime(" %H:%M") if jam else "")
+
+
 def _wib(ts):
     if not ts:
         return None
@@ -219,7 +235,7 @@ def ringkasan(days=7) -> dict:
         pub = _wib(v["published"])
         a = yta.get(vid, {})
         rows.append({
-            "platform": "YouTube", "id": vid, "judul": v["title"], "tayang": pub.strftime("%a %d %b %H:%M") if pub else "",
+            "platform": "YouTube", "id": vid, "judul": re.sub(r"\s*#\w+", "", v["title"]).strip(), "tayang": _tgl(pub),
             "baru": bool(pub and pub.date() > week_start), "jam": pub.strftime("%H:%M") if pub else "",
             "durasi": v.get("duration_s"), "views": v["views"],
             "views_minggu_ini": v["views"] - ytv_prev.get(vid, {}).get("views", 0) if prev else None,
@@ -240,7 +256,7 @@ def ringkasan(days=7) -> dict:
         avg_ms = v.get("post_video_avg_time_watched")
         rows.append({
             "platform": "Facebook", "id": vid, "judul": it.get("judul_youtube") or it.get("judul") or v.get("title"),
-            "tayang": pub.strftime("%a %d %b %H:%M") if pub else "", "baru": bool(pub and pub.date() > week_start),
+            "tayang": _tgl(pub), "baru": bool(pub and pub.date() > week_start),
             "jam": pub.strftime("%H:%M") if pub else "", "durasi": v.get("duration_s"), "views": views,
             "views_minggu_ini": (views - (pv or 0)) if (prev and views is not None) else None,
             "likes": v.get("likes"), "komentar": v.get("comments"),
@@ -278,7 +294,7 @@ def ringkasan(days=7) -> dict:
         return round(sum(r[k] * r["views"] for r in rs) / sum(r["views"] for r in rs), 1) if rs else None
 
     return {
-        "periode": f"{(week_start + dt.timedelta(days=1)).strftime('%d %b')} - {today.strftime('%d %b %Y')}",
+        "periode": f"{_tgl(week_start + dt.timedelta(days=1), False)} - {_tgl(today, False)} {today.year}",
         "snapshot": cur.get("taken"), "pembanding": prev.get("taken"),
         "errors": cur.get("errors", {}),
         "youtube": {
@@ -322,6 +338,8 @@ def _tabel(rows):
 
 
 IZIN = {
+    "youtube_analytics_off": "Retensi & watch time YouTube belum bisa dibaca: \"YouTube Analytics API\" belum diaktifkan di "
+                             "Google Cloud project mbah-dongeng-autopost, dan token perlu scope `yt-analytics.readonly`.",
     "youtube_analytics": "Retensi & watch time YouTube belum bisa dibaca: refresh token belum punya scope "
                          "`yt-analytics.readonly`. Perlu buat token baru di OAuth Playground (sekali saja).",
     "facebook_video_insights": "Plays & rata-rata tonton per Reel Facebook belum bisa dibaca: token Meta belum punya izin "
@@ -352,8 +370,14 @@ def laporan(days=7) -> str:
     L += ["## Video YouTube (terbanyak dulu)", "", _tabel(rows_yt[:20]), ""]
     if rows_fb:
         L += ["## Reels Facebook", "", _tabel(rows_fb[:20]), ""]
-    kurang = [IZIN[k] for k in s["errors"] if k in IZIN]
-    lain = {k: v for k, v in s["errors"].items() if k not in IZIN}
+    errs = dict(s["errors"])
+    if "has not been used" in errs.get("youtube_analytics", "") or "disabled" in errs.get("youtube_analytics", ""):
+        errs.pop("youtube_analytics")
+        errs["youtube_analytics_off"] = ""
+    if s["pembanding"] is None:
+        L += ["_Belum ada data minggu lalu, jadi kolom \"+Minggu ini\" baru terisi mulai laporan berikutnya._", ""]
+    kurang = [IZIN[k] for k in errs if k in IZIN]
+    lain = {k: v for k, v in errs.items() if k not in IZIN}
     if kurang or lain:
         L += ["## Data yang belum bisa diambil", ""] + [f"- {t}" for t in kurang] + [f"- {k}: {v[:200]}" for k, v in lain.items()] + [""]
     L += ["## Evaluasi dan strategi minggu depan", "", "_(diisi Claude setiap Senin pagi setelah membaca angka di atas)_", ""]
