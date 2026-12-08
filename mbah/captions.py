@@ -91,9 +91,9 @@ def facebook(item) -> str:
 
 def komentar(item) -> str:
     """First comment from the channel (Jo: get people talking): Mbah asks the question, and points to the next part."""
-    lines = [f"Mbah mau tanya nih: {item['pertanyaan_komentar']}", "Tulis jawabanmu di bawah ya, nanti Mbah baca satu-satu 👇"]
+    lines = [f"Mbah mau tanya nih: {item['pertanyaan_komentar']}", "Jawab di bawah ya, cukup satu kata, nanti Mbah balas 👇"]
     if item["parts"] > 1 and item["part"] < item["parts"]:
         lines.append(f"Part {item['part'] + 1} tayang besok! Subscribe dan nyalakan 🔔 biar nggak ketinggalan.")
     else:
-        lines.append("Subscribe biar nggak ketinggalan cerita seru berikutnya dari Mbah 🔔")
+        lines.append("Cerita baru tiap hari jam 11 siang dan 7 malam. Subscribe biar nggak ketinggalan 🔔")
     return "\n".join(lines)

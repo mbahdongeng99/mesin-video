@@ -393,6 +393,12 @@ def main(argv):
         print(json.dumps(res, indent=1, ensure_ascii=False))
     elif cmd == "probe":
         probe()
+    elif cmd == "insight":           # snapshot harian YouTube + Facebook
+        from . import insight
+        insight.snapshot()
+    elif cmd == "laporan":           # laporan mingguan (7 hari terakhir)
+        from . import insight
+        insight.laporan()
     elif cmd == "meta-probe":
         meta_probe()
     elif cmd == "voices":
