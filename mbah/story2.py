@@ -74,8 +74,9 @@ menghangatkan hati.""",
 
 
 def pick_format(recent_formats: list[str]) -> str:
+    """The format used least in the last 6 videos (ties: the one not used for longest)."""
     last = recent_formats[-6:]
-    return min(FORMATS, key=lambda f: (last.count(f), -max([i for i, x in enumerate(last) if x == f] or [-1]) * 0, list(FORMATS).index(f)))
+    return min(FORMATS, key=lambda f: (last.count(f), max([i for i, x in enumerate(last) if x == f] or [-1])))
 
 
 def prompt(recent: list[str], fmt: str = "inspiratif") -> str:
@@ -139,10 +140,13 @@ def _tidy(beats):
 
 
 def write_story(cfg) -> list[dict]:
-    recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in sorted(items(), key=lambda x: x["created"])][-20:]
+    done = sorted(items(), key=lambda x: x["created"])
+    recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in done][-20:]
+    fmt = pick_format([i.get("format_konten", "inspiratif") for i in done])
+    print("Format konten:", fmt)
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
-        data = gemini.generate_json(cfg["text_model"], prompt(recent), SCHEMA)
+        data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt), SCHEMA)
         parts = data.get("parts") or []
         if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
             break
@@ -177,7 +181,7 @@ def write_story(cfg) -> list[dict]:
         cek_naskah.fix(beats, data["judul"])
         item = {
             "id": f"{stamp}-{slug}-p{idx}", "series": f"{stamp}-{slug}", "format": "animasi",
-            "judul": data["judul"], "genre": data["genre"], "moral": data["moral"],
+            "judul": data["judul"], "genre": data["genre"], "moral": data["moral"], "format_konten": fmt,
             "part": idx, "parts": len(parts), "hook": p["hook"], "konteks": p["konteks"],
             "pertanyaan_komentar": p["pertanyaan_komentar"], "judul_youtube": p["judul_youtube"][:60],
             "tags": p["tags"][:5], "cast": cast, "beats": beats,
