@@ -18,7 +18,12 @@ def transcribe(wav: Path) -> list[tuple[str, float, float]]:
     from faster_whisper import WhisperModel
     if _model is None:
         _model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
-    segs, _ = _model.transcribe(str(wav), language="id", word_timestamps=True, beam_size=1, vad_filter=False,
+    import subprocess
+    import numpy as np
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout          # own decoding: PyAV versions differ
+    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    segs, _ = _model.transcribe(audio, language="id", word_timestamps=True, beam_size=1, vad_filter=False,
                                 condition_on_previous_text=False)
     return [(w.word, float(w.start), float(w.end)) for s in segs for w in (s.words or [])]
 
