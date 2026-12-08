@@ -88,9 +88,9 @@ SCHEMA = {
                 "dialog_ucapan": S(description="kalimat yang diucapkan tokoh itu sendiri (tanpa tanda kutip), atau kosong"),
                 "dialog_gaya": S(description="cara bicara, mis. 'marah', 'menangis', 'berbisik', 'senang'"),
             }, "required": ["narasi", "suasana", "setting", "time", "weather", "characters", "camera_shot", "camera_move"]}},
-        }, "required": ["hook", "konteks", "pertanyaan_komentar", "judul_youtube", "tags", "beats"]}},
+        }, "required": ["hook", "konteks", "pertanyaan_komentar", "judul_youtube", "thumb_teks", "thumb_label", "tags", "beats"]}},
     },
-    "required": ["judul", "moral", "genre", "cast", "parts"],
+    "required": ["judul", "moral", "genre", "cast", "objects", "parts"],
 }
 
 
@@ -183,7 +183,8 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen (run berlari, jump melompat, kick menendang bola, dance menari,
   stretch/jumping_jack/squat untuk olahraga, magic merapal sihir). efek: sihir/cahaya/api/es di tangan tokoh untuk cerita fantasi. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
 - BARANG PENTING WAJIB TAMPIL: benda yang disebut naskah (gerobak, sepeda, karung, keranjang, ember, tas, buku, payung, handphone, kotak, tongkat) harus dipasang di "prop" tokoh yang memakainya di setiap beat terkait. Gerobak/sepeda didorong: pakai action walk + prop gerobak/sepeda. Kalau benda itu judul/inti cerita, tampilkan di sebagian besar beat.
-- BENDA CERITA ("objects", 0-5 buah): benda penting yang tidak ada di daftar prop. Tiap benda: id, nama, kata (semua kata di naskah
+- BENDA CERITA ("objects", 0-5 buah, WAJIB diisi bila naskah menyebut benda penting di luar daftar prop, mis. gunung berapi mini, botol,
+  planet, organ, kuman, bola, kue, kompor): benda penting yang tidak ada di daftar prop. Benda inti topik HARUS ada di sini. Tiap benda: id, nama, kata (semua kata di naskah
   yang menyebutnya, huruf kecil, mis. ["gunung", "gunung berapi"]), skala (kecil = dipegang tangan; sedang = setinggi orang; besar = sebesar
   rumah; raksasa = gunung/planet besar di kejauhan), gerak (putar untuk planet/roda, melayang, denyut untuk jantung/lampu, goyang,
   maju untuk kendaraan yang lewat, terbang untuk roket/pesawat lepas landas, diam). posisi: langit untuk bulan, matahari, planet, pesawat atau
