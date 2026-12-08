@@ -8,6 +8,10 @@ on:
     - cron: "0 4,12 * * *"
     - cron: "15 4,12 * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "sekarang = posting langsung; slot = tunggu jam slot terdekat (11:15/19:15 WIB)"
+        default: "sekarang"
 concurrency:
   group: mbah-state
   cancel-in-progress: false
@@ -34,7 +38,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git pull -q --rebase origin main || true
-          if [ "${{ github.event_name }}" = "schedule" ]; then python -m mbah.main publish-slot; else python -m mbah.main publish; fi
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "slot" ]; then python -m mbah.main publish-slot; else python -m mbah.main publish; fi
       - name: Simpan status
         if: always()
         run: |
