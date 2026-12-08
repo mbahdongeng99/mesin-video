@@ -51,28 +51,55 @@ SCHEMA = {
 }
 
 
-def prompt(recent: list[str]) -> str:
+FORMATS = {   # Jo: topics are free; rotate so the channel isn't only parent-and-child drama
+    "edukasi": """FORMAT: VIDEO EDUKASI berbentuk cerita (bukan ceramah). Seorang tokoh penasaran bertanya "kenapa ..." tentang hal
+sehari-hari, tokoh lain (tukang, guru, nelayan, dokter, kakek, teman yang pintar) menjelaskan sambil menunjukkan di tempat aslinya.
+Contoh jenis topik: kenapa nasi basi lebih cepat di musim hujan, kenapa nelayan melaut malam hari, kenapa laut asin,
+kenapa harus cuci tangan, kenapa daun berubah warna, kenapa motor tidak boleh panas lama, kenapa pasar pagi lebih murah.
+PILIH topik yang bisa diperagakan dengan tempat, orang, dan benda yang tersedia di daftar setting dan prop (jangan topik yang
+butuh benda lain yang tidak ada di daftar). Fakta harus BENAR dan sederhana. Buka dengan pertanyaan pemancing dalam 3 detik,
+tutup dengan rangkuman 1 kalimat + ajakan.""",
+    "lucu": """FORMAT: CERITA LUCU MASA KECIL / KEHIDUPAN SEHARI-HARI. Kejadian kocak yang relate (salah paham, ketahuan bolos,
+lomba 17-an, main layangan, disuruh ibu ke warung lalu lupa pesanan, dll). Tokoh: anak-anak, teman sekelas, tetangga, guru,
+penjual. Humor ringan dan sopan, ada kejutan lucu di akhir, boleh tetap ada pelajaran kecil. Buka dengan momen paling
+kocak (in medias res) lalu "Semua ini berawal..." """,
+    "inspiratif": """FORMAT: CERITA INSPIRATIF yang dramatis dan menyentuh dengan pesan moral kuat. Tokoh BERAGAM, bukan selalu
+orang tua dan anak: sahabat, tetangga, rekan kerja, guru dan murid, kakak-adik, pedagang dan pembeli, orang asing.
+Tema: kejujuran, kesabaran, balas budi, penyesalan, kerja keras, persahabatan, rezeki tak terduga. Buka dengan momen
+paling tegang (in medias res) lalu "Semua ini berawal..." dan mundur ke awal.""",
+    "kejutan": """FORMAT: CERITA DENGAN PLOT TWIST di akhir (salah sangka, identitas tersembunyi, niat baik yang disalahpahami).
+Tokoh beragam (anak muda, ibu-ibu, pekerja kota, pedagang, siswa). Bangun rasa penasaran, twist yang masuk akal dan
+menghangatkan hati.""",
+}
+
+
+def pick_format(recent_formats: list[str]) -> str:
+    last = recent_formats[-6:]
+    return min(FORMATS, key=lambda f: (last.count(f), -max([i for i, x in enumerate(last) if x == f] or [-1]) * 0, list(FORMATS).index(f)))
+
+
+def prompt(recent: list[str], fmt: str = "inspiratif") -> str:
     avoid = "\n".join(f"- {t}" for t in recent) or "- (belum ada)"
-    return f"""Kamu penulis cerita pendek viral untuk akun video "Mbah Dongeng" (YouTube Shorts, Reels).
-Buat SATU cerita ORISINAL (rekayasa, bukan dongeng terkenal) yang dramatis dan menyentuh dengan pesan moral kuat.
-Latar: kehidupan sederhana di Indonesia (kampung, nelayan, petani, perantau, pedagang, keluarga). Tokoh orang biasa.
-Tema bergantian: pengorbanan orang tua, kejujuran, kesabaran, balas budi, penyesalan, kerja keras, persahabatan, rezeki tak terduga.
+    return f"""Kamu penulis video pendek viral untuk akun "Mbah Dongeng" (YouTube Shorts, Reels).
+Buat SATU naskah ORISINAL (bukan dongeng terkenal). Latar Indonesia sehari-hari (desa, kota, pasar, sekolah, pelabuhan,
+perantauan). Tokoh BERAGAM usia, gender, dan profesi; jangan selalu bapak/ibu tua dan anaknya.
+{FORMATS[fmt]}
 Jangan mirip judul/tema yang sudah dipakai:
 {avoid}
 
 GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang bercerita ke teman):
-- Buka dengan momen paling tegang di tengah/akhir cerita (in medias res) yang bikin penasaran dalam 3 detik, lalu "Semua ini berawal..." dan mundur ke awal.
+- Pembuka harus bikin penasaran dalam 3 detik (ikuti arahan FORMAT di atas).
 - Kalimat pendek, berirama, mudah diikuti. Boleh pengulangan untuk efek ("deras, deras, deras").
 - Ada DUA jenis suara: narator, dan suara tokoh sendiri. Ucapan tokoh JANGAN ditulis di narasi; tulis di dialog_tokoh + dialog_ucapan (diucapkan tokoh itu dengan suaranya sendiri, setelah narasi beat itu). Narasi boleh mengantar ("Pak Kasim menatap anaknya.") lalu tokoh bicara.
 - Dialog hanya dari MAKSIMAL 2 tokoh utama per part. Minimal 6 beat per part berisi dialog. Ucapan pendek dan alami, 3-14 kata.
 - Bahasa Indonesia sehari-hari yang sopan.
 
 STRUKTUR:
-- Durasi tiap part sekitar 2 menit (120-150 detik, tempo bicara wajar). Tiap part 240-280 kata (narasi + dialog, JANGAN lebih dari 280), 14-18 beat. Cerita lebih lengkap: konflik, perjuangan, titik balik, dan akhir yang menyentuh.
+- Durasi tiap part sekitar 2 menit (120-150 detik, tempo bicara wajar). Tiap part 240-280 kata (narasi + dialog, JANGAN lebih dari 280), 14-18 beat. Alur lengkap sesuai FORMAT, dengan akhir yang memuaskan.
 - 1 part jika cerita muat; 2-3 part HANYA jika memang panjang.
 - Part bukan terakhir: akhiri dengan cliffhanger + ajakan menunggu part berikutnya.
 - Part 2/3: beat pertama rangkuman 1 kalimat.
-- Beat terakhir SETIAP part: ajakan singkat like, subscribe, dan follow Mbah Dongeng (variasikan kalimatnya). Part terakhir juga menyebut pesan moral sebelum ajakan.
+- Beat terakhir SETIAP part: ajakan singkat like, subscribe, dan follow Mbah Dongeng (variasikan kalimatnya). Part terakhir juga menyebut pesan/pelajaran sebelum ajakan.
 
 SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - suasana: arahan nada narator yang ringan, mis. "tegang", "hangat", "sedih", "lega". Tempo tetap normal, jangan diperlambat.
@@ -86,7 +113,7 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk adegan pembuka tempat, dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
-CAST: 2-4 tokoh. Sebagian tokoh boleh memakai baju batik (batik=true). dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
+CAST: 2-4 tokoh, beragam (anak, remaja, dewasa muda, orang tua; laki-laki dan perempuan). Sebagian tokoh boleh memakai baju batik (batik=true). dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
 """
 

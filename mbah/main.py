@@ -245,6 +245,7 @@ def publish_slot():
     if wait > 0:
         print(f"Menunggu {wait / 60:.0f} menit sampai slot {key} UTC")
         time.sleep(wait)
+        subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"])   # pick up holds/changes made while waiting
     before = {i["id"] for i in items() if i["state"] == "published"}
     try:
         publish_next()
