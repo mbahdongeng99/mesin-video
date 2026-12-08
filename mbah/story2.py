@@ -5,11 +5,13 @@ from . import cek_naskah, gemini
 from .common import items, now_wib, save_item, spend
 
 SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harbor_busy", "field", "room",
-            "dense_village", "road", "city", "market", "mall", "school", "office", "warung", "space"]
+            "dense_village", "road", "city", "market", "mall", "school", "office", "warung", "space",
+            "hutan", "sungai", "candi", "piramida", "istana"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "nervous", "angry", "surprised", "shy", "calm", "determined", "sleep"]
-ACTIONS = ["stand", "talk", "walk", "sit", "cry", "point", "hug", "grip_stick", "wave", "look_around", "phone", "carry", "pick_up", "work"]
+ACTIONS = ["stand", "talk", "walk", "sit", "cry", "point", "hug", "grip_stick", "wave", "look_around", "phone", "carry", "pick_up", "work",
+           "run", "jump", "kick", "dance", "stretch", "jumping_jack", "squat", "magic"]
 SHOTS = ["wide", "medium", "close", "extreme_close"]
 MOVES = ["push_in", "pull_out", "pan", "orbit", "static", "dolly", "crane", "follow"]
 HAIR = ["short", "side_part", "spiky", "curly", "afro", "mohawk", "bun", "long", "wavy", "bob", "ponytail", "pigtails", "braid",
@@ -22,7 +24,9 @@ OUTFITS = ["none", "seragam_sd", "seragam_smp", "seragam_sma", "dokter", "perawa
            "pemadam", "tentara", "montir", "santri", "pemain_bola", "pengusaha", "petugas_kebersihan", "tukang_kayu", "raja", "ratu",
            "pendekar"]
 VEHICLES = ["mobil", "taksi", "mobil_polisi", "ambulans", "angkot", "bus", "truk", "pemadam", "motor", "sepeda", "becak", "bajaj",
-            "delman", "perahu", "kapal", "kereta", "pesawat", "helikopter", "roket", "traktor"]
+            "delman", "perahu", "kapal", "kereta", "pesawat", "helikopter", "roket", "traktor", "globe", "peta", "papan_tulis"]
+SPECIES = ["manusia", "kucing", "anjing", "kancil", "kelinci", "tikus", "monyet", "beruang", "harimau", "gajah", "sapi", "kambing",
+           "ayam", "burung", "bebek", "kura_kura", "buaya", "katak", "ikan", "hantu", "genderuwo", "raksasa", "jin", "peri"]
 SHAPES = ["box", "sphere", "cylinder", "cone", "torus", "capsule"]
 NUMS = {"type": "array", "items": {"type": "number"}}
 PROPS = ["none", "gerobak", "sepeda", "karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"]
@@ -39,7 +43,7 @@ SCHEMA = {
             "hair": E(HAIR), "hat": E(HATS), "mustache": {"type": "boolean"}, "beard": {"type": "boolean"},
             "skin": S(description="hex, contoh #e2b38a"), "hairColor": S(description="hex"), "shirt": S(description="hex"),
             "pants": S(description="hex"), "batik": {"type": "boolean"}, "sarong": S(description="hex atau kosong"), "scarf": S(description="hex atau kosong"),
-            "outfit": E(OUTFITS), "build": E(["biasa", "kurus", "gemuk"]), "glasses": {"type": "boolean"}, "skirt": {"type": "boolean"},
+            "species": E(SPECIES), "outfit": E(OUTFITS), "build": E(["biasa", "kurus", "gemuk"]), "glasses": {"type": "boolean"}, "skirt": {"type": "boolean"},
         }, "required": ["id", "nama", "age", "gender", "hair", "hat", "skin", "shirt", "pants"]}},
         "objects": {"type": "array", "items": {"type": "object", "properties": {
             "id": S(description="huruf kecil tanpa spasi"), "nama": S(),
@@ -60,7 +64,8 @@ SCHEMA = {
                     "id": S(), "expression": E(EXPR), "action": E(ACTIONS),
                     "x": {"type": "number"}, "to_x": {"type": "number"}, "facing": {"type": "number"}, "prop": E(PROPS),
                     "pegang": S(description="id benda cerita (skala kecil) yang dipegang, atau kosong"),
-                    "naik": S(description="id kendaraan yang dinaiki/dikendarai, atau kosong")},
+                    "naik": S(description="id kendaraan yang dinaiki/dikendarai, atau kosong"),
+                    "efek": E(["none", "sihir", "cahaya", "api", "es"])},
                     "required": ["id", "expression", "action"]}},
                 "objek": {"type": "array", "items": S(), "description": "id benda cerita yang tampil di adegan ini"},
                 "camera_shot": E(SHOTS), "camera_move": E(MOVES), "camera_target": S(description="id tokoh atau kosong"),
@@ -154,15 +159,17 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   dense_village = pemukiman padat/gang kampung kota; road = jalan raya dengan motor, angkot, dan deretan toko; city = jalan kota besar dengan gedung tinggi;
   market = pasar tradisional; warung = warung kelontong dengan rak toples; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
   village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
+  hutan = hutan lebat; sungai = tepi sungai; candi = candi batu kuno; piramida = gurun dengan piramida; istana = aula istana kerajaan; space = luar angkasa.
   Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
-- characters: 1-3 tokoh dari cast; expression dan action sesuai momen. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
+- characters: 1-3 tokoh dari cast; expression dan action sesuai momen (run berlari, jump melompat, kick menendang bola, dance menari,
+  stretch/jumping_jack/squat untuk olahraga, magic merapal sihir). efek: sihir/cahaya/api/es di tangan tokoh untuk cerita fantasi. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
 - BARANG PENTING WAJIB TAMPIL: benda yang disebut naskah (gerobak, sepeda, karung, keranjang, ember, tas, buku, payung, handphone, kotak, tongkat) harus dipasang di "prop" tokoh yang memakainya di setiap beat terkait. Gerobak/sepeda didorong: pakai action walk + prop gerobak/sepeda. Kalau benda itu judul/inti cerita, tampilkan di sebagian besar beat.
 - BENDA CERITA ("objects", 0-5 buah): benda penting yang tidak ada di daftar prop. Tiap benda: id, nama, kata (semua kata di naskah
   yang menyebutnya, huruf kecil, mis. ["gunung", "gunung berapi"]), skala (kecil = dipegang tangan; sedang = setinggi orang; besar = sebesar
   rumah; raksasa = gunung/planet besar di kejauhan), gerak (putar untuk planet/roda, melayang, denyut untuk jantung/lampu, goyang,
   maju untuk kendaraan yang lewat, terbang untuk roket/pesawat lepas landas, diam). posisi: langit untuk bulan, matahari, planet, pesawat atau
   helikopter yang sedang terbang (di setting selain space); tanah untuk yang lain.
-  KENDARAAN: pakai model siap pakai ({", ".join(VEHICLES)}) dan warna hex, tanpa parts.
+  KENDARAAN dan alat belajar (globe = bola dunia, peta = peta dunia, papan_tulis): pakai model siap pakai ({", ".join(VEHICLES)}) dan warna hex, tanpa parts.
   Benda lain: model "custom" + parts = susunan 3-25 bentuk dasar (s: box [lebar,tinggi,tebal] | sphere [jari2] | cylinder [jari2 atas, jari2 bawah, tinggi] |
   cone [jari2, tinggi] | torus [jari2, tebal] | capsule [jari2, panjang]; p = posisi [x,y,z] dengan y ke atas; r = rotasi derajat [x,y,z];
   c = warna hex cerah; glow true untuk lava/lampu/mata robot). Buat bentuknya jelas dikenali dan berdetail (mis. gunung api = kerucut coklat
@@ -176,7 +183,11 @@ CAST: 2-4 tokoh, beragam (balita, anak, remaja/teen, dewasa muda, orang tua; lak
 beragam) dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Pakai "outfit" sesuai profesi/peran di cerita (siswa pakai seragam_sd/smp/sma,
 dokter, perawat, polisi, pemadam, pilot, koki, petani, nelayan, ojol, santri, pemain_bola, raja/ratu untuk dongeng kerajaan, pendekar, dll; "none" untuk
 baju biasa). Rambut beragam (side_part, spiky, curly, afro, mohawk, bun, long, wavy, bob, ponytail, pigtails, braid); jangan semua "short".
-Sebagian tokoh boleh batik=true atau berkacamata (glasses). Wanita boleh hat=kerudung. Orang tua: age=old. Siswi boleh skirt=true.
+Sebagian tokoh boleh batik=true atau berkacamata (glasses).
+TOKOH HEWAN dan MAKHLUK (species, selain "manusia"): untuk fabel, cerita hewan peliharaan, legenda, dan misteri. Hewan berdiri dan bicara
+seperti kartun (kancil, buaya, kura_kura, kelinci, kucing, anjing, monyet, gajah, harimau, ayam, dll); skin = warna bulu (boleh kosong).
+Makhluk legenda/misteri (hantu, genderuwo, raksasa, jin, peri) digambarkan RAMAH dan lucu untuk semua umur: tidak sadis, tidak berdarah,
+tidak menakut-nakuti anak; cerita misteri berakhir hangat atau ternyata salah paham. Wanita boleh hat=kerudung. Orang tua: age=old. Siswi boleh skirt=true.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
 """
 
@@ -249,7 +260,7 @@ def write_story(cfg) -> list[dict]:
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
     cast = {}
     for c in data["cast"]:
-        d = {k: v for k, v in c.items() if v not in ("", None, "none", "biasa", False) and k not in ("id", "nama")}
+        d = {k: v for k, v in c.items() if v not in ("", None, "none", "biasa", "manusia", False) and k not in ("id", "nama")}
         if c.get("hat") == "kerudung":
             d["hatColor"] = c.get("scarf") or "#c96b8f"
         cast[c["id"]] = d
@@ -267,6 +278,8 @@ def write_story(cfg) -> list[dict]:
             shown = [o for o in b.get("objek") or [] if o in objs]
             for c in chars:
                 hold, ride = c.pop("pegang", ""), c.pop("naik", "")
+                if c.get("efek") in ("none", "", None):
+                    c.pop("efek", None)
                 if hold in objs:
                     if c.get("prop", "none") in ("none", "", None):
                         c["prop"] = f"obj:{hold}"

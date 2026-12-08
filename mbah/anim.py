@@ -141,7 +141,17 @@ VOICES = {  # Gemini prebuilt voices by (gender, age)
     ("male", "child"): ["Puck", "Fenrir"], ("female", "adult"): ["Kore", "Aoede", "Despina"],
     ("female", "old"): ["Gacrux", "Sulafat"], ("female", "child"): ["Leda", "Zephyr"],
 }
-AGE_HINT = {"child": "suara anak kecil", "old": "suara orang tua yang sudah sepuh", "adult": "suara orang dewasa"}
+AGE_HINT = {"balita": "suara balita yang lucu dan cadel", "child": "suara anak kecil", "teen": "suara remaja",
+            "old": "suara orang tua yang sudah sepuh", "adult": "suara orang dewasa"}
+VOICE_AGE = {"balita": "child", "teen": "child"}   # voice pools exist for child/adult/old
+
+
+def _hint(c: dict) -> str:
+    h = AGE_HINT.get(c.get("age", "adult"), "suara orang dewasa")
+    sp = c.get("species")
+    if sp and sp != "manusia":
+        h += f", tokoh kartun {sp.replace('_', ' ')} yang ramah"
+    return h
 
 
 def _pcm(wav: Path) -> bytes:
@@ -167,10 +177,11 @@ def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple]:
     voices, used = {}, set()
     for sp in speakers:
         c = cast.get(sp, {})
-        opts = VOICES.get((c.get("gender", "male"), c.get("age", "adult")), ["Puck"])
+        age = c.get("age", "adult")
+        opts = VOICES.get((c.get("gender", "male"), VOICE_AGE.get(age, age)), ["Puck"])
         v = next((o for o in opts if o not in used and o != cfg.get("narrator_voice")), opts[0])
         used.add(v); voices[sp] = v
-    hint = lambda sp: AGE_HINT.get(cast.get(sp, {}).get("age", "adult"))
+    hint = lambda sp: _hint(cast.get(sp, {}))
     models = [m for m in dict.fromkeys([cfg.get("dialog_tts_model"), cfg.get("narrator_tts_model"), cfg.get("tts_model")]) if m]
     speed = cfg.get("dialog_speed", 1.0)
     # one call per character (no "Name:" labels in the text, so a label can never be read aloud)

@@ -37,8 +37,8 @@
 - 'no': 8
   topik: Sejarah peradaban kuno
   format: edukasi
-  status: nanti
-  catatan: butuh latar kuno
+  status: aktif
+  catatan: candi/piramida/istana sebagai latar kuno, tokoh raja/ratu/pendekar; fakta sejarah yang benar
 - 'no': 9
   topik: Biografi penemu dan ilmuwan dunia
   format: edukasi
@@ -72,13 +72,13 @@
 - 'no': 15
   topik: Mitologi Yunani, Nordik, atau Nusantara
   format: hiburan
-  status: nanti
-  catatan: butuh tokoh mitos
+  status: aktif
+  catatan: tokoh raja/ratu/raksasa/peri/jin sebagai makhluk mitos yang ramah; tanpa adegan seram atau kekerasan
 - 'no': 16
   topik: Geografi dan fakta negara-negara di dunia
   format: edukasi
-  status: nanti
-  catatan: butuh peta/latar negara
+  status: aktif
+  catatan: pakai model globe atau peta, tokoh guru/siswa; fakta negara yang benar
 - 'no': 17
   topik: Belajar bahasa asing untuk pemula
   format: edukasi
@@ -111,13 +111,13 @@
 - 'no': 23
   topik: Cerita horor dan kisah misteri
   format: kejutan
-  status: nanti
-  catatan: butuh visual hantu; misteri tanpa hantu boleh lewat topik 25
+  status: aktif
+  catatan: misteri ringan dengan hantu/genderuwo yang ramah atau ternyata salah paham; tidak sadis, aman untuk anak
 - 'no': 24
   topik: Legenda urban (urban legend)
   format: kejutan
-  status: nanti
-  catatan: butuh visual makhluk
+  status: aktif
+  catatan: makhluk legenda yang ramah (hantu, genderuwo, raksasa) atau ternyata salah paham; aman untuk anak
 - 'no': 25
   topik: Cerita detektif dan pemecahan teka-teki
   format: kejutan
@@ -125,8 +125,8 @@
 - 'no': 26
   topik: Petualangan fantasi dan sihir
   format: hiburan
-  status: nanti
-  catatan: butuh efek sihir
+  status: aktif
+  catatan: efek sihir di tangan tokoh, peri, raja/ratu, latar istana/hutan
 - 'no': 27
   topik: Kisah fiksi ilmiah (sci-fi) dan perjalanan waktu
   format: hiburan
@@ -145,8 +145,8 @@
 - 'no': 30
   topik: Fabel (cerita hewan dengan pesan moral)
   format: hiburan
-  status: nanti
-  catatan: butuh tokoh hewan
+  status: aktif
+  catatan: tokoh hewan yang bicara (kancil, buaya, kura-kura, kelinci, dll) di hutan/sungai; pesan moral jelas
 - 'no': 31
   topik: Cerita relatable kehidupan sekolah dan kuliah
   format: lucu
@@ -365,8 +365,8 @@
 - 'no': 76
   topik: Gerakan peregangan (stretching) dan olahraga ringan di rumah
   format: edukasi
-  status: nanti
-  catatan: butuh animasi gerakan olahraga
+  status: aktif
+  catatan: action stretch, jumping_jack, squat; tokoh atlet/guru; gerakan aman
 - 'no': 77
   topik: Edukasi kesehatan reproduksi
   format: edukasi
@@ -429,8 +429,8 @@
 - 'no': 89
   topik: Panduan merawat hewan peliharaan (kucing, anjing, ikan)
   format: edukasi
-  status: nanti
-  catatan: butuh tokoh hewan
+  status: aktif
+  catatan: tokoh hewan peliharaan (kucing, anjing, ikan) bersama pemiliknya; saran perawatan yang benar
 - 'no': 90
   topik: Tips berkebun di lahan sempit
   format: edukasi

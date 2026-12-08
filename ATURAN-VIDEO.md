@@ -28,3 +28,7 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
 - Benda langit (bulan, matahari, planet, pesawat terbang) di langit; setting luar angkasa tersedia.
 - Tokoh beragam: balita, anak, remaja, dewasa, lansia; badan kurus/biasa/gemuk; 30+ seragam profesi (siswa SD/SMP/SMA, dokter, perawat,
   polisi, pemadam, pilot, pramugari, tentara, montir, santri, pemain bola, raja/ratu, pendekar, dll); 14 jenis rambut; kacamata; berbagai topi.
+- Tokoh hewan yang bicara (kancil, buaya, kura-kura, kucing, anjing, kelinci, monyet, gajah, harimau, ayam, sapi, dll) untuk fabel dan
+  cerita hewan peliharaan. Makhluk legenda (hantu, genderuwo, raksasa, jin, peri) selalu RAMAH dan aman untuk anak: tidak sadis, tidak berdarah.
+- Latar hutan, tepi sungai, candi, piramida, istana. Bola dunia, peta dunia, papan tulis. Efek sihir/cahaya/api/es.
+- Gerakan lari, lompat, tendang, menari, peregangan, jumping jack, jongkok.

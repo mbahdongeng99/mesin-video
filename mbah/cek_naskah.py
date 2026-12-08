@@ -15,12 +15,16 @@ ACTIONS = {  # word -> action
     "duduk": "sit", "menangis": "cry", "terisak": "cry", "memeluk": "hug", "dipeluk": "hug", "menunjuk": "point",
     "melambai": "wave", "menelepon": "phone", "memungut": "pick_up", "mengambil": "pick_up", "memikul": "carry",
     "membawa": "carry", "mengangkat": "carry", "bekerja": "work", "mengetik": "work", "celingukan": "look_around",
+    "berlari": "run", "lari": "run", "melompat": "jump", "meloncat": "jump", "menendang": "kick", "menari": "dance", "berjoget": "dance",
+    "peregangan": "stretch", "jongkok": "squat", "merapal": "magic",
 }
 PLACES = {  # word -> allowed settings
     "pasar": {"market"}, "jalan raya": {"road", "city"}, "kota": {"city", "road"}, "mall": {"mall"},
     "sekolah": {"school"}, "kantor": {"office"}, "pelabuhan": {"harbor", "harbor_busy"}, "dermaga": {"harbor", "harbor_busy"},
     "pantai": {"seaside", "harbor"}, "laut": {"seaside", "harbor", "harbor_busy"}, "warung": {"warung", "road", "dense_village"},
     "sawah": {"field"}, "kebun": {"field"}, "gang": {"dense_village"}, "kampung": {"village", "dense_village", "house_front"},
+    "hutan": {"hutan"}, "sungai": {"sungai"}, "candi": {"candi"}, "istana": {"istana"}, "piramida": {"piramida"}, "gurun": {"piramida"},
+    "luar angkasa": {"space"}, "angkasa": {"space"},
 }
 CARRY = {"karung", "keranjang", "kotak", "ember"}
 
