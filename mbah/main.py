@@ -169,6 +169,12 @@ def _post_item(cfg, it) -> bool:
             save_item(it)
             print("Dilewati:", e)
             return False
+    thumb = None
+    try:                                   # Jo: thumbnail + hook text cover; never let packaging block a post
+        from . import kemasan
+        video, thumb = kemasan.prepare(it, video)
+    except Exception as e:  # noqa: BLE001
+        print("Kemasan gagal, pakai video asli:", e)
     posted = False
     for name in cfg["platforms"]:
         if it["published"].get(name, {}).get("url") or it["published"].get(name, {}).get("gagal"):
@@ -178,7 +184,7 @@ def _post_item(cfg, it) -> bool:
             it["published"][name] = {"gagal": True, "url": None}
             continue
         try:
-            it["published"][name] = publish.PLATFORMS[name](cfg, it, video)
+            it["published"][name] = publish.PLATFORMS[name](cfg, it, video, thumb=thumb)
             posted = True
             print(name, it["published"][name])
         except Exception as e:  # noqa: BLE001
@@ -241,7 +247,15 @@ def publish_slot():
     if key in done:
         print("Slot", key, "sudah diposting:", done[key])
         return
-    wait = (slot - now).total_seconds()
+    cfg = load_config()
+    try:                                   # download + thumbnail + hook cover now, so posting at the slot is instant
+        nxt = _eligible(cfg)
+        if nxt:
+            from . import kemasan
+            kemasan.prepare(nxt, _download(nxt))
+    except Exception as e:  # noqa: BLE001
+        print("Persiapan awal gagal (dicoba lagi saat slot):", e)
+    wait = (slot - dt.datetime.now(dt.timezone.utc)).total_seconds()
     if wait > 0:
         print(f"Menunggu {wait / 60:.0f} menit sampai slot {key} UTC")
         time.sleep(wait)

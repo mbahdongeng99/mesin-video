@@ -68,6 +68,24 @@ def part(item_id, i, n):
                     str(w / f"part{i}.mp4"), str(meta["fps"]), "1080", "1920", str(w / "subs.json")], check=True, env=env)
 
 
+STRONG = {"surprised": 3, "crying": 3, "laugh": 3, "angry": 2, "nervous": 2, "worried": 2, "sad": 2, "happy": 1, "determined": 1}
+
+
+def _thumb_time(shots) -> float:
+    """Thumbnail frame: the medium/close shot in the first 70% with the strongest facial expression."""
+    t, best, when = 0.0, -1, 1.2
+    total = sum(s.get("duration", 0) for s in shots) or 1
+    for s in shots:
+        d = s.get("duration", 0)
+        kind = (s.get("camera") or {}).get("shot", "wide")
+        if t < total * 0.7 and kind in ("medium", "close", "extreme_close") and s.get("characters"):
+            score = max(STRONG.get(c.get("expression"), 0) for c in s["characters"]) * 2 + (kind != "medium")
+            if score > best:
+                best, when = score, t + d * 0.45
+        t += d
+    return round(when, 2)
+
+
 def finish(item_id, n):
     cfg = load_config()
     w = WORK / item_id
@@ -80,6 +98,7 @@ def finish(item_id, n):
     anim.fit_shorts(out, cfg.get("shorts_limit", 175.0))
     it = get_item(item_id)
     it["duration"] = round(anim.duration(out), 1)
+    it.setdefault("thumb_t", _thumb_time(shots))
     if it["duration"] < cfg.get("min_seconds", 61) * 0.85:
         raise SystemExit(f"Video terlalu pendek: {it['duration']}")
     _release(it, out)

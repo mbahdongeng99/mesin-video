@@ -7,10 +7,10 @@
   "moral": "Kebaikan tulus yang disemai di masa sulit takkan pernah sia-sia, melainkan berbuah keselamatan dan kemuliaan hidup.",
   "part": 1,
   "parts": 1,
-  "hook": "Mengapa pria berjas mewah ini histeris memeluk kakek penjual kue di jalan?",
+  "hook": "Kenapa bos kaya berjas mahal ini menangis memeluk kakek penjual kue di trotoar?",
   "konteks": "Pertemuan tak sengaja antara seorang pengusaha sukses dengan pedagang tua yang pernah menyelamatkan nyawanya.",
   "pertanyaan_komentar": "Pernahkah kebaikan orang asing menyelamatkan hidupmu di saat terpuruk?",
-  "judul_youtube": "Balas Budi Kotak Kue Usang Mang Jaja",
+  "judul_youtube": "Kenapa Bos Kaya Ini Peluk Kakek Penjual Kue?",
   "tags": [
     "mbahdongeng",
     "kisahharu",
@@ -562,11 +562,18 @@
   "state": "approved",
   "created": "2026-12-08T02:57:59+07:00",
   "published": {},
-  "updated": "2026-12-08T12:15:43+07:00",
+  "updated": "2026-12-08T14:59:39+07:00",
   "cek_naskah": [
     "cocok"
   ],
   "duration": 113.5,
   "ready_at": "2026-12-08T12:15:43+07:00",
-  "catatan": "Ditahan 8 Des: dialog dibuat dengan cara lama (label nama bisa terbaca, subtitle perkiraan). Render ulang dulu."
+  "catatan": "Ditahan 8 Des: dialog dibuat dengan cara lama (label nama bisa terbaca, subtitle perkiraan). Render ulang dulu.",
+  "thumb_teks": [
+    "BOS KAYA",
+    "PELUK KAKEK",
+    "PENJUAL KUE?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "thumb_t": 5.0
 }

@@ -19,25 +19,35 @@ def _next_line(item) -> str:
 AI_NOTE = "Cerita fiksi. Naskah dan suara narator dibuat dengan bantuan AI."
 
 
+FORMAT_TAGS = {   # hashtags/keywords people actually search for, per kind of video
+    "edukasi": ["#FaktaUnik", "#Edukasi", "#BelajarSeru"],
+    "lucu": ["#CeritaLucu", "#Komedi", "#Ngakak"],
+    "inspiratif": ["#KisahInspiratif", "#CeritaHaru", "#PesanMoral"],
+    "kejutan": ["#PlotTwist", "#CeritaSeru", "#Misteri"],
+}
+
+
 def youtube(item) -> dict:
     label = f" | Part {item['part']}/{item['parts']}" if item["parts"] > 1 else ""
     title = (item["judul_youtube"][: 60 - len(label) - 8] + label).strip() + " #Shorts"
-    tags = [_tag(t) for t in item["tags"][:4]]
+    ftags = FORMAT_TAGS.get(item.get("format_konten"), ["#CeritaSeru"])
+    tags = list(dict.fromkeys([_tag(t) for t in item["tags"][:4]] + ftags))[:6]
     lines = [
         item["hook"],
         item["konteks"],
         "",
-        f"💬 {item['pertanyaan_komentar']} Tulis di komentar ya!",
-        "🔔 Subscribe Mbah Dongeng untuk cerita rakyat Nusantara setiap hari.",
+        f"💬 {item['pertanyaan_komentar']} Tulis jawabanmu di komentar!",
+        "🔔 Subscribe Mbah Dongeng: cerita seru, lucu, dan penuh pelajaran, 2 video baru setiap hari.",
     ]
     nxt = _next_line(item)
     if nxt:
         lines.append(nxt)
-    lines += ["", AI_NOTE, "", " ".join(["#Shorts"] + tags + ["#MbahDongeng"])]
+    lines += ["", AI_NOTE, "", " ".join(["#Shorts"] + tags + ["#MbahDongeng", "#AnimasiIndonesia"])]
+    words = [t.lstrip("#") for t in ftags]
     return {
         "title": title[:100],
         "description": "\n".join(lines),
-        "tags": item["tags"][:5] + ["cerita rakyat", "dongeng nusantara", "Mbah Dongeng"],
+        "tags": list(dict.fromkeys(item["tags"][:5] + words + ["animasi indonesia", "cerita animasi", "Mbah Dongeng"]))[:15],
     }
 
 
@@ -59,9 +69,10 @@ def instagram(item) -> str:
 
 
 def facebook(item) -> str:
-    tags = ["#MbahDongeng", "#CeritaRakyat"] + [_tag(t) for t in item["tags"][:2]]
+    tags = ["#MbahDongeng"] + FORMAT_TAGS.get(item.get("format_konten"), ["#CeritaSeru"])[:2] + [_tag(t) for t in item["tags"][:2]]
     lines = [
-        f"{item['hook']}{_part_label(item)}",
+        f"{(item.get('judul_youtube') or item['hook'])}{_part_label(item)}",
+        item["hook"],
         item["konteks"],
     ]
     if item["part"] == item["parts"]:
@@ -69,7 +80,7 @@ def facebook(item) -> str:
     lines += [
         "",
         f"💬 {item['pertanyaan_komentar']}",
-        "👍 Ikuti halaman Mbah Dongeng untuk cerita rakyat setiap hari.",
+        "👍 Ikuti Mbah Dongeng: cerita seru, lucu, dan penuh pelajaran setiap hari.",
     ]
     nxt = _next_line(item)
     if nxt:

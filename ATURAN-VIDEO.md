@@ -36,3 +36,15 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
   robot mainan, pensil), pahlawan super, penyelam. Latar bawah laut, kamar anak, dapur.
 - Studio siap untuk semua topik: tokoh unik dibuat dari tokoh terdekat + bagian tambahan bebas (tanduk, antena, sayap, alat), dan tempat
   yang tidak ada di daftar dibuat sebagai latar khusus per cerita (warna langit/tanah/dinding + benda pemandangan).
+
+## Kemasan: judul, thumbnail, hook (catatan Jo, 8 Des 2026)
+Contoh video ramai (500 rb tayangan): "Apa jadinya kalau... TIDAK MAKAN TEPUNG DAN GORENGAN selama 100 hari". Laris karena:
+1. Judul memancing rasa penasaran: pola "Apa jadinya kalau...", pertanyaan "Kenapa ...?", angka ("100 hari"), atau kejutan ("Ternyata...").
+   Judul tetap jujur sesuai isi, kata kunci utama di depan, maksimal 55 karakter.
+2. Topik dekat dengan kehidupan semua orang (gorengan, sekolah, keluarga, uang jajan, HP, kebiasaan sehari-hari).
+3. Thumbnail kuat: teks SANGAT besar 2-3 baris (putih + kuning, garis tepi gelap), berupa pertanyaan, label merah ("APA JADINYA?",
+   "KOK BISA?"), tokoh dengan ekspresi kuat, dan benda kunci terlihat. Dibuat otomatis tiap video dan dipasang ke YouTube dan Facebook.
+4. Hook 2 detik pertama: narasi pembuka maksimal 10 kata, momen paling mengejutkan atau pertanyaan. Teks thumbnail juga tampil besar
+   di 2,6 detik pertama Short (berfungsi sebagai sampul Shorts).
+5. Deskripsi: hook + konteks + pertanyaan untuk komentar + ajakan subscribe; hashtag yang memang dicari (#Shorts, topik, jenis konten).
+6. Channel baru wajar masih sepi; butuh puluhan video konsisten sebelum algoritma mendorong. Jangan berhenti, terus perbaiki kemasan.

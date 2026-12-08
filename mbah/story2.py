@@ -68,6 +68,8 @@ SCHEMA = {
             "jumlah": {"type": "number"}}, "required": ["id", "nama", "langit", "tanah"]}},
         "parts": {"type": "array", "items": {"type": "object", "properties": {
             "hook": S(), "konteks": S(), "pertanyaan_komentar": S(), "judul_youtube": S(),
+            "thumb_teks": {"type": "array", "items": S(), "description": "2-3 baris teks besar thumbnail, total maksimal 7 kata"},
+            "thumb_label": S(description="label merah 1-3 kata, mis. APA JADINYA?, KOK BISA?, TERNYATA..."),
             "tags": {"type": "array", "items": S()},
             "beats": {"type": "array", "items": {"type": "object", "properties": {
                 "narasi": S(), "suasana": S(description="arahan suara narator untuk kalimat ini"),
@@ -210,7 +212,15 @@ TOKOH UNIK yang tidak ada di daftar (alien, unicorn, manusia salju, robot raksas
 tinggi badan 2.6; tangan = dipegang). Contoh tanduk unicorn: cone [0.08, 0.4] on kepala p [0, 0.6, 0.3] warna emas glow.
 Makhluk legenda/misteri (hantu, genderuwo, raksasa, jin, peri) digambarkan RAMAH dan lucu untuk semua umur: tidak sadis, tidak berdarah,
 tidak menakut-nakuti anak; cerita misteri berakhir hangat atau ternyata salah paham. Wanita boleh hat=kerudung. Orang tua: age=old. Siswi boleh skirt=true.
-Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
+KEMASAN (penentu orang mau menonton, contoh video ramai: "Apa jadinya kalau... TIDAK MAKAN GORENGAN selama 100 hari"):
+- Angkat sisi topik yang DEKAT dengan kehidupan semua orang (makanan sehari-hari, sekolah, keluarga, uang jajan, HP, kebiasaan).
+- judul_youtube maks 55 karakter, bikin PENASARAN dan jujur sesuai isi (bukan clickbait bohong). Pola yang terbukti: "Apa jadinya kalau...",
+  pertanyaan "Kenapa ...?", angka ("100 hari", "3 detik"), kejutan ("Ternyata ..."), konflik emosional. Kata kunci utama di depan.
+- thumb_teks: 2-3 baris SANGAT singkat (total maks 7 kata, huruf besar), inti rasa penasaran, mis. ["100 HARI", "TANPA GORENGAN?"].
+- thumb_label: 1-3 kata untuk label merah, mis. "APA JADINYA?", "KOK BISA?", "TERNYATA...", "JANGAN DITIRU!".
+- HOOK 2 DETIK: narasi beat pertama maksimal 10 kata, langsung momen paling mengejutkan atau pertanyaan yang bikin penasaran; ekspresi tokoh kuat
+  (surprised/crying/laugh/angry) dan kamera medium/close.
+Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, tags 3-5 kata kunci yang dicari orang (tanpa #).
 """
 
 
@@ -351,6 +361,7 @@ def write_story(cfg) -> list[dict]:
             **({"topik_no": topic["no"], "topik": topic["topik"]} if topic else {}),
             "part": idx, "parts": len(parts), "hook": p["hook"], "konteks": p["konteks"],
             "pertanyaan_komentar": p["pertanyaan_komentar"], "judul_youtube": p["judul_youtube"][:60],
+            "thumb_teks": [t for t in p.get("thumb_teks") or [] if t.strip()][:3], "thumb_label": p.get("thumb_label", ""),
             "tags": p["tags"][:5], "cast": cast, "beats": beats,
             "state": "scripted", "created": now_wib().isoformat(timespec="seconds"), "published": {},
         }

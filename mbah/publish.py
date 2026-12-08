@@ -25,7 +25,7 @@ def _yt_token() -> str:
     return r.json()["access_token"]
 
 
-def youtube(cfg, item, video: Path) -> dict:
+def youtube(cfg, item, video: Path, thumb: Path | None = None) -> dict:
     meta = captions.youtube(item)
     token = _yt_token()
     body = {
@@ -49,8 +49,17 @@ def youtube(cfg, item, video: Path) -> dict:
     r.raise_for_status()
     v = r.json()
     status = v.get("status", {})
-    return {"id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
-            "privacy": status.get("privacyStatus"), "upload_status": status.get("uploadStatus")}
+    out = {"id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
+           "privacy": status.get("privacyStatus"), "upload_status": status.get("uploadStatus")}
+    if thumb and Path(thumb).exists():    # custom thumbnail (needs a verified channel; a refusal must not fail the post)
+        try:
+            t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={v['id']}",
+                              headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
+                              data=Path(thumb).read_bytes(), timeout=120)
+            out["thumbnail"] = "ok" if t.ok else f"{t.status_code}: {t.text[:300]}"
+        except Exception as e:  # noqa: BLE001
+            out["thumbnail"] = str(e)[:300]
+    return out
 
 
 # ---------------------------------------------------------------- Meta helpers
@@ -137,7 +146,7 @@ def _ig_from_facebook(item, err) -> str:
     return cid
 
 
-def instagram(cfg, item, video: Path) -> dict:
+def instagram(cfg, item, video: Path, thumb: Path | None = None) -> dict:
     video = meta_safe(video)
     try:
         cid = _ig_container(item, upload_type="resumable")
@@ -154,15 +163,22 @@ def instagram(cfg, item, video: Path) -> dict:
 
 # ---------------------------------------------------------------- Facebook
 
-def facebook(cfg, item, video: Path) -> dict:
-    """Regular Page video (Reels via API are capped at 90 s)."""
+def facebook(cfg, item, video: Path, thumb: Path | None = None) -> dict:
+    """Regular Page video (Reels via API are capped at 90 s), with our thumbnail when Meta accepts it."""
     video = meta_safe(video)
     title = (item.get("judul_youtube") or item["judul"])[:100]
-    with open(video, "rb") as f:
-        r = requests.post(f"https://graph-video.facebook.com/v27.0/{PAGE_ID}/videos",
-                          params={"access_token": _page_token()},
-                          data={"title": title, "description": captions.facebook(item), "published": "true"},
-                          files={"source": (video.name, f, "video/mp4")}, timeout=900)
+    for with_thumb in ([True, False] if thumb and Path(thumb).exists() else [False]):
+        with open(video, "rb") as f:
+            files = {"source": (video.name, f, "video/mp4")}
+            if with_thumb:
+                files["thumb"] = ("thumb.jpg", Path(thumb).read_bytes(), "image/jpeg")
+            r = requests.post(f"https://graph-video.facebook.com/v27.0/{PAGE_ID}/videos",
+                              params={"access_token": _page_token()},
+                              data={"title": title, "description": captions.facebook(item), "published": "true"},
+                              files=files, timeout=900)
+        if r.status_code < 400 or not with_thumb:
+            break
+        print("Facebook menolak thumbnail, ulang tanpa thumbnail:", r.text[:300])
     if r.status_code >= 400:
         raise RuntimeError(f"Meta {r.status_code}: {r.text[:800]}")
     vid = r.json()["id"]
