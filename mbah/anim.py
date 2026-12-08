@@ -5,7 +5,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from . import gemini
+from . import align, gemini
 from .common import ROOT
 
 STUDIO = ROOT / "studio"
@@ -161,7 +161,7 @@ def _decode(data: bytes, out: Path, speed=1.0):
     return out
 
 
-def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple[bytes, float, float]]:
+def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple]:
     """lines = [{speaker, text, gaya}] -> per line (pcm, start, end): each character has its own voice."""
     speakers = list(dict.fromkeys(l["speaker"] for l in lines))
     voices, used = {}, set()
@@ -173,17 +173,7 @@ def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple[b
     hint = lambda sp: AGE_HINT.get(cast.get(sp, {}).get("age", "adult"))
     models = [m for m in dict.fromkeys([cfg.get("dialog_tts_model"), cfg.get("narrator_tts_model"), cfg.get("tts_model")]) if m]
     speed = cfg.get("dialog_speed", 1.0)
-    # 1) one call for the whole conversation (two speakers)
-    if 1 < len(speakers) <= 2:
-        try:
-            tl = [(l["speaker"].capitalize(), l["text"], ", ".join(x for x in (hint(l["speaker"]), l.get("gaya")) if x)) for l in lines]
-            wav = _decode(gemini.tts_dialog(models[0], tl, {k.capitalize(): v for k, v in voices.items()}), work / "dialog.wav", speed)
-            segs = speech_segments(wav, [l["text"] for l in lines])
-            pcm = _pcm(wav)
-            return [(pcm, a, e) for a, e in segs]
-        except Exception as e:  # noqa: BLE001
-            print("Dialog 2 suara sekaligus gagal, pakai per tokoh:", str(e)[:300])
-    # 2) one call per character, each line its own piece
+    # one call per character (no "Name:" labels in the text, so a label can never be read aloud)
     out = [None] * len(lines)
     for sp in speakers:
         idx = [i for i, l in enumerate(lines) if l["speaker"] == sp]
@@ -197,10 +187,12 @@ def speak_dialog(cfg, lines: list[dict], cast: dict, work: Path) -> list[tuple[b
                 err = e; print("Suara tokoh gagal di", m, str(e)[:200])
         else:
             raise RuntimeError(f"Suara dialog gagal: {err}")
-        segs = speech_segments(wav, [lines[i]["text"] for i in idx])
+        tx = [lines[i]["text"] for i in idx]
+        al = align.align(wav, tx)
+        segs = align.segments(al, duration(wav)) if al else speech_segments(wav, tx)
         pcm = _pcm(wav)
-        for i, (a, e) in zip(idx, segs):
-            out[i] = (pcm, a, e)
+        for k, (i, (a, e)) in enumerate(zip(idx, segs)):
+            out[i] = (pcm, a, e, [{**x, "s": x["s"] - a, "e": x["e"] - a} for x in al[k]] if al else None)
     return out
 
 
@@ -209,13 +201,16 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     work.mkdir(parents=True, exist_ok=True)
     texts = [b["narasi"].strip() for b in beats]
     moods = [(t, b.get("suasana", "")) for t, b in zip(texts, beats)]
-    nsegs, npcms = [], []
+    nsegs, npcms, nwords = [], [], []
     for c0 in range(0, len(texts), 12):
         ct, cm = texts[c0:c0 + 12], moods[c0:c0 + 12]
         w = narrate(cfg, "\n".join(ct), work / f"voice{c0}.wav", cm if any(m for _, m in cm) else None)
         pc = _pcm(w)
-        for seg in speech_segments(w, ct):
+        al = align.align(w, ct)          # real word times from the audio (subtitles follow the voice)
+        segs = align.segments(al, duration(w)) if al else speech_segments(w, ct)
+        for k, seg in enumerate(segs):
             nsegs.append(seg); npcms.append(pc)
+            nwords.append([{**x, "s": x["s"] - seg[0], "e": x["e"] - seg[0]} for x in al[k]] if al else None)
     wav = w
 
     dl = [(i, b["dialog"]) for i, b in enumerate(beats) if (b.get("dialog") or {}).get("text")]
@@ -232,15 +227,15 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
         t0 = len(timeline) / 2 / SR
         a, e = nsegs[i]
         timeline += cut(npcms[i], a, e)
-        for w in word_times([texts[i]], [(0, e - a)], wav):
+        for w in nwords[i] or word_times([texts[i]], [(0, e - a)], wav):
             words.append({**w, "s": round(w["s"] + t0, 3), "e": round(w["e"] + t0, 3)})
         s = dict(b["shot"]); s["talk"] = []
         if i in dsegs:
-            d = b["dialog"]; dpcm, da, de = dsegs[i]
+            d = b["dialog"]; dpcm, da, de, dw = dsegs[i]
             timeline += gap
             ds = len(timeline) / 2 / SR
             timeline += cut(dpcm, da, de)
-            for w in word_times([d["text"]], [(0, de - da)], wav):
+            for w in dw or word_times([d["text"]], [(0, de - da)], wav):
                 words.append({**w, "s": round(w["s"] + ds, 3), "e": round(w["e"] + ds, 3), "d": 1})
             s["talk"].append({"id": d["speaker"], "s": round(ds - t0 + 0.1, 3), "e": round(ds - t0 + de - da - 0.1, 3)})
             if d["speaker"] in cast and not any(c["id"] == d["speaker"] for c in s.get("characters", [])):
