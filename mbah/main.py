@@ -368,6 +368,12 @@ def main(argv):
         for i in argv[2:]:
             set_state(i, "rejected")
         write_report()
+    elif cmd == "komentar":          # test: Mbah's question as a comment on an already published video
+        import json
+        from .common import QUEUE, write_json
+        res = {i: publish.comment_existing(get_item(i)) for i in argv[2:]}
+        write_json(QUEUE / "uji_komentar.json", res)
+        print(json.dumps(res, indent=1, ensure_ascii=False))
     elif cmd == "probe":
         probe()
     elif cmd == "meta-probe":

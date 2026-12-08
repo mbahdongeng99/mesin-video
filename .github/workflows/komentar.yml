@@ -1,0 +1,34 @@
+name: Uji komentar
+on:
+  workflow_dispatch:
+    inputs:
+      item:
+        description: "id video yang sudah tayang"
+        required: true
+concurrency:
+  group: mbah-state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  komentar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m mbah.main komentar "${{ inputs.item }}"
+      - run: |
+          git config user.name "mbah-bot"
+          git config user.email "mbah-bot@users.noreply.github.com"
+          git add queue
+          git diff --cached --quiet && exit 0
+          git commit -qm "Uji komentar"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

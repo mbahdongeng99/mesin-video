@@ -201,3 +201,24 @@ def facebook(cfg, item, video: Path, thumb: Path | None = None) -> dict:
 
 
 PLATFORMS = {"youtube": youtube, "instagram": instagram, "facebook": facebook}
+
+
+def comment_existing(item) -> dict:
+    """Post Mbah's question as a comment on an item that is already live (test of the comment permissions)."""
+    out = {}
+    yt = (item.get("published") or {}).get("youtube") or {}
+    if yt.get("id"):
+        token = _yt_token()
+        info = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": token}, timeout=30).json()
+        out["youtube_scopes"] = info.get("scope")
+        c = requests.post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                          data=json.dumps({"snippet": {"videoId": yt["id"], "topLevelComment": {"snippet": {
+                              "textOriginal": captions.komentar(item)}}}}), timeout=60)
+        out["youtube"] = "ok" if c.ok else f"{c.status_code}: {c.text[:400]}"
+    fb = (item.get("published") or {}).get("facebook") or {}
+    if fb.get("id"):
+        c = requests.post(f"{GRAPH}/{fb['id']}/comments", params={"access_token": _page_token()},
+                          data={"message": captions.komentar(item)}, timeout=60)
+        out["facebook"] = "ok" if c.ok else f"{c.status_code}: {c.text[:400]}"
+    return out
