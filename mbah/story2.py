@@ -6,7 +6,7 @@ from .common import items, now_wib, save_item, spend
 
 SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harbor_busy", "field", "room",
             "dense_village", "road", "city", "market", "mall", "school", "office", "warung", "space",
-            "hutan", "sungai", "candi", "piramida", "istana"]
+            "hutan", "sungai", "candi", "piramida", "istana", "bawah_laut", "kamar_anak", "dapur", "khusus"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "nervous", "angry", "surprised", "shy", "calm", "determined", "sleep"]
@@ -22,11 +22,16 @@ AGES = ["balita", "child", "teen", "adult", "old"]
 OUTFITS = ["none", "seragam_sd", "seragam_smp", "seragam_sma", "dokter", "perawat", "ilmuwan", "polisi", "satpam", "koki",
            "pekerja_proyek", "ojol", "kantor", "astronot", "nelayan", "petani", "pedagang", "guru", "atlet", "pilot", "pramugari",
            "pemadam", "tentara", "montir", "santri", "pemain_bola", "pengusaha", "petugas_kebersihan", "tukang_kayu", "raja", "ratu",
-           "pendekar"]
+           "pendekar", "pahlawan_super", "penyelam"]
 VEHICLES = ["mobil", "taksi", "mobil_polisi", "ambulans", "angkot", "bus", "truk", "pemadam", "motor", "sepeda", "becak", "bajaj",
             "delman", "perahu", "kapal", "kereta", "pesawat", "helikopter", "roket", "traktor", "globe", "peta", "papan_tulis"]
 SPECIES = ["manusia", "kucing", "anjing", "kancil", "kelinci", "tikus", "monyet", "beruang", "harimau", "gajah", "sapi", "kambing",
-           "ayam", "burung", "bebek", "kura_kura", "buaya", "katak", "ikan", "hantu", "genderuwo", "raksasa", "jin", "peri"]
+           "ayam", "burung", "bebek", "kura_kura", "buaya", "katak", "ikan", "hantu", "genderuwo", "raksasa", "jin", "peri",
+           "lebah", "semut", "kupu_kupu", "gurita", "kepiting", "hiu", "kuda_nil", "kuda", "dinosaurus", "boneka", "robot_mainan", "pensil"]
+PART = {"type": "object", "properties": {"s": {"type": "string", "enum": ["box", "sphere", "cylinder", "cone", "torus", "capsule"]},
+        "d": {"type": "array", "items": {"type": "number"}}, "p": {"type": "array", "items": {"type": "number"}},
+        "r": {"type": "array", "items": {"type": "number"}}, "c": {"type": "string", "description": "hex"}, "glow": {"type": "boolean"}},
+        "required": ["s", "d", "c"]}
 SHAPES = ["box", "sphere", "cylinder", "cone", "torus", "capsule"]
 NUMS = {"type": "array", "items": {"type": "number"}}
 PROPS = ["none", "gerobak", "sepeda", "karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"]
@@ -43,7 +48,9 @@ SCHEMA = {
             "hair": E(HAIR), "hat": E(HATS), "mustache": {"type": "boolean"}, "beard": {"type": "boolean"},
             "skin": S(description="hex, contoh #e2b38a"), "hairColor": S(description="hex"), "shirt": S(description="hex"),
             "pants": S(description="hex"), "batik": {"type": "boolean"}, "sarong": S(description="hex atau kosong"), "scarf": S(description="hex atau kosong"),
-            "species": E(SPECIES), "outfit": E(OUTFITS), "build": E(["biasa", "kurus", "gemuk"]), "glasses": {"type": "boolean"}, "skirt": {"type": "boolean"},
+            "species": E(SPECIES), "outfit": E(OUTFITS),
+            "tambahan": {"type": "array", "description": "bagian tambahan bebas untuk tokoh unik (0-8)", "items": {**PART, "properties": {
+                **PART["properties"], "on": E(["kepala", "badan", "tangan"])}}}, "build": E(["biasa", "kurus", "gemuk"]), "glasses": {"type": "boolean"}, "skirt": {"type": "boolean"},
         }, "required": ["id", "nama", "age", "gender", "hair", "hat", "skin", "shirt", "pants"]}},
         "objects": {"type": "array", "items": {"type": "object", "properties": {
             "id": S(description="huruf kecil tanpa spasi"), "nama": S(),
@@ -54,6 +61,11 @@ SCHEMA = {
                 "s": E(SHAPES), "d": NUMS, "p": NUMS, "r": NUMS, "c": S(description="hex"), "glow": {"type": "boolean"}},
                 "required": ["s", "d", "c"]}},
         }, "required": ["id", "nama", "kata", "model", "skala"]}},
+        "latar": {"type": "array", "items": {"type": "object", "properties": {
+            "id": S(description="huruf kecil tanpa spasi"), "nama": S(), "dalam_ruangan": {"type": "boolean"},
+            "langit": S(description="hex"), "tanah": S(description="hex"), "dinding": S(description="hex, jika dalam ruangan"),
+            "benda": {"type": "array", "items": S(), "description": "id benda cerita yang disebar sebagai pemandangan"},
+            "jumlah": {"type": "number"}}, "required": ["id", "nama", "langit", "tanah"]}},
         "parts": {"type": "array", "items": {"type": "object", "properties": {
             "hook": S(), "konteks": S(), "pertanyaan_komentar": S(), "judul_youtube": S(),
             "tags": {"type": "array", "items": S()},
@@ -68,6 +80,7 @@ SCHEMA = {
                     "efek": E(["none", "sihir", "cahaya", "api", "es"])},
                     "required": ["id", "expression", "action"]}},
                 "objek": {"type": "array", "items": S(), "description": "id benda cerita yang tampil di adegan ini"},
+                "latar_id": S(description="id latar khusus jika setting = khusus, atau kosong"),
                 "camera_shot": E(SHOTS), "camera_move": E(MOVES), "camera_target": S(description="id tokoh atau kosong"),
                 "dialog_tokoh": S(description="id tokoh yang bicara di beat ini, atau kosong"),
                 "dialog_ucapan": S(description="kalimat yang diucapkan tokoh itu sendiri (tanpa tanda kutip), atau kosong"),
@@ -159,7 +172,11 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   dense_village = pemukiman padat/gang kampung kota; road = jalan raya dengan motor, angkot, dan deretan toko; city = jalan kota besar dengan gedung tinggi;
   market = pasar tradisional; warung = warung kelontong dengan rak toples; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
   village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
-  hutan = hutan lebat; sungai = tepi sungai; candi = candi batu kuno; piramida = gurun dengan piramida; istana = aula istana kerajaan; space = luar angkasa.
+  hutan = hutan lebat; sungai = tepi sungai; candi = candi batu kuno; piramida = gurun dengan piramida; istana = aula istana kerajaan; space = luar angkasa;
+  bawah_laut = dasar laut dengan karang dan ikan; kamar_anak = kamar tidur anak dengan mainan; dapur = dapur rumah (kulkas, kompor, mesin cuci).
+  TEMPAT LAIN yang tidak ada di daftar (gua, kutub es, padang bunga, laboratorium, negeri permen, zaman purba, kota masa depan, dll): buat di
+  "latar" (id, nama, warna langit dan tanah, dinding jika dalam ruangan, benda = id benda cerita untuk pemandangan, mis. stalaktit, bongkahan es,
+  pohon permen) lalu di beat pakai setting "khusus" + latar_id.
   Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen (run berlari, jump melompat, kick menendang bola, dance menari,
   stretch/jumping_jack/squat untuk olahraga, magic merapal sihir). efek: sihir/cahaya/api/es di tangan tokoh untuk cerita fantasi. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
@@ -186,6 +203,11 @@ baju biasa). Rambut beragam (side_part, spiky, curly, afro, mohawk, bun, long, w
 Sebagian tokoh boleh batik=true atau berkacamata (glasses).
 TOKOH HEWAN dan MAKHLUK (species, selain "manusia"): untuk fabel, cerita hewan peliharaan, legenda, dan misteri. Hewan berdiri dan bicara
 seperti kartun (kancil, buaya, kura_kura, kelinci, kucing, anjing, monyet, gajah, harimau, ayam, dll); skin = warna bulu (boleh kosong).
+Serangga dan hewan laut juga ada (lebah, semut, kupu_kupu, gurita, kepiting, hiu, ikan), juga kuda, kuda_nil, dinosaurus lucu, dan mainan
+yang hidup (boneka, robot_mainan, pensil). Outfit pahlawan_super dan penyelam tersedia.
+TOKOH UNIK yang tidak ada di daftar (alien, unicorn, manusia salju, robot raksasa, dll): pakai species/outfit terdekat lalu tambahkan
+"tambahan" = bentuk dasar yang ditempel (on: kepala = relatif ke tengah kepala berjari-jari 0.52, z ke depan; badan = relatif ke telapak kaki,
+tinggi badan 2.6; tangan = dipegang). Contoh tanduk unicorn: cone [0.08, 0.4] on kepala p [0, 0.6, 0.3] warna emas glow.
 Makhluk legenda/misteri (hantu, genderuwo, raksasa, jin, peri) digambarkan RAMAH dan lucu untuk semua umur: tidak sadis, tidak berdarah,
 tidak menakut-nakuti anak; cerita misteri berakhir hangat atau ternyata salah paham. Wanita boleh hat=kerudung. Orang tua: age=old. Siswi boleh skirt=true.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
@@ -249,7 +271,10 @@ def write_story(cfg) -> list[dict]:
             if "400" not in str(e) and "INVALID_ARGUMENT" not in str(e):
                 raise
             print("Skema benda cerita ditolak, tulis tanpa benda cerita:", str(e)[:300])
-            basic = {**SCHEMA, "properties": {k: v for k, v in SCHEMA["properties"].items() if k != "objects"}}
+            basic = {**SCHEMA, "properties": {k: v for k, v in SCHEMA["properties"].items() if k not in ("objects", "latar")}}
+            ci = SCHEMA["properties"]["cast"]["items"]
+            basic["properties"]["cast"] = {**SCHEMA["properties"]["cast"], "items": {**ci, "properties": {
+                k: v for k, v in ci["properties"].items() if k != "tambahan"}}}
             data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), basic)
         parts = data.get("parts") or []
         if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
@@ -267,6 +292,17 @@ def write_story(cfg) -> list[dict]:
     objs = _objects(data.get("objects") or [])
     if objs:
         cast["__objects"] = objs
+    latar = {}
+    for L in (data.get("latar") or [])[:4]:
+        lid = re.sub(r"[^a-z0-9_]", "", (L.get("id") or "").lower())
+        if lid:
+            latar[lid] = {k: v for k, v in L.items() if k in ("nama", "dalam_ruangan", "langit", "tanah", "dinding", "jumlah")}
+            latar[lid]["benda"] = [b for b in L.get("benda") or [] if b in objs]
+    if latar:
+        cast["__latar"] = latar
+    for c in cast.values():
+        if isinstance(c, dict) and c.get("tambahan"):
+            c["tambahan"] = [p for p in c["tambahan"] if isinstance(p, dict) and p.get("s") and p.get("d")][:8]
     stamp = now_wib().strftime("%Y%m%d-%H%M")
     slug = re.sub(r"[^a-z0-9]+", "-", data["judul"].lower()).strip("-")[:30]
     parts = data["parts"][:3]
@@ -292,6 +328,11 @@ def write_story(cfg) -> list[dict]:
             held = {c.get(k) for c in chars for k in ("prop", "prop2")}
             shot = {"setting": b["setting"], "time": b["time"], "weather": b["weather"], "characters": chars,
                     "camera": {"shot": b["camera_shot"], "move": b["camera_move"]}}
+            if b["setting"] == "khusus":
+                if b.get("latar_id") in latar:
+                    shot["latar"] = b["latar_id"]
+                else:
+                    shot["setting"] = "field"
             shown = [o for o in shown if f"obj:{o}" not in held]
             if shown:
                 shot["objects"] = [{"id": o} for o in dict.fromkeys(shown)][:4]

@@ -21,10 +21,11 @@ ACTIONS = {  # word -> action
 PLACES = {  # word -> allowed settings
     "pasar": {"market"}, "jalan raya": {"road", "city"}, "kota": {"city", "road"}, "mall": {"mall"},
     "sekolah": {"school"}, "kantor": {"office"}, "pelabuhan": {"harbor", "harbor_busy"}, "dermaga": {"harbor", "harbor_busy"},
-    "pantai": {"seaside", "harbor"}, "laut": {"seaside", "harbor", "harbor_busy"}, "warung": {"warung", "road", "dense_village"},
+    "pantai": {"seaside", "harbor"}, "laut": {"seaside", "harbor", "harbor_busy", "bawah_laut"}, "warung": {"warung", "road", "dense_village"},
     "sawah": {"field"}, "kebun": {"field"}, "gang": {"dense_village"}, "kampung": {"village", "dense_village", "house_front"},
     "hutan": {"hutan"}, "sungai": {"sungai"}, "candi": {"candi"}, "istana": {"istana"}, "piramida": {"piramida"}, "gurun": {"piramida"},
-    "luar angkasa": {"space"}, "angkasa": {"space"},
+    "luar angkasa": {"space"}, "angkasa": {"space"}, "bawah laut": {"bawah_laut"}, "dasar laut": {"bawah_laut"},
+    "kamar": {"kamar_anak", "room"}, "dapur": {"dapur"},
 }
 CARRY = {"karung", "keranjang", "kotak", "ember"}
 
@@ -138,7 +139,7 @@ def fix(beats, judul="", objs=None):
         if c.get("prop") in CARRY and c.get("action") in ("stand", "talk", "walk") and "mendorong" not in ws:
             c.setdefault("carry_prop", True)
         pl = _places(t)
-        if pl and not any(b["shot"].get("setting") in ok for _, ok in pl):
+        if pl and b["shot"].get("setting") != "khusus" and not any(b["shot"].get("setting") in ok for _, ok in pl):
             b["shot"]["setting"] = sorted(pl[0][1])[0]
         # a second object in the same scene: other person holds it, or the same person's free hand
         for extra in props[1:]:
@@ -239,7 +240,7 @@ def problems(beats, judul="", cast_ids=(), objs=None):
         if "mendorong" in ws and not any(c.get("action") == "walk" and c.get("prop") in ("gerobak", "sepeda") for c in chars):
             out.append(f"adegan {i}: 'mendorong' tidak terlihat")
         pl = _places(t)
-        if pl and not any(b["shot"].get("setting") in ok for _, ok in pl):
+        if pl and b["shot"].get("setting") != "khusus" and not any(b["shot"].get("setting") in ok for _, ok in pl):
             out.append(f"adegan {i}: tempat '{pl[0][0]}' tidak sesuai latar")
     core = {PROPS[w] for w in _words(judul) if w in PROPS}
     for p in core:

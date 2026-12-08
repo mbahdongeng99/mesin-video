@@ -1,4 +1,4 @@
-# Bank topik dari Jo (8 Des 2026). status: aktif | nanti (butuh visual baru) | lewati (tidak cocok short otomatis)
+# Bank topik dari Jo (8 Des 2026): 1-100 topik awal, 101-130 topik tambahan. status: aktif (dipakai bergilir) | lewati (disimpan, tidak dipakai)
 - 'no': 1
   topik: Cara kerja organ tubuh manusia
   format: edukasi
@@ -486,3 +486,153 @@
   format: edukasi
   status: aktif
   catatan: kota, mall, handphone
+- 'no': 101
+  topik: Eksperimen sains sederhana yang aman dicoba di rumah (seperti gunung berapi soda kue)
+  format: edukasi
+  status: aktif
+  catatan: tokoh anak + kakak/guru di dapur atau kamar_anak; benda cerita alat eksperimen; tekankan didampingi orang dewasa
+- 'no': 102
+  topik: Alasan unik di balik kebiasaan hewan (kenapa kucing suka masuk kardus, kenapa anjing menggoyangkan ekor)
+  format: edukasi
+  status: aktif
+  catatan: tokoh hewan peliharaan + pemilik; fakta benar
+- 'no': 103
+  topik: Kisah persahabatan dua hewan berbeda spesies yang saling membantu
+  format: inspiratif
+  status: aktif
+  catatan: tokoh hewan bicara, latar hutan/sungai
+- 'no': 104
+  topik: Petualangan mikroskop (melihat benda sehari-hari dari sudut pandang seukuran semut)
+  format: edukasi
+  status: aktif
+  catatan: tokoh semut/anak yang mengecil; benda cerita besar (butir gula, daun, tetes air) skala besar
+- 'no': 105
+  topik: Cerita 'Bagaimana Jika' untuk anak-anak (bagaimana jika dinosaurus masih hidup hari ini)
+  format: lucu
+  status: aktif
+  catatan: tokoh dinosaurus lucu di kota/sekolah; imajinatif, tidak menakutkan
+- 'no': 106
+  topik: Perbandingan kecepatan, kekuatan, atau ukuran antar hewan yang mengejutkan
+  format: edukasi
+  status: aktif
+  catatan: tokoh hewan berdampingan; fakta angka yang benar
+- 'no': 107
+  topik: Fabel modern dengan pesan moral singkat tentang kejujuran dan berbagi
+  format: inspiratif
+  status: aktif
+  catatan: tokoh hewan bicara di latar modern (sekolah, pasar)
+- 'no': 108
+  topik: Tebak-tebakan suara hewan atau benda misterius yang interaktif
+  format: lucu
+  status: aktif
+  catatan: tokoh menirukan suara lewat dialog, penonton diajak menebak di komentar
+- 'no': 109
+  topik: Kisah benda mati yang hidup saat manusia tidur (petualangan mainan atau alat tulis di kamar)
+  format: lucu
+  status: aktif
+  catatan: setting kamar_anak malam; tokoh boneka, robot_mainan, pensil
+- 'no': 110
+  topik: Penjelasan sederhana fenomena sehari-hari (kenapa langit berwarna biru, dari mana asal pelangi)
+  format: edukasi
+  status: aktif
+  catatan: benda cerita pelangi/matahari di langit; fakta benar dan sederhana
+- 'no': 111
+  topik: Fakta unik tentang luar angkasa dan planet-planet yang ramah anak
+  format: edukasi
+  status: aktif
+  catatan: setting space, benda cerita planet, tokoh astronot anak
+- 'no': 112
+  topik: Cerita edukasi sopan santun dan empati (pentingnya kata maaf, tolong, dan terima kasih)
+  format: inspiratif
+  status: aktif
+  catatan: tokoh anak, keluarga, teman sekolah
+- 'no': 113
+  topik: Kisah pahlawan cilik dengan kekuatan super unik yang membantu masalah sehari-hari
+  format: lucu
+  status: aktif
+  catatan: outfit pahlawan_super, efek cahaya/sihir; masalah sehari-hari yang ringan
+- 'no': 114
+  topik: Animasi teka-teki logika singkat atau permainan 'Temukan Perbedaannya'
+  format: kejutan
+  status: aktif
+  catatan: kemas sebagai cerita teka-teki logika yang dipecahkan tokoh; penonton diajak menjawab di komentar
+- 'no': 115
+  topik: Sejarah singkat asal-usul makanan favorit anak (es krim, cokelat, pizza)
+  format: edukasi
+  status: aktif
+  catatan: benda cerita makanan; fakta sejarah yang benar
+- 'no': 116
+  topik: Petualangan di dunia bawah laut mengenal makhluk laut dalam yang unik
+  format: edukasi
+  status: aktif
+  catatan: setting bawah_laut, tokoh ikan/gurita/kepiting/hiu ramah atau penyelam
+- 'no': 117
+  topik: Edukasi menjaga kebersihan diri (kenapa harus sikat gigi dan cuci tangan) dengan visual kuman yang lucu
+  format: edukasi
+  status: aktif
+  catatan: benda cerita kuman lucu (bola berduri hijau dengan glow); SENSITIF
+- 'no': 118
+  topik: Cerita lucu tentang kesalahpahaman antara anak-anak dan orang tua
+  format: lucu
+  status: aktif
+  catatan: keluarga di rumah/kamar_anak/dapur
+- 'no': 119
+  topik: Fakta menakjubkan tentang serangga di halaman rumah (lebah, semut, kupu-kupu)
+  format: edukasi
+  status: aktif
+  catatan: tokoh lebah, semut, kupu_kupu; latar field/hutan
+- 'no': 120
+  topik: Kisah inspiratif anak-anak yang berhasil menciptakan penemuan bermanfaat
+  format: inspiratif
+  status: aktif
+  catatan: tokoh anak + benda cerita penemuannya; jangan sebut orang nyata kecuali faktanya benar
+- 'no': 121
+  topik: Penjelasan cara kerja benda di sekitar rumah (kulkas, penyedot debu, mesin cuci)
+  format: edukasi
+  status: aktif
+  catatan: setting dapur; fakta benar dan sederhana
+- 'no': 122
+  topik: Cerita tentang dampak positif menjaga lingkungan (membuang sampah pada tempatnya, menanam pohon)
+  format: inspiratif
+  status: aktif
+  catatan: latar kampung/sekolah/sungai; benda cerita tempat sampah, bibit pohon
+- 'no': 123
+  topik: Tebak-tebakan kata atau kuis pengetahuan umum ringan
+  format: lucu
+  status: aktif
+  catatan: kemas sebagai lomba kuis di sekolah dengan host dan peserta; tetap durasi Shorts standar (2 menit)
+- 'no': 124
+  topik: Kisah dongeng klasik dengan akhir cerita alternatif yang lucu dan tak terduga
+  format: kejutan
+  status: aktif
+  catatan: dongeng klasik milik umum (cerita rakyat), akhir diubah lucu; tokoh raja/ratu/hewan
+- 'no': 125
+  topik: 'Pertarungan imajinasi (misalnya: siapa yang menang jika gajah berlomba lari melawan kuda nil)'
+  format: lucu
+  status: aktif
+  catatan: lomba lucu antar tokoh hewan dengan fakta asli kecepatan/kekuatan; tanpa kekerasan
+- 'no': 126
+  topik: Edukasi keselamatan dasar di rumah dan tempat umum (aman menyeberang jalan, bahaya api/listrik)
+  format: edukasi
+  status: aktif
+  catatan: latar road/dapur; tokoh anak + polisi/pemadam; saran keselamatan yang benar; SENSITIF
+- 'no': 127
+  topik: Cerita tentang cara mengelola emosi saat marah, sedih, atau kecewa
+  format: inspiratif
+  status: aktif
+  catatan: tokoh anak/remaja; saran umum yang aman; SENSITIF
+- 'no': 128
+  topik: Fakta unik tentang rekor dunia yang dicapai oleh hewan atau alam
+  format: edukasi
+  status: aktif
+  catatan: tokoh hewan/benda alam; fakta rekor yang benar
+- 'no': 129
+  topik: Petualangan mesin waktu ke zaman purba atau masa depan yang penuh imajinasi
+  format: kejutan
+  status: aktif
+  catatan: benda cerita mesin waktu; zaman purba dengan dinosaurus lucu, masa depan dengan robot/roket
+- 'no': 130
+  topik: Animasi komedi fisik (slapstick ringan) tanpa dialog yang mengandalkan ekspresi karakter lucu
+  format: lucu
+  status: aktif
+  catatan: narasi tetap ada tapi dialog sedikit; banyak action (run, jump, dance) dan ekspresi; aman, tanpa cedera

@@ -32,3 +32,7 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
   cerita hewan peliharaan. Makhluk legenda (hantu, genderuwo, raksasa, jin, peri) selalu RAMAH dan aman untuk anak: tidak sadis, tidak berdarah.
 - Latar hutan, tepi sungai, candi, piramida, istana. Bola dunia, peta dunia, papan tulis. Efek sihir/cahaya/api/es.
 - Gerakan lari, lompat, tendang, menari, peregangan, jumping jack, jongkok.
+- Serangga (lebah, semut, kupu-kupu), hewan laut (gurita, kepiting, hiu, ikan), kuda, kuda nil, dinosaurus lucu, mainan hidup (boneka,
+  robot mainan, pensil), pahlawan super, penyelam. Latar bawah laut, kamar anak, dapur.
+- Studio siap untuk semua topik: tokoh unik dibuat dari tokoh terdekat + bagian tambahan bebas (tanduk, antena, sayap, alat), dan tempat
+  yang tidak ada di daftar dibuat sebagai latar khusus per cerita (warna langit/tanah/dinding + benda pemandangan).
