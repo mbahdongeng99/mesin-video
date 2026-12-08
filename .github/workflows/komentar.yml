@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       item:
-        description: "id video yang sudah tayang"
+        description: "id video yang sudah tayang (boleh beberapa, pisah spasi)"
         required: true
 concurrency:
   group: mbah-state
@@ -24,7 +24,8 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python -m mbah.main komentar "${{ inputs.item }}"
+          ITEMS: ${{ inputs.item }}
+        run: python -m mbah.main komentar $ITEMS
       - run: |
           git config user.name "mbah-bot"
           git config user.email "mbah-bot@users.noreply.github.com"
