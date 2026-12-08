@@ -54,6 +54,7 @@ def narrate(cfg, text: str, out: Path, moods: list[tuple[str, str]] | None = Non
                 raise
             print("Kuota TTS habis, pakai model cadangan:", cfg["tts_model"])
             data = gemini.tts(cfg["tts_model"], text, voice, base)
+            cfg["_narrator_fell_back"] = True
     raw = out.with_suffix(".raw")
     raw.write_bytes(data)
     src = ["-i", str(raw)] if data[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
@@ -213,7 +214,12 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
     texts = [b["narasi"].strip() for b in beats]
     moods = [(t, b.get("suasana", "")) for t, b in zip(texts, beats)]
     nsegs, npcms, nwords = [], [], []
-    for c0 in range(0, len(texts), 12):
+    c_starts = list(range(0, len(texts), 12))
+    for c0 in c_starts:
+        if cfg.pop("_narrator_fell_back", False) and c0 > 0 and cfg.get("narrator_tts_model") != cfg["tts_model"]:
+            # one narrator voice per video: if the main model ran out mid-way, redo everything on the backup model
+            print("Narasi diulang seluruhnya dengan model cadangan agar suara narator konsisten")
+            return build({**cfg, "narrator_tts_model": cfg["tts_model"]}, beats, cast, work, tail, min_seconds, max_seconds)
         ct, cm = texts[c0:c0 + 12], moods[c0:c0 + 12]
         w = narrate(cfg, "\n".join(ct), work / f"voice{c0}.wav", cm if any(m for _, m in cm) else None)
         pc = _pcm(w)
@@ -223,6 +229,9 @@ def build(cfg, beats: list[dict], cast: dict, work: Path, tail=0.8, min_seconds=
             nsegs.append(seg); npcms.append(pc)
             nwords.append([{**x, "s": x["s"] - seg[0], "e": x["e"] - seg[0]} for x in al[k]] if al else None)
     wav = w
+    if cfg.pop("_narrator_fell_back", False) and len(c_starts) > 1 and cfg.get("narrator_tts_model") != cfg["tts_model"]:
+        print("Narasi diulang seluruhnya dengan model cadangan agar suara narator konsisten")
+        return build({**cfg, "narrator_tts_model": cfg["tts_model"]}, beats, cast, work, tail, min_seconds, max_seconds)
 
     dl = [(i, b["dialog"]) for i, b in enumerate(beats) if (b.get("dialog") or {}).get("text")]
     dsegs = {}
