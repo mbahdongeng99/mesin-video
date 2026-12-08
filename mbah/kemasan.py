@@ -82,6 +82,52 @@ def thumbnail(item, video: Path, out: Path, frame: Path | None = None) -> Path:
     return out
 
 
+MBAH = ROOT / "assets" / "mbah_profil.png"
+
+
+def _round(img: Image.Image, size: int, ring=8) -> Image.Image:
+    im = img.convert("RGBA").resize((size, size))
+    m = Image.new("L", (size, size), 0); ImageDraw.Draw(m).ellipse([0, 0, size - 1, size - 1], fill=255)
+    im.putalpha(m)
+    out = Image.new("RGBA", (size + ring * 2, size + ring * 2), (0, 0, 0, 0))
+    ImageDraw.Draw(out).ellipse([0, 0, size + ring * 2 - 1, size + ring * 2 - 1], fill=WHITE)
+    out.alpha_composite(im, (ring, ring))
+    return out
+
+
+def badge(W=1080, H=1920) -> Image.Image:
+    """Mbah Dongeng is in every video: a small round portrait + name, top left (clear of the Shorts buttons)."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    av = _round(Image.open(MBAH), 128, 6)
+    x, y = 36, 150
+    f = _font(40); tw = d.textlength("MBAH DONGENG", font=f)
+    d.rounded_rectangle([x + 90, y + 38, x + 140 + tw + 30, y + 104], radius=33, fill=(20, 20, 28, 190))
+    d.text((x + 150, y + 47), "MBAH DONGENG", font=f, fill=YELLOW)
+    img.alpha_composite(av, (x, y))
+    return img
+
+
+def endcard(item, W=1080, H=1920) -> Image.Image:
+    """Last seconds: Mbah asks to subscribe (and says the next part comes tomorrow). Kept above the subtitle band."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sh = _shade(W, H); sh.putalpha(sh.getchannel("A").point(lambda a: int(a * 0.8)))
+    img.alpha_composite(sh)
+    d = ImageDraw.Draw(img)
+    av = _round(Image.open(MBAH), 430, 12)
+    img.alpha_composite(av, ((W - av.width) // 2, int(H * 0.07)))
+    nxt = item.get("parts", 1) > 1 and item.get("part", 1) < item.get("parts", 1)
+    line = f"PART {item['part'] + 1} BESOK!" if nxt else "BESOK MBAH CERITA LAGI!"
+    f = _fit(d, line, W * 0.9, 84); tw = d.textlength(line, font=f)
+    y = int(H * 0.07) + av.height + 24
+    d.text(((W - tw) / 2, y), line, font=f, fill=YELLOW, stroke_width=10, stroke_fill=(20, 20, 28))
+    f2 = _font(78); lab = "SUBSCRIBE"; lw = d.textlength(lab, font=f2)
+    x0, y0 = (W - lw) / 2 - 60, y + f.size + 34
+    d.rounded_rectangle([x0, y0, x0 + lw + 120, y0 + 130], radius=30, fill=RED, outline=WHITE, width=8)
+    d.text((x0 + 60, y0 + 20), lab, font=f2, fill=WHITE)
+    return img
+
+
 def hook_video(item, video: Path, out: Path, seconds: float = 2.6) -> Path:
     """Same text over the first seconds of the Short (fades out), so the first frame works as the cover."""
     ov = out.with_suffix(".overlay.png")
@@ -89,11 +135,21 @@ def hook_video(item, video: Path, out: Path, seconds: float = 2.6) -> Path:
     sh = _shade(1080, 1920)
     sh.putalpha(sh.getchannel("A").point(lambda a: int(a * 0.7)))
     Image.alpha_composite(sh, layer).save(ov)
+    bd, ec = out.with_suffix(".badge.png"), out.with_suffix(".end.png")
+    badge().save(bd); endcard(item).save(ec)
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                               capture_output=True, text=True).stdout.strip() or 0)
+    end0 = max(seconds + 1, dur - 3.2)
     fade = max(0.1, seconds - 0.5)
+    fc = (f"[1]format=rgba,fade=out:st={fade:.2f}:d=0.5:alpha=1[o];"
+          f"[2]format=rgba[b];[3]format=rgba,fade=in:st={end0:.2f}:d=0.4:alpha=1[e];"
+          f"[0][o]overlay=0:0:eof_action=pass[v1];"
+          f"[v1][b]overlay=0:0:enable='between(t,{seconds:.2f},{end0:.2f})'[v2];"
+          f"[v2][e]overlay=0:0:enable='gte(t,{end0:.2f})'[v]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-loop", "1", "-t", f"{seconds:.2f}", "-i", str(ov),
-                    "-filter_complex", f"[1]format=rgba,fade=out:st={fade:.2f}:d=0.5:alpha=1[o];[0][o]overlay=0:0:eof_action=pass[v]",
-                    "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
-                    "-c:a", "copy", "-movflags", "+faststart", str(out)], check=True)
+                    "-loop", "1", "-t", f"{dur:.2f}", "-i", str(bd), "-loop", "1", "-t", f"{dur:.2f}", "-i", str(ec),
+                    "-filter_complex", fc, "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                    "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", "-t", f"{dur:.2f}", str(out)], check=True)
     return out
 
 

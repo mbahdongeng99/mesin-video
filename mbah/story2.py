@@ -163,10 +163,13 @@ GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang ber
 
 STRUKTUR:
 - Durasi tiap part sekitar 2 menit (120-150 detik, tempo bicara wajar). Tiap part 240-280 kata (narasi + dialog, JANGAN lebih dari 280), 14-18 beat. Alur lengkap sesuai FORMAT, dengan akhir yang memuaskan.
-- 1 part jika cerita muat; 2-3 part HANYA jika memang panjang.
-- Part bukan terakhir: akhiri dengan cliffhanger + ajakan menunggu part berikutnya.
+- 1 part jika cerita muat. Kalau ceritanya panjang atau punya banyak kejadian/misteri, jadikan SERI 2-3 part (sekitar 1 dari 3 cerita),
+  karena seri membuat penonton subscribe agar tidak ketinggalan. Maksimal 3 part.
+- Part bukan terakhir: akhiri MENGGANTUNG tepat di momen paling penasaran (cliffhanger) + ajakan menunggu part berikutnya.
 - Part 2/3: beat pertama rangkuman 1 kalimat.
-- Beat terakhir SETIAP part: ajakan singkat like, subscribe, dan follow Mbah Dongeng (variasikan kalimatnya). Part terakhir juga menyebut pesan/pelajaran sebelum ajakan.
+- Beat terakhir SETIAP part: SATU kalimat ajakan khas Mbah Dongeng yang natural dan hangat, menyebut "Mbah", mis. "Besok Mbah ceritakan yang
+  lebih seru, subscribe biar nggak ketinggalan ya!" atau "Lanjutannya besok, jangan sampai ketinggalan, subscribe Mbah Dongeng ya!"
+  (variasikan kalimatnya). Part terakhir juga menyebut pesan/pelajaran sebelum ajakan.
 
 SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
 - suasana: arahan nada narator yang ringan, mis. "tegang", "hangat", "sedih", "lega". Tempo tetap normal, jangan diperlambat.

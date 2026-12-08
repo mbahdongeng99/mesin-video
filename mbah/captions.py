@@ -87,3 +87,13 @@ def facebook(item) -> str:
         lines.append(nxt)
     lines += ["", AI_NOTE, "", " ".join(dict.fromkeys(tags[:5]))]
     return "\n".join(lines)
+
+
+def komentar(item) -> str:
+    """First comment from the channel (Jo: get people talking): Mbah asks the question, and points to the next part."""
+    lines = [f"Mbah mau tanya nih: {item['pertanyaan_komentar']}", "Tulis jawabanmu di bawah ya, nanti Mbah baca satu-satu 👇"]
+    if item["parts"] > 1 and item["part"] < item["parts"]:
+        lines.append(f"Part {item['part'] + 1} tayang besok! Subscribe dan nyalakan 🔔 biar nggak ketinggalan.")
+    else:
+        lines.append("Subscribe biar nggak ketinggalan cerita seru berikutnya dari Mbah 🔔")
+    return "\n".join(lines)

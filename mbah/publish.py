@@ -51,6 +51,14 @@ def youtube(cfg, item, video: Path, thumb: Path | None = None) -> dict:
     status = v.get("status", {})
     out = {"id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
            "privacy": status.get("privacyStatus"), "upload_status": status.get("uploadStatus")}
+    try:                                  # Mbah's question as the first comment (needs the youtube.force-ssl scope)
+        c = requests.post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                          data=json.dumps({"snippet": {"videoId": v["id"], "topLevelComment": {"snippet": {
+                              "textOriginal": captions.komentar(item)}}}}), timeout=60)
+        out["komentar"] = "ok" if c.ok else f"{c.status_code}: {c.text[:300]}"
+    except Exception as e:  # noqa: BLE001
+        out["komentar"] = str(e)[:300]
     if thumb and Path(thumb).exists():    # custom thumbnail (needs a verified channel; a refusal must not fail the post)
         try:
             t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={v['id']}",
@@ -182,7 +190,14 @@ def facebook(cfg, item, video: Path, thumb: Path | None = None) -> dict:
     if r.status_code >= 400:
         raise RuntimeError(f"Meta {r.status_code}: {r.text[:800]}")
     vid = r.json()["id"]
-    return {"id": vid, "url": f"https://www.facebook.com/{PAGE_ID}/videos/{vid}"}
+    out = {"id": vid, "url": f"https://www.facebook.com/{PAGE_ID}/videos/{vid}"}
+    try:                                  # Mbah's question as the first comment (needs pages_manage_engagement)
+        c = requests.post(f"{GRAPH}/{vid}/comments", params={"access_token": _page_token()},
+                          data={"message": captions.komentar(item)}, timeout=60)
+        out["komentar"] = "ok" if c.ok else f"{c.status_code}: {c.text[:300]}"
+    except Exception as e:  # noqa: BLE001
+        out["komentar"] = str(e)[:300]
+    return out
 
 
 PLATFORMS = {"youtube": youtube, "instagram": instagram, "facebook": facebook}
