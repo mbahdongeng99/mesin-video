@@ -1371,14 +1371,14 @@
       }
     }
   ],
-  "state": "perlu_perbaikan",
+  "state": "approved",
   "created": "2026-12-08T19:34:55+07:00",
   "published": {},
-  "updated": "2026-12-08T20:14:24+07:00",
+  "updated": "2026-12-08T20:24:35+07:00",
   "cek_naskah": [
     "cocok"
   ],
-  "duration": 117.6,
+  "duration": 113.9,
   "thumb_t": 71.18,
-  "ready_at": "2026-12-08T19:45:23+07:00"
+  "ready_at": "2026-12-08T20:24:35+07:00"
 }
