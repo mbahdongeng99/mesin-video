@@ -21,7 +21,7 @@ paket_detail:
     images_per_video: 10
 
 text_model: gemini-3.8-flash
-text_model_fallback: [gemini-3.8-flash-lite, gemini-2.5-flash]   # dipakai kalau model utama sedang sibuk (503)
+text_model_fallback: [gemini-3.5-flash-lite, gemini-3.5-flash]   # dipakai kalau model utama sedang sibuk (503)
 use_batch_for_images: true      # setengah harga, hasil bisa menunggu beberapa menit-jam
 
 # Format video: "animasi" (3D dari kode, cerita inspiratif) atau "gambar" (gambar AI, dongeng)

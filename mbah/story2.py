@@ -271,19 +271,46 @@ def _objects(raw: list[dict]) -> dict:
     return out
 
 
+def _text_models(cfg):
+    """Main text model first, then the configured backups, then any other text model the key can use
+    (ListModels), newest first, so a busy or retired model never stops the day's video."""
+    models = [cfg["text_model"]] + list(cfg.get("text_model_fallback") or [])
+    try:
+        found = []
+        for m in gemini._get(f"{gemini.BASE}/models?pageSize=1000").get("models", []):
+            name = m.get("name", "").split("/")[-1]
+            if ("generateContent" in m.get("supportedGenerationMethods", []) and name.startswith("gemini-")
+                    and "flash" in name and not any(k in name for k in ("tts", "image", "audio", "live", "embed", "think", "exp"))):
+                found.append(name)
+        found.sort(key=lambda n: [int(x) if x.isdigit() else 0 for x in n.replace("gemini-", "").replace("-", ".").split(".")[:2]], reverse=True)
+        models += found
+    except Exception as e:
+        print("Daftar model tidak terbaca:", str(e)[:200])
+    out = []
+    for m in models:
+        if m not in out:
+            out.append(m)
+    return out
+
+
 def _gen(cfg, prompt_text, schema):
-    """Write with the main text model; when Google says it is overloaded (503) even after retries,
-    try the backup models so the day's video is not lost."""
-    models = [cfg["text_model"]] + [m for m in cfg.get("text_model_fallback", ["gemini-3.8-flash-lite", "gemini-2.5-flash"]) if m != cfg["text_model"]]
-    for n, m in enumerate(models):
+    """Write with the main text model; when Google says it is busy (503) even after retries, or a backup
+    model no longer exists (404), try the next model."""
+    models = [cfg["text_model"]]
+    n = 0
+    while True:
+        m = models[n]
         try:
             return gemini.generate_json(m, prompt_text, schema)
         except Exception as e:
             busy = any(k in str(e) for k in ("503", "UNAVAILABLE", "500", "INTERNAL", "504", "429"))
             missing = n > 0 and any(k in str(e) for k in ("404", "NOT_FOUND"))
-            if n == len(models) - 1 or not (busy or missing):
+            if len(models) == 1:
+                models = _text_models(cfg)
+            if n >= len(models) - 1 or n >= 6 or not (busy or missing):
                 raise
-            print(f"Model {m} sibuk/tidak ada, coba {models[n + 1]}:", str(e)[:200])
+            print(f"Model {m} sibuk/tidak ada, coba {models[n + 1]}:", str(e)[:160])
+            n += 1
 
 
 def write_story(cfg) -> list[dict]:
