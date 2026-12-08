@@ -150,9 +150,46 @@ function drawFace(g, w, h, f, mouthOpen) {
 }
 
 // ------------------------------------------------------------------ character
-function makeCharacter(def) {
+// profession outfits: colours + extra pieces, so a doctor, police officer or student reads at a glance
+const OUTFITS = {
+  seragam_sd: { shirt: "#f7f7f2", pants: "#c62828", hat: "none", tie: "#c62828" },
+  seragam_smp: { shirt: "#f7f7f2", pants: "#1e3a8a", tie: "#1e3a8a" },
+  seragam_sma: { shirt: "#f7f7f2", pants: "#7b8494", tie: "#7b8494" },
+  dokter: { coat: "#fbfbfb", shirt: "#7fb3d5", pants: "#34495e", stetoskop: true },
+  perawat: { shirt: "#e8f4fb", pants: "#e8f4fb", hat: "topi_perawat" },
+  ilmuwan: { coat: "#fbfbfb", shirt: "#5d6d7e", pants: "#2c3e50", glasses: true },
+  polisi: { shirt: "#7a5c3a", pants: "#4b3a28", hat: "topi_polisi", belt: "#1c1c1c" },
+  satpam: { shirt: "#f2f2f2", pants: "#1f2a44", hat: "topi_polisi", hatColor: "#1f2a44", belt: "#1c1c1c" },
+  koki: { shirt: "#fdfdfd", pants: "#2b2b2b", hat: "topi_koki", apron: "#fdfdfd" },
+  pekerja_proyek: { shirt: "#5d6d7e", pants: "#34495e", hat: "helm_proyek", vest: "#ff7a1a" },
+  ojol: { shirt: "#1faa59", pants: "#2b2b2b", hat: "helm", hatColor: "#1faa59" },
+  kantor: { shirt: "#dfe9f5", pants: "#2c3e50", tie: "#8e2c2c" },
+  astronot: { shirt: "#f4f6f7", pants: "#f4f6f7", sleeve: "#f4f6f7", hat: "helm_astronot", belt: "#9aa7b0" },
+  nelayan: { shirt: "#e67e22", pants: "#2e4053", hat: "caping" },
+  petani: { shirt: "#6e8b3d", pants: "#3e2f22", hat: "caping" },
+  pedagang: { apron: "#c0392b" },
+  guru: { batik: true, shirt: "#7b3f1d", pants: "#2c2c2c" },
+  atlet: { shirt: "#e74c3c", pants: "#1a1a1a", shorts: true },
+  pilot: { shirt: "#f7f7f2", pants: "#1f2a44", coat: "#1f2a44", hat: "topi_polisi", hatColor: "#1f2a44", tie: "#1f2a44" },
+  pramugari: { shirt: "#c0392b", pants: "#c0392b", skirt: true, scarf: "#f4d03f" },
+  pemadam: { shirt: "#d9a21b", pants: "#d9a21b", sleeve: "#d9a21b", hat: "helm_pemadam", belt: "#ececec", vest: "#d9a21b" },
+  tentara: { shirt: "#4e5b31", pants: "#4e5b31", hat: "baret", hatColor: "#2e5e2e", belt: "#2b2b2b" },
+  montir: { shirt: "#1f4e79", pants: "#1f4e79", sleeve: "#1f4e79", belt: "#2b2b2b" },
+  santri: { shirt: "#fdfdfd", sarong: "#2e6b4f", hat: "peci" },
+  pemain_bola: { shirt: "#e53935", pants: "#fafafa", shorts: true, number: true },
+  pengusaha: { shirt: "#f7f7f2", pants: "#2b2b33", coat: "#2b2b33", tie: "#7b241c" },
+  petugas_kebersihan: { shirt: "#ff7a1a", pants: "#ff7a1a", hat: "topi", hatColor: "#ff7a1a" },
+  tukang_kayu: { shirt: "#8d6e63", pants: "#4e342e", apron: "#a1887f", hat: "topi", hatColor: "#5d4037" },
+  raja: { shirt: "#8e1b1b", pants: "#3b0f0f", cape: "#b71c1c", hat: "mahkota", belt: "#f1c40f" },
+  ratu: { shirt: "#7d3c98", pants: "#7d3c98", skirt: true, cape: "#6c3483", hat: "mahkota" },
+  pendekar: { shirt: "#1b1b1b", pants: "#1b1b1b", sarong: "#8a5a2b", hat: "iket", scarf: "#8a5a2b" },
+};
+
+function makeCharacter(def0) {
+  const def = { ...(OUTFITS[def0.outfit] || {}), ...def0 };
+  if (OUTFITS[def0.outfit]) for (const k of ["shirt", "pants", "hat", "hatColor", "sleeve"]) if (OUTFITS[def0.outfit][k] && (k !== "hat" || !def0.hat || def0.hat === "none")) def[k] = OUTFITS[def0.outfit][k];
   const root = new THREE.Group();
-  const scale = def.age === "child" ? 0.72 : 1;
+  const scale = { balita: 0.58, child: 0.72, teen: 0.86 }[def.age] || 1;
   const body = new THREE.Group(); root.add(body); body.scale.setScalar(scale);
   const skin = def.skin || "#f2c9a0";
 
@@ -165,10 +202,23 @@ function makeCharacter(def) {
     body.add(leg); legs.push(leg);
   }
   // torso (pill)
+  const build = { kurus: 0.85, gemuk: 1.22 }[def.build] || 1;
   const torso = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.3, 0.42, 6, 16), def.batik ? toon("#ffffff", { map: batikTex(def.shirt || "#8a4b1e") }) : toon(def.shirt || "#5f7a3a")));
   if (def.buttons !== false && def.age !== "child") for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.025, 6, 4), toon("#f5e6c8")); b.position.set(0, 1.42 - i * 0.16, 0.3); body.add(b); }
-  torso.position.y = 1.18; body.add(torso);
+  torso.position.y = 1.18; torso.scale.set(build, 1, build); body.add(torso);
+  const front = 0.3 * build;
+  if (def.coat) { for (const s of [-1, 1]) { const f = withOutline(new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.95, 0.06), toon(def.coat)), 0.01); f.position.set(0.13 * s, 1.12, front + 0.01); f.rotation.y = -0.25 * s; body.add(f); } }
+  if (def.tie) { const t = withOutline(new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.42, 0.03), toon(def.tie)), 0.01); t.position.set(0, 1.4, front + 0.03); body.add(t); }
+  if (def.vest) { const v = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.315, 0.3, 6, 16), toon(def.vest))); v.position.y = 1.26; v.scale.set(build, 1, build); body.add(v);
+    const st = new THREE.Mesh(new THREE.TorusGeometry(0.31 * build, 0.025, 6, 24), toon("#f9e79f")); st.rotation.x = Math.PI / 2; st.position.y = 1.22; body.add(st); }
+  if (def.apron) { const a = withOutline(new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.6, 0.04), toon(def.apron)), 0.01); a.position.set(0, 1.0, front + 0.02); body.add(a); }
+  if (def.belt) { const b = new THREE.Mesh(new THREE.TorusGeometry(0.29 * build, 0.035, 6, 24), toon(def.belt)); b.rotation.x = Math.PI / 2; b.position.y = 0.92; body.add(b); }
+  if (def.stetoskop) { const st = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.015, 6, 20, Math.PI), toon("#2c3e50")); st.position.set(0, 1.5, front + 0.02); st.rotation.z = Math.PI; body.add(st); }
+  if (def.skirt || (def.gender === "female" && def.outfit === "seragam_sd")) { const sk = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.3 * build, 0.42 * build, 0.5, 18), toon(def.skirtColor || def.pants || "#7a3b5e"))); sk.position.y = 0.72; body.add(sk); }
   if (def.sarong) { const sr = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.31, 0.36, 0.42, 16), toon(def.sarong))); sr.position.y = 0.92; body.add(sr); }
+  if (def.cape) { const cp = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.34 * build, 0.55 * build, 1.35, 20, 1, true, Math.PI * 0.55, Math.PI * 0.9), toon(def.cape, { side: THREE.DoubleSide })), 0.01); cp.position.y = 0.95; cp.rotation.y = Math.PI; body.add(cp); }
+  if (def.number) { const cv = document.createElement("canvas"); cv.width = cv.height = 128; const x = cv.getContext("2d"); x.fillStyle = "#fff"; x.font = "bold 96px sans-serif"; x.textAlign = "center"; x.fillText(String(def.number === true ? 10 : def.number), 64, 100);
+    const tx = new THREE.CanvasTexture(cv); const n = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.3), new THREE.MeshBasicMaterial({ map: tx, transparent: true })); n.position.set(0, 1.25, front + 0.02); body.add(n); }
   if (def.scarf) { const sc = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.06, 8, 20), toon(def.scarf))); sc.rotation.x = Math.PI / 2; sc.position.y = 1.55; body.add(sc); }
   // arms
   const arms = [];
@@ -188,6 +238,22 @@ function makeCharacter(def) {
   const hairColor = def.hairColor || "#2a1d14";
   const hairMat = toon(hairColor);
   const hs = def.hair || "short";
+  const capOf = (k = 0.42) => { const cap = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.545, 32, 16, 0, Math.PI * 2, 0, Math.PI * k), hairMat), 0.02); cap.rotation.x = -0.25; headG.add(cap); return cap; };
+  if (hs === "pigtails") { capOf(); for (const sd of [-1, 1]) { const t = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.1, 0.32, 4, 10), hairMat)); t.position.set(0.5 * sd, -0.05, -0.15); t.rotation.z = 0.5 * sd; headG.add(t);
+      const tie = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), toon(def.hairTie || "#e74c3c")); tie.position.set(0.44 * sd, 0.12, -0.15); headG.add(tie); } }
+  if (hs === "braid") { capOf(); for (let i = 0; i < 5; i++) { const b = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.11 - i * 0.008, 10, 8), hairMat), 0.01); b.position.set(0, -0.1 - i * 0.17, -0.5 - i * 0.02); headG.add(b); } }
+  if (hs === "bob") { capOf(0.5); const l = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.58, 28, 16, Math.PI * 0.75, Math.PI * 1.5, Math.PI * 0.3, Math.PI * 0.42), hairMat), 0.02); headG.add(l); }
+  if (hs === "afro") { const hatted = def.hat && def.hat !== "none"; const a2 = withOutline(new THREE.Mesh(new THREE.SphereGeometry(hatted ? 0.56 : 0.66, 24, 18), hairMat), 0.03); a2.position.set(0, hatted ? 0.05 : 0.2, -0.16); headG.add(a2); }
+  if (hs === "mohawk") { for (let i = 0; i < 6; i++) { const c = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.34, 8), hairMat), 0.01); const a3 = -0.3 + i * 0.32; c.position.set(0, Math.cos(a3) * 0.56, Math.sin(a3) * -0.56 + 0.15); c.rotation.x = -a3 * 0.9; headG.add(c); } }
+  if (hs === "wavy") { capOf(0.45); for (let i = 0; i < 9; i++) { const a4 = Math.PI * 0.55 + i / 8 * Math.PI * 0.9; const w = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.11, 0.55, 4, 10), hairMat), 0.01);
+      w.position.set(Math.cos(a4) * 0.48, -0.25, Math.sin(a4) * 0.48 - 0.05); w.rotation.z = Math.sin(i * 2.1) * 0.2; if (w.position.z < 0.22) headG.add(w); } }
+  if (hs === "side_part") { const cap = capOf(0.44); cap.rotation.z = 0.12; const f = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.2, 12, 8), hairMat), 0.01); f.position.set(-0.22, 0.42, 0.28); f.scale.set(1.4, 0.5, 0.8); headG.add(f); }
+  if (hs === "ponytail" || hs === "curly" || hs === "spiky") {
+    const cap = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.545, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.42), hairMat), 0.02); cap.rotation.x = -0.25; headG.add(cap);
+    if (hs === "ponytail") { const t = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.11, 0.45, 4, 10), hairMat)); t.position.set(0, -0.05, -0.55); t.rotation.x = 0.5; headG.add(t); }
+    if (hs === "curly") for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2; const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.15, 10, 8), hairMat), 0.01); c.position.set(Math.cos(a) * 0.45, 0.28 + Math.sin(i * 1.7) * 0.06, Math.sin(a) * 0.45 - 0.05); if (c.position.z < 0.3) headG.add(c); }
+    if (hs === "spiky") for (let i = 0; i < 9; i++) { const c = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.3, 8), hairMat), 0.01); c.position.set(-0.3 + (i % 5) * 0.15, 0.48, -0.1 + Math.floor(i / 5) * -0.2); c.rotation.x = -0.3; headG.add(c); }
+  }
   if (hs === "short" || hs === "bun" || hs === "long") {
     const cap = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.545, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.42), hairMat), 0.02);
     cap.rotation.x = -0.25; headG.add(cap);
@@ -198,6 +264,32 @@ function makeCharacter(def) {
   if (def.hat === "caping") { const c = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.95, 0.42, 24, 1, true), toon("#d8b45a", { side: THREE.DoubleSide })), 0.02); c.position.y = 0.48; headG.add(c); }
   if (def.hat === "peci") { const c = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.42, 0.26, 24), toon("#1d1d24"))); c.position.y = 0.42; c.rotation.x = -0.12; headG.add(c); }
   if (def.hat === "blangkon") { const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.56, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.45), toon("#8a5a2b"))); c.rotation.x = -0.15; headG.add(c); }
+  if (def.hat === "topi") { const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.56, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.4), toon(def.hatColor || "#2e86c1"))); c.rotation.x = -0.15; headG.add(c);
+    const b = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 0.03, 20, 1, false, -Math.PI / 2, Math.PI), toon(def.hatColor || "#2e86c1")), 0.01); b.position.set(0, 0.3, 0.38); headG.add(b); }
+  if (def.hat === "topi_polisi") { const c = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.44, 0.24, 24), toon(def.hatColor || "#4b3a28"))); c.position.y = 0.45; c.rotation.x = -0.12; headG.add(c);
+    const b = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.03, 20, 1, false, -Math.PI / 2, Math.PI), toon("#1c1c1c")), 0.01); b.position.set(0, 0.36, 0.4); headG.add(b);
+    const badge = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), toon("#f1c40f")); badge.position.set(0, 0.48, 0.47); headG.add(badge); }
+  if (def.hat === "topi_koki") { const c = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.38, 0.4, 20), toon("#fdfdfd"))); c.position.y = 0.55; headG.add(c);
+    const t = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.46, 16, 10), toon("#fdfdfd"))); t.position.y = 0.82; t.scale.y = 0.6; headG.add(t); }
+  if (def.hat === "topi_perawat") { const c = withOutline(new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.18, 0.3), toon("#fdfdfd"))); c.position.set(0, 0.52, 0.05); headG.add(c); }
+  if (def.hat === "helm_proyek" || def.hat === "helm") { const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.6, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), toon(def.hat === "helm" ? (def.hatColor || "#1faa59") : "#f4d03f"))); c.position.y = 0.06; headG.add(c);
+    const r = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.6, 0.04, 6, 28), toon(def.hat === "helm" ? "#222" : "#f4d03f")), 0.01); r.rotation.x = Math.PI / 2; r.position.y = 0.06; headG.add(r); }
+  if (def.hat === "helm_astronot") { const c = new THREE.Mesh(new THREE.SphereGeometry(0.72, 28, 20), toon("#dfe8ee", { transparent: true, opacity: 0.35, depthWrite: false })); headG.add(c);
+    const r = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.08, 8, 24), toon("#c3ccd3"))); r.rotation.x = Math.PI / 2; r.position.y = -0.5; headG.add(r); }
+  if (def.hat === "helm_pemadam") { const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.62, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), toon("#c62828"))); c.position.y = 0.06; headG.add(c);
+    const br = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.85, 0.05, 28), toon("#c62828")), 0.01); br.position.y = 0.04; br.scale.z = 1.15; headG.add(br);
+    const bd = new THREE.Mesh(new THREE.CircleGeometry(0.12, 12), toon("#f1c40f")); bd.position.set(0, 0.42, 0.45); headG.add(bd); }
+  if (def.hat === "baret") { const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.58, 24, 12), toon(def.hatColor || "#2e5e2e"))); c.position.set(0.08, 0.35, -0.02); c.scale.set(1, 0.35, 1); c.rotation.z = -0.2; headG.add(c); }
+  if (def.hat === "mahkota") { const c = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.4, 0.22, 20, 1, true), toon("#f1c40f", { side: THREE.DoubleSide, emissive: "#a67c00", emissiveIntensity: 0.3 })), 0.01); c.position.y = 0.5; headG.add(c);
+    for (let i = 0; i < 8; i++) { const a5 = i / 8 * Math.PI * 2; const sp = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.2, 6), toon("#f1c40f")); sp.position.set(Math.cos(a5) * 0.41, 0.7, Math.sin(a5) * 0.41); headG.add(sp); }
+    const gem = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), toon("#e53935", { emissive: "#e53935", emissiveIntensity: 0.5 })); gem.position.set(0, 0.5, 0.42); headG.add(gem); }
+  if (def.hat === "sorban") { const c = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.16, 10, 24), toon(def.hatColor || "#fdfdfd"))); c.rotation.x = Math.PI / 2; c.position.y = 0.38; headG.add(c);
+    const t = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.42, 20, 12), toon(def.hatColor || "#fdfdfd"))); t.position.y = 0.45; t.scale.y = 0.55; headG.add(t); }
+  if (def.hat === "iket") { const c = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.07, 8, 24), toon(def.hatColor || "#8a5a2b"))); c.rotation.x = Math.PI / 2 - 0.2; c.position.y = 0.3; headG.add(c);
+    const k = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.25, 6), toon(def.hatColor || "#8a5a2b")), 0.01); k.position.set(0, 0.36, -0.55); k.rotation.x = -1.2; headG.add(k); }
+  if (def.hat === "topi_ultah") { const c = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.25, 0.6, 16), toon(def.hatColor || "#ec407a")), 0.01); c.position.y = 0.75; headG.add(c); }
+  if (def.glasses) { for (const s of [-1, 1]) { const g = new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.018, 6, 18), toon("#1f2333")); g.position.set(0.14 * s, 0.0, 0.5); headG.add(g); }
+    const br = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.02, 0.02), toon("#1f2333")); br.position.set(0, 0.02, 0.52); headG.add(br); }
   if (def.hat === "kerudung") { const c = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.6, 28, 20, Math.PI * 0.8, Math.PI * 1.4), toon(def.hatColor || "#c96b8f", { side: THREE.DoubleSide }))); headG.add(c);
     const drape = withOutline(new THREE.Mesh(new THREE.ConeGeometry(0.62, 0.55, 24, 1, true), toon(def.hatColor || "#c96b8f", { side: THREE.DoubleSide }))); drape.position.y = -0.55; drape.rotation.x = Math.PI; drape.scale.y = -1; headG.add(drape); }
 
@@ -587,8 +679,10 @@ const SETTINGS = {
 
 // ------------------------------------------------------------------ build a shot
 window.setupShot = (sh, cast) => {
-  shot = sh; updaters = []; actors = {}; extrasList.length = 0;
+  shot = sh; updaters = []; actors = {}; extrasList.length = 0; sceneObjs = {};
+  OBJDEFS = (cast && cast.__objects) || {};
   scene = new THREE.Scene();
+  if (sh.setting === "space") return setupSpace(sh, cast);
   const time = SKY[sh.time] ? sh.time : "day"; const T = SKY[time];
   const rainy = sh.weather === "rain";
   scene.add(skyDome(rainy && time === "day" ? { ...T, top: "#7d8796", bottom: "#c8ced6" } : T));
@@ -614,6 +708,7 @@ window.setupShot = (sh, cast) => {
   }
   if (!setting.indoor && time !== "night") for (let i = 0; i < 3; i++) { const c = cloud(); c.position.set(-14 + i * 14, 11 + rnd() * 3, -25); scene.add(c); updaters.push(t => { c.position.x = -14 + i * 14 + t * 0.3; }); }
   if (rainy) scene.add(rain());
+  placeObjects(sh);
 
   (sh.characters || []).forEach((c, i) => {
     const def = cast[c.id] || {}; const a = makeCharacter(def);
@@ -643,11 +738,43 @@ window.setupShot = (sh, cast) => {
   camera = new THREE.PerspectiveCamera(sh.camera?.fov || 50, aspect, 0.1, 500);
 };
 
+function placeObjects(sh) {
+  (sh.objects || []).forEach((o, i) => {
+    const d = OBJDEFS[o.id]; if (!d) return;
+    const m = buildObject(o.id); const big = ["besar", "raksasa"].includes(d.skala);
+    const veh = VEHICLES[d.model], ridden = (sh.characters || []).some(c => c.naik === o.id);
+    const huge = ["bus", "truk", "pemadam", "kereta", "kapal", "pesawat", "roket", "helikopter"].includes(d.model);
+    const sky = d.posisi === "langit" && sh.setting !== "space";   // moon, sun, planet, plane: up in the sky, far away
+    let x = o.x ?? (veh ? (ridden ? -0.5 : i % 2 ? 4 : -4) : big ? (i % 2 ? 5 : -5) : (i % 2 ? 2.4 : -2.4));
+    let z = o.z ?? (veh ? (ridden ? -0.3 : huge ? -9 : -3.5) : d.skala === "raksasa" ? -45 : big ? -6 : 0.2);
+    let y = o.y ?? (d.gerak === "melayang" ? 1.2 : 0);
+    if (sky && o.z == null) { z = veh ? -22 : -60; y = veh ? 10 : 22; x = o.x ?? (i % 2 ? 9 : -9); if (!veh) m.scale.setScalar(d.skala === "raksasa" ? 0.4 : 3); }
+    m.position.set(x, y, z); m.rotation.y = (o.ry || 0) * Math.PI / 180;
+    m.userData.baseY = m.position.y; m.userData.baseX = x; m.userData.baseZ = z;
+    m.traverse(q => { if (q.isMesh) { q.castShadow = true; q.receiveShadow = true; } });
+    scene.add(m); sceneObjs[o.id] = m; updaters.push(t => animateObj(m, t));
+  });
+}
+
+function setupSpace(sh, cast) {   // outer space: black sky full of stars, sun light from the side, objects float
+  scene.background = new THREE.Color("#05060f");
+  for (let k = 0; k < 3; k++) { const st = stars(); st.material.depthWrite = false; st.rotation.y = k * 2.1; st.rotation.x = k * 0.9; scene.add(st); }
+  scene.add(new THREE.AmbientLight(0xffffff, 0.35));
+  const sun = new THREE.DirectionalLight(0xfff2d8, 2.2); sun.position.set(-10, 6, 8); scene.add(sun);
+  (sh.objects || []).forEach((o, i) => { o.y = o.y ?? 1.5 + (i % 2) * 1.2; });
+  placeObjects(sh);
+  (sh.characters || []).forEach((c, i) => { const a = makeCharacter(cast[c.id] || {}); a.root.position.set(c.x ?? (i - 0.5) * 1.8, 0.3, c.z ?? 1); a.spec = c;
+    scene.add(a.root); actors[c.id] = a; updaters.push(t => { a.root.position.y = 0.3 + Math.sin(t * 1.3 + i) * 0.12; }); });
+  camera = new THREE.PerspectiveCamera(sh.camera?.fov || 50, W / H, 0.1, 800);
+}
+
 // ------------------------------------------------------------------ animate + render
 function camTarget() {
   const id = shot.camera?.target; const a = id && actors[id];
   if (a) { const p = a.root.position.clone(); return p; }
-  const all = Object.values(actors); if (!all.length) return new THREE.Vector3(0, 0, -1.5);
+  const all = Object.values(actors);
+  if (!all.length) { const os = Object.values(sceneObjs); if (!os.length) return new THREE.Vector3(0, 0, -1.5);
+    const p = new THREE.Vector3(); os.forEach(o => p.add(o.position)); p.multiplyScalar(1 / os.length); p.y = 0; return p; }
   const p = new THREE.Vector3(); all.forEach(x => p.add(x.root.position)); return p.multiplyScalar(1 / all.length);
 }
 const ease = x => x * x * (3 - 2 * x);
@@ -721,11 +848,206 @@ function animateActor(a, t, k, others) {
   if (c.prop2 && c.prop2 !== "none") {
     if (!a.prop2Obj) { a.prop2Obj = makeProp(c.prop2); a.arms[0].add(a.prop2Obj); a.prop2Obj.position.set(0, -0.72, 0.05); }
   }
+  if (c.naik && sceneObjs[c.naik]) {   // riding: sit in a seat of the vehicle and move with it
+    const v = sceneObjs[c.naik], seats = v.userData.seats || [], idx = Object.values(actors).filter(o => o.spec.naik === c.naik).indexOf(a);
+    const st = seats[Math.max(0, idx) % Math.max(1, seats.length)] || [0, 0.5, 0];
+    const off = new THREE.Vector3(...st).applyAxisAngle(new THREE.Vector3(0, 1, 0), v.rotation.y);
+    resetPose(a); a.root.position.copy(v.position).add(off); a.root.rotation.y = v.rotation.y + Math.PI / 2;
+    a.body.position.y = -0.22; a.legs.forEach(l => l.rotation.x = -1.45);
+    if (v.userData.vehicle === "motor" || v.userData.vehicle === "sepeda") { a.legs.forEach((l, i) => { l.rotation.x = -1.2; l.rotation.z = (i ? 1 : -1) * 0.25; }); }
+    a.arms.forEach(ar => { ar.rotation.x = idx === 0 ? -1.2 : -0.5; });
+    if (speaking) a.headG.rotation.y = -0.9;   // turn the face toward the camera to talk
+    a.root.children.forEach(q => { if (q.geometry?.type === "CircleGeometry") q.visible = false; });
+  }
   if (act === "grip_stick" || c.prop === "stick" || c.prop === "tongkat") { if (!a.stick) { a.stick = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1.5, 6), toon("#7a5a35"))); a.stick.position.set(0, -0.6, 0.1); a.arms[1].add(a.stick); } a.arms[1].rotation.x = -0.5; }
 }
 
+// ------------------------------------------------------------------ vehicles a story can use (built-in, detailed, at character scale)
+// Front points to +x. userData.seats = [[x, y, z], ...] where a rider's feet-root goes (sitting); closed cabins get see-through windows.
+const glassMat = () => toon("#bfe3f2", { transparent: true, opacity: 0.3, depthWrite: false });
+function wheel(r, w, x, z, g, rim = "#c9ccd1") {
+  const t = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(r, r, w, 20), toon("#1e1e22")), 0.02); t.rotation.x = Math.PI / 2; t.position.set(x, r, z); g.add(t);
+  const h = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.5, r * 0.5, w + 0.02, 14), toon(rim)); h.rotation.x = Math.PI / 2; h.position.set(x, r, z); g.add(h);
+  t.userData.spin = h.userData.spin = true; return t;
+}
+function lights(g, x, y, z, front = "#fff6c8", back = "#e53935") {
+  for (const s of [-1, 1]) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.13, 10, 8), toon(front, { emissive: front, emissiveIntensity: 0.5 })); f.position.set(x, y, z * s); g.add(f);
+    const b = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.16, 0.22), toon(back, { emissive: back, emissiveIntensity: 0.4 })); b.position.set(-x, y, z * s); g.add(b); }
+}
+function cabinCar(g, len, color, { roofFrom = -0.9, roofTo = 0.7, roofY = 2.9, base = 1.3, width = 1.9 } = {}) {
+  const m = toon(color);
+  const lower = box(len, base - 0.35, width, m); lower.position.y = (base + 0.35) / 2; g.add(lower);
+  const cl = roofTo - roofFrom, cx = (roofFrom + roofTo) / 2;
+  for (const s of [-1, 1]) { const gl = new THREE.Mesh(new THREE.BoxGeometry(cl - 0.2, roofY - base - 0.25, 0.04), glassMat()); gl.position.set(cx, (roofY + base) / 2 - 0.05, s * (width / 2 - 0.02)); g.add(gl); }
+  const ws = new THREE.Mesh(new THREE.BoxGeometry(0.04, roofY - base - 0.25, width - 0.2), glassMat()); ws.position.set(roofTo - 0.02, (roofY + base) / 2 - 0.05, 0); g.add(ws);
+  for (const x of [roofFrom, roofTo]) for (const s of [-1, 1]) { const p = box(0.12, roofY - base, 0.12, m, 0.01); p.position.set(x, (roofY + base) / 2, s * (width / 2 - 0.06)); g.add(p); }
+  const roof = box(cl + 0.1, 0.14, width, m); roof.position.set(cx, roofY, 0); g.add(roof);
+  return m;
+}
+const VEHICLES = {
+  mobil: (c = "#c0392b") => { const g = new THREE.Group(); cabinCar(g, 4.6, c, { roofFrom: -1.5, roofTo: 0.9 });
+    for (const x of [-1.5, 1.5]) for (const z of [-0.95, 0.95]) wheel(0.45, 0.3, x, z, g); lights(g, 2.31, 0.95, 0.65);
+    g.userData.seats = [[0.2, 0.25, 0.45], [-0.9, 0.25, -0.45]]; return g; },
+  taksi: (c = "#2e86c1") => { const g = VEHICLES.mobil(c); const s = box(0.7, 0.22, 0.4, toon("#f9e79f", { emissive: "#f9e79f", emissiveIntensity: 0.4 }), 0.01); s.position.set(-0.3, 3.08, 0); g.add(s); return g; },
+  mobil_polisi: () => { const g = VEHICLES.mobil("#f4f6f7"); const st = box(4.62, 0.25, 1.92, toon("#1f3a93"), 0.0); st.position.y = 0.95; g.add(st);
+    for (const [s, col] of [[-1, "#e53935"], [1, "#1e88e5"]]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.18, 0.3), toon(col, { emissive: col, emissiveIntensity: 0.8 })); l.position.set(-0.3, 3.06, s * 0.25); g.add(l); } return g; },
+  ambulans: () => { const g = new THREE.Group(); const m = toon("#fafafa"); const b = box(5.4, 2.6, 2.0, m); b.position.set(-0.4, 1.65, 0); g.add(b);
+    const cab = new THREE.Mesh(new THREE.BoxGeometry(0.04, 1.0, 1.7), glassMat()); cab.position.set(2.32, 2.2, 0); g.add(cab);
+    const red = box(5.42, 0.3, 2.02, toon("#e53935"), 0.0); red.position.set(-0.4, 1.3, 0); g.add(red);
+    for (const s of [-1, 1]) { const cr = new THREE.Group(); const a = box(0.7, 0.2, 0.02, toon("#e53935"), 0); const b2 = box(0.2, 0.7, 0.02, toon("#e53935"), 0); cr.add(a, b2); cr.position.set(-1.2, 2.2, s * 1.02); g.add(cr); }
+    const l = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.2, 0.8), toon("#e53935", { emissive: "#e53935", emissiveIntensity: 0.9 })); l.position.set(1.5, 3.05, 0); g.add(l);
+    for (const x of [-2.0, 1.4]) for (const z of [-1.0, 1.0]) wheel(0.45, 0.3, x, z, g); lights(g, 2.31, 1.0, 0.7); g.userData.seats = [[1.4, 0.3, 0.45]]; return g; },
+  angkot: (c = "#2ecc71") => { const g = new THREE.Group(); cabinCar(g, 5.0, c, { roofFrom: -2.4, roofTo: 1.2, roofY: 3.0, base: 1.25 });
+    const stripe = box(5.02, 0.2, 1.92, toon("#f4d03f"), 0); stripe.position.y = 1.1; g.add(stripe);
+    for (const x of [-1.7, 1.7]) for (const z of [-0.95, 0.95]) wheel(0.45, 0.3, x, z, g); lights(g, 2.51, 0.95, 0.65);
+    g.userData.seats = [[0.6, 0.25, 0.45], [-0.8, 0.25, -0.4], [-1.7, 0.25, 0.4]]; return g; },
+  bus: (c = "#2e86c1") => { const g = new THREE.Group(); const m = toon(c); const low = box(9, 1.0, 2.3, m); low.position.y = 0.95; g.add(low);
+    for (const s of [-1, 1]) { const gl = new THREE.Mesh(new THREE.BoxGeometry(8.4, 1.3, 0.04), glassMat()); gl.position.set(0, 2.15, s * 1.13); g.add(gl); }
+    for (let x = -4.4; x <= 4.4; x += 1.1) for (const s of [-1, 1]) { const p = box(0.1, 1.4, 0.1, m, 0.005); p.position.set(x, 2.15, s * 1.12); g.add(p); }
+    const roof = box(9, 0.3, 2.3, m); roof.position.y = 2.95; g.add(roof); const ws = new THREE.Mesh(new THREE.BoxGeometry(0.04, 1.3, 2.1), glassMat()); ws.position.set(4.5, 2.15, 0); g.add(ws);
+    for (const x of [-3, 3]) for (const z of [-1.1, 1.1]) wheel(0.5, 0.35, x, z, g); lights(g, 4.51, 0.95, 0.85);
+    g.userData.seats = [[3.4, 0.3, 0.5], [1.5, 0.3, -0.5], [0, 0.3, 0.5], [-1.5, 0.3, -0.5]]; return g; },
+  truk: (c = "#f39c12") => { const g = new THREE.Group(); const m = toon(c); const cab = box(1.8, 2.2, 2.1, m); cab.position.set(2.6, 1.6, 0); g.add(cab);
+    const ws = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.9, 1.8), glassMat()); ws.position.set(3.52, 2.1, 0); g.add(ws);
+    const bed = box(4.4, 0.3, 2.2, toon("#6d4c41")); bed.position.set(-0.6, 0.95, 0); g.add(bed);
+    for (const s of [-1, 1]) { const w = box(4.4, 0.9, 0.1, toon("#8d6e63"), 0.01); w.position.set(-0.6, 1.55, s * 1.05); g.add(w); }
+    const back = box(0.1, 0.9, 2.2, toon("#8d6e63"), 0.01); back.position.set(-2.8, 1.55, 0); g.add(back);
+    for (const x of [-2, -0.9, 2.6]) for (const z of [-1, 1]) wheel(0.5, 0.35, x, z, g); lights(g, 3.51, 0.9, 0.8);
+    g.userData.seats = [[2.6, 0.45, 0.4]]; return g; },
+  pemadam: () => { const g = VEHICLES.truk("#d32f2f"); const tank = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.85, 4.2, 20), toon("#c62828"))); tank.rotation.z = Math.PI / 2; tank.position.set(-0.6, 1.95, 0); g.add(tank);
+    const lad = box(4.6, 0.12, 0.6, toon("#cfd8dc"), 0.01); lad.position.set(-0.5, 2.9, 0); g.add(lad);
+    const l = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.2, 1.2), toon("#ff5252", { emissive: "#ff5252", emissiveIntensity: 0.9 })); l.position.set(2.6, 2.8, 0); g.add(l); return g; },
+  motor: (c = "#c0392b") => { const g = new THREE.Group(); wheel(0.42, 0.16, -0.85, 0, g); wheel(0.42, 0.16, 0.95, 0, g);
+    const body = box(1.3, 0.45, 0.42, toon(c)); body.position.set(-0.05, 0.85, 0); g.add(body);
+    const seat = box(1.0, 0.16, 0.42, toon("#222"), 0.01); seat.position.set(-0.3, 1.15, 0); g.add(seat);
+    const fork = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1.1, 8), toon("#888")); fork.position.set(0.85, 1.0, 0); fork.rotation.z = 0.3; g.add(fork);
+    const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.9, 8), toon("#222")); bar.rotation.x = Math.PI / 2; bar.position.set(0.72, 1.55, 0); g.add(bar);
+    const head = new THREE.Mesh(new THREE.SphereGeometry(0.14, 12, 8), toon("#fff6c8", { emissive: "#fff6c8", emissiveIntensity: 0.5 })); head.position.set(1.05, 1.3, 0); g.add(head);
+    g.userData.seats = [[-0.1, 0.6, 0], [-0.75, 0.62, 0]]; g.userData.ride = "straddle"; return g; },
+  sepeda: (c = "#2980b9") => { const g = new THREE.Group(); for (const x of [-0.75, 0.75]) { const w = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.05, 8, 24), toon("#222")), 0.01); w.position.set(x, 0.5, 0); g.add(w); }
+    const fr = (x1, y1, x2, y2) => { const l = Math.hypot(x2 - x1, y2 - y1); const b = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, l, 8), toon(c)); b.position.set((x1 + x2) / 2, (y1 + y2) / 2, 0); b.rotation.z = Math.atan2(y2 - y1, x2 - x1) - Math.PI / 2; g.add(b); };
+    fr(-0.75, 0.5, -0.1, 0.5); fr(-0.1, 0.5, -0.25, 1.15); fr(-0.25, 1.1, 0.6, 1.1); fr(-0.1, 0.5, 0.6, 1.1); fr(0.75, 0.5, 0.6, 1.4); fr(-0.75, 0.5, -0.25, 1.1);
+    const seat = box(0.3, 0.08, 0.18, toon("#222"), 0.01); seat.position.set(-0.27, 1.2, 0); g.add(seat);
+    const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.7, 8), toon("#222")); bar.rotation.x = Math.PI / 2; bar.position.set(0.6, 1.42, 0); g.add(bar);
+    g.userData.seats = [[-0.3, 0.62, 0]]; g.userData.ride = "straddle"; return g; },
+  becak: (c = "#1565c0") => { const g = new THREE.Group(); const m = toon(c);
+    const seatB = box(1.2, 0.5, 1.4, m); seatB.position.set(0.7, 0.9, 0); g.add(seatB); const back = box(0.15, 1.0, 1.4, m); back.position.set(0.15, 1.4, 0); g.add(back);
+    const hood = withOutline(new THREE.Mesh(new THREE.SphereGeometry(0.9, 20, 10, -Math.PI / 2, Math.PI, 0, Math.PI / 2), toon("#e53935", { side: THREE.DoubleSide })), 0.01); hood.position.set(0.55, 1.75, 0); hood.scale.set(0.8, 0.9, 0.85); g.add(hood);
+    for (const z of [-0.75, 0.75]) { const w = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.45, 0.05, 8, 24), toon("#222")), 0.01); w.position.set(0.7, 0.45, z); g.add(w); }
+    const w3 = withOutline(new THREE.Mesh(new THREE.TorusGeometry(0.45, 0.05, 8, 24), toon("#222")), 0.01); w3.position.set(-1.0, 0.45, 0); g.add(w3);
+    const fr = box(1.6, 0.08, 0.08, toon("#333"), 0.005); fr.position.set(-0.3, 0.7, 0); g.add(fr); const ss = box(0.3, 0.08, 0.2, toon("#222"), 0.005); ss.position.set(-1.0, 1.35, 0); g.add(ss);
+    g.userData.seats = [[0.75, 0.6, 0], [-1.0, 0.82, 0]]; return g; },
+  bajaj: (c = "#e53935") => { const g = new THREE.Group(); const m = toon(c); const b = box(2.4, 1.0, 1.5, m); b.position.set(0, 0.9, 0); g.add(b);
+    const top = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.75, 2.4, 16, 1, false, 0, Math.PI), m)); top.rotation.z = Math.PI / 2; top.rotation.y = 0; top.rotation.x = 0; top.position.set(0, 2.2, 0); top.rotation.set(0, 0, Math.PI / 2); g.add(top);
+    const roof = box(2.4, 0.12, 1.5, m); roof.position.y = 2.6; g.add(roof); for (const x of [-1.15, 1.15]) for (const z of [-0.7, 0.7]) { const p = box(0.08, 1.2, 0.08, m, 0.005); p.position.set(x, 2.0, z); g.add(p); }
+    wheel(0.32, 0.2, 1.0, 0, g); for (const z of [-0.65, 0.65]) wheel(0.32, 0.2, -0.8, z, g);
+    g.userData.seats = [[0.5, 0.3, 0], [-0.6, 0.3, 0]]; return g; },
+  perahu: (c = "#8a3b2b") => { const g = new THREE.Group(); const hull = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(1.0, 0.6, 5.5, 14, 1, false, 0, Math.PI), toon(c, { side: THREE.DoubleSide })));
+    hull.rotation.z = Math.PI / 2; hull.rotation.y = 0; hull.rotation.x = Math.PI; hull.position.y = 0.9; g.add(hull);
+    const rim = box(5.5, 0.12, 0.12, toon("#f1c40f"), 0.005); for (const s of [-1, 1]) { const r = rim.clone(); r.position.set(0, 0.92, s * 0.95); g.add(r); }
+    const bench = box(0.4, 0.1, 1.8, toon("#6d4c41"), 0.005); bench.position.set(0.5, 0.6, 0); g.add(bench);
+    g.userData.seats = [[0.5, 0.15, 0], [-1.3, 0.15, 0]]; g.userData.water = true; return g; },
+  kapal: (c = "#fafafa") => { const g = new THREE.Group(); const hull = box(14, 2.2, 4, toon("#c62828")); hull.position.y = 1.1; g.add(hull);
+    const deck = box(10, 2.4, 3.4, toon(c)); deck.position.set(-1, 3.4, 0); g.add(deck); for (let x = -5.2; x < 3.5; x += 1.2) for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.CircleGeometry(0.25, 14), new THREE.MeshBasicMaterial({ color: 0x2f3d4c })); w.position.set(x, 3.5, s * 1.71); if (s < 0) w.rotation.y = Math.PI; g.add(w); }
+    const bridge = box(3, 1.6, 3, toon(c)); bridge.position.set(1.5, 5.4, 0); g.add(bridge); const ch = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.7, 2.2, 16), toon("#f1c40f"))); ch.position.set(-2.5, 5.7, 0); g.add(ch);
+    const bow = withOutline(new THREE.Mesh(new THREE.ConeGeometry(2.0, 3, 4), toon("#c62828"))); bow.rotation.z = -Math.PI / 2; bow.rotation.x = Math.PI / 4; bow.position.set(8.4, 1.15, 0); bow.scale.set(1, 1, 0.7); g.add(bow);
+    g.userData.seats = []; g.userData.water = true; return g; },
+  pesawat: (c = "#f5f5f5") => { const g = new THREE.Group(); const m = toon(c); const f = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(1.1, 10, 8, 20), m)); f.rotation.z = Math.PI / 2; f.position.y = 2.2; g.add(f);
+    const wing = box(2.6, 0.18, 12, m); wing.position.set(0, 1.9, 0); g.add(wing); const tail = box(1.8, 2.4, 0.18, toon("#1e88e5")); tail.position.set(-5.4, 3.8, 0); g.add(tail);
+    const hs = box(1.4, 0.14, 4.2, m); hs.position.set(-5.4, 2.6, 0); g.add(hs);
+    for (const s of [-1, 1]) { const en = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.45, 1.6, 16), toon("#b0bec5"))); en.rotation.z = Math.PI / 2; en.position.set(0.4, 1.3, s * 3); g.add(en); }
+    for (let x = -4; x < 4.6; x += 0.8) { const w = new THREE.Mesh(new THREE.CircleGeometry(0.18, 12), new THREE.MeshBasicMaterial({ color: 0x2f3d4c })); w.position.set(x, 2.5, 1.09); g.add(w); }
+    const st = box(11, 0.25, 0.02, toon("#1e88e5"), 0); st.position.set(0, 2.0, 1.1); g.add(st);
+    for (const x of [-1, 4]) { const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 1.0, 6), toon("#555")); lg.position.set(x, 0.75, 0); g.add(lg); wheel(0.28, 0.2, x, 0, g); }
+    g.userData.seats = []; return g; },
+  kereta: (c = "#e0e0e0") => { const g = new THREE.Group(); for (let k = 0; k < 2; k++) { const car = new THREE.Group(); const m = toon(c);
+      const b = box(9, 2.6, 2.4, m); b.position.y = 1.9; car.add(b); const st = box(9.02, 0.35, 2.42, toon(k ? "#1e88e5" : "#e53935"), 0); st.position.y = 1.4; car.add(st);
+      for (let x = -3.8; x < 4; x += 1.4) { const w = windowPane(1.0, 0.8, false); w.position.set(x, 2.5, 1.21); car.add(w); }
+      for (const x of [-3.2, 3.2]) for (const z of [-0.9, 0.9]) wheel(0.4, 0.2, x, z, car, "#555"); car.position.x = -k * 9.3; g.add(car); }
+    const nose = withOutline(new THREE.Mesh(new THREE.SphereGeometry(1.3, 20, 14, 0, Math.PI), toon(c))); nose.rotation.y = Math.PI / 2; nose.position.set(4.5, 1.9, 0); nose.scale.set(1, 1, 0.9); g.add(nose);
+    for (const s of [-1, 1]) { const r = box(30, 0.12, 0.12, toon("#777"), 0); r.position.set(-5, 0.06, s * 0.75); g.add(r); }
+    g.userData.seats = []; return g; },
+  traktor: (c = "#2e7d32") => { const g = new THREE.Group(); const m = toon(c); const b = box(2.0, 0.9, 1.1, m); b.position.set(0.5, 1.2, 0); g.add(b);
+    for (const z of [-0.85, 0.85]) wheel(0.8, 0.4, -0.6, z, g, "#f1c40f"); for (const z of [-0.65, 0.65]) wheel(0.42, 0.25, 1.3, z, g, "#f1c40f");
+    const seat = box(0.5, 0.15, 0.5, toon("#222"), 0.01); seat.position.set(-0.6, 1.7, 0); g.add(seat); const pipe = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.9, 8), toon("#333")); pipe.position.set(1.1, 2.0, 0.3); g.add(pipe);
+    g.userData.seats = [[-0.6, 1.17, 0]]; return g; },
+  helikopter: (c = "#f39c12") => { const g = new THREE.Group(); const m = toon(c); const b = withOutline(new THREE.Mesh(new THREE.SphereGeometry(1.4, 20, 14), m)); b.scale.set(1.4, 1, 1); b.position.y = 2.2; g.add(b);
+    const gl = new THREE.Mesh(new THREE.SphereGeometry(1.0, 16, 12), glassMat()); gl.position.set(1.0, 2.4, 0); g.add(gl);
+    const tl = box(4, 0.3, 0.3, m); tl.position.set(-3.2, 2.6, 0); g.add(tl); const rot = box(7, 0.06, 0.35, toon("#333"), 0.005); rot.position.y = 3.6; rot.userData.rotor = true; g.add(rot);
+    for (const s of [-1, 1]) { const sk = box(3.2, 0.1, 0.1, toon("#333"), 0.005); sk.position.set(0, 0.6, s * 0.9); g.add(sk); }
+    g.userData.seats = [[0.6, 1.0, 0]]; return g; },
+  roket: (c = "#fafafa") => { const g = new THREE.Group(); const b = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.0, 8, 20), toon(c))); b.position.y = 5; g.add(b);
+    const nose = withOutline(new THREE.Mesh(new THREE.ConeGeometry(1.0, 2.6, 20), toon("#e53935"))); nose.position.y = 10.3; g.add(nose);
+    for (let k = 0; k < 4; k++) { const f = box(0.12, 2.2, 1.4, toon("#e53935")); const a = k * Math.PI / 2; f.position.set(Math.cos(a) * 1.0, 1.8, Math.sin(a) * 1.0); f.rotation.y = -a; g.add(f); }
+    const w = new THREE.Mesh(new THREE.CircleGeometry(0.4, 16), toon("#7fb3d5")); w.position.set(0, 7, 1.01); g.add(w);
+    const fl = new THREE.Mesh(new THREE.ConeGeometry(0.8, 2.4, 16), toon("#ffb74d", { emissive: "#ff9800", emissiveIntensity: 0.9, transparent: true, opacity: 0.85 })); fl.rotation.x = Math.PI; fl.position.y = 0.0; fl.userData.flame = true; g.add(fl);
+    g.userData.seats = []; g.userData.upright = true; return g; },
+  delman: (c = "#6d4c41") => { const g = VEHICLES.becak("#f4d03f"); g.rotation.y = Math.PI;   // a cart pulled by a horse in front
+    const h = new THREE.Group(); const hm = toon(c); const tb = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.45, 1.3, 6, 14), hm)); tb.rotation.z = Math.PI / 2; tb.position.y = 1.6; h.add(tb);
+    const neck = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.22, 0.7, 6, 10), hm)); neck.position.set(0.95, 2.2, 0); neck.rotation.z = -0.6; h.add(neck);
+    const hd = withOutline(new THREE.Mesh(new THREE.CapsuleGeometry(0.2, 0.45, 6, 10), hm)); hd.position.set(1.35, 2.55, 0); hd.rotation.z = Math.PI / 2 + 0.4; h.add(hd);
+    for (const x of [-0.6, 0.6]) for (const z of [-0.22, 0.22]) { const l = withOutline(new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.07, 1.3, 8), hm)); l.position.set(x, 0.65, z); h.add(l); }
+    const mane = box(0.6, 0.25, 0.1, toon("#2b1d14"), 0.005); mane.position.set(0.95, 2.45, 0); mane.rotation.z = -0.6; h.add(mane);
+    const out = new THREE.Group(); g.rotation.y = 0; const cart = g; cart.position.x = -1.2; out.add(cart); h.position.x = 1.4; out.add(h);
+    out.userData.seats = cart.userData.seats.map(s => [s[0] - 1.2, s[1], s[2]]); return out; },
+};
+
 // props a character holds or pushes (named in the script)
+// ------------------------------------------------------------------ story objects
+// Each story can define its own objects (volcano, planet, dinosaur, bell, robot, car...) as a list of basic shapes.
+// They come in cast.__objects; a size class makes any units the writer used come out right.
+let OBJDEFS = {}, sceneObjs = {};
+const OBJ_SIZE = { kecil: 0.4, sedang: 1.3, besar: 3.2, raksasa: 26 };
+function buildObject(id) {
+  const d = OBJDEFS[id]; const g = new THREE.Group(); const wrap = new THREE.Group();
+  if (!d) return wrap;
+  if (VEHICLES[d.model]) {   // a built-in vehicle: real size next to people, riders sit in its seats
+    const v = VEHICLES[d.model](/^#[0-9a-f]{6}$/i.test(d.warna || "") ? d.warna : undefined);
+    const len = new THREE.Box3().setFromObject(v).getSize(new THREE.Vector3()).x;
+    wrap.add(v); wrap.userData = { gerak: d.gerak, objId: id, size: Math.max(2, len), vehicle: d.model, seats: v.userData.seats || [], water: v.userData.water };
+    return wrap;
+  }
+  for (const p of (d.parts || []).slice(0, 60)) {
+    const n = (p.d || []).map(Number); const a = n[0] || 0.5, b = n[1] || 0.5, c = n[2] || 0.5;
+    let geo;
+    switch (p.s) {
+      case "sphere": geo = new THREE.SphereGeometry(a, 24, 16); break;
+      case "cylinder": geo = new THREE.CylinderGeometry(a, n[1] ?? a, n[2] || 1, 24); break;
+      case "cone": geo = new THREE.ConeGeometry(a, b, 24); break;
+      case "torus": geo = new THREE.TorusGeometry(a, b, 10, 28); break;
+      case "capsule": geo = new THREE.CapsuleGeometry(a, b, 6, 16); break;
+      default: geo = new THREE.BoxGeometry(a, b, c);
+    }
+    const m = new THREE.Mesh(geo, toon(/^#[0-9a-f]{6}$/i.test(p.c || "") ? p.c : "#bbbbbb", p.glow ? { emissive: p.c, emissiveIntensity: 0.6 } : {}));
+    if (Array.isArray(p.p)) m.position.set(...[0, 1, 2].map(i => Number(p.p[i]) || 0));
+    if (Array.isArray(p.r)) m.rotation.set(...[0, 1, 2].map(i => (Number(p.r[i]) || 0) * Math.PI / 180));
+    if (Array.isArray(p.sc)) m.scale.set(...[0, 1, 2].map(i => Number(p.sc[i]) || 1));
+    g.add(m);
+  }
+  const box = new THREE.Box3().setFromObject(g), size = box.getSize(new THREE.Vector3()), ctr = box.getCenter(new THREE.Vector3());
+  const k = (OBJ_SIZE[d.skala] || 1.3) / (Math.max(size.x, size.y, size.z) || 1);
+  g.scale.setScalar(k);
+  const held = d.skala === "kecil";
+  g.position.set(-ctr.x * k, held ? -ctr.y * k : -box.min.y * k, -ctr.z * k);   // held: centred in the hand; else standing on the ground
+  wrap.add(g); wrap.userData = { hand: held, gerak: d.gerak, objId: id, size: OBJ_SIZE[d.skala] || 1.3 };
+  return wrap;
+}
+function animateObj(o, t) {
+  const m = o.userData.gerak; if (!m || m === "diam") return;
+  const g = o.children[0];
+  if (m === "putar") g.rotation.y = t * 0.7;
+  if (m === "melayang") o.position.y = (o.userData.baseY || 0) + Math.sin(t * 1.6) * 0.15 * o.userData.size;
+  if (m === "denyut") o.scale.setScalar(1 + Math.sin(t * 6) * 0.05);
+  if (m === "goyang") o.rotation.z = Math.sin(t * 2.2) * 0.08;
+  if (m === "maju") { const sp = o.userData.vehicle ? (["pesawat", "kereta", "mobil", "bus", "taksi", "mobil_polisi", "ambulans"].includes(o.userData.vehicle) ? 3.5 : 2.2) : 1.2;
+    o.position.x = (o.userData.baseX || 0) + (t - 2) * sp * Math.cos(o.rotation.y); o.position.z = (o.userData.baseZ || 0) - (t - 2) * sp * Math.sin(o.rotation.y);
+    o.traverse(q => { if (q.userData.spin) q.rotation.y = -t * sp * 2; }); }
+  if (m === "terbang") { o.position.y = (o.userData.baseY || 0) + Math.max(0, t - 1) * 1.4; }   // take off / lift off
+  o.traverse(q => { if (q.userData.rotor) q.rotation.y = t * 18; if (q.userData.flame) q.scale.y = 1 + Math.sin(t * 30) * 0.15; });
+}
+
 function makeProp(kind) {
+  if (typeof kind === "string" && kind.startsWith("obj:")) return buildObject(kind.slice(4));
   const g = new THREE.Group();
   if (kind === "gerobak") {   // street-food cart, pushed in front
     const body = box(1.5, 0.8, 0.8, toon("#c0392b")); body.position.y = 0.95; g.add(body);
@@ -794,8 +1116,13 @@ window.renderAt = (t, absT) => {
   const live = (shot.talk || []).find(w => t >= w.s - 0.15 && t <= w.e + 0.25);
   const sp = live && actors[live.id];
   const partner = sp && list.find(x => x !== sp);
-  const ia = kind === "insert" && (actors[cam.target] || list.find(x => x.propObj));
-  if (ia && ia.propObj) {   // close-up of the key object (bell, sack, bucket...): big in frame, slow push in
+  const io = kind === "insert" && cam.target && sceneObjs[String(cam.target).replace(/^obj:/, "")];
+  const ia = kind === "insert" && !io && (actors[cam.target] || list.find(x => x.propObj));
+  if (io) {   // close-up of a story object standing in the scene
+    const P = io.position.clone(), sz = io.userData.size; P.y += sz * 0.5;
+    const dd = sz * 2.1 * (1.12 - 0.12 * ke);
+    camera.position.set(P.x + Math.sin(0.35) * dd, P.y + sz * 0.35, P.z + Math.cos(0.35) * dd); camera.lookAt(P.x, P.y - sz * 0.12, P.z);
+  } else if (ia && ia.propObj) {   // close-up of the key object (bell, sack, bucket...): big in frame, slow push in
     const P = new THREE.Vector3(); ia.propObj.getWorldPosition(P);
     if (ia.propObj.userData.push) P.y += 0.9;
     const r = ia.root.rotation.y + 0.35, dd = (ia.propObj.userData.push ? 3.2 : 1.55) * (1.12 - 0.12 * ke);

@@ -19,3 +19,12 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
 - Video biasa (lebih dari 3 menit, bukan Shorts): wajib horizontal 16:9 (1920x1080), jangan vertikal.
 - Subtitle tidak boleh terpotong di pinggir layar.
 - Mode otomatis menyala: 2 video per hari tayang otomatis (11:15 dan 19:15 WIB), tanpa review.
+
+## Benda, kendaraan, dan tokoh sesuai cerita (8 Des 2026)
+- Benda khusus yang dibutuhkan cerita (gunung api, planet, organ tubuh, robot, dinosaurus, bola, makanan, dll) dibuat per cerita sebagai
+  "benda cerita" dari bentuk dasar, lalu WAJIB tampil di adegan yang menyebutnya (dicek otomatis, sama seperti prop).
+- Kendaraan siap pakai: mobil, taksi, mobil polisi, ambulans, angkot, bus, truk, pemadam, motor, sepeda, becak, bajaj, delman, perahu,
+  kapal, kereta, pesawat, helikopter, roket, traktor. Tokoh bisa naik/mengendarai.
+- Benda langit (bulan, matahari, planet, pesawat terbang) di langit; setting luar angkasa tersedia.
+- Tokoh beragam: balita, anak, remaja, dewasa, lansia; badan kurus/biasa/gemuk; 30+ seragam profesi (siswa SD/SMP/SMA, dokter, perawat,
+  polisi, pemadam, pilot, pramugari, tentara, montir, santri, pemain bola, raja/ratu, pendekar, dll); 14 jenis rambut; kacamata; berbagai topi.

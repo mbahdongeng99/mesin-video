@@ -22,10 +22,10 @@ def pick_new(cfg):
         todo = sorted((i for i in items() if i["state"] == "scripted" and i.get("format") == "animasi"),
                       key=lambda x: (x["created"], x["part"]))
         for it in todo:
-            cek_naskah.fix(it["beats"], it.get("judul", ""))
+            cek_naskah.fix(it["beats"], it.get("judul", ""), it.get("cast", {}).get("__objects"))
             cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
-            cek_naskah.inserts(it["beats"], it.get("judul", ""))
-            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
+            cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
+            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(), it.get("cast", {}).get("__objects"))
             if masalah:                      # Jo's rule: no video when animation misses the script
                 it["state"], it["cek_naskah"] = "perlu_perbaikan", masalah
                 save_item(it)
@@ -48,10 +48,10 @@ def prep(item_id):
     if not item_id:
         return
     it = get_item(item_id)
-    cek_naskah.fix(it["beats"], it.get("judul", ""))
+    cek_naskah.fix(it["beats"], it.get("judul", ""), it.get("cast", {}).get("__objects"))
     cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
-    cek_naskah.inserts(it["beats"], it.get("judul", ""))
-    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
+    cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
+    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(), it.get("cast", {}).get("__objects"))
     if masalah:
         raise SystemExit(f"Naskah vs animasi tidak cocok: {masalah}")
     os.environ["PREP_ONLY"] = "1"

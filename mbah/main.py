@@ -46,10 +46,10 @@ def produce_animasi(cfg):
         if it["state"] != "scripted" or it.get("format") != "animasi" or done >= cfg.get("max_videos_per_run", 2):
             continue
         from . import cek_naskah
-        cek_naskah.fix(it["beats"], it.get("judul", ""))
+        cek_naskah.fix(it["beats"], it.get("judul", ""), it.get("cast", {}).get("__objects"))
         cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
-        cek_naskah.inserts(it["beats"], it.get("judul", ""))
-        masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
+        cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
+        masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(), it.get("cast", {}).get("__objects"))
         it["cek_naskah"] = masalah or ["cocok"]
         if masalah:            # Jo's rule: never post a video whose animation misses what the script says
             it["state"] = "perlu_perbaikan"

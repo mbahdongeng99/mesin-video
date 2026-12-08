@@ -5,16 +5,26 @@ from . import cek_naskah, gemini
 from .common import items, now_wib, save_item, spend
 
 SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harbor_busy", "field", "room",
-            "dense_village", "road", "city", "market", "mall", "school", "office", "warung"]
+            "dense_village", "road", "city", "market", "mall", "school", "office", "warung", "space"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "nervous", "angry", "surprised", "shy", "calm", "determined", "sleep"]
 ACTIONS = ["stand", "talk", "walk", "sit", "cry", "point", "hug", "grip_stick", "wave", "look_around", "phone", "carry", "pick_up", "work"]
 SHOTS = ["wide", "medium", "close", "extreme_close"]
 MOVES = ["push_in", "pull_out", "pan", "orbit", "static", "dolly", "crane", "follow"]
-HAIR = ["short", "bun", "long", "bald_sides", "none"]
-HATS = ["none", "caping", "peci", "blangkon", "kerudung"]
-AGES = ["child", "adult", "old"]
+HAIR = ["short", "side_part", "spiky", "curly", "afro", "mohawk", "bun", "long", "wavy", "bob", "ponytail", "pigtails", "braid",
+        "bald_sides", "none"]
+HATS = ["none", "caping", "peci", "blangkon", "kerudung", "topi", "helm", "helm_proyek", "topi_polisi", "topi_koki", "topi_perawat",
+        "helm_astronot", "helm_pemadam", "baret", "mahkota", "sorban", "iket", "topi_ultah"]
+AGES = ["balita", "child", "teen", "adult", "old"]
+OUTFITS = ["none", "seragam_sd", "seragam_smp", "seragam_sma", "dokter", "perawat", "ilmuwan", "polisi", "satpam", "koki",
+           "pekerja_proyek", "ojol", "kantor", "astronot", "nelayan", "petani", "pedagang", "guru", "atlet", "pilot", "pramugari",
+           "pemadam", "tentara", "montir", "santri", "pemain_bola", "pengusaha", "petugas_kebersihan", "tukang_kayu", "raja", "ratu",
+           "pendekar"]
+VEHICLES = ["mobil", "taksi", "mobil_polisi", "ambulans", "angkot", "bus", "truk", "pemadam", "motor", "sepeda", "becak", "bajaj",
+            "delman", "perahu", "kapal", "kereta", "pesawat", "helikopter", "roket", "traktor"]
+SHAPES = ["box", "sphere", "cylinder", "cone", "torus", "capsule"]
+NUMS = {"type": "array", "items": {"type": "number"}}
 PROPS = ["none", "gerobak", "sepeda", "karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"]
 
 S = lambda **kw: {"type": "string", **kw}
@@ -29,7 +39,17 @@ SCHEMA = {
             "hair": E(HAIR), "hat": E(HATS), "mustache": {"type": "boolean"}, "beard": {"type": "boolean"},
             "skin": S(description="hex, contoh #e2b38a"), "hairColor": S(description="hex"), "shirt": S(description="hex"),
             "pants": S(description="hex"), "batik": {"type": "boolean"}, "sarong": S(description="hex atau kosong"), "scarf": S(description="hex atau kosong"),
+            "outfit": E(OUTFITS), "build": E(["biasa", "kurus", "gemuk"]), "glasses": {"type": "boolean"}, "skirt": {"type": "boolean"},
         }, "required": ["id", "nama", "age", "gender", "hair", "hat", "skin", "shirt", "pants"]}},
+        "objects": {"type": "array", "items": {"type": "object", "properties": {
+            "id": S(description="huruf kecil tanpa spasi"), "nama": S(),
+            "kata": {"type": "array", "items": S(), "description": "kata di naskah yang menyebut benda ini, huruf kecil"},
+            "model": E(VEHICLES + ["custom"]), "warna": S(description="hex, untuk kendaraan"),
+            "skala": E(["kecil", "sedang", "besar", "raksasa"]), "posisi": E(["tanah", "langit"]), "gerak": E(["diam", "putar", "melayang", "denyut", "goyang", "maju", "terbang"]),
+            "parts": {"type": "array", "items": {"type": "object", "properties": {
+                "s": E(SHAPES), "d": NUMS, "p": NUMS, "r": NUMS, "c": S(description="hex"), "glow": {"type": "boolean"}},
+                "required": ["s", "d", "c"]}},
+        }, "required": ["id", "nama", "kata", "model", "skala"]}},
         "parts": {"type": "array", "items": {"type": "object", "properties": {
             "hook": S(), "konteks": S(), "pertanyaan_komentar": S(), "judul_youtube": S(),
             "tags": {"type": "array", "items": S()},
@@ -38,8 +58,11 @@ SCHEMA = {
                 "setting": E(SETTINGS), "time": E(TIMES), "weather": E(WEATHER),
                 "characters": {"type": "array", "items": {"type": "object", "properties": {
                     "id": S(), "expression": E(EXPR), "action": E(ACTIONS),
-                    "x": {"type": "number"}, "to_x": {"type": "number"}, "facing": {"type": "number"}, "prop": E(PROPS)},
+                    "x": {"type": "number"}, "to_x": {"type": "number"}, "facing": {"type": "number"}, "prop": E(PROPS),
+                    "pegang": S(description="id benda cerita (skala kecil) yang dipegang, atau kosong"),
+                    "naik": S(description="id kendaraan yang dinaiki/dikendarai, atau kosong")},
                     "required": ["id", "expression", "action"]}},
+                "objek": {"type": "array", "items": S(), "description": "id benda cerita yang tampil di adegan ini"},
                 "camera_shot": E(SHOTS), "camera_move": E(MOVES), "camera_target": S(description="id tokoh atau kosong"),
                 "dialog_tokoh": S(description="id tokoh yang bicara di beat ini, atau kosong"),
                 "dialog_ucapan": S(description="kalimat yang diucapkan tokoh itu sendiri (tanpa tanda kutip), atau kosong"),
@@ -56,8 +79,7 @@ FORMATS = {   # Jo: topics are free; rotate so the channel isn't only parent-and
 sehari-hari, tokoh lain (tukang, guru, nelayan, dokter, kakek, teman yang pintar) menjelaskan sambil menunjukkan di tempat aslinya.
 Contoh jenis topik: kenapa nasi basi lebih cepat di musim hujan, kenapa nelayan melaut malam hari, kenapa laut asin,
 kenapa harus cuci tangan, kenapa daun berubah warna, kenapa motor tidak boleh panas lama, kenapa pasar pagi lebih murah.
-PILIH topik yang bisa diperagakan dengan tempat, orang, dan benda yang tersedia di daftar setting dan prop (jangan topik yang
-butuh benda lain yang tidak ada di daftar). Fakta harus BENAR dan sederhana. Buka dengan pertanyaan pemancing dalam 3 detik,
+Benda yang tidak ada di daftar prop boleh dibuat sendiri sebagai BENDA CERITA (lihat aturan objects). Fakta harus BENAR dan sederhana. Buka dengan pertanyaan pemancing dalam 3 detik,
 tutup dengan rangkuman 1 kalimat + ajakan.""",
     "lucu": """FORMAT: CERITA LUCU MASA KECIL / KEHIDUPAN SEHARI-HARI. Kejadian kocak yang relate (salah paham, ketahuan bolos,
 lomba 17-an, main layangan, disuruh ibu ke warung lalu lupa pesanan, dll). Tokoh: anak-anak, teman sekelas, tetangga, guru,
@@ -107,7 +129,7 @@ def prompt(recent: list[str], fmt: str = "inspiratif", topic: dict | None = None
 Buat SATU naskah ORISINAL (bukan dongeng terkenal). Latar Indonesia sehari-hari (desa, kota, pasar, sekolah, pelabuhan,
 perantauan). Tokoh BERAGAM usia, gender, dan profesi; jangan selalu bapak/ibu tua dan anaknya.
 {FORMATS[fmt]}
-{f"TOPIK WAJIB video ini: {topic['topik']}." + (f" Arahan: {topic['catatan']}." if topic.get('catatan') else "") + " Kemas topik ini jadi cerita bergaya Mbah Dongeng dengan tokoh beragam, dan peragakan hanya dengan tempat, orang, dan benda yang tersedia." if topic else ""}
+{f"TOPIK WAJIB video ini: {topic['topik']}." + (f" Arahan: {topic['catatan']}." if topic.get('catatan') else "") + " Kemas topik ini jadi cerita bergaya Mbah Dongeng dengan tokoh beragam. Peragakan dengan tempat dan orang yang tersedia; benda khusus yang dibutuhkan topik (organ tubuh, gunung api, planet, dinosaurus, robot, makanan, bola, kendaraan, dll) dibuat sebagai BENDA CERITA." if topic else ""}
 {SENSITIF if topic and "SENSITIF" in (topic.get("catatan") or "") else ""}
 Jangan mirip judul/tema yang sudah dipakai:
 {avoid}
@@ -135,10 +157,26 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   Latar cerita boleh di desa, kota, atau perantauan. Jangan terus-terusan di kampung sepi.
 - characters: 1-3 tokoh dari cast; expression dan action sesuai momen. Buat tokoh HIDUP seperti kehidupan sehari-hari: pakai action yang beragam (walk, carry barang, phone menelepon, work bekerja, pick_up memungut, wave melambai, look_around celingukan, sit duduk), jangan hanya stand. walk: isi x (mulai) dan to_x (akhir), rentang -3..3. Posisi x tokoh lain -2..2 agar tidak bertumpuk. facing derajat (0 = menghadap kamera, 30/-30 = saling menghadap).
 - BARANG PENTING WAJIB TAMPIL: benda yang disebut naskah (gerobak, sepeda, karung, keranjang, ember, tas, buku, payung, handphone, kotak, tongkat) harus dipasang di "prop" tokoh yang memakainya di setiap beat terkait. Gerobak/sepeda didorong: pakai action walk + prop gerobak/sepeda. Kalau benda itu judul/inti cerita, tampilkan di sebagian besar beat.
+- BENDA CERITA ("objects", 0-5 buah): benda penting yang tidak ada di daftar prop. Tiap benda: id, nama, kata (semua kata di naskah
+  yang menyebutnya, huruf kecil, mis. ["gunung", "gunung berapi"]), skala (kecil = dipegang tangan; sedang = setinggi orang; besar = sebesar
+  rumah; raksasa = gunung/planet besar di kejauhan), gerak (putar untuk planet/roda, melayang, denyut untuk jantung/lampu, goyang,
+  maju untuk kendaraan yang lewat, terbang untuk roket/pesawat lepas landas, diam). posisi: langit untuk bulan, matahari, planet, pesawat atau
+  helikopter yang sedang terbang (di setting selain space); tanah untuk yang lain.
+  KENDARAAN: pakai model siap pakai ({", ".join(VEHICLES)}) dan warna hex, tanpa parts.
+  Benda lain: model "custom" + parts = susunan 3-25 bentuk dasar (s: box [lebar,tinggi,tebal] | sphere [jari2] | cylinder [jari2 atas, jari2 bawah, tinggi] |
+  cone [jari2, tinggi] | torus [jari2, tebal] | capsule [jari2, panjang]; p = posisi [x,y,z] dengan y ke atas; r = rotasi derajat [x,y,z];
+  c = warna hex cerah; glow true untuk lava/lampu/mata robot). Buat bentuknya jelas dikenali dan berdetail (mis. gunung api = kerucut coklat
+  + kawah merah menyala + asap abu-abu bulat; jantung = 2 bola merah + kerucut merah terbalik; bola sepak = bola putih + bola-bola kecil hitam).
+  Di tiap beat: "objek" = id benda yang tampil; tokoh yang memegang benda kecil isi "pegang"; tokoh yang naik kendaraan isi "naik".
+  Benda yang disebut naskah WAJIB tampil di beat itu.
 - camera_move: variasikan seperti film: crane (turun dari atas) atau pan untuk adegan pembuka tempat, dolly (kamera bergeser pelan) untuk percakapan, follow saat tokoh berjalan, push_in untuk momen emosional, pull_out untuk penutup.
 - camera: kebanyakan wide (seluruh tempat dan tokoh terlihat kecil-sedang di layar, seperti film animasi) dan medium (tokoh terlihat seluruh badan). close HANYA untuk 1-2 momen paling emosional per part. extreme_close maksimal 1 kali. Jangan dua close berturut-turut.
 
-CAST: 2-4 tokoh, beragam (anak, remaja, dewasa muda, orang tua; laki-laki dan perempuan). Sebagian tokoh boleh memakai baju batik (batik=true). dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Wanita dewasa sering memakai hair=bun atau hat=kerudung. Orang tua: age=old.
+CAST: 2-4 tokoh, beragam (balita, anak, remaja/teen, dewasa muda, orang tua; laki-laki dan perempuan; badan biasa/kurus/gemuk; warna kulit
+beragam) dengan tampilan berbeda jelas (warna baju kontras). Warna hex. Pakai "outfit" sesuai profesi/peran di cerita (siswa pakai seragam_sd/smp/sma,
+dokter, perawat, polisi, pemadam, pilot, koki, petani, nelayan, ojol, santri, pemain_bola, raja/ratu untuk dongeng kerajaan, pendekar, dll; "none" untuk
+baju biasa). Rambut beragam (side_part, spiky, curly, afro, mohawk, bun, long, wavy, bob, ponytail, pigtails, braid); jangan semua "short".
+Sebagian tokoh boleh batik=true atau berkacamata (glasses). Wanita boleh hat=kerudung. Orang tua: age=old. Siswi boleh skirt=true.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, judul_youtube maks 55 karakter, tags 3-5 kata kunci tanpa #.
 """
 
@@ -163,6 +201,29 @@ def _tidy(beats):
             del b["dialog"]
 
 
+def _objects(raw: list[dict]) -> dict:
+    """Story objects from the writer, cleaned: built-in vehicles keep only their model; custom ones need parts."""
+    out = {}
+    for o in raw[:6]:
+        oid = re.sub(r"[^a-z0-9_]", "", (o.get("id") or "").lower())
+        if not oid:
+            continue
+        d = {"nama": o.get("nama", oid), "kata": [k.lower().strip() for k in o.get("kata") or [] if k.strip()],
+             "skala": o.get("skala", "sedang"), "gerak": o.get("gerak", "diam"), "posisi": o.get("posisi", "tanah")}
+        if o.get("model") in VEHICLES:
+            d["model"] = o["model"]
+            if re.fullmatch(r"#[0-9a-fA-F]{6}", o.get("warna") or ""):
+                d["warna"] = o["warna"]
+        else:
+            parts = [{k: v for k, v in p.items() if k in ("s", "d", "p", "r", "c", "glow")} for p in o.get("parts") or []
+                     if p.get("s") in SHAPES and p.get("d")]
+            if not parts:
+                continue
+            d["parts"] = parts[:40]
+        out[oid] = d
+    return out
+
+
 def write_story(cfg) -> list[dict]:
     done = sorted(items(), key=lambda x: x["created"])
     recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in done][-20:]
@@ -171,7 +232,14 @@ def write_story(cfg) -> list[dict]:
     print("Format konten:", fmt, "| topik:", topic and topic["topik"])
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
-        data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), SCHEMA)
+        try:
+            data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), SCHEMA)
+        except Exception as e:   # the API refusing the bigger schema must not stop the day's video: write without story objects
+            if "400" not in str(e) and "INVALID_ARGUMENT" not in str(e):
+                raise
+            print("Skema benda cerita ditolak, tulis tanpa benda cerita:", str(e)[:300])
+            basic = {**SCHEMA, "properties": {k: v for k, v in SCHEMA["properties"].items() if k != "objects"}}
+            data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), basic)
         parts = data.get("parts") or []
         if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
             break
@@ -181,10 +249,13 @@ def write_story(cfg) -> list[dict]:
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
     cast = {}
     for c in data["cast"]:
-        d = {k: v for k, v in c.items() if v not in ("", None, "none") and k not in ("id", "nama")}
+        d = {k: v for k, v in c.items() if v not in ("", None, "none", "biasa", False) and k not in ("id", "nama")}
         if c.get("hat") == "kerudung":
             d["hatColor"] = c.get("scarf") or "#c96b8f"
         cast[c["id"]] = d
+    objs = _objects(data.get("objects") or [])
+    if objs:
+        cast["__objects"] = objs
     stamp = now_wib().strftime("%Y%m%d-%H%M")
     slug = re.sub(r"[^a-z0-9]+", "-", data["judul"].lower()).strip("-")[:30]
     parts = data["parts"][:3]
@@ -192,9 +263,25 @@ def write_story(cfg) -> list[dict]:
     for idx, p in enumerate(parts, start=1):
         beats = []
         for b in p["beats"][:28]:
-            chars = [c for c in b.get("characters", []) if c["id"] in cast][:3]
+            chars = [c for c in b.get("characters", []) if c["id"] in cast and not c["id"].startswith("__")][:3]
+            shown = [o for o in b.get("objek") or [] if o in objs]
+            for c in chars:
+                hold, ride = c.pop("pegang", ""), c.pop("naik", "")
+                if hold in objs:
+                    if c.get("prop", "none") in ("none", "", None):
+                        c["prop"] = f"obj:{hold}"
+                    else:
+                        c["prop2"] = f"obj:{hold}"
+                if ride in objs and objs[ride].get("model"):
+                    c["naik"] = ride
+                    if ride not in shown:
+                        shown.append(ride)
+            held = {c.get(k) for c in chars for k in ("prop", "prop2")}
             shot = {"setting": b["setting"], "time": b["time"], "weather": b["weather"], "characters": chars,
                     "camera": {"shot": b["camera_shot"], "move": b["camera_move"]}}
+            shown = [o for o in shown if f"obj:{o}" not in held]
+            if shown:
+                shot["objects"] = [{"id": o} for o in dict.fromkeys(shown)][:4]
             if b.get("camera_target") in cast:
                 shot["camera"]["target"] = b["camera_target"]
             beat = {"narasi": b["narasi"], "suasana": b["suasana"], "shot": shot}
@@ -203,7 +290,7 @@ def write_story(cfg) -> list[dict]:
                                   "gaya": b.get("dialog_gaya", "")}
             beats.append(beat)
         _tidy(beats)
-        cek_naskah.fix(beats, data["judul"])
+        cek_naskah.fix(beats, data["judul"], objs)
         item = {
             "id": f"{stamp}-{slug}-p{idx}", "series": f"{stamp}-{slug}", "format": "animasi",
             "judul": data["judul"], "genre": data["genre"], "moral": data["moral"], "format_konten": fmt,

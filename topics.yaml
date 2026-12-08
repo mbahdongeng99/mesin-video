@@ -2,23 +2,23 @@
 - 'no': 1
   topik: Cara kerja organ tubuh manusia
   format: edukasi
-  status: nanti
-  catatan: butuh visual organ
+  status: aktif
+  catatan: 'pakai benda cerita: organ (jantung, paru-paru, lambung) sebagai model besar yang ditunjuk dokter/guru'
 - 'no': 2
   topik: Fenomena alam dan bencana (gunung meletus, tsunami, gerhana)
   format: edukasi
-  status: nanti
-  catatan: butuh visual gunung/tsunami/gerhana
+  status: aktif
+  catatan: 'pakai benda cerita: gunung api raksasa menyala, atau gerhana (matahari dan bulan); tsunami cukup diceritakan, jangan diperagakan'
 - 'no': 3
   topik: Sistem tata surya dan luar angkasa
   format: edukasi
-  status: nanti
-  catatan: butuh visual planet
+  status: aktif
+  catatan: pakai setting space dan benda cerita planet/matahari; tokoh astronot atau siswa
 - 'no': 4
   topik: Evolusi dan kehidupan dinosaurus
   format: edukasi
-  status: nanti
-  catatan: butuh visual dinosaurus
+  status: aktif
+  catatan: pakai benda cerita dinosaurus (fosil atau model besar di museum/sekolah)
 - 'no': 5
   topik: Cara kerja mesin dan kendaraan
   format: edukasi
@@ -27,8 +27,8 @@
 - 'no': 6
   topik: Penjelasan teknologi AI dan robotika
   format: edukasi
-  status: nanti
-  catatan: butuh visual robot
+  status: aktif
+  catatan: pakai benda cerita robot; tokoh ilmuwan/siswa
 - 'no': 7
   topik: Cara kerja internet dan algoritma media sosial
   format: edukasi
@@ -42,8 +42,8 @@
 - 'no': 9
   topik: Biografi penemu dan ilmuwan dunia
   format: edukasi
-  status: nanti
-  catatan: butuh latar sejarah
+  status: aktif
+  catatan: tokoh berpakaian ilmuwan, benda cerita penemuannya (lampu, telepon, roda)
 - 'no': 10
   topik: Sejarah di balik benda sehari-hari
   format: edukasi
@@ -52,13 +52,13 @@
 - 'no': 11
   topik: Fakta unik hewan dan tumbuhan
   format: edukasi
-  status: nanti
-  catatan: butuh visual hewan
+  status: aktif
+  catatan: pakai benda cerita hewan/tumbuhan (tidak bicara), ditunjukkan tokoh
 - 'no': 12
   topik: Perbandingan ukuran benda di alam semesta
   format: edukasi
-  status: nanti
-  catatan: butuh visual luar angkasa
+  status: aktif
+  catatan: pakai setting space dan benda cerita dengan skala berbeda untuk perbandingan
 - 'no': 13
   topik: Penjelasan teori fisika dan kimia dasar
   format: edukasi
@@ -130,8 +130,8 @@
 - 'no': 27
   topik: Kisah fiksi ilmiah (sci-fi) dan perjalanan waktu
   format: hiburan
-  status: nanti
-  catatan: butuh visual sci-fi
+  status: aktif
+  catatan: roket, robot, setting space; tanpa kekerasan
 - 'no': 28
   topik: Drama romantis singkat
   format: inspiratif
@@ -140,8 +140,8 @@
 - 'no': 29
   topik: Cerita rakyat dan dongeng Nusantara
   format: hiburan
-  status: nanti
-  catatan: butuh tokoh legenda
+  status: aktif
+  catatan: tokoh raja/ratu/pendekar (outfit), benda legenda sebagai benda cerita; tanpa adegan seram
 - 'no': 30
   topik: Fabel (cerita hewan dengan pesan moral)
   format: hiburan
@@ -355,8 +355,8 @@
 - 'no': 74
   topik: Cara kerja sistem imun melawan virus dan bakteri
   format: edukasi
-  status: nanti
-  catatan: butuh visual sel/virus
+  status: aktif
+  catatan: pakai benda cerita sel/virus/bakteri berbentuk lucu (bola berduri, kapsul) yang ditunjukkan dokter; SENSITIF
 - 'no': 75
   topik: Panduan pertolongan pertama pada kecelakaan (P3K)
   format: edukasi
@@ -419,8 +419,8 @@
 - 'no': 87
   topik: Tips memasak dan resep makanan praktis
   format: edukasi
-  status: nanti
-  catatan: butuh dapur dan alat masak
+  status: aktif
+  catatan: setting room/warung sebagai dapur, benda cerita wajan, panci, kompor, bahan makanan
 - 'no': 88
   topik: Life hacks untuk pekerjaan rumah tangga
   format: edukasi
@@ -439,13 +439,13 @@
 - 'no': 91
   topik: Fakta dan sejarah di balik cabang olahraga populer
   format: edukasi
-  status: nanti
-  catatan: butuh lapangan dan bola
+  status: aktif
+  catatan: pakai benda cerita bola/raket/gawang, tokoh outfit pemain_bola/atlet, setting field/school
 - 'no': 92
   topik: Penjelasan aturan main dalam olahraga atau permainan papan
   format: edukasi
-  status: nanti
-  catatan: butuh lapangan/papan permainan
+  status: aktif
+  catatan: pakai benda cerita bola, papan catur/permainan, gawang; setting field/school
 - 'no': 93
   topik: Lore atau alur cerita di balik video game terkenal
   format: hiburan
