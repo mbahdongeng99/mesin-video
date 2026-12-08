@@ -143,6 +143,17 @@ def pick_topic(done: list[dict]):
     return min(bank, key=lambda t: (used.get(t["no"], 0), t["format"] == last_fmt, last_seen.get(t["no"], -1), (t["no"] * 37) % 101))
 
 
+def strategi() -> str:
+    """Weekly strategy from the analytics review (strategi.md, updated by Claude every Monday)."""
+    from .common import ROOT
+    f = ROOT / "strategi.md"
+    if not f.exists():
+        return ""
+    body = f.read_text().split("\n---\n", 1)[-1].strip()
+    return ("\nSTRATEGI MINGGU INI dari evaluasi data penonton (WAJIB diikuti, mengalahkan contoh di atas bila bertentangan):\n"
+            + body + "\n") if body else ""
+
+
 def prompt(recent: list[str], fmt: str = "inspiratif", topic: dict | None = None) -> str:
     avoid = "\n".join(f"- {t}" for t in recent) or "- (belum ada)"
     return f"""Kamu penulis video pendek viral untuk akun "Mbah Dongeng" (YouTube Shorts, Reels).
@@ -225,7 +236,7 @@ KEMASAN (penentu orang mau menonton, contoh video ramai: "Apa jadinya kalau... T
 - HOOK 2 DETIK: narasi beat pertama maksimal 10 kata, langsung momen paling mengejutkan atau pertanyaan yang bikin penasaran; ekspresi tokoh kuat
   (surprised/crying/laugh/angry) dan kamera medium/close.
 Caption: hook (pertanyaan pemancing), konteks (1 kalimat), pertanyaan_komentar, tags 3-5 kata kunci yang dicari orang (tanpa #).
-"""
+{strategi()}"""
 
 
 def _tidy(beats):

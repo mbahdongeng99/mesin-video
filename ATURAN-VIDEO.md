@@ -48,3 +48,13 @@ Contoh video ramai (500 rb tayangan): "Apa jadinya kalau... TIDAK MAKAN TEPUNG D
    di 2,6 detik pertama Short (berfungsi sebagai sampul Shorts).
 5. Deskripsi: hook + konteks + pertanyaan untuk komentar + ajakan subscribe; hashtag yang memang dicari (#Shorts, topik, jenis konten).
 6. Channel baru wajar masih sepi; butuh puluhan video konsisten sebelum algoritma mendorong. Jangan berhenti, terus perbaiki kemasan.
+
+## Evaluasi mingguan otomatis (Jo, 8 Des 2026)
+- Setiap Senin pagi Claude (sebagai ahli media sosial) membaca laporan insight YouTube + Facebook, menganalisis kekurangan, lalu
+  LANGSUNG menerapkan perbaikan ke video berikutnya tanpa menunggu persetujuan: memperbarui `strategi.md` (dibaca penulis naskah
+  setiap video) dan bagian ini bila perlu. Jo cukup menerima ringkasan apa yang diubah.
+- Durasi Shorts tidak diubah lewat evaluasi mingguan (tetap 2:00-2:30). Yang diperbaiki: pola cerita, hook, judul, thumbnail,
+  ajakan komentar dan subscribe, variasi topik, jam tayang.
+- Jangan pernah upload ulang video yang sudah tayang (upload ulang Kotak Kayu hanya dapat 3 views).
+- Satu pola cerita yang sama (mis. "bos kaya bersujud di depan orang miskin") maksimal 1 kali per minggu.
+- pertanyaan_komentar selalu berupa pilihan yang bisa dijawab 1 kata.

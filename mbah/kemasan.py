@@ -117,7 +117,7 @@ def endcard(item, W=1080, H=1920) -> Image.Image:
     av = _round(Image.open(MBAH), 430, 12)
     img.alpha_composite(av, ((W - av.width) // 2, int(H * 0.07)))
     nxt = item.get("parts", 1) > 1 and item.get("part", 1) < item.get("parts", 1)
-    line = f"PART {item['part'] + 1} BESOK!" if nxt else "BESOK MBAH CERITA LAGI!"
+    line = f"PART {item['part'] + 1} BESOK!" if nxt else "CERITA BARU TIAP HARI!"
     f = _fit(d, line, W * 0.9, 84); tw = d.textlength(line, font=f)
     y = int(H * 0.07) + av.height + 24
     d.text(((W - tw) / 2, y), line, font=f, fill=YELLOW, stroke_width=10, stroke_fill=(20, 20, 28))
