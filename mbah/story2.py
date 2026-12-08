@@ -271,6 +271,21 @@ def _objects(raw: list[dict]) -> dict:
     return out
 
 
+def _gen(cfg, prompt_text, schema):
+    """Write with the main text model; when Google says it is overloaded (503) even after retries,
+    try the backup models so the day's video is not lost."""
+    models = [cfg["text_model"]] + [m for m in cfg.get("text_model_fallback", ["gemini-3.8-flash-lite", "gemini-2.5-flash"]) if m != cfg["text_model"]]
+    for n, m in enumerate(models):
+        try:
+            return gemini.generate_json(m, prompt_text, schema)
+        except Exception as e:
+            busy = any(k in str(e) for k in ("503", "UNAVAILABLE", "500", "INTERNAL", "504", "429"))
+            missing = n > 0 and any(k in str(e) for k in ("404", "NOT_FOUND"))
+            if n == len(models) - 1 or not (busy or missing):
+                raise
+            print(f"Model {m} sibuk/tidak ada, coba {models[n + 1]}:", str(e)[:200])
+
+
 def write_story(cfg) -> list[dict]:
     done = sorted(items(), key=lambda x: x["created"])
     recent = [f"{i.get('judul')}: {i.get('moral', '')}" for i in done][-20:]
@@ -280,7 +295,7 @@ def write_story(cfg) -> list[dict]:
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
         try:
-            data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), SCHEMA)
+            data = _gen(cfg, prompt(recent, fmt, topic), SCHEMA)
         except Exception as e:   # the API refusing the bigger schema must not stop the day's video: write without story objects
             if "400" not in str(e) and "INVALID_ARGUMENT" not in str(e):
                 raise
@@ -289,7 +304,7 @@ def write_story(cfg) -> list[dict]:
             ci = SCHEMA["properties"]["cast"]["items"]
             basic["properties"]["cast"] = {**SCHEMA["properties"]["cast"], "items": {**ci, "properties": {
                 k: v for k, v in ci["properties"].items() if k != "tambahan"}}}
-            data = gemini.generate_json(cfg["text_model"], prompt(recent, fmt, topic), basic)
+            data = _gen(cfg, prompt(recent, fmt, topic), basic)
         parts = data.get("parts") or []
         if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
             break
