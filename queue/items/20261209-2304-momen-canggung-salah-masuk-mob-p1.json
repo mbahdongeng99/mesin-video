@@ -1,0 +1,606 @@
+{
+  "id": "20261209-2304-momen-canggung-salah-masuk-mob-p1",
+  "series": "20261209-2304-momen-canggung-salah-masuk-mob",
+  "format": "animasi",
+  "judul": "Momen Canggung Salah Masuk Mobil",
+  "genre": "Komedi Relate",
+  "moral": "Selalu periksa keadaan sekitar dengan teliti sebelum bertindak agar tidak menanggung malu karena kecerobohan sendiri.",
+  "format_konten": "lucu",
+  "topik_no": 33,
+  "topik": "Momen canggung (awkward moments) sehari-hari",
+  "part": 1,
+  "parts": 1,
+  "hook": "Pernah salah masuk mobil orang dan ketahuan sopirnya?",
+  "konteks": "Kisah kocak Dito yang terburu-buru membawa es batu lalu keliru menaiki mobil orang asing yang sangat mirip.",
+  "pertanyaan_komentar": "Pilih A atau B: kalau salah masuk mobil orang asing, kamu (A) langsung kabur, atau (B) pura-pura pingsan?",
+  "judul_youtube": "Ternyata Salah Masuk Mobil Orang Asing!",
+  "thumb_teks": [
+    "SALAH MASUK",
+    "MOBIL ORANG!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "cerita lucu",
+    "momen canggung",
+    "kisah viral",
+    "komedi kehidupan"
+  ],
+  "cast": {
+    "dito": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#ff9800",
+      "pants": "#37474f",
+      "hairColor": "#1a1a1a"
+    },
+    "omsurya": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#d7ccc8",
+      "shirt": "#1565c0",
+      "pants": "#212121",
+      "build": "gemuk",
+      "hairColor": "#212121",
+      "mustache": true
+    },
+    "pamanheru": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#e0a96d",
+      "shirt": "#2e7d32",
+      "pants": "#424242",
+      "glasses": true,
+      "hairColor": "#2b2b2b"
+    },
+    "__objects": {
+      "mobil_merah": {
+        "nama": "Mobil Merah",
+        "kata": [
+          "mobil",
+          "kendaraan",
+          "plat nomor"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "mobil",
+        "warna": "#b71c1c"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Dito mendadak membeku di dalam mobil merah asing.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "omsurya",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dito",
+        "text": "Paman, cepetan jalan, nanti esnya keburu mencair!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Lelaki berkumis tebal di kursi kemudi menatap Dito heran tanpa berkedip.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "omsurya",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": -30,
+            "x": 0.5
+          },
+          {
+            "id": "dito",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "omsurya"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "omsurya",
+        "text": "Adek ini siapa ya, kok tiba-tiba masuk mobil saya?",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Hening panjang terasa mencekam, membuat bulu kuduk Dito merinding seketika karena sangat malu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "crying",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "omsurya",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dito",
+        "text": "Waduh, gawat! Maaf banget, Om, saya kira ini paman saya!",
+        "gaya": "gemetar"
+      }
+    },
+    {
+      "narasi": "Semua kejadian memalukan ini berawal lima belas menit lalu saat Paman Heru menyuruhnya belanja.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pamanheru",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "dito",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Paman Heru menjanjikan sisa uang belanjaan untuk membeli es krim kesukaan Dito siang itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "happy",
+            "action": "jump",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "pamanheru",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dito"
+        }
+      },
+      "dialog": {
+        "speaker": "dito",
+        "text": "Siap Paman, serahkan padaku, urusan cepat selesai tanpa drama!",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Paman Heru memarkir mobil merah tua miliknya tepat di depan warung dekat pertigaan jalan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pamanheru",
+            "expression": "calm",
+            "action": "sit",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:mobil_merah"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dito bergegas masuk ke dalam warung ramai demi mengambil kantong es batu titipan pamannya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "x": -2.0,
+            "to_x": 2.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "dito"
+        }
+      }
+    },
+    {
+      "narasi": "Di dalam warung, Dito mengantre sambil melamunkan manisnya es krim cokelat yang sangat lezat sekali.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "happy",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dito"
+        }
+      }
+    },
+    {
+      "narasi": "Setelah membayar cepat, ia melangkah riang keluar membawa kantong es tanpa menengok sekeliling dengan cermat.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "dito"
+        }
+      }
+    },
+    {
+      "narasi": "Di pinggir jalan raya, ada dua mobil merah serupa yang terparkir berdampingan sangat rapat sekali.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "x": -0.5,
+            "to_x": 3.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tanpa melirik plat nomor kendaraan, Dito langsung membuka pintu mobil merah yang berada paling depan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 30,
+            "x": 0.2,
+            "to_x": 4.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dito melompat masuk ke bangku penumpang depan dengan santai tanpa menaruh curiga sedikit pun juga.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "omsurya",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dito",
+        "text": "Aduh sejuknya AC mobil Paman, bikin hilang gerah seketika!",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Detik berikutnya, ia baru tersadar aroma mobil itu harum melati, padahal mobil pamannya berbau kopi.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dito langsung gemetar panik saat melangkah mundur keluar mobil sambil membungkuk berulang kali karena malu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "crying",
+            "action": "walk",
+            "facing": -30,
+            "x": -1.0,
+            "to_x": 3.0
+          },
+          {
+            "id": "omsurya",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "omsurya",
+        "text": "Lain kali baca plat nomor dulu sebelum nyelonong masuk, Tong!",
+        "gaya": "tertawa"
+      }
+    },
+    {
+      "narasi": "Paman Heru yang melihat dari mobil sebelah justru tertawa puas melihat muka merah padam keponakannya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pamanheru",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": -30,
+            "x": 1.0
+          },
+          {
+            "id": "dito",
+            "expression": "shy",
+            "action": "run",
+            "facing": 30,
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "dito"
+        },
+        "objects": [
+          {
+            "id": "mobil_merah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dito",
+        "text": "Ampun Paman, mukaku rasanya sudah terbakar karena malu sekali!",
+        "gaya": "merengek"
+      }
+    },
+    {
+      "narasi": "Kalau kamu ada di posisi Dito, pilih kabur cepat atau pura-pura pingsan? Jawab A atau B di kolom komentar! Pelajaran berharga hari ini, selalu periksa teliti sebelum melangkah agar tidak menanggung malu. Besok Mbah siapkan kisah canggung yang jauh lebih kocak, jangan lupa subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dito",
+            "expression": "shy",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "pamanheru",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-09T23:04:21+07:00",
+  "published": {},
+  "updated": "2026-12-09T23:07:55+07:00",
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
