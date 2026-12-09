@@ -191,11 +191,43 @@ def _post_item(cfg, it) -> bool:
             it.setdefault("errors", []).append(f"{name}: {e}"[:1500])
             traceback.print_exc()
         save_item(it)
-    if all(it["published"].get(n, {}).get("url") or it["published"].get(n, {}).get("gagal") for n in cfg["platforms"]):
+    done = [n for n in cfg["platforms"] if it["published"].get(n, {}).get("url")]
+    if done or all(it["published"].get(n, {}).get("gagal") for n in cfg["platforms"]):
+        # live on at least one platform = this slot is used; a platform that failed is retried later (susul),
+        # so the next slot never re-posts this video and the next story keeps its turn
         it["state"] = "published"
-        it["published_day"] = today_wib()
+        it.setdefault("published_day", today_wib())
         save_item(it)
     return posted
+
+
+def susul(ids=None, reset=False):
+    """Post published videos to the platforms they are still missing (e.g. Facebook after a token problem)."""
+    cfg = load_config()
+    today = today_wib()
+    for it in sorted(items(), key=lambda x: x.get("ready_at", "")):
+        if it["state"] != "published" or (ids and it["id"] not in ids):
+            continue
+        if not ids and it.get("published_day", "") < (dt_date_minus(today, 2)):
+            continue
+        missing = [n for n in cfg["platforms"] if not it["published"].get(n, {}).get("url")
+                   and (reset or not it["published"].get(n, {}).get("gagal"))]
+        if not missing:
+            continue
+        if reset:
+            for n in missing:
+                it["published"].pop(n, None)
+            it["errors"] = [e for e in it.get("errors", []) if not any(e.startswith(n + ":") for n in missing)]
+        print("Susulan", it["id"], "ke", missing)
+        try:
+            _post_item(cfg, it)
+        except Exception as e:  # noqa: BLE001
+            print("Susulan gagal:", e)
+
+
+def dt_date_minus(day: str, n: int) -> str:
+    import datetime as dt
+    return (dt.date.fromisoformat(day) - dt.timedelta(days=n)).isoformat()
 
 
 def ready_stock():
@@ -268,6 +300,10 @@ def publish_slot():
         if new:              # nothing posted: leave the slot open so a backup cron retries it
             done[key] = new[0]
             f.write_text(json.dumps(done, indent=1))
+        try:                 # then catch up platforms that failed earlier (max 4 tries each)
+            susul()
+        except Exception as e:  # noqa: BLE001
+            print("Susulan gagal:", e)
         write_report()
 
 
@@ -368,6 +404,8 @@ def main(argv):
         for i in argv[2:]:
             set_state(i, "rejected")
         write_report()
+    elif cmd == "susul":             # post already published videos to the platforms they are missing
+        susul(argv[2:] or None, reset=bool(argv[2:]))
     elif cmd == "komentar":          # test: Mbah's question as a comment on an already published video
         import json
         from .common import QUEUE, write_json

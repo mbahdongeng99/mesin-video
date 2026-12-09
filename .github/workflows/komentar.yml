@@ -6,7 +6,7 @@ on:
         description: "id video yang sudah tayang (boleh beberapa, pisah spasi)"
         required: true
       aksi:
-        description: "komentar atau thumbnail"
+        description: "komentar, thumbnail, atau susul (posting ulang ke platform yang belum)"
         default: "komentar"
 concurrency:
   group: mbah-state
@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
-      - if: inputs.aksi == 'thumbnail'
+      - if: inputs.aksi == 'thumbnail' || inputs.aksi == 'susul'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
