@@ -1,1395 +1,1395 @@
 {
-  "id": "20261209-2113-rahasia-kantong-semar-pemakan--p1",
-  "series": "20261209-2113-rahasia-kantong-semar-pemakan-",
-  "format": "animasi",
-  "judul": "Rahasia Kantong Semar Pemakan Serangga",
-  "genre": "Edukasi Sains",
-  "moral": "Tumbuhan beradaptasi dengan luar biasa untuk bertahan hidup di lingkungan yang minim nutrisi.",
-  "format_konten": "edukasi",
-  "topik_no": 11,
-  "topik": "Fakta unik hewan dan tumbuhan",
-  "part": 1,
-  "parts": 1,
-  "hook": "Kenapa ada tanaman yang makan daging serangga?",
-  "konteks": "Dito penasaran kenapa tanaman kantong semar di kebun sekolah bisa menangkap dan memakan serangga.",
-  "pertanyaan_komentar": "Kamu pilih tanaman hias berbunga atau tanaman pemakan serangga? Jawab A atau B!",
-  "judul_youtube": "Kenapa Tanaman Kantong Semar Makan Serangga?",
-  "thumb_teks": [
-    "TANAMAN KANTONG",
-    "MAKAN SERANGGA?"
-  ],
-  "thumb_label": "TERNYATA...",
-  "tags": [
-    "kantong semar",
-    "fakta tumbuhan",
-    "edukasi hewan",
-    "mbah dongeng",
-    "sains anak"
-  ],
-  "cast": {
-    "dito": {
-      "age": "child",
-      "gender": "male",
-      "hair": "spiky",
-      "skin": "#f1c27d",
-      "shirt": "#ffffff",
-      "pants": "#c0392b",
-      "hairColor": "#2c3e50",
-      "outfit": "seragam_sd"
-    },
-    "pak_hendra": {
-      "age": "adult",
-      "gender": "male",
-      "hair": "side_part",
-      "skin": "#e0ac69",
-      "shirt": "#2980b9",
-      "pants": "#34495e",
-      "glasses": true,
-      "hairColor": "#1a1a1a",
-      "mustache": true,
-      "outfit": "guru"
-    },
-    "__objects": {
-      "kantong_semar": {
-        "nama": "kantong semar",
-        "kata": [
-          "kantong semar",
-          "tanaman unik",
-          "kantong perangkap",
-          "kantong unik",
-          "wadah kantong",
-          "bibir kantong",
-          "pinggiran kantong",
-          "serangga mendarat",
-          "serangga terjatuh"
-        ],
-        "skala": "sedang",
-        "gerak": "goyang",
-        "posisi": "tanah",
-        "parts": [
-          {
-            "s": "box",
-            "d": [
-              0.9,
-              0.35,
-              0.5
-            ],
-            "p": [
-              0,
-              0.175,
-              0
-            ],
-            "c": "#8d6e63"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.85,
-              0.04,
-              0.45
-            ],
-            "p": [
-              0,
-              0.36,
-              0
-            ],
-            "c": "#5d4037"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.015,
-              0.015,
-              0.55
-            ],
-            "p": [
-              -0.25,
-              0.62,
-              0
-            ],
-            "r": [
-              0,
-              0,
-              12
-            ],
-            "c": "#558b2f"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.015,
-              0.015,
-              0.7
-            ],
-            "p": [
-              0.08,
-              0.7,
-              0
-            ],
-            "c": "#558b2f"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.015,
-              0.015,
-              0.5
-            ],
-            "p": [
-              0.3,
-              0.6,
-              0.03
-            ],
-            "r": [
-              0,
-              0,
-              -15
-            ],
-            "c": "#558b2f"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.32,
-              0.02,
-              0.1
-            ],
-            "p": [
-              -0.18,
-              0.45,
-              0.12
-            ],
-            "r": [
-              0,
-              25,
-              18
-            ],
-            "c": "#7cb342"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.32,
-              0.02,
-              0.1
-            ],
-            "p": [
-              0.2,
-              0.5,
-              0.1
-            ],
-            "r": [
-              0,
-              -20,
-              -15
-            ],
-            "c": "#7cb342"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.28,
-              0.02,
-              0.09
-            ],
-            "p": [
-              0.02,
-              0.62,
-              -0.12
-            ],
-            "r": [
-              0,
-              90,
-              10
-            ],
-            "c": "#7cb342"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.12
-            ],
-            "p": [
-              -0.32,
-              0.78,
-              0.05
-            ],
-            "sc": [
-              1,
-              0.85,
-              1
-            ],
-            "c": "#9ccc65"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.085,
-              0.115,
-              0.26
-            ],
-            "p": [
-              -0.32,
-              0.93,
-              0.05
-            ],
-            "c": "#9ccc65"
-          },
-          {
-            "s": "torus",
-            "d": [
-              0.085,
-              0.022
-            ],
-            "p": [
-              -0.32,
-              1.06,
-              0.05
-            ],
-            "r": [
-              90,
-              0,
-              0
-            ],
-            "c": "#c62828"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.1
-            ],
-            "p": [
-              -0.35,
-              1.1400000000000001,
-              0.0
-            ],
-            "sc": [
-              1,
-              0.22,
-              1
-            ],
-            "r": [
-              -25,
-              0,
-              0
-            ],
-            "c": "#8bc34a"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.02
-            ],
-            "p": [
-              -0.27,
-              0.86,
-              0.15000000000000002
-            ],
-            "c": "#8e2424"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.018
-            ],
-            "p": [
-              -0.38,
-              0.9400000000000001,
-              0.14
-            ],
-            "c": "#8e2424"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.07,
-              0.07,
-              0.01
-            ],
-            "p": [
-              -0.32,
-              1.05,
-              0.05
-            ],
-            "c": "#33691e"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.13799999999999998
-            ],
-            "p": [
-              0.1,
-              1.0,
-              0.0
-            ],
-            "sc": [
-              1,
-              0.85,
-              1
-            ],
-            "c": "#9ccc65"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.09775,
-              0.13225,
-              0.299
-            ],
-            "p": [
-              0.1,
-              1.1724999999999999,
-              0.0
-            ],
-            "c": "#9ccc65"
-          },
-          {
-            "s": "torus",
-            "d": [
-              0.09775,
-              0.025299999999999996
-            ],
-            "p": [
-              0.1,
-              1.322,
-              0.0
-            ],
-            "r": [
-              90,
-              0,
-              0
-            ],
-            "c": "#c62828"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.11499999999999999
-            ],
-            "p": [
-              0.0655,
-              1.414,
-              -0.057499999999999996
-            ],
-            "sc": [
-              1,
-              0.22,
-              1
-            ],
-            "r": [
-              -25,
-              0,
-              0
-            ],
-            "c": "#8bc34a"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.023
-            ],
-            "p": [
-              0.1575,
-              1.092,
-              0.11499999999999999
-            ],
-            "c": "#8e2424"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.020699999999999996
-            ],
-            "p": [
-              0.031000000000000014,
-              1.184,
-              0.1035
-            ],
-            "c": "#8e2424"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.0805,
-              0.0805,
-              0.01
-            ],
-            "p": [
-              0.1,
-              1.3105,
-              0.0
-            ],
-            "c": "#33691e"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.108
-            ],
-            "p": [
-              0.36,
-              0.74,
-              0.06
-            ],
-            "sc": [
-              1,
-              0.85,
-              1
-            ],
-            "c": "#9ccc65"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.07650000000000001,
-              0.10350000000000001,
-              0.234
-            ],
-            "p": [
-              0.36,
-              0.875,
-              0.06
-            ],
-            "c": "#9ccc65"
-          },
-          {
-            "s": "torus",
-            "d": [
-              0.07650000000000001,
-              0.019799999999999998
-            ],
-            "p": [
-              0.36,
-              0.992,
-              0.06
-            ],
-            "r": [
-              90,
-              0,
-              0
-            ],
-            "c": "#c62828"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.09000000000000001
-            ],
-            "p": [
-              0.33299999999999996,
-              1.064,
-              0.014999999999999993
-            ],
-            "sc": [
-              1,
-              0.22,
-              1
-            ],
-            "r": [
-              -25,
-              0,
-              0
-            ],
-            "c": "#8bc34a"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.018000000000000002
-            ],
-            "p": [
-              0.40499999999999997,
-              0.812,
-              0.15000000000000002
-            ],
-            "c": "#8e2424"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.0162
-            ],
-            "p": [
-              0.306,
-              0.884,
-              0.14100000000000001
-            ],
-            "c": "#8e2424"
-          },
-          {
-            "s": "cylinder",
-            "d": [
-              0.06300000000000001,
-              0.06300000000000001,
-              0.01
-            ],
-            "p": [
-              0.36,
-              0.983,
-              0.06
-            ],
-            "c": "#33691e"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.035
-            ],
-            "p": [
-              0.1,
-              1.55,
-              0.05
-            ],
-            "sc": [
-              1.4,
-              1,
-              1
-            ],
-            "c": "#212121"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.02
-            ],
-            "p": [
-              0.14500000000000002,
-              1.555,
-              0.05
-            ],
-            "c": "#d32f2f"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.07,
-              0.005,
-              0.04
-            ],
-            "p": [
-              0.09000000000000001,
-              1.585,
-              0.08
-            ],
-            "r": [
-              25,
-              0,
-              0
-            ],
-            "c": "#e3f2fd"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.07,
-              0.005,
-              0.04
-            ],
-            "p": [
-              0.09000000000000001,
-              1.585,
-              0.020000000000000004
-            ],
-            "r": [
-              -25,
-              0,
-              0
-            ],
-            "c": "#e3f2fd"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.035
-            ],
-            "p": [
-              -0.32,
-              1.12,
-              0.12
-            ],
-            "sc": [
-              1.4,
-              1,
-              1
-            ],
-            "c": "#212121"
-          },
-          {
-            "s": "sphere",
-            "d": [
-              0.02
-            ],
-            "p": [
-              -0.275,
-              1.125,
-              0.12
-            ],
-            "c": "#d32f2f"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.07,
-              0.005,
-              0.04
-            ],
-            "p": [
-              -0.33,
-              1.155,
-              0.15
-            ],
-            "r": [
-              25,
-              0,
-              0
-            ],
-            "c": "#e3f2fd"
-          },
-          {
-            "s": "box",
-            "d": [
-              0.07,
-              0.005,
-              0.04
-            ],
-            "p": [
-              -0.33,
-              1.155,
-              0.09
-            ],
-            "r": [
-              -25,
-              0,
-              0
-            ],
-            "c": "#e3f2fd"
-          }
-        ]
-      }
-    }
+ "id": "20261209-2113-rahasia-kantong-semar-pemakan--p1",
+ "series": "20261209-2113-rahasia-kantong-semar-pemakan-",
+ "format": "animasi",
+ "judul": "Rahasia Kantong Semar Pemakan Serangga",
+ "genre": "Edukasi Sains",
+ "moral": "Tumbuhan beradaptasi dengan luar biasa untuk bertahan hidup di lingkungan yang minim nutrisi.",
+ "format_konten": "edukasi",
+ "topik_no": 11,
+ "topik": "Fakta unik hewan dan tumbuhan",
+ "part": 1,
+ "parts": 1,
+ "hook": "Kenapa ada tanaman yang makan daging serangga?",
+ "konteks": "Dito penasaran kenapa tanaman kantong semar di kebun sekolah bisa menangkap dan memakan serangga.",
+ "pertanyaan_komentar": "Kamu pilih tanaman hias berbunga atau tanaman pemakan serangga? Jawab A atau B!",
+ "judul_youtube": "Kenapa Tanaman Kantong Semar Makan Serangga?",
+ "thumb_teks": [
+  "TANAMAN KANTONG",
+  "MAKAN SERANGGA?"
+ ],
+ "thumb_label": "TERNYATA...",
+ "tags": [
+  "kantong semar",
+  "fakta tumbuhan",
+  "edukasi hewan",
+  "mbah dongeng",
+  "sains anak"
+ ],
+ "cast": {
+  "dito": {
+   "age": "child",
+   "gender": "male",
+   "hair": "spiky",
+   "skin": "#f1c27d",
+   "shirt": "#ffffff",
+   "pants": "#c0392b",
+   "hairColor": "#2c3e50",
+   "outfit": "seragam_sd"
   },
-  "beats": [
-    {
-      "narasi": "Kenapa ada tanaman yang justru suka makan daging serangga?",
-      "suasana": "penasaran",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "surprised",
-            "action": "point",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "static",
-          "target": "dito"
-        }
-      },
-      "dialog": {
-        "speaker": "dito",
-        "text": "Pak Guru, lihat tanaman ini menelan lalat!",
-        "gaya": "kaget"
-      }
-    },
-    {
-      "narasi": "Dito terkejut saat melihat tanaman unik berbentuk kantong perangkap di kebun sekolah.",
-      "suasana": "heran",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "surprised",
-            "action": "look_around",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "walk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 1,
-            "x": 2
-          }
-        ],
-        "camera": {
-          "shot": "wide",
-          "move": "push_in"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      }
-    },
-    {
-      "narasi": "Tanaman hijau ini tidak memiliki gigi, tapi bisa menangkap serangga yang terbang mendekat.",
-      "suasana": "penasaran",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "worried",
-            "action": "point",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "insert",
-          "move": "push_in",
-          "target": "obj:kantong_semar"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "dito",
-        "text": "Kok tanaman bisa makan daging sih Pak?",
-        "gaya": "bingung"
-      }
-    },
-    {
-      "narasi": "Pak Hendra tersenyum lalu mengajak Dito mengamati kantong unik itu dari dekat.",
-      "suasana": "hangat",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "neutral",
-            "action": "squat",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -0.8
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 0.8
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "dolly"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "pak_hendra",
-        "text": "Ini namanya kantong semar, tanaman berburu serangga.",
-        "gaya": "ramah"
-      }
-    },
-    {
-      "narasi": "Dito memiringkan kepala karena bingung mengapa daun biasa bisa menjadi pemangsa yang tangguh.",
-      "suasana": "penasaran",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "worried",
-            "action": "look_around",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": -0.5
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "wave",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "close",
-          "move": "static",
-          "target": "dito"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      }
-    },
-    {
-      "narasi": "Pak Hendra menjelaskan bahwa kantong semar biasanya tumbuh di tanah yang sangat miskin nutrisi.",
-      "suasana": "serius",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "neutral",
-            "action": "talk",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "determined",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "push_in",
-          "target": "pak_hendra"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "pak_hendra",
-        "text": "Tanah tempat hidupnya kekurangan zat nitrogen penting.",
-        "gaya": "menjelaskan"
-      }
-    },
-    {
-      "narasi": "Karena tanah tidak memberi cukup makanan, kantong semar harus mencari cara lain untuk bertahan hidup.",
-      "suasana": "jelas",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "surprised",
-            "action": "talk",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "point",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "static",
-          "target": "dito"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "dito",
-        "text": "Jadi serangga itu pengganti pupuk tanahnya Pak?",
-        "gaya": "bertanya"
-      }
-    },
-    {
-      "narasi": "Pak Guru mengangguk bangga atas tebakan cerdas dari muridnya yang penuh rasa ingin tahu.",
-      "suasana": "senang",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "happy",
-            "action": "dance",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "wave",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "static",
-          "target": "pak_hendra"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "pak_hendra",
-        "text": "Tepat sekali Dito, serangga kaya akan nutrisi nitrogen!",
-        "gaya": "gembira"
-      }
-    },
-    {
-      "narasi": "Namun bagaimana bisa serangga masuk sendiri ke dalam wadah kantong yang dalam itu?",
-      "suasana": "penasaran",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "worried",
-            "action": "point",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "push_in",
-          "target": "dito"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      }
-    },
-    {
-      "narasi": "Ternyata bibir kantong semar mengeluarkan cairan manis beraroma harum yang sangat disukai serangga.",
-      "suasana": "kagum",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "surprised",
-            "action": "look_around",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": -0.5
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "close",
-          "move": "static",
-          "target": "pak_hendra"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "pak_hendra",
-        "text": "Bau manis nektar itu memancing serangga mendekat.",
-        "gaya": "menjelaskan"
-      }
-    },
-    {
-      "narasi": "Begitu serangga mendarat di pinggiran kantong, kakinya langsung terpeleset karena jalurnya licin sekali.",
-      "suasana": "tegang",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "surprised",
-            "action": "jump",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "insert",
-          "move": "push_in",
-          "target": "obj:kantong_semar"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      }
-    },
-    {
-      "narasi": "Serangga terjatuh ke dalam dasar kantong yang berisi cairan khusus pencerna makanan.",
-      "suasana": "serius",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "worried",
-            "action": "point",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "static",
-          "target": "pak_hendra"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "pak_hendra",
-        "text": "Cairan itu melarutkan tubuh serangga menjadi nutrisi tanaman.",
-        "gaya": "menjelaskan"
-      }
-    },
-    {
-      "narasi": "Dito terkagum-kagum melihat betapa pintarnya tumbuhan menyesuaikan diri agar tidak punah di alam.",
-      "suasana": "kagum",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "happy",
-            "action": "dance",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "push_in",
-          "target": "dito"
-        },
-        "objects": [
-          {
-            "id": "kantong_semar",
-            "x": 0,
-            "z": 0.2
-          }
-        ]
-      },
-      "dialog": {
-        "speaker": "dito",
-        "text": "Wah hebat sekali cara bertahan hidup tumbuhan ini!",
-        "gaya": "takjub"
-      }
-    },
-    {
-      "narasi": "Alam selalu punya cara ajaib untuk menjaga kelangsungan hidup setiap mahluk ciptaan-Nya.",
-      "suasana": "bijak",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "calm",
-            "action": "sit",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "calm",
-            "action": "talk",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "wide",
-          "move": "pull_out"
-        }
-      }
-    },
-    {
-      "narasi": "Setiap bentuk tubuh tumbuhan memiliki fungsi hebat yang sangat berguna bagi kehidupannya.",
-      "suasana": "hangat",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "happy",
-            "action": "wave",
-            "facing": 30,
-            "prop": "none",
-            "to_x": 0,
-            "x": -1
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "wave",
-            "facing": -30,
-            "prop": "none",
-            "to_x": 0,
-            "x": 1
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "static"
-        }
-      }
-    },
-    {
-      "narasi": "Menurut kamu, kamu lebih pilih punya tanaman hias berbunga atau tanaman pemakan serangga? Jawab A atau B!",
-      "suasana": "gembira",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "happy",
-            "action": "talk",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": -0.8
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "wave",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": 0.8
-          }
-        ],
-        "camera": {
-          "shot": "medium",
-          "move": "push_in",
-          "target": "dito"
-        }
-      },
-      "dialog": {
-        "speaker": "dito",
-        "text": "Tulis di kolom komentar ya teman-teman!",
-        "gaya": "bertanya"
-      }
-    },
-    {
-      "narasi": "Tumbuhan beradaptasi agar tetap bertahan hidup di mana saja. Besok Mbah ceritakan rahasia kelelawar, subscribe Mbah Dongeng ya!",
-      "suasana": "hangat",
-      "shot": {
-        "setting": "school",
-        "time": "day",
-        "weather": "clear",
-        "characters": [
-          {
-            "id": "dito",
-            "expression": "happy",
-            "action": "wave",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": -0.8
-          },
-          {
-            "id": "pak_hendra",
-            "expression": "happy",
-            "action": "wave",
-            "facing": 0,
-            "prop": "none",
-            "to_x": 0,
-            "x": 0.8
-          }
-        ],
-        "camera": {
-          "shot": "wide",
-          "move": "pull_out"
-        }
-      }
-    }
-  ],
-  "state": "approved",
-  "created": "2026-12-09T21:13:39+07:00",
-  "published": {},
-  "updated": "2026-12-09T21:52:55+07:00",
-  "narator": {
-    "nama": "Leda",
-    "jenis": "perempuan"
+  "pak_hendra": {
+   "age": "adult",
+   "gender": "male",
+   "hair": "side_part",
+   "skin": "#e0ac69",
+   "shirt": "#2980b9",
+   "pants": "#34495e",
+   "glasses": true,
+   "hairColor": "#1a1a1a",
+   "mustache": true,
+   "outfit": "guru"
   },
-  "cek_naskah": [
-    "cocok"
-  ],
-  "duration": 130.4,
-  "ready_at": "2026-12-09T21:52:55+07:00",
-  "thumb_t": 71.78
+  "__objects": {
+   "kantong_semar": {
+    "nama": "kantong semar",
+    "kata": [
+     "kantong semar",
+     "tanaman unik",
+     "kantong perangkap",
+     "kantong unik",
+     "wadah kantong",
+     "bibir kantong",
+     "pinggiran kantong",
+     "serangga mendarat",
+     "serangga terjatuh"
+    ],
+    "skala": "sedang",
+    "gerak": "goyang",
+    "posisi": "tanah",
+    "parts": [
+     {
+      "s": "box",
+      "d": [
+       0.9,
+       0.35,
+       0.5
+      ],
+      "p": [
+       0,
+       0.175,
+       0
+      ],
+      "c": "#8d6e63"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.85,
+       0.04,
+       0.45
+      ],
+      "p": [
+       0,
+       0.36,
+       0
+      ],
+      "c": "#5d4037"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.015,
+       0.015,
+       0.55
+      ],
+      "p": [
+       -0.25,
+       0.62,
+       0
+      ],
+      "r": [
+       0,
+       0,
+       12
+      ],
+      "c": "#558b2f"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.015,
+       0.015,
+       0.7
+      ],
+      "p": [
+       0.08,
+       0.7,
+       0
+      ],
+      "c": "#558b2f"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.015,
+       0.015,
+       0.5
+      ],
+      "p": [
+       0.3,
+       0.6,
+       0.03
+      ],
+      "r": [
+       0,
+       0,
+       -15
+      ],
+      "c": "#558b2f"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.32,
+       0.02,
+       0.1
+      ],
+      "p": [
+       -0.18,
+       0.45,
+       0.12
+      ],
+      "r": [
+       0,
+       25,
+       18
+      ],
+      "c": "#7cb342"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.32,
+       0.02,
+       0.1
+      ],
+      "p": [
+       0.2,
+       0.5,
+       0.1
+      ],
+      "r": [
+       0,
+       -20,
+       -15
+      ],
+      "c": "#7cb342"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.28,
+       0.02,
+       0.09
+      ],
+      "p": [
+       0.02,
+       0.62,
+       -0.12
+      ],
+      "r": [
+       0,
+       90,
+       10
+      ],
+      "c": "#7cb342"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.12
+      ],
+      "p": [
+       -0.32,
+       0.78,
+       0.05
+      ],
+      "sc": [
+       1,
+       0.85,
+       1
+      ],
+      "c": "#9ccc65"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.085,
+       0.115,
+       0.26
+      ],
+      "p": [
+       -0.32,
+       0.93,
+       0.05
+      ],
+      "c": "#9ccc65"
+     },
+     {
+      "s": "torus",
+      "d": [
+       0.085,
+       0.022
+      ],
+      "p": [
+       -0.32,
+       1.06,
+       0.05
+      ],
+      "r": [
+       90,
+       0,
+       0
+      ],
+      "c": "#c62828"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.1
+      ],
+      "p": [
+       -0.35,
+       1.1400000000000001,
+       0.0
+      ],
+      "sc": [
+       1,
+       0.22,
+       1
+      ],
+      "r": [
+       -25,
+       0,
+       0
+      ],
+      "c": "#8bc34a"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.02
+      ],
+      "p": [
+       -0.27,
+       0.86,
+       0.15000000000000002
+      ],
+      "c": "#8e2424"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.018
+      ],
+      "p": [
+       -0.38,
+       0.9400000000000001,
+       0.14
+      ],
+      "c": "#8e2424"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.07,
+       0.07,
+       0.01
+      ],
+      "p": [
+       -0.32,
+       1.05,
+       0.05
+      ],
+      "c": "#33691e"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.13799999999999998
+      ],
+      "p": [
+       0.1,
+       1.0,
+       0.0
+      ],
+      "sc": [
+       1,
+       0.85,
+       1
+      ],
+      "c": "#9ccc65"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.09775,
+       0.13225,
+       0.299
+      ],
+      "p": [
+       0.1,
+       1.1724999999999999,
+       0.0
+      ],
+      "c": "#9ccc65"
+     },
+     {
+      "s": "torus",
+      "d": [
+       0.09775,
+       0.025299999999999996
+      ],
+      "p": [
+       0.1,
+       1.322,
+       0.0
+      ],
+      "r": [
+       90,
+       0,
+       0
+      ],
+      "c": "#c62828"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.11499999999999999
+      ],
+      "p": [
+       0.0655,
+       1.414,
+       -0.057499999999999996
+      ],
+      "sc": [
+       1,
+       0.22,
+       1
+      ],
+      "r": [
+       -25,
+       0,
+       0
+      ],
+      "c": "#8bc34a"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.023
+      ],
+      "p": [
+       0.1575,
+       1.092,
+       0.11499999999999999
+      ],
+      "c": "#8e2424"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.020699999999999996
+      ],
+      "p": [
+       0.031000000000000014,
+       1.184,
+       0.1035
+      ],
+      "c": "#8e2424"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.0805,
+       0.0805,
+       0.01
+      ],
+      "p": [
+       0.1,
+       1.3105,
+       0.0
+      ],
+      "c": "#33691e"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.108
+      ],
+      "p": [
+       0.36,
+       0.74,
+       0.06
+      ],
+      "sc": [
+       1,
+       0.85,
+       1
+      ],
+      "c": "#9ccc65"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.07650000000000001,
+       0.10350000000000001,
+       0.234
+      ],
+      "p": [
+       0.36,
+       0.875,
+       0.06
+      ],
+      "c": "#9ccc65"
+     },
+     {
+      "s": "torus",
+      "d": [
+       0.07650000000000001,
+       0.019799999999999998
+      ],
+      "p": [
+       0.36,
+       0.992,
+       0.06
+      ],
+      "r": [
+       90,
+       0,
+       0
+      ],
+      "c": "#c62828"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.09000000000000001
+      ],
+      "p": [
+       0.33299999999999996,
+       1.064,
+       0.014999999999999993
+      ],
+      "sc": [
+       1,
+       0.22,
+       1
+      ],
+      "r": [
+       -25,
+       0,
+       0
+      ],
+      "c": "#8bc34a"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.018000000000000002
+      ],
+      "p": [
+       0.40499999999999997,
+       0.812,
+       0.15000000000000002
+      ],
+      "c": "#8e2424"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.0162
+      ],
+      "p": [
+       0.306,
+       0.884,
+       0.14100000000000001
+      ],
+      "c": "#8e2424"
+     },
+     {
+      "s": "cylinder",
+      "d": [
+       0.06300000000000001,
+       0.06300000000000001,
+       0.01
+      ],
+      "p": [
+       0.36,
+       0.983,
+       0.06
+      ],
+      "c": "#33691e"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.035
+      ],
+      "p": [
+       0.1,
+       1.55,
+       0.05
+      ],
+      "sc": [
+       1.4,
+       1,
+       1
+      ],
+      "c": "#212121"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.02
+      ],
+      "p": [
+       0.14500000000000002,
+       1.555,
+       0.05
+      ],
+      "c": "#d32f2f"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.07,
+       0.005,
+       0.04
+      ],
+      "p": [
+       0.09000000000000001,
+       1.585,
+       0.08
+      ],
+      "r": [
+       25,
+       0,
+       0
+      ],
+      "c": "#e3f2fd"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.07,
+       0.005,
+       0.04
+      ],
+      "p": [
+       0.09000000000000001,
+       1.585,
+       0.020000000000000004
+      ],
+      "r": [
+       -25,
+       0,
+       0
+      ],
+      "c": "#e3f2fd"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.035
+      ],
+      "p": [
+       -0.32,
+       1.12,
+       0.12
+      ],
+      "sc": [
+       1.4,
+       1,
+       1
+      ],
+      "c": "#212121"
+     },
+     {
+      "s": "sphere",
+      "d": [
+       0.02
+      ],
+      "p": [
+       -0.275,
+       1.125,
+       0.12
+      ],
+      "c": "#d32f2f"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.07,
+       0.005,
+       0.04
+      ],
+      "p": [
+       -0.33,
+       1.155,
+       0.15
+      ],
+      "r": [
+       25,
+       0,
+       0
+      ],
+      "c": "#e3f2fd"
+     },
+     {
+      "s": "box",
+      "d": [
+       0.07,
+       0.005,
+       0.04
+      ],
+      "p": [
+       -0.33,
+       1.155,
+       0.09
+      ],
+      "r": [
+       -25,
+       0,
+       0
+      ],
+      "c": "#e3f2fd"
+     }
+    ]
+   }
+  }
+ },
+ "beats": [
+  {
+   "narasi": "Kenapa ada tanaman yang justru suka makan daging serangga?",
+   "suasana": "penasaran",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "surprised",
+      "action": "point",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "static",
+     "target": "dito"
+    }
+   },
+   "dialog": {
+    "speaker": "dito",
+    "text": "Pak Guru, lihat tanaman ini menelan lalat!",
+    "gaya": "kaget"
+   }
+  },
+  {
+   "narasi": "Dito terkejut saat melihat tanaman unik berbentuk kantong perangkap di kebun sekolah.",
+   "suasana": "heran",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "surprised",
+      "action": "look_around",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "walk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 1,
+      "x": 2
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "move": "push_in"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "narasi": "Tanaman hijau ini tidak memiliki gigi, tapi bisa menangkap serangga yang terbang mendekat.",
+   "suasana": "penasaran",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "worried",
+      "action": "point",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "insert",
+     "move": "push_in",
+     "target": "obj:kantong_semar"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "dito",
+    "text": "Kok tanaman bisa makan daging sih Pak?",
+    "gaya": "bingung"
+   }
+  },
+  {
+   "narasi": "Pak Hendra tersenyum lalu mengajak Dito mengamati kantong unik itu dari dekat.",
+   "suasana": "hangat",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "neutral",
+      "action": "squat",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -0.8
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 0.8
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "dolly"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "pak_hendra",
+    "text": "Ini namanya kantong semar, tanaman berburu serangga.",
+    "gaya": "ramah"
+   }
+  },
+  {
+   "narasi": "Dito memiringkan kepala karena bingung mengapa daun biasa bisa menjadi pemangsa yang tangguh.",
+   "suasana": "penasaran",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "worried",
+      "action": "look_around",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": -0.5
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "wave",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "move": "static",
+     "target": "dito"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "narasi": "Pak Hendra menjelaskan bahwa kantong semar biasanya tumbuh di tanah yang sangat miskin nutrisi.",
+   "suasana": "serius",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "neutral",
+      "action": "talk",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "determined",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "push_in",
+     "target": "pak_hendra"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "pak_hendra",
+    "text": "Tanah tempat hidupnya kekurangan zat nitrogen penting.",
+    "gaya": "menjelaskan"
+   }
+  },
+  {
+   "narasi": "Karena tanah tidak memberi cukup makanan, kantong semar harus mencari cara lain untuk bertahan hidup.",
+   "suasana": "jelas",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "surprised",
+      "action": "talk",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "point",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "static",
+     "target": "dito"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "dito",
+    "text": "Jadi serangga itu pengganti pupuk tanahnya Pak?",
+    "gaya": "bertanya"
+   }
+  },
+  {
+   "narasi": "Pak Guru mengangguk bangga atas tebakan cerdas dari muridnya yang penuh rasa ingin tahu.",
+   "suasana": "senang",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "happy",
+      "action": "dance",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "wave",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "static",
+     "target": "pak_hendra"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "pak_hendra",
+    "text": "Tepat sekali Dito, serangga kaya akan nutrisi nitrogen!",
+    "gaya": "gembira"
+   }
+  },
+  {
+   "narasi": "Namun bagaimana bisa serangga masuk sendiri ke dalam wadah kantong yang dalam itu?",
+   "suasana": "penasaran",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "worried",
+      "action": "point",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "push_in",
+     "target": "dito"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "narasi": "Ternyata bibir kantong semar mengeluarkan cairan manis beraroma harum yang sangat disukai serangga.",
+   "suasana": "kagum",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "surprised",
+      "action": "look_around",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": -0.5
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "move": "static",
+     "target": "pak_hendra"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "pak_hendra",
+    "text": "Bau manis nektar itu memancing serangga mendekat.",
+    "gaya": "menjelaskan"
+   }
+  },
+  {
+   "narasi": "Begitu serangga mendarat di pinggiran kantong, kakinya langsung terpeleset karena jalurnya licin sekali.",
+   "suasana": "tegang",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "surprised",
+      "action": "jump",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "insert",
+     "move": "push_in",
+     "target": "obj:kantong_semar"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "narasi": "Serangga terjatuh ke dalam dasar kantong yang berisi cairan khusus pencerna makanan.",
+   "suasana": "serius",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "worried",
+      "action": "point",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "static",
+     "target": "pak_hendra"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "pak_hendra",
+    "text": "Cairan itu melarutkan tubuh serangga menjadi nutrisi tanaman.",
+    "gaya": "menjelaskan"
+   }
+  },
+  {
+   "narasi": "Dito terkagum-kagum melihat betapa pintarnya tumbuhan menyesuaikan diri agar tidak punah di alam.",
+   "suasana": "kagum",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "happy",
+      "action": "dance",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "push_in",
+     "target": "dito"
+    },
+    "objects": [
+     {
+      "id": "kantong_semar",
+      "x": 0,
+      "z": 0.2
+     }
+    ]
+   },
+   "dialog": {
+    "speaker": "dito",
+    "text": "Wah hebat sekali cara bertahan hidup tumbuhan ini!",
+    "gaya": "takjub"
+   }
+  },
+  {
+   "narasi": "Alam selalu punya cara ajaib untuk menjaga kelangsungan hidup setiap mahluk ciptaan-Nya.",
+   "suasana": "bijak",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "calm",
+      "action": "sit",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "calm",
+      "action": "talk",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "move": "pull_out"
+    }
+   }
+  },
+  {
+   "narasi": "Setiap bentuk tubuh tumbuhan memiliki fungsi hebat yang sangat berguna bagi kehidupannya.",
+   "suasana": "hangat",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "happy",
+      "action": "wave",
+      "facing": 30,
+      "prop": "none",
+      "to_x": 0,
+      "x": -1
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "wave",
+      "facing": -30,
+      "prop": "none",
+      "to_x": 0,
+      "x": 1
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "static"
+    }
+   }
+  },
+  {
+   "narasi": "Menurut kamu, kamu lebih pilih punya tanaman hias berbunga atau tanaman pemakan serangga? Jawab A atau B!",
+   "suasana": "gembira",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "happy",
+      "action": "talk",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": -0.8
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "wave",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": 0.8
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "move": "push_in",
+     "target": "dito"
+    }
+   },
+   "dialog": {
+    "speaker": "dito",
+    "text": "Tulis di kolom komentar ya teman-teman!",
+    "gaya": "bertanya"
+   }
+  },
+  {
+   "narasi": "Tumbuhan beradaptasi agar tetap bertahan hidup di mana saja. Besok Mbah ceritakan rahasia kelelawar, subscribe Mbah Dongeng ya!",
+   "suasana": "hangat",
+   "shot": {
+    "setting": "school",
+    "time": "day",
+    "weather": "clear",
+    "characters": [
+     {
+      "id": "dito",
+      "expression": "happy",
+      "action": "wave",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": -0.8
+     },
+     {
+      "id": "pak_hendra",
+      "expression": "happy",
+      "action": "wave",
+      "facing": 0,
+      "prop": "none",
+      "to_x": 0,
+      "x": 0.8
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "move": "pull_out"
+    }
+   }
+  }
+ ],
+ "state": "approved",
+ "created": "2026-12-09T21:13:39+07:00",
+ "published": {},
+ "updated": "2026-12-09T21:52:55+07:00",
+ "narator": {
+  "nama": "Leda",
+  "jenis": "perempuan"
+ },
+ "cek_naskah": [
+  "cocok"
+ ],
+ "duration": 130.4,
+ "ready_at": "2026-12-09T21:52:55+07:00",
+ "thumb_t": 77.0
 }
