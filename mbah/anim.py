@@ -44,7 +44,8 @@ def narrator_cfg(cfg, it) -> dict:
         return cfg
     if not it.get("narator"):
         from .common import items
-        done = sorted((i for i in items() if i.get("narator") and i["id"] != it["id"]), key=lambda i: i.get("created", ""))
+        done = sorted((i for i in items() if i.get("narator") and i["id"] != it["id"] and i["state"] in ("approved", "published")),
+                      key=lambda i: i.get("created", ""))   # discarded scripts do not count: voices really alternate on screen
         names = [v["nama"] for v in pool]
         last = done[-1]["narator"].get("nama") if done else names[0]       # older videos were all Iapetus
         k = (names.index(last) + 1) % len(pool) if last in names else 1
