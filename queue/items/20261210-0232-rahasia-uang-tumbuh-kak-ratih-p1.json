@@ -670,15 +670,18 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-10T02:32:33+07:00",
   "published": {},
-  "updated": "2026-12-10T02:34:14+07:00",
+  "updated": "2026-12-10T03:08:23+07:00",
   "narator": {
     "nama": "Gacrux",
     "jenis": "perempuan"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 162.1,
+  "thumb_t": 126.86,
+  "ready_at": "2026-12-10T03:08:23+07:00"
 }
