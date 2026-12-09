@@ -173,7 +173,7 @@ GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang ber
 - Bahasa Indonesia sehari-hari yang sopan.
 
 STRUKTUR:
-- Durasi tiap part sekitar 2 menit (120-150 detik, tempo bicara wajar). Tiap part 240-280 kata (narasi + dialog, JANGAN lebih dari 280), 14-18 beat. Alur lengkap sesuai FORMAT, dengan akhir yang memuaskan.
+- Durasi tiap part sekitar 2 menit (120-150 detik, tempo bicara wajar). Tiap part 290-320 kata (narasi + dialog; JANGAN kurang dari 280 kata, karena di bawah itu video jadi kurang dari 2 menit; JANGAN lebih dari 330), 16-18 beat, tiap narasi 12-20 kata. Alur lengkap sesuai FORMAT, dengan akhir yang memuaskan.
 - 1 part jika cerita muat. Kalau ceritanya panjang atau punya banyak kejadian/misteri, jadikan SERI 2-3 part (sekitar 1 dari 3 cerita),
   karena seri membuat penonton subscribe agar tidak ketinggalan. Maksimal 3 part.
 - Part bukan terakhir: akhiri MENGGANTUNG tepat di momen paling penasaran (cliffhanger) + ajakan menunggu part berikutnya.
@@ -351,9 +351,10 @@ def write_story(cfg) -> list[dict]:
     fmt = topic["format"] if topic and topic["format"] in FORMATS else pick_format([i.get("format_konten", "inspiratif") for i in done])
     print("Format konten:", fmt, "| topik:", topic and topic["topik"])
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
+    extra = ""
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
         try:
-            data = _gen(cfg, prompt(recent, fmt, topic), SCHEMA)
+            data = _gen(cfg, prompt(recent, fmt, topic) + extra, SCHEMA)
         except Exception as e:   # the API refusing the bigger schema must not stop the day's video: write without story objects
             if "400" not in str(e) and "INVALID_ARGUMENT" not in str(e):
                 raise
@@ -362,11 +363,15 @@ def write_story(cfg) -> list[dict]:
             ci = SCHEMA["properties"]["cast"]["items"]
             basic["properties"]["cast"] = {**SCHEMA["properties"]["cast"], "items": {**ci, "properties": {
                 k: v for k, v in ci["properties"].items() if k != "tambahan"}}}
-            data = _gen(cfg, prompt(recent, fmt, topic), basic)
+            data = _gen(cfg, prompt(recent, fmt, topic) + extra, basic)
         parts = data.get("parts") or []
         if parts and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):
             break
-        print("Naskah terlalu pendek, ulang:", [(len(p.get("beats") or []), spoken_words(p.get("beats"))) for p in parts])
+        got = [(len(p.get("beats") or []), spoken_words(p.get("beats"))) for p in parts]
+        print("Naskah terlalu pendek, ulang:", got)
+        extra = (f"\n\nPERHATIAN: naskah sebelumnya terlalu pendek ({', '.join(f'{b} beat, {w} kata' for b, w in got) or 'kosong'}). "
+                 f"Tulis ulang LENGKAP: tiap part 16-18 beat dan 290-320 kata narasi + dialog, tiap narasi 12-20 kata. "
+                 f"Kembangkan cerita: tambah adegan, detail, dan dialog; jangan dipadatkan.")
     else:
         raise RuntimeError("Naskah selalu terlalu pendek")
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
