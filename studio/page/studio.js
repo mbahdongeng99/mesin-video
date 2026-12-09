@@ -589,8 +589,9 @@ function animateExtras(t) {
       if (e.act === "carry") a.arms.forEach(ar => ar.rotation.x = -1.2);
       if (e.act === "phone") { a.arms[1].rotation.x = -2.4; a.arms[1].rotation.z = -0.6; }
     } else {
-      a.body.position.y = Math.sin(t * 2 + e.phase) * 0.015;
+      a.body.position.y = Math.sin(t * 2 + e.phase) * 0.015 + (e.act === "sit" ? -0.22 : 0);
       a.body.rotation.z = Math.sin(t * 0.6 + e.phase) * 0.03;
+      if (e.act === "sit") { a.legs.forEach(l => l.rotation.x = -1.45); a.arms.forEach(ar => { ar.rotation.x = -0.9; }); }
       a.headG.rotation.y = Math.sin(t * 0.7 + e.phase) * 0.3;
       const blink = ((t + e.phase) % 3.9) < 0.12;
       if (e.act === "chat") { const talk = Math.sin(t * 0.8 + e.phase) > 0; a.setFace(talk ? "happy" : "neutral", talk && Math.floor(t * 8) % 2 === 0, blink);
@@ -769,6 +770,34 @@ const SETTINGS = {
     const pl = new THREE.PointLight(0xffd59a, 5, 10); pl.position.set(3.9, 2, -1.5); s.add(pl);
     const ceil = new THREE.Mesh(new THREE.PlaneGeometry(12, 8), toon("#fafafa", { side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, 9, 0.5); s.add(ceil);
     return { indoor: true }; },
+  kelas: (s) => {   // classroom: blackboard, teacher's desk, clock, windows, pupils seated at desks on both sides
+    const wall = toon("#ffffff", { map: canvasTex(256, 256, (g, w, h) => { g.fillStyle = "#fff3d6"; g.fillRect(0, 0, w, h); g.fillStyle = "#8fc1a9"; g.fillRect(0, h * 0.8, w, h * 0.2); }) });
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(14, 9), wall); back.position.set(0, 4.5, -3); s.add(back);
+    for (const sd of [-1, 1]) { const side = new THREE.Mesh(new THREE.PlaneGeometry(26, 9), wall); side.position.set(7 * sd, 4.5, 10); side.rotation.y = -sd * Math.PI / 2; s.add(side);
+      for (const z of [-1.2, 1.8]) { const win = windowPane(1.4, 1.2, false); win.position.set(6.97 * sd, 2.6, z); win.rotation.y = -sd * Math.PI / 2; s.add(win); } }
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(14, 26), toon("#ffffff", { map: tileTex("#eeeeee", "#d7ccc8", 8) })); floor.rotation.x = -Math.PI / 2; floor.position.set(0, 0.01, 10); s.add(floor);
+    const frame = box(4.6, 1.9, 0.06, toon("#8d6e63"), 0.01); frame.position.set(-0.6, 2.45, -2.97); s.add(frame);
+    const board = new THREE.Mesh(new THREE.PlaneGeometry(4.3, 1.6), toon("#ffffff", { map: canvasTex(512, 192, (g, w, h) => {
+      g.fillStyle = "#2f5e46"; g.fillRect(0, 0, w, h); g.strokeStyle = "rgba(255,255,255,0.85)"; g.fillStyle = "rgba(255,255,255,0.9)"; g.lineWidth = 3;
+      g.font = "bold 34px sans-serif"; g.fillText("KUIS HARI INI", 24, 48); g.font = "28px sans-serif"; g.fillText("1 + 1 = 2", 24, 100); g.fillText("A  B  C", 24, 150);
+      g.beginPath(); g.arc(380, 110, 46, 0, 7); g.stroke(); g.beginPath(); g.moveTo(300, 60); g.lineTo(470, 160); g.stroke(); }) }));
+    board.position.set(-0.6, 2.45, -2.93); s.add(board);
+    const tray = box(4.3, 0.05, 0.12, toon("#8d6e63"), 0.005); tray.position.set(-0.6, 1.5, -2.9); s.add(tray);
+    const td = box(1.7, 0.08, 0.8, toon("#a1887f")); td.position.set(2.5, 0.9, -2.2); s.add(td);
+    const tfront = box(1.7, 0.8, 0.06, toon("#8d6e63"), 0.005); tfront.position.set(2.5, 0.46, -1.82); s.add(tfront);
+    const bk = box(0.4, 0.08, 0.3, toon("#1e88e5"), 0.005); bk.position.set(2.1, 0.98, -2.2); s.add(bk);
+    const clock = new THREE.Mesh(new THREE.CircleGeometry(0.35, 28), toon("#ffffff", { map: canvasTex(64, 64, (g, w, h) => { g.fillStyle = "#fff"; g.fillRect(0, 0, w, h); g.strokeStyle = "#333"; g.lineWidth = 4; g.beginPath(); g.arc(32, 32, 28, 0, 7); g.stroke(); g.beginPath(); g.moveTo(32, 32); g.lineTo(32, 12); g.moveTo(32, 32); g.lineTo(46, 36); g.stroke(); }) }));
+    clock.position.set(3.4, 3.9, -2.97); s.add(clock);
+    const flag = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.6), new THREE.MeshBasicMaterial({ map: canvasTex(4, 4, (g, w, h) => { g.fillStyle = "#e53935"; g.fillRect(0, 0, w, h / 2); g.fillStyle = "#fff"; g.fillRect(0, h / 2, w, h / 2); }) }));
+    flag.position.set(-4.6, 3.6, -2.97); s.add(flag);
+    [[-3.2, -1.4, 1], [-3.6, 0.6, 1], [-3.9, 2.6, 1], [3.4, -0.2, -1], [3.7, 1.8, -1]].forEach(([x, z, sd]) => {
+      const desk = box(0.6, 0.06, 1.0, toon("#c8a165"), 0.01); desk.position.set(x + sd * 0.55, 0.72, z); s.add(desk);
+      for (const dz of [-0.42, 0.42]) { const l = box(0.06, 0.72, 0.06, toon("#6d4c41"), 0.003); l.position.set(x + sd * 0.55, 0.36, z + dz); s.add(l); }
+      const kid = makeCharacter({ ...randomPerson(), age: "child", shirt: "#ffffff", pants: "#b71c1c", hat: undefined, hair: rnd() < 0.5 ? "short" : "long", sarong: undefined });
+      kid.root.position.set(x, 0, z); kid.root.rotation.y = sd * Math.PI / 2 * 0.8;
+      kid.extra = { walk: false, act: "sit", phase: rnd() * 10, face: 0 }; kid.setFace(pick(["happy", "neutral", "laugh"]), false); s.add(kid.root); extrasList.push(kid); });
+    const ceil = new THREE.Mesh(new THREE.PlaneGeometry(14, 26), toon("#fafafa", { side: THREE.DoubleSide })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, 9, 10); s.add(ceil);
+    return { indoor: true, bright: true }; },
   dapur: (s) => {   // home kitchen: counter, stove, sink, fridge, washing machine
     const tiles = toon("#ffffff", { map: tileTex("#f5f5f5", "#e0f2f1", 12) });
     const back = new THREE.Mesh(new THREE.PlaneGeometry(12, 9), tiles); back.position.set(0, 4.5, -3); s.add(back);

@@ -20,12 +20,13 @@ ACTIONS = {  # word -> action
 }
 PLACES = {  # word -> allowed settings
     "pasar": {"market"}, "jalan raya": {"road", "city"}, "kota": {"city", "road"}, "mall": {"mall"},
-    "sekolah": {"school"}, "kantor": {"office"}, "pelabuhan": {"harbor", "harbor_busy"}, "dermaga": {"harbor", "harbor_busy"},
+    "sekolah": {"school", "kelas"}, "kantor": {"office"}, "pelabuhan": {"harbor", "harbor_busy"}, "dermaga": {"harbor", "harbor_busy"},
     "pantai": {"seaside", "harbor"}, "laut": {"seaside", "harbor", "harbor_busy", "bawah_laut"}, "warung": {"warung", "road", "dense_village"},
     "sawah": {"field"}, "kebun": {"field"}, "gang": {"dense_village"}, "kampung": {"village", "dense_village", "house_front"},
     "hutan": {"hutan"}, "sungai": {"sungai"}, "candi": {"candi"}, "istana": {"istana"}, "piramida": {"piramida"}, "gurun": {"piramida"},
     "luar angkasa": {"space"}, "angkasa": {"space"}, "bawah laut": {"bawah_laut"}, "dasar laut": {"bawah_laut"},
     "kamar": {"kamar_anak", "room"}, "dapur": {"dapur"},
+    "kelas": {"kelas"}, "ruang kelas": {"kelas"}, "papan tulis": {"kelas"}, "bangku": {"kelas", "school", "warung"},
 }
 CARRY = {"karung", "keranjang", "kotak", "ember"}
 

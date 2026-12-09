@@ -6,7 +6,7 @@ from .common import items, now_wib, save_item, spend
 
 SETTINGS = ["village", "house_front", "under_window", "seaside", "harbor", "harbor_busy", "field", "room",
             "dense_village", "road", "city", "market", "mall", "school", "office", "warung", "space",
-            "hutan", "sungai", "candi", "piramida", "istana", "bawah_laut", "kamar_anak", "dapur", "khusus"]
+            "hutan", "sungai", "candi", "piramida", "istana", "bawah_laut", "kamar_anak", "dapur", "kelas", "khusus"]
 TIMES = ["day", "dusk", "night"]
 WEATHER = ["clear", "rain"]
 EXPR = ["neutral", "happy", "laugh", "sad", "crying", "worried", "nervous", "angry", "surprised", "shy", "calm", "determined", "sleep"]
@@ -189,7 +189,7 @@ SETIAP BEAT = 1-2 kalimat narasi + 1 adegan animasi:
   market = pasar tradisional; warung = warung kelontong dengan rak toples; mall = di dalam mall; school = halaman sekolah; office = kantor; harbor_busy = pelabuhan ramai;
   village = kampung desa; house_front = depan rumah bambu; under_window = di luar rumah dekat jendela menyala; room = di dalam rumah; seaside = pantai; field = kebun/sawah.
   hutan = hutan lebat; sungai = tepi sungai; candi = candi batu kuno; piramida = gurun dengan piramida; istana = aula istana kerajaan; space = luar angkasa;
-  bawah_laut = dasar laut dengan karang dan ikan; kamar_anak = kamar tidur anak dengan mainan; dapur = dapur rumah (kulkas, kompor, mesin cuci).
+  bawah_laut = dasar laut dengan karang dan ikan; kamar_anak = kamar tidur anak dengan mainan; dapur = dapur rumah (kulkas, kompor, mesin cuci); kelas = ruang kelas (papan tulis, meja guru, murid duduk di bangku); school = halaman sekolah di luar gedung.
   TEMPAT LAIN yang tidak ada di daftar (gua, kutub es, padang bunga, laboratorium, negeri permen, zaman purba, kota masa depan, dll): buat di
   "latar" (id, nama, warna langit dan tanah, dinding jika dalam ruangan, benda = id benda cerita untuk pemandangan, mis. stalaktit, bongkahan es,
   pohon permen) lalu di beat pakai setting "khusus" + latar_id.

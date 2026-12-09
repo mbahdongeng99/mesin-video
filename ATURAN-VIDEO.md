@@ -38,6 +38,9 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
 - Studio siap untuk semua topik: tokoh unik dibuat dari tokoh terdekat + bagian tambahan bebas (tanduk, antena, sayap, alat), dan tempat
   yang tidak ada di daftar dibuat sebagai latar khusus per cerita (warna langit/tanah/dinding + benda pemandangan).
 
+- Cerita di dalam kelas memakai setting `kelas` (papan tulis, meja guru, murid duduk di bangku); `school` hanya untuk halaman sekolah di luar gedung (9 Des 2026).
+- Ucapan tokoh tidak boleh ditulis dalam tanda kutip di narasi; tulis sebagai dialog tokoh atau kalimat tidak langsung.
+
 ## Kemasan: judul, thumbnail, hook (catatan Jo, 8 Des 2026)
 Contoh video ramai (500 rb tayangan): "Apa jadinya kalau... TIDAK MAKAN TEPUNG DAN GORENGAN selama 100 hari". Laris karena:
 1. Judul memancing rasa penasaran: pola "Apa jadinya kalau...", pertanyaan "Kenapa ...?", angka ("100 hari"), atau kejutan ("Ternyata...").
