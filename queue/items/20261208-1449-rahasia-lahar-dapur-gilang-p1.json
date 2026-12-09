@@ -1,1171 +1,1171 @@
 {
- "id": "20261208-1449-rahasia-lahar-dapur-gilang-p1",
- "series": "20261208-1449-rahasia-lahar-dapur-gilang",
- "format": "animasi",
- "judul": "Rahasia Lahar Dapur Gilang",
- "genre": "edukasi",
- "moral": "Rasa ingin tahu membuka pintu ilmu pengetahuan, namun kehati-hatian bersama orang dewasa membuat setiap percobaan menjadi aman dan menyenangkan.",
- "format_konten": "edukasi",
- "topik_no": 101,
- "topik": "Eksperimen sains sederhana yang aman dicoba di rumah (seperti gunung berapi soda kue)",
- "part": 1,
- "parts": 1,
- "hook": "Bisa bikin gunung meletus cuma pakai bumbu dapur?",
- "konteks": "Gilang belajar sains membuat letusan gunung berapi menggunakan cuka dan soda kue bersama kakaknya.",
- "pertanyaan_komentar": "Eksperimen sains seru apa yang pernah kamu coba di rumah bareng keluarga?",
- "judul_youtube": "Bikin Gunung Meletus Pakai Bumbu Dapur?",
- "tags": [
-  "eksperimen sains",
-  "gunung berapi",
-  "soda kue",
-  "edukasi anak",
-  "mbah dongeng"
- ],
- "cast": {
-  "gilang": {
-   "age": "child",
-   "gender": "male",
-   "hair": "spiky",
-   "skin": "#d89c6d",
-   "shirt": "#2563eb",
-   "pants": "#1e293b",
-   "hairColor": "#1f2937"
-  },
-  "risa": {
-   "age": "teen",
-   "gender": "female",
-   "hair": "ponytail",
-   "skin": "#e5a67c",
-   "shirt": "#10b981",
-   "pants": "#374151",
-   "glasses": true,
-   "hairColor": "#111827"
-  },
-  "__objects": {
-   "gunung_mini": {
-    "nama": "miniatur gunung",
-    "kata": [
-     "gunung",
-     "miniatur gunung",
-     "gunung berapi",
-     "kawah",
-     "mulut gunung",
-     "lereng"
-    ],
-    "skala": "besar",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       2.2,
-       0.08,
-       1.4
-      ],
-      "p": [
-       0,
-       0.9,
-       0
-      ],
-      "c": "#a1887f"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       -1.0,
-       0.45,
-       -0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       1.0,
-       0.45,
-       -0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       -1.0,
-       0.45,
-       0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       1.0,
-       0.45,
-       0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       1.8,
-       0.02,
-       1.2
-      ],
-      "p": [
-       0,
-       0.95,
-       0
-      ],
-      "c": "#ece6d6"
-     },
-     {
-      "s": "cone",
-      "d": [
-       0.72,
-       0.8999999999999999
-      ],
-      "p": [
-       0.0,
-       1.44,
-       0.0
-      ],
-      "c": "#8d6e4f"
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.192,
-       0.216,
-       0.072
-      ],
-      "p": [
-       0.0,
-       1.8599999999999999,
-       0.0
-      ],
-      "c": "#5d4037"
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.156
-      ],
-      "p": [
-       0.0,
-       1.8599999999999999,
-       0.0
-      ],
-      "sc": [
-       1,
-       0.35,
-       1
-      ],
-      "c": "#c62828",
-      "glow": true
-     },
-     {
-      "s": "box",
-      "d": [
-       0.072,
-       0.48,
-       0.024
-      ],
-      "p": [
-       0.21,
-       1.56,
-       0.44999999999999996
-      ],
-      "r": [
-       0,
-       0,
-       -35
-      ],
-      "c": "#a1887f"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.36,
-       0.024
-      ],
-      "p": [
-       -0.24,
-       1.5,
-       0.42
-      ],
-      "r": [
-       0,
-       0,
-       30
-      ],
-      "c": "#a1887f"
-     }
-    ]
-   },
-   "gunung_meletus": {
-    "nama": "gunung meletus",
-    "kata": [
-     "busa",
-     "busanya",
-     "lahar",
-     "menyembur",
-     "letusan",
-     "meluap"
-    ],
-    "skala": "besar",
-    "gerak": "denyut",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       2.2,
-       0.08,
-       1.4
-      ],
-      "p": [
-       0,
-       0.9,
-       0
-      ],
-      "c": "#a1887f"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       -1.0,
-       0.45,
-       -0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       1.0,
-       0.45,
-       -0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       -1.0,
-       0.45,
-       0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.9,
-       0.08
-      ],
-      "p": [
-       1.0,
-       0.45,
-       0.6
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       1.8,
-       0.02,
-       1.2
-      ],
-      "p": [
-       0,
-       0.95,
-       0
-      ],
-      "c": "#ece6d6"
-     },
-     {
-      "s": "cone",
-      "d": [
-       0.72,
-       0.8999999999999999
-      ],
-      "p": [
-       0.0,
-       1.44,
-       0.0
-      ],
-      "c": "#8d6e4f"
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.22799999999999998
-      ],
-      "p": [
-       0.0,
-       2.01,
-       0.0
-      ],
-      "c": "#ef5350",
-      "glow": true
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.168
-      ],
-      "p": [
-       0.15,
-       2.13,
-       0.06
-      ],
-      "c": "#ff8a80",
-      "glow": true
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.144
-      ],
-      "p": [
-       -0.132,
-       2.16,
-       -0.03
-      ],
-      "c": "#e53935",
-      "glow": true
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.108
-      ],
-      "p": [
-       0.03,
-       2.3099999999999996,
-       0.0
-      ],
-      "c": "#ffcdd2",
-      "glow": true
-     },
-     {
-      "s": "capsule",
-      "d": [
-       0.072,
-       0.54
-      ],
-      "p": [
-       0.27,
-       1.62,
-       0.33
-      ],
-      "r": [
-       30,
-       0,
-       -40
-      ],
-      "c": "#e53935",
-      "glow": true
-     },
-     {
-      "s": "capsule",
-      "d": [
-       0.06,
-       0.48
-      ],
-      "p": [
-       -0.3,
-       1.5899999999999999,
-       0.3
-      ],
-      "r": [
-       30,
-       0,
-       40
-      ],
-      "c": "#ef5350",
-      "glow": true
-     },
-     {
-      "s": "capsule",
-      "d": [
-       0.06,
-       0.42
-      ],
-      "p": [
-       0.03,
-       1.56,
-       0.48
-      ],
-      "r": [
-       45,
-       0,
-       0
-      ],
-      "c": "#e53935",
-      "glow": true
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.15
-      ],
-      "p": [
-       0.54,
-       1.08,
-       0.42
-      ],
-      "sc": [
-       1.4,
-       0.4,
-       1
-      ],
-      "c": "#ef5350",
-      "glow": true
-     }
-    ]
-   },
-   "botol_cuka": {
-    "nama": "botol cuka",
-    "kata": [
-     "cuka",
-     "botol cuka",
-     "cukanya",
-     "cuka makan"
-    ],
-    "skala": "kecil",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "cylinder",
-      "d": [
-       0.2,
-       0.2,
-       0.7
-      ],
-      "p": [
-       0,
-       0.35,
-       0
-      ],
-      "c": "#e3f2fd"
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.08,
-       0.12,
-       0.25
-      ],
-      "p": [
-       0,
-       0.82,
-       0
-      ],
-      "c": "#e3f2fd"
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.09,
-       0.09,
-       0.08
-      ],
-      "p": [
-       0,
-       0.98,
-       0
-      ],
-      "c": "#c62828"
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.205,
-       0.205,
-       0.3
-      ],
-      "p": [
-       0,
-       0.35,
-       0
-      ],
-      "c": "#ffca28"
-     }
-    ]
-   },
-   "soda_kue": {
-    "nama": "soda kue",
-    "kata": [
-     "soda kue",
-     "soda kuenya",
-     "bubuk putih"
-    ],
-    "skala": "kecil",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       0.5,
-       0.7,
-       0.3
-      ],
-      "p": [
-       0,
-       0.35,
-       0
-      ],
-      "c": "#ffffff"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.51,
-       0.25,
-       0.31
-      ],
-      "p": [
-       0,
-       0.45,
-       0
-      ],
-      "c": "#1e88e5"
-     }
-    ]
-   }
-  }
- },
- "beats": [
-  {
-   "narasi": "Pernahkah kalian melihat gunung berapi meletus hebat hanya dengan bahan dapur sederhana?",
-   "suasana": "penasaran",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "worried",
-      "action": "look_around",
-      "facing": 30,
-      "prop": "buku",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "stand",
-      "facing": -30,
-      "prop": "none",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "crane"
+  "id": "20261208-1449-rahasia-lahar-dapur-gilang-p1",
+  "series": "20261208-1449-rahasia-lahar-dapur-gilang",
+  "format": "animasi",
+  "judul": "Rahasia Lahar Dapur Gilang",
+  "genre": "edukasi",
+  "moral": "Rasa ingin tahu membuka pintu ilmu pengetahuan, namun kehati-hatian bersama orang dewasa membuat setiap percobaan menjadi aman dan menyenangkan.",
+  "format_konten": "edukasi",
+  "topik_no": 101,
+  "topik": "Eksperimen sains sederhana yang aman dicoba di rumah (seperti gunung berapi soda kue)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bisa bikin gunung meletus cuma pakai bumbu dapur?",
+  "konteks": "Gilang belajar sains membuat letusan gunung berapi menggunakan cuka dan soda kue bersama kakaknya.",
+  "pertanyaan_komentar": "Eksperimen sains seru apa yang pernah kamu coba di rumah bareng keluarga?",
+  "judul_youtube": "Bikin Gunung Meletus Pakai Bumbu Dapur?",
+  "tags": [
+    "eksperimen sains",
+    "gunung berapi",
+    "soda kue",
+    "edukasi anak",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "gilang": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#d89c6d",
+      "shirt": "#2563eb",
+      "pants": "#1e293b",
+      "hairColor": "#1f2937"
     },
-    "objects": [
-     {
-      "id": "gunung_mini",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "gilang",
-    "text": "Mbak Risa, tugas sekolahku bikin gunung berapi belum jadi!",
-    "gaya": "bingung"
-   }
-  },
-  {
-   "narasi": "Mbak Risa tersenyum menatap adiknya yang kebingungan memegang buku tugas sains.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "kamar_anak",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "nervous",
-      "action": "stand",
-      "facing": 30,
-      "prop": "buku",
-      "to_x": 0,
-      "x": -0.8
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "point",
-      "facing": -30,
-      "prop": "none",
-      "to_x": 0,
-      "x": 0.8
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly",
-     "target": "risa"
+    "risa": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#e5a67c",
+      "shirt": "#10b981",
+      "pants": "#374151",
+      "glasses": true,
+      "hairColor": "#111827"
+    },
+    "__objects": {
+      "gunung_mini": {
+        "nama": "miniatur gunung",
+        "kata": [
+          "gunung",
+          "miniatur gunung",
+          "gunung berapi",
+          "kawah",
+          "mulut gunung",
+          "lereng"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              2.2,
+              0.08,
+              1.4
+            ],
+            "p": [
+              0,
+              0.9,
+              0
+            ],
+            "c": "#a1887f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              -1.0,
+              0.45,
+              -0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              1.0,
+              0.45,
+              -0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              -1.0,
+              0.45,
+              0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              1.0,
+              0.45,
+              0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.8,
+              0.02,
+              1.2
+            ],
+            "p": [
+              0,
+              0.95,
+              0
+            ],
+            "c": "#ece6d6"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.72,
+              0.8999999999999999
+            ],
+            "p": [
+              0.0,
+              1.44,
+              0.0
+            ],
+            "c": "#8d6e4f"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.192,
+              0.216,
+              0.072
+            ],
+            "p": [
+              0.0,
+              1.8599999999999999,
+              0.0
+            ],
+            "c": "#5d4037"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.156
+            ],
+            "p": [
+              0.0,
+              1.8599999999999999,
+              0.0
+            ],
+            "sc": [
+              1,
+              0.35,
+              1
+            ],
+            "c": "#c62828",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.072,
+              0.48,
+              0.024
+            ],
+            "p": [
+              0.21,
+              1.56,
+              0.44999999999999996
+            ],
+            "r": [
+              0,
+              0,
+              -35
+            ],
+            "c": "#a1887f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.36,
+              0.024
+            ],
+            "p": [
+              -0.24,
+              1.5,
+              0.42
+            ],
+            "r": [
+              0,
+              0,
+              30
+            ],
+            "c": "#a1887f"
+          }
+        ]
+      },
+      "gunung_meletus": {
+        "nama": "gunung meletus",
+        "kata": [
+          "busa",
+          "busanya",
+          "lahar",
+          "menyembur",
+          "letusan",
+          "meluap"
+        ],
+        "skala": "besar",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              2.2,
+              0.08,
+              1.4
+            ],
+            "p": [
+              0,
+              0.9,
+              0
+            ],
+            "c": "#a1887f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              -1.0,
+              0.45,
+              -0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              1.0,
+              0.45,
+              -0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              -1.0,
+              0.45,
+              0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.9,
+              0.08
+            ],
+            "p": [
+              1.0,
+              0.45,
+              0.6
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.8,
+              0.02,
+              1.2
+            ],
+            "p": [
+              0,
+              0.95,
+              0
+            ],
+            "c": "#ece6d6"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.72,
+              0.8999999999999999
+            ],
+            "p": [
+              0.0,
+              1.44,
+              0.0
+            ],
+            "c": "#8d6e4f"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.22799999999999998
+            ],
+            "p": [
+              0.0,
+              2.01,
+              0.0
+            ],
+            "c": "#ef5350",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.168
+            ],
+            "p": [
+              0.15,
+              2.13,
+              0.06
+            ],
+            "c": "#ff8a80",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.144
+            ],
+            "p": [
+              -0.132,
+              2.16,
+              -0.03
+            ],
+            "c": "#e53935",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.108
+            ],
+            "p": [
+              0.03,
+              2.3099999999999996,
+              0.0
+            ],
+            "c": "#ffcdd2",
+            "glow": true
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.072,
+              0.54
+            ],
+            "p": [
+              0.27,
+              1.62,
+              0.33
+            ],
+            "r": [
+              30,
+              0,
+              -40
+            ],
+            "c": "#e53935",
+            "glow": true
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.06,
+              0.48
+            ],
+            "p": [
+              -0.3,
+              1.5899999999999999,
+              0.3
+            ],
+            "r": [
+              30,
+              0,
+              40
+            ],
+            "c": "#ef5350",
+            "glow": true
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.06,
+              0.42
+            ],
+            "p": [
+              0.03,
+              1.56,
+              0.48
+            ],
+            "r": [
+              45,
+              0,
+              0
+            ],
+            "c": "#e53935",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.15
+            ],
+            "p": [
+              0.54,
+              1.08,
+              0.42
+            ],
+            "sc": [
+              1.4,
+              0.4,
+              1
+            ],
+            "c": "#ef5350",
+            "glow": true
+          }
+        ]
+      },
+      "botol_cuka": {
+        "nama": "botol cuka",
+        "kata": [
+          "cuka",
+          "botol cuka",
+          "cukanya",
+          "cuka makan"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.2,
+              0.7
+            ],
+            "p": [
+              0,
+              0.35,
+              0
+            ],
+            "c": "#e3f2fd"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.12,
+              0.25
+            ],
+            "p": [
+              0,
+              0.82,
+              0
+            ],
+            "c": "#e3f2fd"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.09,
+              0.09,
+              0.08
+            ],
+            "p": [
+              0,
+              0.98,
+              0
+            ],
+            "c": "#c62828"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.205,
+              0.205,
+              0.3
+            ],
+            "p": [
+              0,
+              0.35,
+              0
+            ],
+            "c": "#ffca28"
+          }
+        ]
+      },
+      "soda_kue": {
+        "nama": "soda kue",
+        "kata": [
+          "soda kue",
+          "soda kuenya",
+          "bubuk putih"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.5,
+              0.7,
+              0.3
+            ],
+            "p": [
+              0,
+              0.35,
+              0
+            ],
+            "c": "#ffffff"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.51,
+              0.25,
+              0.31
+            ],
+            "p": [
+              0,
+              0.45,
+              0
+            ],
+            "c": "#1e88e5"
+          }
+        ]
+      }
     }
-   },
-   "dialog": {
-    "speaker": "risa",
-    "text": "Tenang, ayo kita cari bahannya ke warung Bu Tejo dulu!",
-    "gaya": "semangat"
-   }
   },
-  {
-   "narasi": "Mereka bergegas keluar menyusuri jalan kampung menuju warung kelontong langganan.",
-   "suasana": "ceria",
-   "shot": {
-    "setting": "dense_village",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "happy",
-      "action": "walk",
-      "facing": 20,
-      "prop": "none",
-      "to_x": -0.5,
-      "x": -1.8
-     },
-     {
-      "id": "risa",
-      "expression": "calm",
-      "action": "walk",
-      "facing": 20,
-      "prop": "tas",
-      "to_x": 0.8,
-      "x": -0.5
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "follow",
-     "target": "gilang"
+  "beats": [
+    {
+      "narasi": "Pernahkah kalian melihat gunung berapi meletus hebat hanya dengan bahan dapur sederhana?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "buku",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        },
+        "objects": [
+          {
+            "id": "gunung_mini",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Mbak Risa, tugas sekolahku bikin gunung berapi belum jadi!",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Mbak Risa tersenyum menatap adiknya yang kebingungan memegang buku tugas sains.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "prop": "buku",
+            "to_x": 0,
+            "x": -0.8
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "risa"
+        }
+      },
+      "dialog": {
+        "speaker": "risa",
+        "text": "Tenang, ayo kita cari bahannya ke warung Bu Tejo dulu!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Mereka bergegas keluar menyusuri jalan kampung menuju warung kelontong langganan.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -1.8
+          },
+          {
+            "id": "risa",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 20,
+            "prop": "tas",
+            "to_x": 0.8,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "gilang"
+        }
+      }
+    },
+    {
+      "narasi": "Di depan rak toples warung, Mbak Risa memilih dua bahan utama yang biasa dipakai memasak.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 35,
+            "prop": "obj:botol_cuka",
+            "to_x": 0,
+            "x": -0.7
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "carry",
+            "facing": -35,
+            "prop": "obj:soda_kue",
+            "to_x": 0,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "risa"
+        }
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Lho, kok cuma beli cuka makan sama soda kue, Mbak?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Mbak Risa tersenyum penuh rahasia sambil menganggukkan kepala mantap.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.7
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "risa"
+        }
+      },
+      "dialog": {
+        "speaker": "risa",
+        "text": "Dua bahan ini rahasianya. Nanti kamu bakal takjub melihatnya!",
+        "gaya": "riang"
+      }
+    },
+    {
+      "narasi": "Sesampainya di dapur rumah, Mbak Risa menyiapkan alas koran bekas agar lantai tetap bersih.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "work",
+            "facing": 40,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          },
+          {
+            "id": "risa",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -40,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "risa",
+        "text": "Ingat ya, percobaan sains di rumah wajib didampingi orang dewasa!",
+        "gaya": "mengingatkan"
+      }
+    },
+    {
+      "narasi": "Gilang mengangguk patuh sambil membentuk miniatur gunung dari tanah liat mainan.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "determined",
+            "action": "point",
+            "facing": 30,
+            "prop": "obj:soda_kue",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "gunung_mini",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Siap, Mbak! Sekarang soda kuenya dimasukkan ke kawah sini?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Dua sendok bubuk putih dimasukkan, ditambah tetesan pewarna merah dan sabun cuci piring.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "obj:soda_kue",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "work",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "gilang",
+          "prop": "obj:soda_kue"
+        },
+        "objects": [
+          {
+            "id": "gunung_mini",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Kini saatnya momen penentuan yang paling mendebarkan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 25,
+            "prop": "obj:botol_cuka",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "determined",
+            "action": "carry",
+            "facing": -25,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "gunung_mini",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "risa",
+        "text": "Pegang botol cukanya pelan-pelan, lalu tuangkan ke mulut gunung!",
+        "gaya": "hati-hati"
+      }
+    },
+    {
+      "narasi": "Seketika cairan cuka menyentuh soda kue, desis kencang terdengar dari puncaknya.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 20,
+            "prop": "obj:botol_cuka",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -20,
+            "prop": "obj:soda_kue",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "gunung_meletus",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Wah, busanya meluap merah seperti lahar sungguhan!",
+        "gaya": "heboh"
+      }
+    },
+    {
+      "narasi": "Busa merah menyembur deras dan mengalir ke segala arah di atas koran.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "laugh",
+            "action": "dance",
+            "facing": 20,
+            "prop": "none",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:gunung_meletus"
+        },
+        "objects": [
+          {
+            "id": "gunung_meletus",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Mbak Risa menjelaskan sains di balik letusan spektakuler yang baru saja terjadi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "obj:botol_cuka",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "obj:soda_kue",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "gunung_meletus",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "risa",
+        "text": "Cuka asam dan soda kue menghasilkan gas karbon dioksida yang mendesak keluar!",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Gilang bertepuk tangan gembira, kini ia paham bagaimana reaksi kimia bekerja dengan aman.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 30,
+            "prop": "none",
+            "x": -1.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "gunung_meletus",
+            "x": 0,
+            "z": 0.3
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Asyik, tugasku pasti dapat nilai bagus dari bu guru!",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Belajar sains di rumah sangat mengasyikkan bila selalu diawasi orang dewasa. Jangan lupa sukai video ini dan ikuti Mbah Dongeng untuk cerita seru lainnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "risa",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
     }
-   }
-  },
-  {
-   "narasi": "Di depan rak toples warung, Mbak Risa memilih dua bahan utama yang biasa dipakai memasak.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "warung",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "surprised",
-      "action": "look_around",
-      "facing": 35,
-      "prop": "obj:botol_cuka",
-      "to_x": 0,
-      "x": -0.7
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "carry",
-      "facing": -35,
-      "prop": "obj:soda_kue",
-      "to_x": 0,
-      "x": 0.7
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "pan",
-     "target": "risa"
+  ],
+  "state": "published",
+  "created": "2026-12-08T14:49:11+07:00",
+  "published": {
+    "youtube": {
+      "id": "llVjF9clT4U",
+      "url": "https://youtube.com/shorts/llVjF9clT4U",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok"
     }
-   },
-   "dialog": {
-    "speaker": "gilang",
-    "text": "Lho, kok cuma beli cuka makan sama soda kue, Mbak?",
-    "gaya": "heran"
-   }
   },
-  {
-   "narasi": "Mbak Risa tersenyum penuh rahasia sambil menganggukkan kepala mantap.",
-   "suasana": "penasaran",
-   "shot": {
-    "setting": "warung",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "neutral",
-      "action": "stand",
-      "facing": 30,
-      "prop": "none",
-      "to_x": 0,
-      "x": -0.7
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "talk",
-      "facing": -30,
-      "prop": "none",
-      "to_x": 0,
-      "x": 0.7
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly",
-     "target": "risa"
-    }
-   },
-   "dialog": {
-    "speaker": "risa",
-    "text": "Dua bahan ini rahasianya. Nanti kamu bakal takjub melihatnya!",
-    "gaya": "riang"
-   }
-  },
-  {
-   "narasi": "Sesampainya di dapur rumah, Mbak Risa menyiapkan alas koran bekas agar lantai tetap bersih.",
-   "suasana": "fokus",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "happy",
-      "action": "work",
-      "facing": 40,
-      "prop": "none",
-      "to_x": 0,
-      "x": -0.6
-     },
-     {
-      "id": "risa",
-      "expression": "calm",
-      "action": "stand",
-      "facing": -40,
-      "prop": "none",
-      "to_x": 0,
-      "x": 0.6
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "push_in"
-    }
-   },
-   "dialog": {
-    "speaker": "risa",
-    "text": "Ingat ya, percobaan sains di rumah wajib didampingi orang dewasa!",
-    "gaya": "mengingatkan"
-   }
-  },
-  {
-   "narasi": "Gilang mengangguk patuh sambil membentuk miniatur gunung dari tanah liat mainan.",
-   "suasana": "semangat",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "determined",
-      "action": "point",
-      "facing": 30,
-      "prop": "obj:soda_kue",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "stand",
-      "facing": -30,
-      "prop": "none",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly"
-    },
-    "objects": [
-     {
-      "id": "gunung_mini",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "gilang",
-    "text": "Siap, Mbak! Sekarang soda kuenya dimasukkan ke kawah sini?",
-    "gaya": "penasaran"
-   }
-  },
-  {
-   "narasi": "Dua sendok bubuk putih dimasukkan, ditambah tetesan pewarna merah dan sabun cuci piring.",
-   "suasana": "penasaran",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "nervous",
-      "action": "look_around",
-      "facing": 30,
-      "prop": "obj:soda_kue",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "work",
-      "facing": -30,
-      "prop": "none",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "insert",
-     "move": "push_in",
-     "target": "gilang",
-     "prop": "obj:soda_kue"
-    },
-    "objects": [
-     {
-      "id": "gunung_mini",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Kini saatnya momen penentuan yang paling mendebarkan.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "surprised",
-      "action": "stand",
-      "facing": 25,
-      "prop": "obj:botol_cuka",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "determined",
-      "action": "carry",
-      "facing": -25,
-      "prop": "none",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pan"
-    },
-    "objects": [
-     {
-      "id": "gunung_mini",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "risa",
-    "text": "Pegang botol cukanya pelan-pelan, lalu tuangkan ke mulut gunung!",
-    "gaya": "hati-hati"
-   }
-  },
-  {
-   "narasi": "Seketika cairan cuka menyentuh soda kue, desis kencang terdengar dari puncaknya.",
-   "suasana": "takjub",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "surprised",
-      "action": "jump",
-      "facing": 20,
-      "prop": "obj:botol_cuka",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "wave",
-      "facing": -20,
-      "prop": "obj:soda_kue",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in"
-    },
-    "objects": [
-     {
-      "id": "gunung_meletus",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "gilang",
-    "text": "Wah, busanya meluap merah seperti lahar sungguhan!",
-    "gaya": "heboh"
-   }
-  },
-  {
-   "narasi": "Busa merah menyembur deras dan mengalir ke segala arah di atas koran.",
-   "suasana": "gembira",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "laugh",
-      "action": "dance",
-      "facing": 20,
-      "prop": "none",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "laugh",
-      "action": "stand",
-      "facing": -20,
-      "prop": "none",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "insert",
-     "move": "push_in",
-     "target": "obj:gunung_meletus"
-    },
-    "objects": [
-     {
-      "id": "gunung_meletus",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Mbak Risa menjelaskan sains di balik letusan spektakuler yang baru saja terjadi.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "happy",
-      "action": "stand",
-      "facing": 30,
-      "prop": "obj:botol_cuka",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "talk",
-      "facing": -30,
-      "prop": "obj:soda_kue",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly"
-    },
-    "objects": [
-     {
-      "id": "gunung_meletus",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "risa",
-    "text": "Cuka asam dan soda kue menghasilkan gas karbon dioksida yang mendesak keluar!",
-    "gaya": "menjelaskan"
-   }
-  },
-  {
-   "narasi": "Gilang bertepuk tangan gembira, kini ia paham bagaimana reaksi kimia bekerja dengan aman.",
-   "suasana": "lega",
-   "shot": {
-    "setting": "dapur",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "laugh",
-      "action": "jump",
-      "facing": 30,
-      "prop": "none",
-      "x": -1.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "wave",
-      "facing": -30,
-      "prop": "none",
-      "x": 1.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly"
-    },
-    "objects": [
-     {
-      "id": "gunung_meletus",
-      "x": 0,
-      "z": 0.3
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "gilang",
-    "text": "Asyik, tugasku pasti dapat nilai bagus dari bu guru!",
-    "gaya": "bangga"
-   }
-  },
-  {
-   "narasi": "Belajar sains di rumah sangat mengasyikkan bila selalu diawasi orang dewasa. Jangan lupa sukai video ini dan ikuti Mbah Dongeng untuk cerita seru lainnya!",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "house_front",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "gilang",
-      "expression": "happy",
-      "action": "wave",
-      "facing": 0,
-      "prop": "none",
-      "to_x": 0,
-      "x": -0.5
-     },
-     {
-      "id": "risa",
-      "expression": "happy",
-      "action": "wave",
-      "facing": 0,
-      "prop": "none",
-      "to_x": 0,
-      "x": 0.5
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pull_out"
-    }
-   }
-  }
- ],
- "state": "published",
- "created": "2026-12-08T14:49:11+07:00",
- "published": {
-  "youtube": {
-   "id": "llVjF9clT4U",
-   "url": "https://youtube.com/shorts/llVjF9clT4U",
-   "privacy": "public",
-   "upload_status": "uploaded",
-   "komentar": "ok",
-   "thumbnail": "ok"
-  }
- },
- "updated": "2026-12-09T11:31:46+07:00",
- "cek_naskah": [
-  "cocok"
- ],
- "duration": 115.0,
- "thumb_teks": [
-  "GUNUNG MELETUS",
-  "PAKAI BUMBU",
-  "DAPUR?"
- ],
- "thumb_label": "KOK BISA?",
- "thumb_t": 84.0,
- "ready_at": "2026-12-08T15:18:07+07:00",
- "errors": [
-  "facebook: Meta 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AxecZkU-AZlHkoLECzfh-A6\"}}"
- ],
- "published_day": "2026-12-09"
+  "updated": "2026-12-09T12:07:53+07:00",
+  "cek_naskah": [
+    "cocok"
+  ],
+  "duration": 115.0,
+  "thumb_teks": [
+    "GUNUNG MELETUS",
+    "PAKAI BUMBU",
+    "DAPUR?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "thumb_t": 84.0,
+  "ready_at": "2026-12-08T15:18:07+07:00",
+  "errors": [
+    "facebook: Meta 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AxecZkU-AZlHkoLECzfh-A6\"}}"
+  ],
+  "published_day": "2026-12-09"
 }
