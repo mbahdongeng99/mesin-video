@@ -30,6 +30,10 @@ def pick_new(cfg):
                 it["state"], it["cek_naskah"] = "perlu_perbaikan", masalah
                 save_item(it)
                 continue
+            if story2.spoken_words(it["beats"]) < story2.min_words(cfg) * 0.9:   # would end far under 2:00: write a new one
+                it["state"], it["cek_naskah"] = "terlalu_pendek", [f"{story2.spoken_words(it['beats'])} kata"]
+                save_item(it)
+                continue
             return it["id"]
         if attempt < 3:
             story2.write_story(cfg)
@@ -102,6 +106,8 @@ def finish(item_id, n):
     it["duration"] = round(anim.duration(out), 1)
     it.setdefault("thumb_t", _thumb_time(shots))
     if it["duration"] < cfg.get("min_seconds", 61) * 0.85:
+        it["state"] = "terlalu_pendek"           # never retry the same short script (it burned the voice quota 4x)
+        save_item(it)
         raise SystemExit(f"Video terlalu pendek: {it['duration']}")
     _release(it, out)
     it["state"] = "approved"

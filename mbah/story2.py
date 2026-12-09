@@ -288,6 +288,20 @@ def _objects(raw: list[dict]) -> dict:
     return out
 
 
+def spoken_words(beats) -> int:
+    """Words that will be spoken (narration + dialog), raw or stored beat format."""
+    n = 0
+    for b in beats or []:
+        n += len((b.get("narasi") or "").split())
+        n += len((b.get("dialog_ucapan") or (b.get("dialog") or {}).get("text") or "").split())
+    return n
+
+
+def min_words(cfg) -> int:
+    """About 2.25 spoken words per second (narrator speed 1.05 incl. pauses): 170 words came out at 75 s."""
+    return int(cfg.get("min_seconds", 61) * 2.25)
+
+
 def _text_models(cfg):
     """Main text model first, then the configured backups, then any other text model the key can use
     (ListModels), newest first, so a busy or retired model never stops the day's video."""
@@ -350,9 +364,9 @@ def write_story(cfg) -> list[dict]:
                 k: v for k, v in ci["properties"].items() if k != "tambahan"}}}
             data = _gen(cfg, prompt(recent, fmt, topic), basic)
         parts = data.get("parts") or []
-        if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
+        if parts and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):
             break
-        print("Naskah terlalu pendek, ulang:", [len(p.get("beats") or []) for p in parts])
+        print("Naskah terlalu pendek, ulang:", [(len(p.get("beats") or []), spoken_words(p.get("beats"))) for p in parts])
     else:
         raise RuntimeError("Naskah selalu terlalu pendek")
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
