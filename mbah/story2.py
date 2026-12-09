@@ -365,8 +365,14 @@ def write_story(cfg) -> list[dict]:
                 k: v for k, v in ci["properties"].items() if k != "tambahan"}}}
             data = _gen(cfg, prompt(recent, fmt, topic) + extra, basic)
         parts = data.get("parts") or []
-        if parts and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):
+        has_obj = bool(_objects(data.get("objects") or []))
+        if parts and has_obj and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):
             break
+        if parts and not has_obj:     # the story's own object must be on screen (kantong semar, robot): ask again
+            print("Naskah tanpa benda cerita, ulang")
+            extra = ("\n\nPERHATIAN: naskah sebelumnya TIDAK punya benda cerita (objects kosong atau tanpa parts). "
+                     "Isi objects dengan benda inti cerita (model custom + parts, atau model siap pakai) dan pasang di objek tiap beat terkait.")
+            continue
         got = [(len(p.get("beats") or []), spoken_words(p.get("beats"))) for p in parts]
         print("Naskah terlalu pendek, ulang:", got)
         if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
