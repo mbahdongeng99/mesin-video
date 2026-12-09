@@ -36,6 +36,24 @@ def fit_shorts(p: Path, limit: float = 175.0) -> Path:
     return p
 
 
+def narrator_cfg(cfg, it) -> dict:
+    """Jo: the narrator voice changes from video to video (female and male in turn). The choice is kept on
+    the item, so a re-render keeps the same voice."""
+    pool = cfg.get("narrator_voices") or []
+    if not pool:
+        return cfg
+    if not it.get("narator"):
+        from .common import items
+        done = sorted((i for i in items() if i.get("narator") and i["id"] != it["id"]), key=lambda i: i.get("created", ""))
+        names = [v["nama"] for v in pool]
+        last = done[-1]["narator"].get("nama") if done else names[0]       # older videos were all Iapetus
+        k = (names.index(last) + 1) % len(pool) if last in names else 1
+        it["narator"] = {"nama": pool[k]["nama"], "jenis": pool[k]["jenis"]}
+    v = next((v for v in pool if v["nama"] == it["narator"]["nama"]), pool[0])
+    print("Narator:", v["nama"], v["jenis"])
+    return {**cfg, "narrator_voice": v["nama"], "narrator_style": v["gaya"]}
+
+
 def narrate(cfg, text: str, out: Path, moods: list[tuple[str, str]] | None = None) -> Path:
     model = cfg.get("narrator_tts_model", cfg["tts_model"])
     voice = cfg.get("narrator_voice") or cfg["prebuilt_voice"]

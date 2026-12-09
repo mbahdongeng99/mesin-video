@@ -11,6 +11,7 @@ Dibaca ulang sebelum membuat atau merevisi setiap video.
 
 ## Gaya yang sudah disetujui Jo
 - Narator bersuara normal dengan tempo wajar (tidak berat, tidak lambat). Tiap tokoh punya suara sendiri saat bicara.
+- Suara narator berganti-ganti tiap video, jangan laki-laki terus (Jo, 9 Des 2026). Bergiliran perempuan dan laki-laki dari daftar `narrator_voices` di config.yaml (Iapetus, Aoede, Charon, Leda, Achird, Gacrux). Dalam satu video tetap satu suara narator, dan render ulang memakai suara yang sama.
 - Kamera lebih lebar. Close-up hanya untuk momen emosional. Saat dialog kamera pindah ke tokoh yang bicara.
 - Latar ramai dan hidup, ada figuran dan kendaraan. Tempat disesuaikan dengan naskah dan tidak selalu kampung sepi.
 - Tokoh bergerak hidup: bernapas, berkedip, gestur saat bicara, menoleh ke lawan bicara.

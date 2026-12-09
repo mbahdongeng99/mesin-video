@@ -57,7 +57,7 @@ def produce_animasi(cfg):
             print("Naskah vs animasi tidak cocok:", masalah)
             continue
         try:
-            video = anim.build(cfg, it["beats"], it["cast"], WORK / it["id"])
+            video = anim.build(anim.narrator_cfg(cfg, it), it["beats"], it["cast"], WORK / it["id"])
             anim.fit_shorts(video, cfg.get("shorts_limit", 175.0))
             it["duration"] = round(anim.duration(video), 1)
             if it["duration"] < cfg.get("min_seconds", 61) * 0.85:

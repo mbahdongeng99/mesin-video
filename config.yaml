@@ -65,6 +65,15 @@ narrator_tts_model: gemini-3.8-flash-tts
 narrator_voice: Iapetus
 narrator_style: "laki-laki dewasa bercerita dengan suara normal dan natural, santai seperti orang ngobrol, tempo wajar agak cepat, tidak berat, tidak lambat, tidak dibuat-buat"
 narrator_speed: 1.05
+# Jo: suara narator berganti-ganti tiap video (bergantian perempuan dan laki-laki), jangan cowok terus.
+# Urutan dipakai bergiliran untuk naskah baru; pilihan disimpan di item ("narator") agar render ulang tetap sama.
+narrator_voices:
+  - {nama: Iapetus, jenis: laki-laki, gaya: "laki-laki dewasa bercerita dengan suara normal dan natural, santai seperti orang ngobrol, tempo wajar agak cepat, tidak berat, tidak lambat, tidak dibuat-buat"}
+  - {nama: Aoede, jenis: perempuan, gaya: "perempuan dewasa bercerita dengan suara hangat, jernih dan natural, santai seperti kakak bercerita ke adik, tempo wajar agak cepat, tidak lambat, tidak dibuat-buat"}
+  - {nama: Charon, jenis: laki-laki, gaya: "laki-laki dewasa pendongeng yang tenang dan akrab, suara jelas dan natural, tempo wajar agak cepat, tidak berat, tidak lambat"}
+  - {nama: Leda, jenis: perempuan, gaya: "perempuan muda yang ceria dan ramah bercerita, suara cerah dan natural, tempo wajar agak cepat, ekspresif tapi tidak berlebihan"}
+  - {nama: Achird, jenis: laki-laki, gaya: "laki-laki muda yang ramah dan bersemangat bercerita, suara natural seperti ngobrol, tempo wajar agak cepat, tidak dibuat-buat"}
+  - {nama: Gacrux, jenis: perempuan, gaya: "perempuan dewasa yang keibuan dan lembut bercerita seperti ibu mendongeng, suara hangat dan jelas, tempo wajar, tidak lambat"}
 dialog_tts_model: gemini-3.8-flash-tts
 dialog_speed: 1.0
 # Durasi video (detik): YouTube Shorts maksimal 3 menit

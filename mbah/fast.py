@@ -55,7 +55,7 @@ def prep(item_id):
     if masalah:
         raise SystemExit(f"Naskah vs animasi tidak cocok: {masalah}")
     os.environ["PREP_ONLY"] = "1"
-    anim.build(cfg, it["beats"], it["cast"], WORK / item_id)
+    anim.build(anim.narrator_cfg(cfg, it), it["beats"], it["cast"], WORK / item_id)
     it["cek_naskah"] = ["cocok"]
     save_item(it)
 
