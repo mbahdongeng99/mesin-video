@@ -1,1384 +1,1399 @@
 {
- "id": "20261208-1934-rahasia-tiga-kata-sakti-p1",
- "series": "20261208-1934-rahasia-tiga-kata-sakti",
- "format": "animasi",
- "judul": "Rahasia Tiga Kata Sakti",
- "genre": "Inspiratif",
- "moral": "Kata maaf, tolong, dan terima kasih adalah kunci kesantunan yang mampu meruntuhkan ego dan mempererat persahabatan sejati.",
- "format_konten": "inspiratif",
- "topik_no": 112,
- "topik": "Cerita edukasi sopan santun dan empati (pentingnya kata maaf, tolong, dan terima kasih)",
- "part": 1,
- "parts": 1,
- "hook": "Mengapa tak ada teman yang sudi membantunya?",
- "konteks": "Arga menyadari betapa hancurnya persahabatan ketika kata tolong, maaf, dan terima kasih dilupakan.",
- "pertanyaan_komentar": "Kapan terakhir kali kamu mengucapkan tiga kata ajaib ini kepada sahabatmu?",
- "judul_youtube": "Ternyata Tiga Kata Ini Punya Kekuatan Ajaib!",
- "thumb_teks": [
-  "TIGA KATA",
-  "PERUBAH NASIB"
- ],
- "thumb_label": "KOK BISA?",
- "tags": [
-  "edukasi anak",
-  "sopan santun",
-  "tiga kata ajaib",
-  "kisah inspiratif",
-  "mbah dongeng"
- ],
- "cast": {
-  "arga": {
-   "age": "child",
-   "gender": "male",
-   "hair": "curly",
-   "skin": "#d49b6a",
-   "shirt": "#ffffff",
-   "pants": "#b22222",
-   "hairColor": "#1a1a1a",
-   "outfit": "seragam_sd"
-  },
-  "bimo": {
-   "age": "child",
-   "gender": "male",
-   "hair": "short",
-   "skin": "#e0a97a",
-   "shirt": "#ffffff",
-   "pants": "#b22222",
-   "glasses": true,
-   "hairColor": "#222222",
-   "outfit": "seragam_sd"
-  },
-  "burini": {
-   "age": "adult",
-   "gender": "female",
-   "hat": "kerudung",
-   "skin": "#c58f68",
-   "shirt": "#2e8b57",
-   "pants": "#4a7051",
-   "batik": true,
-   "hairColor": "#000000",
-   "outfit": "pedagang",
-   "skirt": true,
-   "hatColor": "#c96b8f"
-  },
-  "__objects": {
-   "robot_kardus": {
-    "nama": "robot selesai dirakit",
-    "kata": [
-     "robot berdiri",
-     "robot kardus berdiri"
-    ],
-    "skala": "sedang",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       1.3,
-       0.06,
-       0.7
-      ],
-      "p": [
-       0,
-       0.72,
-       0
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       -0.58,
-       0.36,
-       -0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       -0.58,
-       0.36,
-       0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       0.58,
-       0.36,
-       -0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       0.58,
-       0.36,
-       0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.1,
-       0.18,
-       0.1
-      ],
-      "p": [
-       -0.08,
-       0.84,
-       0
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.1,
-       0.18,
-       0.1
-      ],
-      "p": [
-       0.08,
-       0.84,
-       0
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.34,
-       0.3,
-       0.22
-      ],
-      "p": [
-       0,
-       1.08,
-       0
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.16,
-       0.1,
-       0.01
-      ],
-      "p": [
-       0,
-       1.1,
-       0.115
-      ],
-      "c": "#90a4ae"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.36,
-       0.04,
-       0.23
-      ],
-      "p": [
-       0,
-       0.99,
-       0
-      ],
-      "c": "#eeeeee"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.26,
-       0.2,
-       0.2
-      ],
-      "p": [
-       0,
-       1.33,
-       0
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.035
-      ],
-      "p": [
-       -0.06,
-       1.35,
-       0.105
-      ],
-      "c": "#4fc3f7",
-      "glow": true
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.035
-      ],
-      "p": [
-       0.06,
-       1.35,
-       0.105
-      ],
-      "c": "#4fc3f7",
-      "glow": true
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.012,
-       0.012,
-       0.12
-      ],
-      "p": [
-       0,
-       1.49,
-       0
-      ],
-      "c": "#757575"
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.03
-      ],
-      "p": [
-       0,
-       1.56,
-       0
-      ],
-      "c": "#e53935",
-      "glow": true
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       -0.23,
-       1.07,
-       0
-      ],
-      "r": [
-       0,
-       0,
-       -20
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       0.23,
-       1.07,
-       0
-      ],
-      "r": [
-       0,
-       0,
-       20
-      ],
-      "c": "#a67c45"
-     }
-    ]
-   },
-   "robot_rusak": {
-    "nama": "robot kardus rusak",
-    "kata": [
-     "hancur",
-     "remuk",
-     "berantakan",
-     "berkeping-keping",
-     "patah",
-     "robot kardus kebanggaan",
-     "miniatur robotnya",
-     "robot kardus"
-    ],
-    "skala": "sedang",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       1.3,
-       0.01,
-       0.8
-      ],
-      "p": [
-       0,
-       0.005,
-       0
-      ],
-      "c": "#d7c3a0"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.36,
-       0.12,
-       0.26
-      ],
-      "p": [
-       0.05,
-       0.07,
-       0
-      ],
-      "r": [
-       0,
-       30,
-       8
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.16,
-       0.02,
-       0.1
-      ],
-      "p": [
-       0.05,
-       0.135,
-       0.02
-      ],
-      "r": [
-       0,
-       30,
-       8
-      ],
-      "c": "#90a4ae"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.26,
-       0.2,
-       0.2
-      ],
-      "p": [
-       -0.42,
-       0.1,
-       0.18
-      ],
-      "r": [
-       20,
-       40,
-       25
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.035
-      ],
-      "p": [
-       -0.36,
-       0.14,
-       0.3
-      ],
-      "c": "#4fc3f7"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       0.45,
-       0.04,
-       0.22
-      ],
-      "r": [
-       90,
-       0,
-       30
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       -0.15,
-       0.04,
-       -0.28
-      ],
-      "r": [
-       90,
-       0,
-       -60
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.1,
-       0.18,
-       0.1
-      ],
-      "p": [
-       0.38,
-       0.05,
-       -0.2
-      ],
-      "r": [
-       0,
-       0,
-       85
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.012,
-       0.012,
-       0.12
-      ],
-      "p": [
-       0.2,
-       0.02,
-       0.3
-      ],
-      "r": [
-       0,
-       0,
-       90
-      ],
-      "c": "#757575"
-     },
-     {
-      "s": "sphere",
-      "d": [
-       0.03
-      ],
-      "p": [
-       0.27,
-       0.03,
-       0.3
-      ],
-      "c": "#e53935"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.2,
-       0.01,
-       0.12
-      ],
-      "p": [
-       -0.5,
-       0.012,
-       -0.2
-      ],
-      "r": [
-       0,
-       20,
-       0
-      ],
-      "c": "#c8a165"
-     }
-    ]
-   },
-   "robot_setengah": {
-    "nama": "robot setengah jadi",
-    "kata": [
-     "merekatkan kembali",
-     "rangka"
-    ],
-    "skala": "sedang",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       1.3,
-       0.06,
-       0.7
-      ],
-      "p": [
-       0,
-       0.72,
-       0
-      ],
-      "c": "#8d6e63"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       -0.58,
-       0.36,
-       -0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       -0.58,
-       0.36,
-       0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       0.58,
-       0.36,
-       -0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.06,
-       0.72,
-       0.06
-      ],
-      "p": [
-       0.58,
-       0.36,
-       0.28
-      ],
-      "c": "#6d4c41"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.1,
-       0.18,
-       0.1
-      ],
-      "p": [
-       -0.08,
-       0.84,
-       0
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.1,
-       0.18,
-       0.1
-      ],
-      "p": [
-       0.08,
-       0.84,
-       0
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.34,
-       0.3,
-       0.22
-      ],
-      "p": [
-       0,
-       1.08,
-       0
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.16,
-       0.1,
-       0.01
-      ],
-      "p": [
-       0,
-       1.1,
-       0.115
-      ],
-      "c": "#90a4ae"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.36,
-       0.04,
-       0.23
-      ],
-      "p": [
-       0,
-       0.99,
-       0
-      ],
-      "c": "#eeeeee"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.26,
-       0.2,
-       0.2
-      ],
-      "p": [
-       0.4,
-       0.85,
-       0.05
-      ],
-      "r": [
-       0,
-       25,
-       0
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       -0.4,
-       0.79,
-       0.1
-      ],
-      "r": [
-       90,
-       0,
-       40
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       -0.23,
-       1.07,
-       0
-      ],
-      "r": [
-       0,
-       0,
-       -20
-      ],
-      "c": "#a67c45"
-     }
-    ]
-   },
-   "lem": {
-    "nama": "lem perekat",
-    "kata": [
-     "lem",
-     "lemnya",
-     "lem perekat"
-    ],
-    "skala": "kecil",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "cylinder",
-      "d": [
-       0.05,
-       0.05,
-       0.2
-      ],
-      "p": [
-       0,
-       0.1,
-       0
-      ],
-      "c": "#fafafa"
-     },
-     {
-      "s": "cylinder",
-      "d": [
-       0.052,
-       0.052,
-       0.07
-      ],
-      "p": [
-       0,
-       0.1,
-       0
-      ],
-      "c": "#1e88e5"
-     },
-     {
-      "s": "cone",
-      "d": [
-       0.035,
-       0.08
-      ],
-      "p": [
-       0,
-       0.24,
-       0
-      ],
-      "c": "#fb8c00"
-     }
-    ]
-   },
-   "potongan_kardus": {
-    "nama": "potongan kardus",
-    "kata": [
-     "potongan kardus",
-     "potongan"
-    ],
-    "skala": "kecil",
-    "gerak": "diam",
-    "posisi": "tanah",
-    "parts": [
-     {
-      "s": "box",
-      "d": [
-       0.3,
-       0.22,
-       0.02
-      ],
-      "p": [
-       0,
-       0.11,
-       0
-      ],
-      "c": "#c8a165"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.08,
-       0.24,
-       0.08
-      ],
-      "p": [
-       0.12,
-       0.2,
-       0.04
-      ],
-      "r": [
-       0,
-       0,
-       30
-      ],
-      "c": "#a67c45"
-     },
-     {
-      "s": "box",
-      "d": [
-       0.32,
-       0.03,
-       0.025
-      ],
-      "p": [
-       0,
-       0.12,
-       0.01
-      ],
-      "c": "#eeeeee"
-     }
-    ]
-   }
-  }
- },
- "beats": [
-  {
-   "narasi": "Arga tertunduk lesu di samping miniatur robotnya yang hancur berkeping-keping.",
-   "suasana": "sedih",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "crying",
-      "action": "sit",
-      "x": 0.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in",
-     "target": "arga"
+  "id": "20261208-1934-rahasia-tiga-kata-sakti-p1",
+  "series": "20261208-1934-rahasia-tiga-kata-sakti",
+  "format": "animasi",
+  "judul": "Rahasia Tiga Kata Sakti",
+  "genre": "Inspiratif",
+  "moral": "Kata maaf, tolong, dan terima kasih adalah kunci kesantunan yang mampu meruntuhkan ego dan mempererat persahabatan sejati.",
+  "format_konten": "inspiratif",
+  "topik_no": 112,
+  "topik": "Cerita edukasi sopan santun dan empati (pentingnya kata maaf, tolong, dan terima kasih)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa tak ada teman yang sudi membantunya?",
+  "konteks": "Arga menyadari betapa hancurnya persahabatan ketika kata tolong, maaf, dan terima kasih dilupakan.",
+  "pertanyaan_komentar": "Kapan terakhir kali kamu mengucapkan tiga kata ajaib ini kepada sahabatmu?",
+  "judul_youtube": "Ternyata Tiga Kata Ini Punya Kekuatan Ajaib!",
+  "thumb_teks": [
+    "TIGA KATA",
+    "PERUBAH NASIB"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "edukasi anak",
+    "sopan santun",
+    "tiga kata ajaib",
+    "kisah inspiratif",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "arga": {
+      "age": "child",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#d49b6a",
+      "shirt": "#ffffff",
+      "pants": "#b22222",
+      "hairColor": "#1a1a1a",
+      "outfit": "seragam_sd"
     },
-    "objects": [
-     {
-      "id": "robot_rusak",
-      "x": 1.5,
-      "z": 1.5
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Tak ada satu pun kawan yang sudi mendekat menolongnya. Semua ini berawal dari kesombongan Arga sendiri.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "sad",
-      "action": "look_around",
-      "x": 0.5
-     },
-     {
-      "id": "bimo",
-      "expression": "neutral",
-      "action": "stand",
-      "x": -1.8
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pan"
+    "bimo": {
+      "age": "child",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0a97a",
+      "shirt": "#ffffff",
+      "pants": "#b22222",
+      "glasses": true,
+      "hairColor": "#222222",
+      "outfit": "seragam_sd"
     },
-    "objects": [
-     {
-      "id": "robot_rusak",
-      "x": 1.5,
-      "z": 1.5
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Tadi pagi di kelas, Arga merebut lem perekat dari tangan Bimo dengan kasar.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "angry",
-      "action": "talk",
-      "x": 0.3,
-      "prop": "obj:lem"
-     },
-     {
-      "id": "bimo",
-      "expression": "surprised",
-      "action": "stand",
-      "x": -0.8
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly"
+    "burini": {
+      "age": "adult",
+      "gender": "female",
+      "hat": "kerudung",
+      "skin": "#c58f68",
+      "shirt": "#2e8b57",
+      "pants": "#4a7051",
+      "batik": true,
+      "hairColor": "#000000",
+      "outfit": "pedagang",
+      "skirt": true,
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "robot_kardus": {
+        "nama": "robot selesai dirakit",
+        "kata": [
+          "robot berdiri",
+          "robot kardus berdiri"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.3,
+              0.06,
+              0.7
+            ],
+            "p": [
+              0,
+              0.72,
+              0
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              -0.58,
+              0.36,
+              -0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              -0.58,
+              0.36,
+              0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              0.58,
+              0.36,
+              -0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              0.58,
+              0.36,
+              0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.18,
+              0.1
+            ],
+            "p": [
+              -0.08,
+              0.84,
+              0
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.18,
+              0.1
+            ],
+            "p": [
+              0.08,
+              0.84,
+              0
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.34,
+              0.3,
+              0.22
+            ],
+            "p": [
+              0,
+              1.08,
+              0
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.16,
+              0.1,
+              0.01
+            ],
+            "p": [
+              0,
+              1.1,
+              0.115
+            ],
+            "c": "#90a4ae"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.36,
+              0.04,
+              0.23
+            ],
+            "p": [
+              0,
+              0.99,
+              0
+            ],
+            "c": "#eeeeee"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.26,
+              0.2,
+              0.2
+            ],
+            "p": [
+              0,
+              1.33,
+              0
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.035
+            ],
+            "p": [
+              -0.06,
+              1.35,
+              0.105
+            ],
+            "c": "#4fc3f7",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.035
+            ],
+            "p": [
+              0.06,
+              1.35,
+              0.105
+            ],
+            "c": "#4fc3f7",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.12
+            ],
+            "p": [
+              0,
+              1.49,
+              0
+            ],
+            "c": "#757575"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0,
+              1.56,
+              0
+            ],
+            "c": "#e53935",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              -0.23,
+              1.07,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              -20
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              0.23,
+              1.07,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              20
+            ],
+            "c": "#a67c45"
+          }
+        ]
+      },
+      "robot_rusak": {
+        "nama": "robot kardus rusak",
+        "kata": [
+          "hancur",
+          "remuk",
+          "berantakan",
+          "berkeping-keping",
+          "patah",
+          "robot kardus kebanggaan",
+          "miniatur robotnya",
+          "robot kardus"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.3,
+              0.01,
+              0.8
+            ],
+            "p": [
+              0,
+              0.005,
+              0
+            ],
+            "c": "#d7c3a0"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.36,
+              0.12,
+              0.26
+            ],
+            "p": [
+              0.05,
+              0.07,
+              0
+            ],
+            "r": [
+              0,
+              30,
+              8
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.16,
+              0.02,
+              0.1
+            ],
+            "p": [
+              0.05,
+              0.135,
+              0.02
+            ],
+            "r": [
+              0,
+              30,
+              8
+            ],
+            "c": "#90a4ae"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.26,
+              0.2,
+              0.2
+            ],
+            "p": [
+              -0.42,
+              0.1,
+              0.18
+            ],
+            "r": [
+              20,
+              40,
+              25
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.035
+            ],
+            "p": [
+              -0.36,
+              0.14,
+              0.3
+            ],
+            "c": "#4fc3f7"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              0.45,
+              0.04,
+              0.22
+            ],
+            "r": [
+              90,
+              0,
+              30
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              -0.15,
+              0.04,
+              -0.28
+            ],
+            "r": [
+              90,
+              0,
+              -60
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.18,
+              0.1
+            ],
+            "p": [
+              0.38,
+              0.05,
+              -0.2
+            ],
+            "r": [
+              0,
+              0,
+              85
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.12
+            ],
+            "p": [
+              0.2,
+              0.02,
+              0.3
+            ],
+            "r": [
+              0,
+              0,
+              90
+            ],
+            "c": "#757575"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0.27,
+              0.03,
+              0.3
+            ],
+            "c": "#e53935"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.2,
+              0.01,
+              0.12
+            ],
+            "p": [
+              -0.5,
+              0.012,
+              -0.2
+            ],
+            "r": [
+              0,
+              20,
+              0
+            ],
+            "c": "#c8a165"
+          }
+        ]
+      },
+      "robot_setengah": {
+        "nama": "robot setengah jadi",
+        "kata": [
+          "merekatkan kembali",
+          "rangka"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.3,
+              0.06,
+              0.7
+            ],
+            "p": [
+              0,
+              0.72,
+              0
+            ],
+            "c": "#8d6e63"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              -0.58,
+              0.36,
+              -0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              -0.58,
+              0.36,
+              0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              0.58,
+              0.36,
+              -0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.72,
+              0.06
+            ],
+            "p": [
+              0.58,
+              0.36,
+              0.28
+            ],
+            "c": "#6d4c41"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.18,
+              0.1
+            ],
+            "p": [
+              -0.08,
+              0.84,
+              0
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.18,
+              0.1
+            ],
+            "p": [
+              0.08,
+              0.84,
+              0
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.34,
+              0.3,
+              0.22
+            ],
+            "p": [
+              0,
+              1.08,
+              0
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.16,
+              0.1,
+              0.01
+            ],
+            "p": [
+              0,
+              1.1,
+              0.115
+            ],
+            "c": "#90a4ae"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.36,
+              0.04,
+              0.23
+            ],
+            "p": [
+              0,
+              0.99,
+              0
+            ],
+            "c": "#eeeeee"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.26,
+              0.2,
+              0.2
+            ],
+            "p": [
+              0.4,
+              0.85,
+              0.05
+            ],
+            "r": [
+              0,
+              25,
+              0
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              -0.4,
+              0.79,
+              0.1
+            ],
+            "r": [
+              90,
+              0,
+              40
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              -0.23,
+              1.07,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              -20
+            ],
+            "c": "#a67c45"
+          }
+        ]
+      },
+      "lem": {
+        "nama": "lem perekat",
+        "kata": [
+          "lem",
+          "lemnya",
+          "lem perekat"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.2
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#fafafa"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.052,
+              0.052,
+              0.07
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#1e88e5"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.035,
+              0.08
+            ],
+            "p": [
+              0,
+              0.24,
+              0
+            ],
+            "c": "#fb8c00"
+          }
+        ]
+      },
+      "potongan_kardus": {
+        "nama": "potongan kardus",
+        "kata": [
+          "potongan kardus",
+          "potongan"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.22,
+              0.02
+            ],
+            "p": [
+              0,
+              0.11,
+              0
+            ],
+            "c": "#c8a165"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.24,
+              0.08
+            ],
+            "p": [
+              0.12,
+              0.2,
+              0.04
+            ],
+            "r": [
+              0,
+              0,
+              30
+            ],
+            "c": "#a67c45"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.32,
+              0.03,
+              0.025
+            ],
+            "p": [
+              0,
+              0.12,
+              0.01
+            ],
+            "c": "#eeeeee"
+          }
+        ]
+      }
     }
-   },
-   "dialog": {
-    "speaker": "arga",
-    "text": "Serahkan lemnya, punyaku jauh lebih penting sekarang!",
-    "gaya": ""
-   }
   },
-  {
-   "narasi": "Bimo mengalah pelan, menunduk sabar meski hatinya terluka oleh bentakan Arga.",
-   "suasana": "sedih",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bimo",
-      "expression": "sad",
-      "action": "talk",
-      "x": -0.8
-     },
-     {
-      "id": "arga",
-      "expression": "neutral",
-      "action": "work",
-      "x": 0.3,
-      "prop": "obj:lem"
-     }
-    ],
-    "camera": {
-     "shot": "close",
-     "move": "push_in",
-     "target": "bimo"
+  "beats": [
+    {
+      "narasi": "Arga tertunduk lesu di samping miniatur robotnya yang hancur berkeping-keping.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "crying",
+            "action": "sit",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        },
+        "objects": [
+          {
+            "id": "robot_rusak",
+            "x": 1.5,
+            "z": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tak ada satu pun kawan yang sudi mendekat menolongnya. Semua ini berawal dari kesombongan Arga sendiri.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "sad",
+            "action": "look_around",
+            "x": 0.5
+          },
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "stand",
+            "x": -1.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "robot_rusak",
+            "x": 1.5,
+            "z": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tadi pagi di kelas, Arga merebut lem perekat dari tangan Bimo dengan kasar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "angry",
+            "action": "talk",
+            "x": 0.3,
+            "prop": "obj:lem"
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Serahkan lemnya, punyaku jauh lebih penting sekarang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bimo mengalah pelan, menunduk sabar meski hatinya terluka oleh bentakan Arga.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "sad",
+            "action": "talk",
+            "x": -0.8
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "work",
+            "x": 0.3,
+            "prop": "obj:lem"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Biasakan bicara baik-baik, Arga, jangan asal merebut.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siang harinya di warung Bu Rini, Arga membanting uang koin begitu saja di etalase.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "nervous",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "burini",
+            "expression": "neutral",
+            "action": "work",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Rini tersenyum ramah, menyodorkan pesanan sambil menepuk lembut bahu bocah itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "burini",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.8
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "stand",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Rini berpesan bahwa setinggi apa pun kepintaran, adab tetaplah mahkota utama manusia.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "burini",
+            "expression": "calm",
+            "action": "talk",
+            "x": 0.8
+          },
+          {
+            "id": "arga",
+            "expression": "shy",
+            "action": "look_around",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Namun Arga mengabaikan nasihat itu dan berjalan pongah menyusuri jalanan gang desa.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "determined",
+            "action": "walk",
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Petaka tiba saat robot kardus kebanggaan Arga jatuh terinjak hingga remuk berantakan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "talk",
+            "x": 0.2,
+            "prop": "none"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "crane"
+        },
+        "objects": [
+          {
+            "id": "robot_rusak",
+            "x": 1.4,
+            "z": 1.5
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Gawat, waktu penilaian tinggal sepuluh menit lagi!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arga panik memandangi teman-temannya, namun mereka hanya membisu dan enggan menghiraukannya.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "look_around",
+            "x": 0.2
+          },
+          {
+            "id": "bimo",
+            "expression": "calm",
+            "action": "stand",
+            "x": -1.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "robot_rusak",
+            "x": 1.4,
+            "z": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sadar akan kekhilafannya, Arga menundukkan kepala dan melangkah menghampiri Bimo dengan gemetar.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "crying",
+            "action": "walk",
+            "x": -0.6,
+            "to_x": 3.4
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "arga"
+        },
+        "objects": [
+          {
+            "id": "robot_rusak",
+            "x": 1.6,
+            "z": 1.5
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Bimo, tolong bantu aku, dan maafkan semua kesalahanku.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mendengar ketulusan itu, senyum Bimo merekah dan ia segera meraih potongan kardus yang patah.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "talk",
+            "x": -1.2,
+            "prop": "obj:potongan_kardus"
+          },
+          {
+            "id": "arga",
+            "expression": "calm",
+            "action": "stand",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "robot_rusak",
+            "x": 0.6,
+            "z": 1.6
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Tentu, ayo kita rakit lagi sampai selesai bersama-sama.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Jari-jemari mereka bekerja gesit merekatkan kembali rangka robot dengan penuh kegembiraan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "laugh",
+            "action": "work",
+            "x": -1.2,
+            "z": 0.9
+          },
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "work",
+            "x": 0.6,
+            "z": 0.9
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:robot_setengah"
+        },
+        "objects": [
+          {
+            "id": "robot_setengah",
+            "x": -0.3,
+            "z": 1.7
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Saat robot berdiri kokoh, mata Arga berkaca-kaca menyadari betapa indahnya kebaikan hati.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.6,
+            "z": 0.9
+          },
+          {
+            "id": "bimo",
+            "expression": "laugh",
+            "action": "stand",
+            "x": -1.2,
+            "z": 0.9
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "robot_kardus",
+            "x": -0.3,
+            "z": 1.7
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Terima kasih banyak, Bimo, kamu sahabat yang sangat baik.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiga kata ajaib, maaf, tolong, dan terima kasih, sanggup meluluhkan keangkuhan serta merekatkan jiwa.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.6,
+            "z": 0.9
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "wave",
+            "x": -1.2,
+            "z": 0.9
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "robot_kardus",
+            "x": -0.3,
+            "z": 1.7
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Ingat pesan Mbah, hiasi lisanmu dengan santun, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "jump",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
     }
-   },
-   "dialog": {
-    "speaker": "bimo",
-    "text": "Biasakan bicara baik-baik, Arga, jangan asal merebut.",
-    "gaya": ""
-   }
-  },
-  {
-   "narasi": "Siang harinya di warung Bu Rini, Arga membanting uang koin begitu saja di etalase.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "warung",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "nervous",
-      "action": "stand",
-      "x": -0.5
-     },
-     {
-      "id": "burini",
-      "expression": "neutral",
-      "action": "work",
-      "x": 0.8
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "static"
+  ],
+  "state": "published",
+  "created": "2026-12-08T19:34:55+07:00",
+  "published": {
+    "youtube": {
+      "id": "wazfyTF366s",
+      "url": "https://youtube.com/shorts/wazfyTF366s",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
     }
-   }
   },
-  {
-   "narasi": "Bu Rini tersenyum ramah, menyodorkan pesanan sambil menepuk lembut bahu bocah itu.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "warung",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "burini",
-      "expression": "happy",
-      "action": "talk",
-      "x": 0.8
-     },
-     {
-      "id": "arga",
-      "expression": "neutral",
-      "action": "stand",
-      "x": -0.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly"
-    }
-   }
-  },
-  {
-   "narasi": "Bu Rini berpesan bahwa setinggi apa pun kepintaran, adab tetaplah mahkota utama manusia.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "warung",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "burini",
-      "expression": "calm",
-      "action": "talk",
-      "x": 0.8
-     },
-     {
-      "id": "arga",
-      "expression": "shy",
-      "action": "look_around",
-      "x": -0.5
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in"
-    }
-   }
-  },
-  {
-   "narasi": "Namun Arga mengabaikan nasihat itu dan berjalan pongah menyusuri jalanan gang desa.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "dense_village",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "determined",
-      "action": "walk",
-      "x": -1.5,
-      "to_x": 2.5
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "follow",
-     "target": "arga"
-    }
-   }
-  },
-  {
-   "narasi": "Petaka tiba saat robot kardus kebanggaan Arga jatuh terinjak hingga remuk berantakan.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "surprised",
-      "action": "talk",
-      "x": 0.2,
-      "prop": "none"
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "crane"
-    },
-    "objects": [
-     {
-      "id": "robot_rusak",
-      "x": 1.4,
-      "z": 1.5
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "arga",
-    "text": "Gawat, waktu penilaian tinggal sepuluh menit lagi!",
-    "gaya": ""
-   }
-  },
-  {
-   "narasi": "Arga panik memandangi teman-temannya, namun mereka hanya membisu dan enggan menghiraukannya.",
-   "suasana": "sedih",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "worried",
-      "action": "look_around",
-      "x": 0.2
-     },
-     {
-      "id": "bimo",
-      "expression": "calm",
-      "action": "stand",
-      "x": -1.6
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pan"
-    },
-    "objects": [
-     {
-      "id": "robot_rusak",
-      "x": 1.4,
-      "z": 1.5
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Sadar akan kekhilafannya, Arga menundukkan kepala dan melangkah menghampiri Bimo dengan gemetar.",
-   "suasana": "sedih",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "crying",
-      "action": "walk",
-      "x": -0.6,
-      "to_x": 3.4
-     },
-     {
-      "id": "bimo",
-      "expression": "surprised",
-      "action": "stand",
-      "x": -1.2
-     }
-    ],
-    "camera": {
-     "shot": "close",
-     "move": "push_in",
-     "target": "arga"
-    },
-    "objects": [
-     {
-      "id": "robot_rusak",
-      "x": 1.6,
-      "z": 1.5
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "arga",
-    "text": "Bimo, tolong bantu aku, dan maafkan semua kesalahanku.",
-    "gaya": ""
-   }
-  },
-  {
-   "narasi": "Mendengar ketulusan itu, senyum Bimo merekah dan ia segera meraih potongan kardus yang patah.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bimo",
-      "expression": "happy",
-      "action": "talk",
-      "x": -1.2,
-      "prop": "obj:potongan_kardus"
-     },
-     {
-      "id": "arga",
-      "expression": "calm",
-      "action": "stand",
-      "x": -0.6
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "dolly"
-    },
-    "objects": [
-     {
-      "id": "robot_rusak",
-      "x": 0.6,
-      "z": 1.6
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "bimo",
-    "text": "Tentu, ayo kita rakit lagi sampai selesai bersama-sama.",
-    "gaya": ""
-   }
-  },
-  {
-   "narasi": "Jari-jemari mereka bekerja gesit merekatkan kembali rangka robot dengan penuh kegembiraan.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bimo",
-      "expression": "laugh",
-      "action": "work",
-      "x": -1.2,
-      "z": 0.9
-     },
-     {
-      "id": "arga",
-      "expression": "happy",
-      "action": "work",
-      "x": 0.6,
-      "z": 0.9
-     }
-    ],
-    "camera": {
-     "shot": "insert",
-     "move": "push_in",
-     "target": "obj:robot_setengah"
-    },
-    "objects": [
-     {
-      "id": "robot_setengah",
-      "x": -0.3,
-      "z": 1.7
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Saat robot berdiri kokoh, mata Arga berkaca-kaca menyadari betapa indahnya kebaikan hati.",
-   "suasana": "lega",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "happy",
-      "action": "talk",
-      "x": 0.6,
-      "z": 0.9
-     },
-     {
-      "id": "bimo",
-      "expression": "laugh",
-      "action": "stand",
-      "x": -1.2,
-      "z": 0.9
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in"
-    },
-    "objects": [
-     {
-      "id": "robot_kardus",
-      "x": -0.3,
-      "z": 1.7
-     }
-    ]
-   },
-   "dialog": {
-    "speaker": "arga",
-    "text": "Terima kasih banyak, Bimo, kamu sahabat yang sangat baik.",
-    "gaya": ""
-   }
-  },
-  {
-   "narasi": "Tiga kata ajaib, maaf, tolong, dan terima kasih, sanggup meluluhkan keangkuhan serta merekatkan jiwa.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "happy",
-      "action": "wave",
-      "x": 0.6,
-      "z": 0.9
-     },
-     {
-      "id": "bimo",
-      "expression": "happy",
-      "action": "wave",
-      "x": -1.2,
-      "z": 0.9
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pull_out"
-    },
-    "objects": [
-     {
-      "id": "robot_kardus",
-      "x": -0.3,
-      "z": 1.7
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Ingat pesan Mbah, hiasi lisanmu dengan santun, subscribe Mbah Dongeng ya!",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "school",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "arga",
-      "expression": "laugh",
-      "action": "jump",
-      "x": -0.3
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "static"
-    }
-   }
-  }
- ],
- "state": "approved",
- "created": "2026-12-08T19:34:55+07:00",
- "published": {},
- "updated": "2026-12-08T20:24:35+07:00",
- "cek_naskah": [
-  "cocok"
- ],
- "duration": 113.9,
- "thumb_t": 67.5,
- "ready_at": "2026-12-08T20:24:35+07:00"
+  "updated": "2026-12-09T19:32:53+07:00",
+  "cek_naskah": [
+    "cocok"
+  ],
+  "duration": 113.9,
+  "thumb_t": 67.5,
+  "ready_at": "2026-12-08T20:24:35+07:00",
+  "errors": [
+    "facebook: Meta 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ax5YHRN9K3B2bXSk7WejqaR\"}}",
+    "facebook: Meta 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AmifEOy2-9CNFBE54EkVrEz\"}}"
+  ],
+  "published_day": "2026-12-09"
 }

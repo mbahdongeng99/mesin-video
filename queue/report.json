@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:31:46+07:00",
+  "updated": "2026-12-09T19:32:53+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -8,11 +8,6 @@
     "level": "aman"
   },
   "to_review": [],
-  "stock_ready": 2,
-  "recent_errors": [
-    {
-      "id": "20261208-1449-rahasia-lahar-dapur-gilang-p1",
-      "error": "of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AxecZkU-AZlHkoLECzfh-A6\"}}"
-    }
-  ]
+  "stock_ready": 0,
+  "recent_errors": []
 }
