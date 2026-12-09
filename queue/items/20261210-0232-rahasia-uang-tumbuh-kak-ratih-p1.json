@@ -1,0 +1,684 @@
+{
+  "id": "20261210-0232-rahasia-uang-tumbuh-kak-ratih-p1",
+  "series": "20261210-0232-rahasia-uang-tumbuh-kak-ratih",
+  "format": "animasi",
+  "judul": "Rahasia Uang Tumbuh Kak Ratih",
+  "genre": "Edukasi",
+  "moral": "Pahami instrumen dan risiko keuangan dengan bijak sebelum berinvestasi demi masa depan.",
+  "format_konten": "edukasi",
+  "topik_no": 82,
+  "topik": "Penjelasan dasar investasi (saham, reksa dana, emas, kripto)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa uang tabungan nilainya menyusut dimakan waktu?",
+  "konteks": "Mbak Ratih memberikan pemahaman dasar aneka instrumen investasi seperti emas, saham, reksa dana, dan kripto secara bijak.",
+  "pertanyaan_komentar": "Kalau kamu harus memilih belajar dulu, kamu Tim A Emas atau Tim B Saham?",
+  "judul_youtube": "Kenapa Uang Celengan Menyusut? Ternyata Ini Sebabnya!",
+  "thumb_teks": [
+    "UANG MENYUSUT?",
+    "RAHASIA INVESTASI!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "investasi pemula",
+    "belajar saham",
+    "reksa dana",
+    "tips keuangan",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "kevin": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#f3c59a",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "tambahan": []
+    },
+    "ratih": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#e5b88f",
+      "shirt": "#e67e22",
+      "pants": "#34495e",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "tambahan": []
+    },
+    "__objects": {
+      "grafik_kripto": {
+        "nama": "Papan Grafik Digital",
+        "kata": [
+          "grafik",
+          "kripto",
+          "layar"
+        ],
+        "skala": "sedang",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#2ecc71"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Uang celengan Kevin nilainya menyusut dimakan waktu?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kevin"
+        }
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Kenapa harga bakso naik tapi uang tabunganku mengecil, Mbak?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratih tersenyum memperlihatkan catatan belanja dapur yang kian melambung.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "ratih",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "buku",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Itu inflasi Kevin, makanya orang mulai belajar konsep dasar investasi.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kevin menggaruk kepala mendengar istilah keuangan yang sering terdengar di media.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "nervous",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kevin"
+        },
+        "objects": [
+          {
+            "id": "grafik_kripto"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Ada saham, reksa dana, emas, dan kripto, bedanya apa?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka berjalan santai menuju warung kelontong ramai di ujung jalan.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "none",
+            "x": -1.0,
+            "to_x": 3.0
+          },
+          {
+            "id": "kevin",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 20,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Bayangkan investasi seperti menaruh benih modal ke tempat yang berbuah.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratih mengeluarkan replika kepingan emas berkilau dari saku bajunya.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "kevin",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Emas adalah aset pelindung nilai, stabil melawan gerusan inflasi zaman.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kevin menimbang kepingan berkilau itu dengan rasa takjub dan penasaran.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "kevin"
+        }
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Berarti emas cocok menjaga nilai uang untuk jangka panjang, ya?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratih mengangguk lalu menunjuk ramainya toko makan di seberang.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "determined",
+            "action": "point",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.7
+          },
+          {
+            "id": "kevin",
+            "expression": "calm",
+            "action": "look_around",
+            "facing": 20,
+            "prop": "none",
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Kalau saham, kamu membeli porsi kepemilikan bisnis yang sedang beroperasi.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kevin memperhatikan kasir yang sibuk menerima pembayaran pelanggan secara riang.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 20,
+            "prop": "none",
+            "x": -0.7
+          },
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kevin"
+        }
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Berarti jika tokonya untung, kita mendapat pembagian keuntungan dividen?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratih mengingatkan potensi kerugian yang selalu berdampingan dengan potensi laba.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.7
+          },
+          {
+            "id": "kevin",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Betul, tapi bila bisnisnya merugi, nilai sahammu juga ikut turun!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka beralih ke halaman rindang sambil mengamati sekeranjang buah segar.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "prop": "keranjang",
+            "x": 0.6,
+            "carry_prop": true
+          },
+          {
+            "id": "kevin",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Kalau reksa dana, ibarat patungan membeli sekeranjang aneka ragam bibit.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kevin manggut-manggut membayangkan modal yang disebar ke berbagai tempat aman.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kevin"
+        }
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Dikelola manajer investasi berizin agar risiko kita tidak bertumpuk, kan?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratih menunjukkan grafik bergelombang tajam pada layar ponsel pintarnya.",
+      "suasana": "waspada",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "handphone",
+            "x": 0.7
+          },
+          {
+            "id": "kevin",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "ratih"
+        },
+        "objects": [
+          {
+            "id": "grafik_kripto"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Terakhir kripto, aset digital inovatif yang naik-turun harganya sangat liar.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kevin terbelalak menyaksikan garis grafik hijau mendadak anjlok merah pekat.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.7
+          },
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "kevin"
+        },
+        "objects": [
+          {
+            "id": "grafik_kripto"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Wah, lonjakan dan kejatuhannya ekstrem sekali, bikin jantung berdebar!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratih menepuk pundak adiknya mengingatkan bahaya tergiur kekayaan kilat.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratih",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "kevin",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "ratih"
+        }
+      },
+      "dialog": {
+        "speaker": "ratih",
+        "text": "Jangan ikut-ikutan tren, pahami risiko sebelum menaruh sepeser uang pun.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Menurut kamu, instrumen dasar mana yang paling cocok dipelajari pemula?",
+      "suasana": "interaktif",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "ratih",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kevin"
+        }
+      },
+      "dialog": {
+        "speaker": "kevin",
+        "text": "Kalau kamu harus memilih, kamu Tim A Emas atau Tim B Saham?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kenali profil risiko dan konsultasikan perencana keuangan terdaftar; besok Mbah bahas rahasia uang kuno, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kevin",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "ratih",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-10T02:32:33+07:00",
+  "published": {},
+  "updated": "2026-12-10T02:34:14+07:00",
+  "narator": {
+    "nama": "Gacrux",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
