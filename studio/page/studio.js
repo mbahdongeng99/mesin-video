@@ -991,8 +991,9 @@ function placeObjects(sh) {
     const veh = VEHICLES[d.model], ridden = (sh.characters || []).some(c => c.naik === o.id);
     const huge = ["bus", "truk", "pemadam", "kereta", "kapal", "pesawat", "roket", "helikopter"].includes(d.model);
     const sky = d.posisi === "langit" && sh.setting !== "space";   // moon, sun, planet, plane: up in the sky, far away
-    let x = o.x ?? (veh ? (ridden ? -0.5 : i % 2 ? 4 : -4) : big ? (i % 2 ? 5 : -5) : (i % 2 ? 2.4 : -2.4));
-    let z = o.z ?? (veh ? (ridden ? -0.3 : huge ? -9 : -3.5) : d.skala === "raksasa" ? -45 : big ? -6 : 0.2);
+    const room = sh.setting === "kelas";   // classroom: pupils sit at x 3-4, keep small objects in the open space up front
+    let x = o.x ?? (veh ? (ridden ? -0.5 : i % 2 ? 4 : -4) : big ? (i % 2 ? 5 : -5) : (i % 2 ? (room ? 1.6 : 2.4) : (room ? -1.6 : -2.4)));
+    let z = o.z ?? (veh ? (ridden ? -0.3 : huge ? -9 : -3.5) : d.skala === "raksasa" ? -45 : big ? -6 : room ? -0.6 : 0.2);
     let y = o.y ?? (d.gerak === "melayang" ? 1.2 : 0);
     if (sky && o.z == null) { z = veh ? -22 : -60; y = veh ? 10 : 22; x = o.x ?? (i % 2 ? 9 : -9); if (!veh) m.scale.setScalar(d.skala === "raksasa" ? 0.4 : 3); }
     m.position.set(x, y, z); m.rotation.y = (o.ry || 0) * Math.PI / 180;

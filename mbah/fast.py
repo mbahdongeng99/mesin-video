@@ -64,6 +64,31 @@ def prep(item_id):
     save_item(it)
 
 
+def restage(item_id):
+    """Visual-only re-render: keep the voice, subtitles and timing of an earlier prep (no new TTS, no quota),
+    and take the scenes (setting, characters, objects, camera) from the item as it is now."""
+    w = WORK / item_id
+    shots = json.loads((w / "shots.json").read_text())
+    it = get_item(item_id)
+    beats = it["beats"]
+    if len(beats) != len(shots):
+        raise SystemExit(f"Jumlah adegan berubah ({len(beats)} vs {len(shots)}): perlu render penuh dengan suara baru")
+    for s, b in zip(shots, beats):
+        keep = {k: s[k] for k in ("duration", "talk") if k in s}
+        talkers = {t["id"] for t in s.get("talk") or []}
+        s.clear(); s.update(json.loads(json.dumps(b["shot"]))); s.update(keep)
+        for sp in talkers:
+            if sp in it["cast"] and not any(c["id"] == sp for c in s.get("characters", [])):
+                s.setdefault("characters", []).append({"id": sp, "expression": "neutral", "action": "talk"})
+    (w / "shots.json").write_text(json.dumps(shots))
+    (w / "cast.json").write_text(json.dumps(it["cast"]))
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write(f"id={item_id}\n")
+    print("Adegan diperbarui tanpa suara baru:", item_id, len(shots), "adegan")
+
+
 def part(item_id, i, n):
     w = WORK / item_id
     meta = json.loads((w / "prep.json").read_text())
@@ -120,6 +145,8 @@ if __name__ == "__main__":
     cmd, item = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else "")
     if cmd == "prep":
         prep(item)
+    elif cmd == "restage":
+        restage(item)
     elif cmd == "part":
         part(item, int(sys.argv[3]), int(sys.argv[4]))
     else:
