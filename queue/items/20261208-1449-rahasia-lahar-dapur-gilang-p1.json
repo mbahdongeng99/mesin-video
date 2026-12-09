@@ -1150,9 +1150,14 @@
       "komentar": "ok",
       "thumbnail": "ok",
       "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "29918218621141253",
+      "url": "https://www.facebook.com/1411853605354264/videos/29918218621141253",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AchPpMoL6Lkp9g9tj3_6z_6\"}}"
     }
   },
-  "updated": "2026-12-09T19:32:47+07:00",
+  "updated": "2026-12-09T20:25:05+07:00",
   "cek_naskah": [
     "cocok"
   ],
@@ -1165,9 +1170,6 @@
   "thumb_label": "KOK BISA?",
   "thumb_t": 84.0,
   "ready_at": "2026-12-08T15:18:07+07:00",
-  "errors": [
-    "facebook: Meta 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AxecZkU-AZlHkoLECzfh-A6\"}}",
-    "facebook: Meta 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be granted before impersonating a\\n        user's page.\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AQOlBnKS4okkcwe7nVkzCph\"}}"
-  ],
+  "errors": [],
   "published_day": "2026-12-09"
 }
