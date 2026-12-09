@@ -1,550 +1,551 @@
 {
- "id": "20261209-2019-kuis-maut-bu-guru-ani-p1",
- "series": "20261209-2019-kuis-maut-bu-guru-ani",
- "format": "animasi",
- "judul": "Kuis Maut Bu Guru Ani",
- "genre": "Komedi Sekolah",
- "moral": "Ketidaktahuan bukanlah akhir, melainkan awal untuk terus belajar dan mengenali dunia dengan gembira.",
- "format_konten": "lucu",
- "topik_no": 123,
- "topik": "Tebak-tebakan kata atau kuis pengetahuan umum ringan",
- "part": 1,
- "parts": 1,
- "hook": "Bima salah sebut nama planet bikin seisi kelas tertawa ngakak!",
- "konteks": "Kejadian kocak saat kuis pengetahuan umum mendadak di kelas SMP.",
- "pertanyaan_komentar": "Tim siapa kamu: Bima yang ngasal atau Siti yang cerdas? Jawab A atau B!",
- "judul_youtube": "Kuis Pengetahuan Umum Paling Kocak di Sekolah!",
- "thumb_teks": [
-  "JAWABAN BODOH",
-  "BIMA BIKIN NGAKAK"
- ],
- "thumb_label": "KOK BISA?",
- "tags": [
-  "kuis",
-  "sekolah",
-  "lucu",
-  "mbah dongeng"
- ],
- "cast": {
-  "bima": {
-   "age": "teen",
-   "gender": "male",
-   "hair": "spiky",
-   "skin": "#e2b38a",
-   "shirt": "#224488",
-   "pants": "#333333",
-   "hairColor": "#111111",
-   "outfit": "seragam_smp"
-  },
-  "siti": {
-   "age": "teen",
-   "gender": "female",
-   "hair": "ponytail",
-   "skin": "#f1c27d",
-   "shirt": "#ffffff",
-   "pants": "#cc2222",
-   "glasses": true,
-   "hairColor": "#2d1606",
-   "outfit": "seragam_smp",
-   "skirt": true
-  },
-  "bu_ani": {
-   "age": "adult",
-   "gender": "female",
-   "hair": "bun",
-   "skin": "#d4a373",
-   "shirt": "#2d6a4f",
-   "pants": "#1b4332",
-   "batik": true,
-   "glasses": true,
-   "hairColor": "#333333",
-   "outfit": "guru",
-   "skirt": true
-  },
-  "__objects": {
-   "globe_dunia": {
-    "nama": "Globe Dunia",
-    "kata": [
-     "globe",
-     "bumi",
-     "bola dunia"
-    ],
-    "skala": "kecil",
-    "gerak": "putar",
-    "posisi": "tanah",
-    "model": "globe"
-   }
-  }
- },
- "beats": [
-  {
-   "narasi": "Bima berdiri kaku menatap papan tulis saat Bu Ani memberikan pertanyaan kuis yang sangat sulit.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "surprised",
-      "action": "stand",
-      "facing": 0,
-      "x": 0
-     },
-     {
-      "id": "bu_ani",
-      "expression": "neutral",
-      "action": "stand",
-      "facing": 30,
-      "x": 1
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in",
-     "target": "bima"
-    }
-   },
-   "dialog": {
-    "speaker": "bu_ani",
-    "text": "Sebutkan nama planet terbesar di tata surya kita!",
-    "gaya": "tegas"
-   }
-  },
-  {
-   "narasi": "Keringat dingin bercucuran di dahi Bima karena ia sama sekali tidak belajar semalam.",
-   "suasana": "gugup",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "nervous",
-      "action": "look_around",
-      "facing": 0,
-      "x": 0
-     }
-    ],
-    "camera": {
-     "shot": "close",
-     "move": "static",
-     "target": "bima"
-    }
-   },
-   "dialog": {
-    "speaker": "bima",
-    "text": "Aduh, apa ya jawabannya, rumit sekali.",
-    "gaya": "gugup"
-   }
-  },
-  {
-   "narasi": "Siti melirik dari bangku sebelah sambil memberi isyarat kecil, berbisik agar Bima mengingat pelajaran minggu lalu.",
-   "suasana": "penasaran",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "siti",
-      "expression": "happy",
-      "action": "sit",
-      "facing": -30,
-      "x": -1
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "pan",
-     "target": "siti"
-    }
-   }
-  },
-  {
-   "narasi": "Bima mencoba mengingat namun otaknya terasa buntu total tanpa petunjuk apapun.",
-   "suasana": "bingung",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "worried",
-      "action": "stand",
-      "facing": 0,
-      "x": 0
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "static",
-     "target": "bima"
-    }
-   },
-   "dialog": {
-    "speaker": "bima",
-    "text": "Pikiranku kosong melompong sekarang ini.",
-    "gaya": "bingung"
-   }
-  },
-  {
-   "narasi": "Waktu terus berjalan cepat dan Bu Ani mulai mengetukkan penggaris kayunya ke meja.",
-   "suasana": "tegang",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bu_ani",
-      "expression": "neutral",
-      "action": "walk",
-      "facing": 30,
-      "x": 1,
-      "to_x": 5
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "dolly"
-    }
-   },
-   "dialog": {
-    "speaker": "bu_ani",
-    "text": "Waktu kamu tinggal lima detik lagi, Bima!",
-    "gaya": "tegas"
-   }
-  },
-  {
-   "narasi": "Karena panik luar biasa, Bima akhirnya asal menebak tanpa memikirkan akibatnya.",
-   "suasana": "kocak",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "laugh",
-      "action": "jump",
-      "facing": 0,
-      "x": 0
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in",
-     "target": "bima"
-    }
-   },
-   "dialog": {
-    "speaker": "bima",
-    "text": "Jawabannya adalah planet bakso bakar!",
-    "gaya": "semangat"
-   }
-  },
-  {
-   "narasi": "Seluruh kelas seketika meledak dalam tawa riuh mendengar jawaban nyeleneh itu. Mana ada planet bakso di tata surya!",
-   "suasana": "ceria",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "siti",
-      "expression": "laugh",
-      "action": "stand",
-      "facing": -30,
-      "x": -1
-     },
-     {
-      "id": "bu_ani",
-      "expression": "laugh",
-      "action": "stand",
-      "facing": 30,
-      "x": 1
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "orbit"
-    }
-   }
-  },
-  {
-   "narasi": "Bu Ani menggelengkan kepala sambil tersenyum geli menghadapi tingkah konyol muridnya.",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bu_ani",
-      "expression": "happy",
-      "action": "talk",
-      "facing": 30,
-      "x": 1
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "static",
-     "target": "bu_ani"
-    }
-   },
-   "dialog": {
-    "speaker": "bu_ani",
-    "text": "Jawaban yang kreatif tapi sangat keliru, Bima.",
-    "gaya": "ramah"
-   }
-  },
-  {
-   "narasi": "Siti mengangkat tangan dengan penuh percaya diri, menawarkan diri untuk membantu Bima menjawab kuis itu.",
-   "suasana": "semangat",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "siti",
-      "expression": "happy",
-      "action": "point",
-      "facing": 0,
-      "x": -1
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in",
-     "target": "siti"
-    }
-   }
-  },
-  {
-   "narasi": "Siti berjalan mendekati globe di depan kelas dengan senyum cerah, lalu menjawab bahwa planet terbesar di tata surya adalah Jupiter.",
-   "suasana": "tenang",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "siti",
-      "expression": "happy",
-      "action": "walk",
-      "facing": 0,
-      "to_x": 0,
-      "x": -0.9
-     }
-    ],
-    "camera": {
-     "shot": "insert",
-     "move": "push_in",
-     "target": "obj:globe_dunia"
+  "id": "20261209-2019-kuis-maut-bu-guru-ani-p1",
+  "series": "20261209-2019-kuis-maut-bu-guru-ani",
+  "format": "animasi",
+  "judul": "Kuis Maut Bu Guru Ani",
+  "genre": "Komedi Sekolah",
+  "moral": "Ketidaktahuan bukanlah akhir, melainkan awal untuk terus belajar dan mengenali dunia dengan gembira.",
+  "format_konten": "lucu",
+  "topik_no": 123,
+  "topik": "Tebak-tebakan kata atau kuis pengetahuan umum ringan",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bima salah sebut nama planet bikin seisi kelas tertawa ngakak!",
+  "konteks": "Kejadian kocak saat kuis pengetahuan umum mendadak di kelas SMP.",
+  "pertanyaan_komentar": "Tim siapa kamu: Bima yang ngasal atau Siti yang cerdas? Jawab A atau B!",
+  "judul_youtube": "Kuis Pengetahuan Umum Paling Kocak di Sekolah!",
+  "thumb_teks": [
+    "JAWABAN BODOH",
+    "BIMA BIKIN NGAKAK"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "kuis",
+    "sekolah",
+    "lucu",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bima": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#224488",
+      "pants": "#333333",
+      "hairColor": "#111111",
+      "outfit": "seragam_smp"
     },
-    "objects": [
-     {
-      "id": "globe_dunia",
-      "x": 0.6,
-      "z": -0.4
-     }
-    ]
-   }
-  },
-  {
-   "narasi": "Bu Ani mengangguk puas mendengar jawaban tepat yang diberikan oleh Siti si juara kelas.",
-   "suasana": "bangga",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bu_ani",
-      "expression": "happy",
-      "action": "stand",
-      "facing": 30,
-      "x": 1
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "static",
-     "target": "bu_ani"
+    "siti": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f1c27d",
+      "shirt": "#ffffff",
+      "pants": "#cc2222",
+      "glasses": true,
+      "hairColor": "#2d1606",
+      "outfit": "seragam_smp",
+      "skirt": true
+    },
+    "bu_ani": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#d4a373",
+      "shirt": "#2d6a4f",
+      "pants": "#1b4332",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#333333",
+      "outfit": "guru",
+      "skirt": true
+    },
+    "__objects": {
+      "globe_dunia": {
+        "nama": "Globe Dunia",
+        "kata": [
+          "globe",
+          "bumi",
+          "bola dunia"
+        ],
+        "skala": "kecil",
+        "gerak": "putar",
+        "posisi": "tanah",
+        "model": "globe"
+      }
     }
-   },
-   "dialog": {
-    "speaker": "bu_ani",
-    "text": "Tepat sekali, jawaban Siti sangat benar.",
-    "gaya": "pujian"
-   }
   },
-  {
-   "narasi": "Bima menghela napas lega sambil menggaruk kepalanya yang tidak gatal sama sekali.",
-   "suasana": "lega",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "neutral",
-      "action": "stand",
-      "facing": 0,
-      "x": 0
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "static",
-     "target": "bima"
+  "beats": [
+    {
+      "narasi": "Bima berdiri kaku menatap papan tulis saat Bu Ani memberikan pertanyaan kuis yang sangat sulit.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "bu_ani",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_ani",
+        "text": "Sebutkan nama planet terbesar di tata surya kita!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Keringat dingin bercucuran di dahi Bima karena ia sama sekali tidak belajar semalam.",
+      "suasana": "gugup",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Aduh, apa ya jawabannya, rumit sekali.",
+        "gaya": "gugup"
+      }
+    },
+    {
+      "narasi": "Siti melirik dari bangku sebelah sambil memberi isyarat kecil, berbisik agar Bima mengingat pelajaran minggu lalu.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -30,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "siti"
+        }
+      }
+    },
+    {
+      "narasi": "Bima mencoba mengingat namun otaknya terasa buntu total tanpa petunjuk apapun.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Pikiranku kosong melompong sekarang ini.",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Waktu terus berjalan cepat dan Bu Ani mulai mengetukkan penggaris kayunya ke meja.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bu_ani",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 30,
+            "x": 1,
+            "to_x": 5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_ani",
+        "text": "Waktu kamu tinggal lima detik lagi, Bima!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Karena panik luar biasa, Bima akhirnya asal menebak tanpa memikirkan akibatnya.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Jawabannya adalah planet bakso bakar!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Seluruh kelas seketika meledak dalam tawa riuh mendengar jawaban nyeleneh itu. Mana ada planet bakso di tata surya!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": -30,
+            "x": -1
+          },
+          {
+            "id": "bu_ani",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "orbit"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Ani menggelengkan kepala sambil tersenyum geli menghadapi tingkah konyol muridnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bu_ani",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bu_ani"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_ani",
+        "text": "Jawaban yang kreatif tapi sangat keliru, Bima.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Siti mengangkat tangan dengan penuh percaya diri, menawarkan diri untuk membantu Bima menjawab kuis itu.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "point",
+            "facing": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "siti"
+        }
+      }
+    },
+    {
+      "narasi": "Siti berjalan mendekati globe di depan kelas dengan senyum cerah, lalu menjawab bahwa planet terbesar di tata surya adalah Jupiter.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 0,
+            "x": -0.9
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:globe_dunia"
+        },
+        "objects": [
+          {
+            "id": "globe_dunia",
+            "x": 0.6,
+            "z": -0.4
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Bu Ani mengangguk puas mendengar jawaban tepat yang diberikan oleh Siti si juara kelas.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bu_ani",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bu_ani"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_ani",
+        "text": "Tepat sekali, jawaban Siti sangat benar.",
+        "gaya": "pujian"
+      }
+    },
+    {
+      "narasi": "Bima menghela napas lega sambil menggaruk kepalanya yang tidak gatal sama sekali.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Untung saja Siti tahu jawabannya.",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Suasana kelas kembali riuh dengan tawa hangat setelah insiden kuis yang menegangkan itu.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Besok aku harus sarapan ilmu pengetahuan.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Bel tanda istirahat berbunyi nyaring menandakan pelajaran kuis hari ini telah usai.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bu_ani",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 2,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_ani",
+        "text": "Baik anak-anak, pelajaran kita cukupkan sampai sini.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Menurut kamu, apa planet favorit Bima selain planet bakso bakar tadi?",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bima"
+        }
+      },
+      "dialog": {
+        "speaker": "bima",
+        "text": "Tulis jawabanmu di kolom komentar ya!",
+        "gaya": "santai"
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng punya cerita lucu tentang sekolah lagi, subscribe biar nggak ketinggalan ya! Sampai jumpa di cerita seru berikutnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bima",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
     }
-   },
-   "dialog": {
-    "speaker": "bima",
-    "text": "Untung saja Siti tahu jawabannya.",
-    "gaya": "lega"
-   }
+  ],
+  "state": "approved",
+  "created": "2026-12-09T20:19:45+07:00",
+  "published": {},
+  "updated": "2026-12-09T21:39:59+07:00",
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
   },
-  {
-   "narasi": "Suasana kelas kembali riuh dengan tawa hangat setelah insiden kuis yang menegangkan itu.",
-   "suasana": "ceria",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "happy",
-      "action": "stand",
-      "facing": 0,
-      "x": 0
-     },
-     {
-      "id": "siti",
-      "expression": "happy",
-      "action": "stand",
-      "facing": 0,
-      "x": -1
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pan"
-    }
-   },
-   "dialog": {
-    "speaker": "bima",
-    "text": "Besok aku harus sarapan ilmu pengetahuan.",
-    "gaya": "senang"
-   }
-  },
-  {
-   "narasi": "Bel tanda istirahat berbunyi nyaring menandakan pelajaran kuis hari ini telah usai.",
-   "suasana": "lega",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bu_ani",
-      "expression": "happy",
-      "action": "walk",
-      "facing": 30,
-      "to_x": 2,
-      "x": 1
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "dolly"
-    }
-   },
-   "dialog": {
-    "speaker": "bu_ani",
-    "text": "Baik anak-anak, pelajaran kita cukupkan sampai sini.",
-    "gaya": "ramah"
-   }
-  },
-  {
-   "narasi": "Menurut kamu, apa planet favorit Bima selain planet bakso bakar tadi?",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "happy",
-      "action": "wave",
-      "facing": 0,
-      "x": 0
-     }
-    ],
-    "camera": {
-     "shot": "medium",
-     "move": "push_in",
-     "target": "bima"
-    }
-   },
-   "dialog": {
-    "speaker": "bima",
-    "text": "Tulis jawabanmu di kolom komentar ya!",
-    "gaya": "santai"
-   }
-  },
-  {
-   "narasi": "Besok Mbah Dongeng punya cerita lucu tentang sekolah lagi, subscribe biar nggak ketinggalan ya! Sampai jumpa di cerita seru berikutnya!",
-   "suasana": "hangat",
-   "shot": {
-    "setting": "kelas",
-    "time": "day",
-    "weather": "clear",
-    "characters": [
-     {
-      "id": "bima",
-      "expression": "happy",
-      "action": "stand",
-      "facing": 0,
-      "x": 0
-     },
-     {
-      "id": "siti",
-      "expression": "happy",
-      "action": "stand",
-      "facing": 0,
-      "x": -1
-     }
-    ],
-    "camera": {
-     "shot": "wide",
-     "move": "pull_out"
-    }
-   }
-  }
- ],
- "state": "approved",
- "created": "2026-12-09T20:19:45+07:00",
- "published": {},
- "updated": "2026-12-09T21:09:12+07:00",
- "narator": {
-  "nama": "Charon",
-  "jenis": "laki-laki"
- },
- "cek_naskah": [
-  "cocok"
- ],
- "duration": 128.0,
- "ready_at": "2026-12-09T21:09:12+07:00"
+  "cek_naskah": [
+    "cocok"
+  ],
+  "duration": 128.0,
+  "ready_at": "2026-12-09T21:39:59+07:00",
+  "thumb_t": 4.07
 }
