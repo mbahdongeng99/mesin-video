@@ -351,7 +351,7 @@ def write_story(cfg) -> list[dict]:
     fmt = topic["format"] if topic and topic["format"] in FORMATS else pick_format([i.get("format_konten", "inspiratif") for i in done])
     print("Format konten:", fmt, "| topik:", topic and topic["topik"])
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
-    extra = ""
+    extra, best = "", None
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
         try:
             data = _gen(cfg, prompt(recent, fmt, topic) + extra, SCHEMA)
@@ -369,11 +369,19 @@ def write_story(cfg) -> list[dict]:
             break
         got = [(len(p.get("beats") or []), spoken_words(p.get("beats"))) for p in parts]
         print("Naskah terlalu pendek, ulang:", got)
+        if parts and all(len(p.get("beats") or []) >= min_beats for p in parts):
+            short = min(w for _, w in got)
+            if best is None or short > best[0]:
+                best = (short, data)
         extra = (f"\n\nPERHATIAN: naskah sebelumnya terlalu pendek ({', '.join(f'{b} beat, {w} kata' for b, w in got) or 'kosong'}). "
                  f"Tulis ulang LENGKAP: tiap part 16-18 beat dan 290-320 kata narasi + dialog, tiap narasi 12-20 kata. "
                  f"Kembangkan cerita: tambah adegan, detail, dan dialog; jangan dipadatkan.")
-    else:
-        raise RuntimeError("Naskah selalu terlalu pendek")
+    else:   # three tries: keep the longest one if it still makes about 2 minutes (the backup model writes a bit short)
+        if best and best[0] >= min_words(cfg) * 0.93:
+            print("Pakai naskah terpanjang:", best[0], "kata")
+            data = best[1]
+        else:
+            raise RuntimeError("Naskah selalu terlalu pendek")
     spend(0.01 * cfg.get("price_factor", 1.0), f"naskah {data['judul']}")
     cast = {}
     for c in data["cast"]:
