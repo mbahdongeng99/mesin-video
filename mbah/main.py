@@ -279,7 +279,7 @@ def publish_slot():
     for day in (now.date() - dt.timedelta(days=1), now.date()):
         for h, m in SLOTS_UTC:
             t = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc)
-            if t - dt.timedelta(minutes=75) <= now <= t + dt.timedelta(hours=5):
+            if t - dt.timedelta(minutes=135) <= now <= t + dt.timedelta(hours=5):
                 cands.append(t)
     if not cands:
         print("Tidak ada slot dekat sekarang.")

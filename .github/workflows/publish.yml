@@ -3,6 +3,8 @@ on:
   schedule:
     # GitHub cron can start an hour late: start early, the job waits until exactly 11:15 / 19:15 WIB.
     # Later crons are backups; a slot is never posted twice (queue/slots.json).
+    - cron: "5 2,10 * * *"     # GitHub ran crons 1-1.5 h late on 9 Dec: start earlier, the job waits for the slot
+    - cron: "35 2,10 * * *"
     - cron: "5 3,11 * * *"
     - cron: "35 3,11 * * *"
     - cron: "0 4,12 * * *"
@@ -20,7 +22,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
