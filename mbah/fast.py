@@ -72,14 +72,16 @@ STRONG = {"surprised": 3, "crying": 3, "laugh": 3, "angry": 2, "nervous": 2, "wo
 
 
 def _thumb_time(shots) -> float:
-    """Thumbnail frame: the medium/close shot in the first 70% with the strongest facial expression."""
+    """Thumbnail frame: a medium/close shot in the first 85% with a strong facial expression, and above all
+    one that shows the story's own object (the volcano erupting, the robot), which is what makes people tap."""
     t, best, when = 0.0, -1, 1.2
     total = sum(s.get("duration", 0) for s in shots) or 1
     for s in shots:
         d = s.get("duration", 0)
         kind = (s.get("camera") or {}).get("shot", "wide")
-        if t < total * 0.7 and kind in ("medium", "close", "extreme_close") and s.get("characters"):
-            score = max(STRONG.get(c.get("expression"), 0) for c in s["characters"]) * 2 + (kind != "medium")
+        if t < total * 0.85 and kind in ("medium", "close", "extreme_close") and s.get("characters"):
+            obj = bool(s.get("objects")) or any(str(c.get("prop", "")).startswith("obj:") for c in s["characters"])
+            score = max(STRONG.get(c.get("expression"), 0) for c in s["characters"]) * 2 + (kind != "medium") + 5 * obj
             if score > best:
                 best, when = score, t + d * 0.45
         t += d

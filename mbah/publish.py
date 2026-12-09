@@ -60,14 +60,36 @@ def youtube(cfg, item, video: Path, thumb: Path | None = None) -> dict:
     except Exception as e:  # noqa: BLE001
         out["komentar"] = str(e)[:300]
     if thumb and Path(thumb).exists():    # custom thumbnail (needs a verified channel; a refusal must not fail the post)
-        try:
-            t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={v['id']}",
-                              headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
-                              data=Path(thumb).read_bytes(), timeout=120)
-            out["thumbnail"] = "ok" if t.ok else f"{t.status_code}: {t.text[:300]}"
-        except Exception as e:  # noqa: BLE001
-            out["thumbnail"] = str(e)[:300]
+        # set it once YouTube has finished processing: set earlier, the Short kept its own frame (Gunung Meletus, 9 Dec)
+        _wait_processed(token, v["id"])
+        out["thumbnail"] = _set_thumb(token, v["id"], thumb)
     return out
+
+
+def _wait_processed(token, vid, limit=600):
+    t0 = time.time()
+    while time.time() - t0 < limit:
+        try:
+            r = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status,processingDetails", "id": vid},
+                             headers={"Authorization": f"Bearer {token}"}, timeout=60).json()
+            it = (r.get("items") or [{}])[0]
+            if it.get("status", {}).get("uploadStatus") == "processed" or \
+                    it.get("processingDetails", {}).get("processingStatus") in ("succeeded", "failed", "terminated"):
+                return True
+        except Exception:  # noqa: BLE001
+            pass
+        time.sleep(20)
+    return False
+
+
+def _set_thumb(token, vid, thumb) -> str:
+    try:
+        t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
+                          data=Path(thumb).read_bytes(), timeout=120)
+        return "ok" if t.ok else f"{t.status_code}: {t.text[:300]}"
+    except Exception as e:  # noqa: BLE001
+        return str(e)[:300]
 
 
 # ---------------------------------------------------------------- Meta helpers
@@ -208,10 +230,7 @@ def thumbnail_existing(item, thumb) -> str:
     yt = (item.get("published") or {}).get("youtube") or {}
     if not yt.get("id"):
         return "belum tayang di YouTube"
-    t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={yt['id']}",
-                      headers={"Authorization": f"Bearer {_yt_token()}", "Content-Type": "image/jpeg"},
-                      data=Path(thumb).read_bytes(), timeout=120)
-    return "ok" if t.ok else f"{t.status_code}: {t.text[:300]}"
+    return _set_thumb(_yt_token(), yt["id"], thumb)
 
 
 def comment_existing(item) -> dict:

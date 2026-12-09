@@ -210,6 +210,18 @@ def susul(ids=None, reset=False):
             continue
         if not ids and it.get("published_day", "") < (dt_date_minus(today, 2)):
             continue
+        yt = it["published"].get("youtube") or {}
+        if not ids and yt.get("id") and not yt.get("thumbnail_ulang"):
+            # set the thumbnail a second time hours later: YouTube sometimes keeps its own frame on a fresh Short
+            try:
+                from . import kemasan
+                video = _download(it)
+                th = kemasan.thumbnail(it, video, video.parent / "thumb.jpg", video.parent / "thumb_frame.png")
+                yt["thumbnail_ulang"] = publish.thumbnail_existing(it, th)
+                print("Thumbnail ulang", it["id"], yt["thumbnail_ulang"])
+                save_item(it)
+            except Exception as e:  # noqa: BLE001
+                print("Thumbnail ulang gagal:", e)
         missing = [n for n in cfg["platforms"] if not it["published"].get(n, {}).get("url")
                    and (reset or not it["published"].get(n, {}).get("gagal"))]
         if not missing:

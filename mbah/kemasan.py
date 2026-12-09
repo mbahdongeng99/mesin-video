@@ -45,7 +45,7 @@ def overlay(item, W=1080, H=1920, label=True, label_y=None) -> Image.Image:
     if label and lab:
         big = label_y is not None                      # on the thumbnail the label also hides the subtitle band
         f = _font(104 if big else 78)
-        w = max(d.textlength(lab, font=f), W * 0.62 if big else 0)
+        w = max(d.textlength(lab, font=f), W * 0.84 if big else 0)   # thumbnail: wide enough to hide the whole subtitle line
         h = 160 if big else 124
         x0, y0 = (W - w) / 2 - 44, (label_y if big else y + 26)
         d.rounded_rectangle([x0, y0, x0 + w + 88, y0 + h], radius=30, fill=RED, outline=WHITE, width=9)
