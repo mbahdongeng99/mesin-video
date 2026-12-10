@@ -1,0 +1,533 @@
+{
+  "id": "20261210-2119-kenapa-pikiran-bisa-sangat-lel-p1",
+  "series": "20261210-2119-kenapa-pikiran-bisa-sangat-lel",
+  "format": "animasi",
+  "judul": "Kenapa Pikiran Bisa Sangat Lelah?",
+  "genre": "Edukasi",
+  "moral": "Kesehatan mental sama pentingnya dengan kesehatan fisik, jangan ragu untuk beristirahat dan mencari bantuan ahli.",
+  "format_konten": "edukasi",
+  "topik_no": 63,
+  "topik": "Penjelasan gangguan kesehatan mental",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa badan tidak lari tapi rasanya lelah sekali?",
+  "konteks": "Arya merasa sangat lelah secara mental meski hanya duduk belajar di kamar.",
+  "pertanyaan_komentar": "Pernahkah kamu merasakannya? Jawab A: Sering atau B: Jarang!",
+  "judul_youtube": "Kenapa Pikiran Bisa Sangat Lelah? Ini Jawabannya!",
+  "thumb_teks": [
+    "PIKIRAN",
+    "LELAH"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "kesehatan mental",
+    "psikologi",
+    "edukasi",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "arya": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f5d0b1",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_smp"
+    },
+    "dr_maya": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#e2b38a",
+      "shirt": "#ffffff",
+      "pants": "#1abc9c",
+      "hairColor": "#333333",
+      "outfit": "dokter"
+    },
+    "__objects": {
+      "otak_mini": {
+        "nama": "Model Otak Manusia",
+        "kata": [
+          "otak",
+          "pikiran"
+        ],
+        "skala": "kecil",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.3
+            ],
+            "c": "#ff9ff3",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.25
+            ],
+            "c": "#f368e0",
+            "p": [
+              0.1,
+              0.1,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Arya terduduk lemas di meja belajarnya, menatap buku kosong dengan napas tersengal tanpa sebab jelas.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "prop": "buku"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Padahal Arya seharian hanya duduk di kamar membaca, tapi kepalanya terasa berat seperti membawa beban batu.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "prop": "obj:otak_mini"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Ibu melihat kondisi Arya yang pucat lalu membawanya pergi ke klinik terdekat untuk menemui Dokter Arya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "nervous",
+            "action": "walk",
+            "facing": 30,
+            "x": -1.0000000000000003e-15,
+            "to_x": 3.999999999999999
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Mereka tiba di ruang praktik Dokter Arya yang berlokasi di dekat pemukiman padat penduduk kota.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          },
+          {
+            "id": "dr_maya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Dokter Arya menyambut mereka dengan senyuman ramah dan langsung memeriksa keadaan Arya dengan teliti.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 1.0
+          },
+          {
+            "id": "arya",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "dr_maya",
+        "text": "Ada apa, Nak? Kenapa wajahmu tampak sangat lelah?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arya menceritakan semua keluh kesahnya kepada Dokter Arya tentang pikiran yang terus berputar tanpa henti.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "sad",
+            "action": "work",
+            "facing": 0,
+            "x": -1.0000000000000003e-15,
+            "prop": "obj:otak_mini"
+          },
+          {
+            "id": "dr_maya",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "arya",
+        "text": "Dok, kepalaku pusing dan lelah sekali padahal tidak bekerja berat.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dokter Arya mengangguk paham lalu mengambil model kecil bentuk otak manusia di atas meja.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "calm",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:otak_mini"
+        },
+        "objects": [
+          {
+            "id": "otak_mini"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dokter Arya menjelaskan bahwa pikiran manusia bekerja keras mengolah informasi setiap detik sepanjang hari.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "happy",
+            "action": "work",
+            "facing": 0,
+            "x": 1.0
+          },
+          {
+            "id": "arya",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "otak_mini"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dr_maya",
+        "text": "Otak kita terus berpikir meskipun raga sedang beristirahat.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kecemasan berlebih dan terlalu lama menatap layar gawai membuat energi mental terkuras habis tanpa disadari.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 0,
+            "x": 1.0,
+            "prop": "obj:otak_mini"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "dr_maya",
+        "text": "Beban pikiran dan stres menumpuk jadi kelelahan mental yang nyata.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arya mendengarkan dengan seksama penjelasan Dokter Arya dan merasa semua beban di kepalanya mulai terjawab.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "arya",
+        "text": "Jadi lelah ini bukan karena fisik ya, Dok?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dokter Arya tersenyum hangat dan menganggukkan kepalanya untuk meyakinkan Arya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "dr_maya",
+        "text": "Betul sekali, Arya. Jiwa juga butuh jeda dan ketenangan.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Langkah pertama pemulihan adalah menerima keadaan, beristirahat cukup, dan berbicara pada orang terpercaya.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Jika gangguan mental berlanjut, sangat disarankan untuk segera berkonsultasi dengan psikolog profesional.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dr_maya",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "dr_maya",
+        "text": "Jangan ragu meminta bantuan ahli jika beban terasa terlalu berat.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arya tersenyum lega karena kini dia tahu cara merawat kesehatan mentalnya dengan lebih baik.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kesehatan mental sama pentingnya dengan raga, jadi sayangi pikiranmu dan jangan lupa istirahat yang cukup.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng punya cerita menarik lainnya, yuk subscribe biar kalian tidak ketinggalan ya!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -1.0000000000000003e-15
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-10T21:19:16+07:00",
+  "published": {},
+  "updated": "2026-12-10T21:20:09+07:00",
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
