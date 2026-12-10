@@ -1,0 +1,621 @@
+{
+  "id": "20261210-1905-misteri-sepatu-hilang-di-kelas-p1",
+  "series": "20261210-1905-misteri-sepatu-hilang-di-kelas",
+  "format": "animasi",
+  "judul": "Misteri Sepatu Hilang di Kelas 5B",
+  "genre": "Detektif",
+  "moral": "Kebenaran kecil yang diungkap dengan teliti menyelamatkan persahabatan dari salah paham.",
+  "format_konten": "kejutan",
+  "topik_no": 25,
+  "topik": "Cerita detektif dan pemecahan teka-teki",
+  "part": 1,
+  "parts": 1,
+  "hook": "Sepatu baru Siti lenyap mendadak di kelas!",
+  "konteks": "Tio sang detektif cilik mulai menyelidiki jejak misterius di lantai kelas 5B.",
+  "pertanyaan_komentar": "Kalau kamu jadi Tio, siapa yang dicurigai pertama kali? Jawab A atau B!",
+  "judul_youtube": "Apa Jadinya Kalau Sepatu Baru Hilang Misterius di Kelas?",
+  "thumb_teks": [
+    "SEPATU HILANG",
+    "MISTERI KELAS"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "detektif",
+    "misteri",
+    "sekolah",
+    "cerita anak"
+  ],
+  "cast": {
+    "tio": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f5d0b1",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "glasses": true,
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_sd"
+    },
+    "siti": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "pigtails",
+      "skin": "#e2b38a",
+      "shirt": "#e74c3c",
+      "pants": "#1abc9c",
+      "build": "kurus",
+      "hairColor": "#4a2511",
+      "outfit": "seragam_sd",
+      "skirt": true
+    },
+    "pak_guru": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d4a373",
+      "shirt": "#ffffff",
+      "pants": "#333333",
+      "batik": true,
+      "hairColor": "#111111",
+      "mustache": true,
+      "outfit": "guru"
+    },
+    "__objects": {
+      "lensa_pembesar": {
+        "nama": "Lensa Pembesar",
+        "kata": [
+          "lensa",
+          "kaca pembesar",
+          "lensa pembesar"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.15,
+              0.05
+            ],
+            "c": "#333333",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.12,
+              0.02
+            ],
+            "c": "#a0e0ff",
+            "glow": true,
+            "p": [
+              0,
+              0,
+              0.01
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.25
+            ],
+            "c": "#333333",
+            "p": [
+              0,
+              -0.15,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      "jejak_lumpur": {
+        "nama": "Jejak Lumpur",
+        "kata": [
+          "lumpur",
+          "jejak kaki"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.2,
+              0.02,
+              0.4
+            ],
+            "c": "#783f04",
+            "p": [
+              0,
+              0.01,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "sekolah_dasar": {
+        "nama": "Halaman Sekolah Dasar",
+        "langit": "#87ceeb",
+        "tanah": "#90ee90",
+        "dalam_ruangan": false,
+        "jumlah": 1,
+        "benda": []
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Siti berteriak kaget saat melihat sebelah sepatu barunya hilang dari rak sepatu kelas lima.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "siti"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Duh, sepatuku sebelah kok bisa hilang sih!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Tio segera mendekati Siti dengan gaya detektif hebat yang sering ia tonton di televisi.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "determined",
+            "action": "walk",
+            "facing": -30,
+            "to_x": 1,
+            "x": -1
+          },
+          {
+            "id": "siti",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "tio"
+        }
+      },
+      "dialog": {
+        "speaker": "tio",
+        "text": "Tenang Siti, detektif Tio akan segera memecahkan kasus ini.",
+        "gaya": "meyakinkan"
+      }
+    },
+    {
+      "narasi": "Tio mengeluarkan lensa pembesar dari kantongnya dan mulai mengamati lantai dekat meja dengan teliti.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:lensa_pembesar"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "tio"
+        }
+      },
+      "dialog": {
+        "speaker": "tio",
+        "text": "Mari kita cari petunjuk sekecil apa pun di sini.",
+        "gaya": "berbisik"
+      }
+    },
+    {
+      "narasi": "Di lantai dekat pintu terdapat noda jejak lumpur coklat yang mencurigakan mengarah ke luar ruangan.",
+      "suasana": "misterius",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:jejak_lumpur"
+        },
+        "objects": [
+          {
+            "id": "jejak_lumpur"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Siti menatap jejak lumpur itu sambil mengingat siapa saja siswa yang lewat tadi pagi.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:jejak_lumpur"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "siti"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Tadi pagi hanya Budi yang datang paling awal ke kelas.",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Tio mencatat petunjuk itu di buku kecilnya dengan penuh semangat dan rasa penasaran tinggi.",
+      "suasana": "bersemangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "tio"
+        }
+      },
+      "dialog": {
+        "speaker": "tio",
+        "text": "Petunjuk pertama sudah kita temukan dengan sangat jelas!",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Mereka berdua berjalan keluar kelas mengikuti arah jejak lumpur menuju ke halaman depan sekolah.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 1,
+            "x": -1,
+            "prop": "obj:jejak_lumpur"
+          },
+          {
+            "id": "siti",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": -30,
+            "to_x": -1,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Di bawah pohon rindang, Pak Guru sedang berdiri sambil memegang sepatu yang hilang itu.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_guru",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "pak_guru"
+        }
+      }
+    },
+    {
+      "narasi": "Tio langsung menunjuk Pak Guru dengan gaya detektif yang merasa kasusnya sudah hampir terpecahkan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 30,
+            "x": -1
+          },
+          {
+            "id": "pak_guru",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "tio",
+        "text": "Aha! Kenapa sepatu Siti ada di tangan Pak Guru?",
+        "gaya": "serius"
+      }
+    },
+    {
+      "narasi": "Pak Guru tersenyum ramah menduga Tio salah paham dengan situasi yang sedang terjadi sekarang. \"Tenang dulu detektif cilik, coba lihat bagian bawah sepatu ini.\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_guru",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "pak_guru"
+        }
+      }
+    },
+    {
+      "narasi": "Tio mendekat dan mengamati sol sepatu menggunakan lensa pembesar dengan rasa penasaran yang besar.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "surprised",
+            "action": "work",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:lensa_pembesar"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "tio",
+          "prop": "obj:lensa_pembesar"
+        }
+      }
+    },
+    {
+      "narasi": "Ternyata sol sepatu itu hampir lepas dan sengaja dibawa Pak Guru ke tukang jahit sekolah.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "siti"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Wah, jadi Pak Guru mau memperbaiki sepatuku yang rusak?",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Pak Guru mengangguk lembut menjelaskan bahwa ia menemukannya di teras saat hendak dibersihkan. \"Betul sekali, biar pas Upacara nanti tidak lepas lagi.\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_guru",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Tio tertawa kecil menyadari kesimpulannya meleset jauh dari kenyataan yang sebenarnya sangat mulia.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "tio"
+        }
+      },
+      "dialog": {
+        "speaker": "tio",
+        "text": "Hehe, rupanya aku salah sangka pada Pak Guru.",
+        "gaya": "tertawa"
+      }
+    },
+    {
+      "narasi": "Siti mengucapkan terima kasih kepada Pak Guru dan Tio atas bantuan penyelidikan hari ini.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "siti"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Terima kasih banyak ya Pak Guru dan detektif Tio.",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng punya cerita misteri yang lebih seru lagi, subscribe biar nggak ketinggalan ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tio",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-10T19:05:49+07:00",
+  "published": {},
+  "updated": "2026-12-10T19:06:48+07:00",
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
