@@ -534,10 +534,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-09T20:19:45+07:00",
-  "published": {},
-  "updated": "2026-12-09T21:39:59+07:00",
+  "published": {
+    "youtube": {
+      "id": "bEo7TM-WRnE",
+      "url": "https://youtube.com/shorts/bEo7TM-WRnE",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1053438277774963",
+      "url": "https://www.facebook.com/1411853605354264/videos/1053438277774963",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AqnfW6JJhUAPiv7-TJ6XfPH\"}}"
+    }
+  },
+  "updated": "2026-12-10T11:16:39+07:00",
   "narator": {
     "nama": "Charon",
     "jenis": "laki-laki"
@@ -547,5 +562,6 @@
   ],
   "duration": 128.0,
   "ready_at": "2026-12-09T21:39:59+07:00",
-  "thumb_t": 4.07
+  "thumb_t": 4.07,
+  "published_day": "2026-12-10"
 }
