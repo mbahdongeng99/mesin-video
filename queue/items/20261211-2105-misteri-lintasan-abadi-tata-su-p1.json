@@ -1,0 +1,682 @@
+{
+  "id": "20261211-2105-misteri-lintasan-abadi-tata-su-p1",
+  "series": "20261211-2105-misteri-lintasan-abadi-tata-su",
+  "format": "animasi",
+  "judul": "Misteri Lintasan Abadi Tata Surya",
+  "genre": "Edukasi Petualangan",
+  "moral": "Keteraturan alam semesta mengajarkan kita bahwa keseimbangan dan ketaatan pada aturan menciptakan kedamaian tanpa benturan.",
+  "format_konten": "edukasi",
+  "topik_no": 3,
+  "topik": "Sistem tata surya dan luar angkasa",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa planet luar angkasa tidak pernah saling tabrakan padahal berputar sangat kencang?",
+  "konteks": "Fauzan belajar tentang rahasia gravitasi dan orbit tata surya bersama Kapten Dian melalui simulasi luar angkasa.",
+  "pertanyaan_komentar": "Kamu lebih suka planet Bumi atau Saturnus? Jawab BUMI atau SATURNUS!",
+  "judul_youtube": "Kenapa Planet Luar Angkasa Tidak Pernah Tabrakan?",
+  "thumb_teks": [
+    "PLANET NGEBUT",
+    "KOK GAK TABRAKAN?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "tata surya",
+    "luar angkasa",
+    "edukasi sains",
+    "mbah dongeng",
+    "astronomi"
+  ],
+  "cast": {
+    "fauzan": {
+      "age": "child",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#d9a066",
+      "shirt": "#ffffff",
+      "pants": "#1e3a8a",
+      "build": "kurus",
+      "hairColor": "#1a1a1a",
+      "outfit": "seragam_smp",
+      "tambahan": []
+    },
+    "kapten_dian": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#e2b38a",
+      "shirt": "#f3f4f6",
+      "pants": "#374151",
+      "hairColor": "#2d1810",
+      "outfit": "astronot",
+      "tambahan": []
+    },
+    "__objects": {
+      "miniatur_bumi": {
+        "nama": "Miniatur Bumi",
+        "kata": [
+          "miniatur",
+          "globe",
+          "bumi"
+        ],
+        "skala": "kecil",
+        "gerak": "putar",
+        "posisi": "tanah",
+        "model": "globe",
+        "warna": "#2563eb"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kenapa delapan planet berputar kencang tapi tidak pernah tabrakan?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:miniatur_bumi",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "fauzan"
+        }
+      },
+      "dialog": {
+        "speaker": "fauzan",
+        "text": "Kak Dian, apa planet tidak punya rem?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Fauzan memandangi miniatur tata surya di tangannya sambil membayangkan kecepatan planet yang luar biasa dahsyat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:miniatur_bumi",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "fauzan"
+        }
+      },
+      "dialog": {
+        "speaker": "fauzan",
+        "text": "Bumi bergerak puluhan ribu kilometer per jam, bukan?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Kak Dian sang astronot tersenyum ramah lalu menyalakan alat proyektor simulator antariksa tercanggih di hadapan mereka.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kapten_dian"
+        }
+      },
+      "dialog": {
+        "speaker": "kapten_dian",
+        "text": "Ayo kita buktikan sendiri rahasianya ke antariksa!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Seketika ruang kelas mereka berubah menjadi hamparan galaksi hitam pekat yang bertaburan miliaran bintang gemerlap.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "kelas",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.8
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.4,
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Matahari raksasa menyala begitu terang benderang di hadapan mereka dengan kobaran api panas yang terus berguncang.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "kapten_dian"
+        }
+      },
+      "dialog": {
+        "speaker": "kapten_dian",
+        "text": "Matahari memiliki gaya gravitasi terbesar di sistem kita.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Fauzan melayang santai dalam gravitasi nol sambil menatap planet Bumi meluncur indah mendekati lintasan api.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "fauzan"
+        },
+        "objects": [
+          {
+            "id": "miniatur_bumi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "fauzan",
+        "text": "Lalu kenapa Bumi tidak tersedot masuk ke sana?",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Kak Dian mengayunkan tangannya untuk memunculkan garis lintasan biru elips yang melingkari pusat tata surya kita.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "kapten_dian"
+        }
+      },
+      "dialog": {
+        "speaker": "kapten_dian",
+        "text": "Gravitasi matahari menarik kuat, tapi laju planet menahannya.",
+        "gaya": "yakin"
+      }
+    },
+    {
+      "narasi": "Keseimbangan sempurna antara tarikan gravitasi dan dorongan laju ke depan menciptakan jalur putaran abadi yang harmonis.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "calm",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "orbit"
+        }
+      }
+    },
+    {
+      "narasi": "Setiap planet ternyata memiliki jalur orbit tersendiri dengan jarak yang amat sangat jauh satu sama lain.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "fauzan"
+        }
+      },
+      "dialog": {
+        "speaker": "fauzan",
+        "text": "Berarti orbit itu seperti jalan tol khusus masing-masing?",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Kak Dian tersenyum mengangguk saat memperlihatkan posisi planet Mars dan Jupiter yang melaju di lintasan berbeda.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "kapten_dian"
+        }
+      },
+      "dialog": {
+        "speaker": "kapten_dian",
+        "text": "Tepat sekali, jarak antar lintasan itu jutaan kilometer!",
+        "gaya": "mantap"
+      }
+    },
+    {
+      "narasi": "Tidak ada planet yang berbelok sembarangan karena hukum fisika alam semesta menguncinya dengan sangat tertib dan rapi.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "point",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Fauzan bertepuk tangan gembira karena kini telah memahami rahasia besar perjalanan planet di luar angkasa luas.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "space",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "fauzan"
+        }
+      },
+      "dialog": {
+        "speaker": "fauzan",
+        "text": "Hebat sekali, tidak ada macet apalagi senggolan!",
+        "gaya": "takjub"
+      }
+    },
+    {
+      "narasi": "Simulator canggih itu perlahan meredup lalu mengembalikan pemandangan ruang kelas sekolah yang tenang dan sejuk kembali.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "tas",
+            "to_x": -0.2,
+            "x": -1.2
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.8,
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Fauzan segera mencatat semua penjelasan penting itu di buku tulisnya dengan penuh semangat belajar yang tinggi.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "determined",
+            "action": "work",
+            "facing": 30,
+            "prop": "buku",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "fauzan",
+          "prop": "buku"
+        }
+      }
+    },
+    {
+      "narasi": "Keseimbangan gravitasi dan orbit membuat miliaran benda langit dapat berputar selaras tanpa pernah bertabrakan satu detikpun.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kapten_dian"
+        },
+        "objects": [
+          {
+            "id": "miniatur_bumi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kapten_dian",
+        "text": "Kamu lebih suka planet Bumi atau Saturnus?",
+        "gaya": "tanya"
+      }
+    },
+    {
+      "narasi": "Besok Mbah punya cerita seru tentang lubang hitam pemakan bintang, subscribe Mbah Dongeng biar nggak ketinggalan ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fauzan",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.3
+          },
+          {
+            "id": "kapten_dian",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-11T21:05:55+07:00",
+  "published": {},
+  "updated": "2026-12-11T21:07:04+07:00",
+  "narator": {
+    "nama": "Leda",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
