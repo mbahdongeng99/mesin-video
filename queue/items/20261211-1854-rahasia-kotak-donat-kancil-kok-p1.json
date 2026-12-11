@@ -1,0 +1,723 @@
+{
+  "id": "20261211-1854-rahasia-kotak-donat-kancil-kok-p1",
+  "series": "20261211-1854-rahasia-kotak-donat-kancil-kok",
+  "format": "animasi",
+  "judul": "Rahasia Kotak Donat Kancil Koko",
+  "genre": "Fabel Modern",
+  "moral": "Kejujuran dan kerelaan berbagi adalah perisai sejati yang membebaskan jiwa dari ketakutan serta menyelamatkan persahabatan.",
+  "format_konten": "inspiratif",
+  "topik_no": 107,
+  "topik": "Fabel modern dengan pesan moral singkat tentang kejujuran dan berbagi",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kancil cerdik nekat mencuri donat lezat di kantin sekolah modern?",
+  "konteks": "Fabel modern tentang kejujuran seorang anak sekolah yang berani mengakui kesalahan demi membebaskan sahabatnya.",
+  "pertanyaan_komentar": "Kalau kamu jadi Koko, kamu pilih A: berani langsung mengaku, atau B: diam saja karena takut dihukum? Jawab A atau B!",
+  "judul_youtube": "Kenapa Koko Mengaku Saat Semua Menuduh Temannya?",
+  "thumb_teks": [
+    "KENAPA KOKO",
+    "MENGAKU?"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "fabel modern",
+    "cerita kejujuran",
+    "mbah dongeng",
+    "kartun kancil",
+    "fabel anak"
+  ],
+  "cast": {
+    "koko": {
+      "age": "child",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d37e42",
+      "shirt": "#ffffff",
+      "pants": "#c62828",
+      "build": "kurus",
+      "hairColor": "#4e342e",
+      "outfit": "seragam_sd",
+      "species": "kancil",
+      "tambahan": []
+    },
+    "mimi": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bob",
+      "hat": "topi_koki",
+      "skin": "#f5f5f5",
+      "shirt": "#ff8a65",
+      "pants": "#37474f",
+      "hairColor": "#424242",
+      "outfit": "koki",
+      "species": "kucing",
+      "tambahan": []
+    },
+    "boni": {
+      "age": "child",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#8d6e63",
+      "shirt": "#ffffff",
+      "pants": "#c62828",
+      "build": "gemuk",
+      "hairColor": "#3e2723",
+      "outfit": "seragam_sd",
+      "species": "anjing",
+      "tambahan": []
+    },
+    "__objects": {
+      "kotak_donat": {
+        "nama": "Kotak Donat Stroberi",
+        "kata": [
+          "donat",
+          "kotak donat",
+          "kue"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.2,
+              0.4
+            ],
+            "c": "#f48fb1",
+            "p": [
+              0,
+              0.1,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.42,
+              0.08,
+              0.42
+            ],
+            "c": "#ec407a",
+            "p": [
+              0,
+              0.22,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.12,
+              0.05
+            ],
+            "c": "#d7ccc8",
+            "p": [
+              0,
+              0.25,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.11,
+              0.04
+            ],
+            "c": "#e91e63",
+            "glow": true,
+            "p": [
+              0,
+              0.28,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Suasana kantin mendadak tegang saat Koko tiba-tiba mengangkat kotak donat itu tinggi-tinggi.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "worried",
+            "action": "carry",
+            "prop": "kotak",
+            "x": -0.8,
+            "prop2": "obj:kotak_donat"
+          },
+          {
+            "id": "mimi",
+            "expression": "surprised",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "koko"
+        }
+      },
+      "dialog": {
+        "speaker": "koko",
+        "text": "Tolong jangan salahkan Boni, aku pelakunya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua mata terbelalak menatap kancil kecil yang berdiri gemetar menahan malu dan bersalah.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mimi",
+            "expression": "angry",
+            "action": "point",
+            "x": 0.8
+          },
+          {
+            "id": "koko",
+            "expression": "nervous",
+            "action": "stand",
+            "prop": "kotak",
+            "x": -0.8,
+            "prop2": "obj:kotak_donat",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mimi"
+        }
+      },
+      "dialog": {
+        "speaker": "mimi",
+        "text": "Kenapa baru sekarang kamu mengaku, Koko?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua ini berawal tiga jam lalu di meja kasir kantin modern yang sedang ramai.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "happy",
+            "action": "walk",
+            "x": -2.0,
+            "prop": "kotak",
+            "to_x": 2.0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "koko"
+        }
+      }
+    },
+    {
+      "narasi": "Kotak donat madu berlapis stroberi edisi spesial itu tergeletak tanpa pemilik di atas meja.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "happy",
+            "action": "look_around",
+            "x": -0.5,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "koko"
+        },
+        "objects": [
+          {
+            "id": "kotak_donat"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "koko",
+        "text": "Wah, donat langka ini harum dan manis sekali!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Koko yang belum sarapan tergoda, lalu cepat-cepat memasukkannya ke dalam tas sekolahnya yang terbuka.",
+      "suasana": "gugup",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "nervous",
+            "action": "pick_up",
+            "prop": "tas",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "koko",
+          "prop": "tas"
+        },
+        "objects": [
+          {
+            "id": "kotak_donat"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tak lama kemudian, Boni datang tergesa-gesa memeriksa meja kasir yang ternyata sudah kosong melompong.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "boni",
+            "expression": "worried",
+            "action": "look_around",
+            "x": -0.6
+          },
+          {
+            "id": "mimi",
+            "expression": "surprised",
+            "action": "talk",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "mimi"
+        }
+      },
+      "dialog": {
+        "speaker": "mimi",
+        "text": "Ada apa Boni, kenapa kamu mencari dengan panik?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mimi sang koki kantin panik karena mengira ada pencuri yang menyelinap di lingkungan sekolah.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mimi",
+            "expression": "angry",
+            "action": "talk",
+            "x": 0.4
+          },
+          {
+            "id": "boni",
+            "expression": "worried",
+            "action": "stand",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "mimi"
+        }
+      }
+    },
+    {
+      "narasi": "Mimi melihat remah donat di saku Boni lalu menduga Boni berbohong pada seluruh pengunjung.",
+      "suasana": "marah",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mimi",
+            "expression": "angry",
+            "action": "point",
+            "x": 0.5,
+            "prop": "obj:kotak_donat"
+          },
+          {
+            "id": "boni",
+            "expression": "nervous",
+            "action": "stand",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mimi"
+        }
+      },
+      "dialog": {
+        "speaker": "mimi",
+        "text": "Kamu sendiri yang memakannya lalu berpura-pura kehilangan ya?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Boni menangis tersedu-sedu karena dituduh serakah dan membuat laporan palsu di depan semua teman.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "boni",
+            "expression": "crying",
+            "action": "cry",
+            "x": -0.6
+          },
+          {
+            "id": "mimi",
+            "expression": "angry",
+            "action": "talk",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "boni"
+        }
+      },
+      "dialog": {
+        "speaker": "mimi",
+        "text": "Kejujuran itu nomor satu, jangan bikin panik begini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dari balik pilar kantin, dada Koko berdegup kencang menyaksikan sahabat baiknya tersudut tanpa daya.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "worried",
+            "action": "look_around",
+            "prop": "tas",
+            "x": 1.2
+          },
+          {
+            "id": "boni",
+            "expression": "sad",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "koko"
+        }
+      }
+    },
+    {
+      "narasi": "Hati nurani Koko berbisik tajam, kesenangan sekejap tak layak ditukar dengan penderitaan sahabat setianya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "kotak",
+            "x": 0.0,
+            "prop2": "obj:kotak_donat",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "koko"
+        }
+      }
+    },
+    {
+      "narasi": "Koko melangkah mantap ke depan kasir, menyerahkan kotak donat yang masih utuh dan rapi.",
+      "suasana": "tegas",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "determined",
+            "action": "walk",
+            "prop": "kotak",
+            "x": -1.5,
+            "prop2": "obj:kotak_donat",
+            "to_x": 2.5,
+            "carry_prop": true
+          },
+          {
+            "id": "mimi",
+            "expression": "surprised",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "koko"
+        }
+      },
+      "dialog": {
+        "speaker": "koko",
+        "text": "Boni tidak bersalah, aku yang menyembunyikannya tadi!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Suasana kantin yang bising seketika berubah hening mendengar pengakuan berani kancil cerdik tersebut.",
+      "suasana": "hening",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mimi",
+            "expression": "calm",
+            "action": "stand",
+            "x": 0.7
+          },
+          {
+            "id": "koko",
+            "expression": "shy",
+            "action": "stand",
+            "x": -0.6,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "mimi"
+        }
+      }
+    },
+    {
+      "narasi": "Mimi menghela napas lega dan tersenyum bangga melihat kejujuran mengalahkan rasa takut Koko.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mimi",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.6
+          },
+          {
+            "id": "koko",
+            "expression": "calm",
+            "action": "stand",
+            "x": -0.5,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "mimi"
+        }
+      },
+      "dialog": {
+        "speaker": "mimi",
+        "text": "Mengakui kesalahan butuh keberanian yang sangat mulia, Koko.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Koko membuka kotak donat itu lalu membaginya menjadi dua bagian sama besar untuk Boni.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "kotak",
+            "x": -0.4,
+            "prop2": "obj:kotak_donat",
+            "carry_prop": true
+          },
+          {
+            "id": "boni",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "koko"
+        }
+      },
+      "dialog": {
+        "speaker": "koko",
+        "text": "Mari kita makan bersama adikmu sepulang sekolah nanti!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Boni tersenyum lebar dan merangkul Koko hangat, melupakan fitnah dengan keikhlasan hati yang lapang.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "boni",
+            "expression": "happy",
+            "action": "hug",
+            "x": 0.0
+          },
+          {
+            "id": "koko",
+            "expression": "happy",
+            "action": "hug",
+            "x": -0.2,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "boni"
+        }
+      }
+    },
+    {
+      "narasi": "Menurut kamu, tindakan Koko mengakui kesalahan itu pilihan A berani atau B terlambat?",
+      "suasana": "santai",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "calm",
+            "action": "wave",
+            "x": -0.4,
+            "prop": "kotak"
+          },
+          {
+            "id": "boni",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "koko"
+        }
+      }
+    },
+    {
+      "narasi": "Kejujuran dan kerelaan berbagi selalu menyelamatkan persahabatan, besok Mbah punya fabel modern seru lainnya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "koko",
+            "expression": "laugh",
+            "action": "wave",
+            "x": -0.5,
+            "prop": "kotak"
+          },
+          {
+            "id": "boni",
+            "expression": "laugh",
+            "action": "wave",
+            "x": 0.0
+          },
+          {
+            "id": "mimi",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-11T18:54:02+07:00",
+  "published": {},
+  "updated": "2026-12-11T18:55:17+07:00",
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
