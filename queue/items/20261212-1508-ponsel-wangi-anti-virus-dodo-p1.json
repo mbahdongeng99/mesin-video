@@ -1,0 +1,745 @@
+{
+  "id": "20261212-1508-ponsel-wangi-anti-virus-dodo-p1",
+  "series": "20261212-1508-ponsel-wangi-anti-virus-dodo",
+  "format": "animasi",
+  "judul": "Ponsel Wangi Anti Virus Dodo",
+  "genre": "komedi",
+  "moral": "Niat baik menolong orang tua harus disertai pemahaman yang benar agar tidak menimbulkan salah paham yang merugikan.",
+  "format_konten": "lucu",
+  "topik_no": 118,
+  "topik": "Cerita lucu tentang kesalahpahaman antara anak-anak dan orang tua",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apa yang terjadi saat anak SD membersihkan virus ponsel memakai sabun cuci piring?",
+  "konteks": "Dodo salah paham saat ibunya mengeluh ponsel pintarnya terkena serangan virus dan menyuruhnya membersihkannya sampai tuntas.",
+  "pertanyaan_komentar": "Kalau kamu jadi Ibu Rina, kamu bakal tertawa atau pingsan? Jawab A: Tertawa, B: Pingsan!",
+  "judul_youtube": "Kenapa Ponsel Ibu Dicuci Pakai Sabun Colek?",
+  "thumb_teks": [
+    "CUCI PONSEL",
+    "PAKAI SABUN!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "cerita lucu",
+    "kisah keluarga",
+    "komedi anak",
+    "mbah dongeng",
+    "kesalahpahaman"
+  ],
+  "cast": {
+    "dodo": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f3c299",
+      "shirt": "#2980b9",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "tambahan": []
+    },
+    "ibu_rina": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#ecc5a8",
+      "shirt": "#e74c3c",
+      "pants": "#34495e",
+      "hairColor": "#1a1a1a",
+      "tambahan": []
+    },
+    "__objects": {
+      "ponsel_busa": {
+        "nama": "Ponsel Berbusa Sabun",
+        "kata": [
+          "ponsel",
+          "hp"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.18,
+              0.36,
+              0.03
+            ],
+            "c": "#2c3e50",
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.16,
+              0.32,
+              0.01
+            ],
+            "c": "#3498db",
+            "p": [
+              0,
+              0,
+              0.02
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.05
+            ],
+            "c": "#ffffff",
+            "p": [
+              0.04,
+              0.08,
+              0.03
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "c": "#ecf0f1",
+            "p": [
+              -0.03,
+              -0.06,
+              0.03
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "baskom_sabun": {
+        "nama": "Baskom Sabun Busa",
+        "kata": [
+          "baskom",
+          "ember",
+          "air sabun"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.35,
+              0.25,
+              0.25
+            ],
+            "c": "#1abc9c",
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.32,
+              0.32,
+              0.05
+            ],
+            "c": "#ecf0f1",
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "c": "#ffffff",
+            "p": [
+              0.08,
+              0.14,
+              0.05
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.08
+            ],
+            "c": "#ffffff",
+            "p": [
+              -0.07,
+              0.15,
+              -0.04
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Dodo menggosok ponsel ibunya dengan sabun cuci piring.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "worried",
+            "action": "work",
+            "prop": "obj:ponsel_busa",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "dodo",
+        "text": "Tenang Bu, kumannya pasti mati semua sekarang!",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Semua kekacauan konyol ini bermula satu jam lalu di ruang tengah rumah mereka.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "worried",
+            "action": "phone",
+            "prop": "obj:ponsel_busa",
+            "x": -0.8
+          },
+          {
+            "id": "dodo",
+            "expression": "neutral",
+            "action": "sit",
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "ibu_rina",
+        "text": "Aduh gawat, ponsel Ibu mendadak panas kena virus!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Ibu Rina panik karena layar ponsel berkedip aneh saat membuka pesan undian berhadiah.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "surprised",
+            "action": "look_around",
+            "prop": "obj:ponsel_busa",
+            "x": -0.5
+          },
+          {
+            "id": "dodo",
+            "expression": "surprised",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "ibu_rina",
+          "prop": "obj:ponsel_busa"
+        }
+      }
+    },
+    {
+      "narasi": "Mengira ponselnya terserang penyakit berbahaya, Ibu Rina langsung berpesan tergesa-gesa kepada anak kesayangannya itu.",
+      "suasana": "terburu-buru",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "nervous",
+            "action": "talk",
+            "prop": "obj:ponsel_busa",
+            "x": -0.4
+          },
+          {
+            "id": "dodo",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "ibu_rina",
+        "text": "Bersihkan sampai tuntas, Ibu mau pinjam uang tetangga!",
+        "gaya": "tergesa-gesa"
+      }
+    },
+    {
+      "narasi": "Ibu Rina segera berlari keluar rumah menuju warung seberang untuk membeli kuota cadangan.",
+      "suasana": "riuh",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "nervous",
+            "action": "run",
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Dodo yang baru saja belajar sains di sekolah langsung teringat pelajaran tentang bahaya virus.",
+      "suasana": "bersemangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Anak pemberani itu merasa mendapat misi mulia untuk menyelamatkan ponsel pintar ibunya tersayang.",
+      "suasana": "yakin",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "determined",
+            "action": "point",
+            "prop": "obj:ponsel_busa",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "dodo",
+        "text": "Guru bilang, semua virus mati kalau dicuci sabun!",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Tanpa ragu sedikit pun, Dodo melangkah mantap menuju dapur membawa ember dan sabun cair.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "happy",
+            "action": "walk",
+            "prop": "ember",
+            "x": -2.5,
+            "to_x": 1.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:baskom_sabun"
+        },
+        "objects": [
+          {
+            "id": "baskom_sabun"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Baskom besar diisi air keran penuh lalu dikocok hingga menghasilkan limpahan busa putih tebal.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "laugh",
+            "action": "work",
+            "prop": "handphone",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "baskom_sabun"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dodo langsung mencelupkan ponsel hitam menyala itu ke dalam genangan busa sabun yang dingin.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "happy",
+            "action": "pick_up",
+            "prop": "obj:ponsel_busa",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "baskom_sabun"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tak lupa ia menyikat layar kaca berkilau itu memakai spons pembersih wajan milik ibunya.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "laugh",
+            "action": "work",
+            "prop": "obj:ponsel_busa",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "baskom_sabun"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dodo",
+        "text": "Rasakan ini kuman nakal, mandi yang bersih ya!",
+        "gaya": "gembira"
+      }
+    },
+    {
+      "narasi": "Tak lama kemudian, pintu dapur berderit kencang saat Ibu Rina kembali membawa sekantong gorengan hangat.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "happy",
+            "action": "walk",
+            "prop": "keranjang",
+            "x": -2.5
+          },
+          {
+            "id": "dodo",
+            "expression": "laugh",
+            "action": "carry",
+            "prop": "obj:ponsel_busa",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "baskom_sabun"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Senyum hangat Ibu Rina seketika lenyap menyaksikan anaknya memeras ponsel layaknya cucian baju kotor basah.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "surprised",
+            "action": "look_around",
+            "prop": "none",
+            "x": -0.7
+          },
+          {
+            "id": "dodo",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "obj:ponsel_busa",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "ibu_rina",
+        "text": "Astaga Dodo, kenapa benda itu kamu celup air!",
+        "gaya": "menjerit kaget"
+      }
+    },
+    {
+      "narasi": "Dengan wajah polos dan dada membusung bangga, Dodo memamerkan hasil kerja kerasnya membasmi virus jahat.",
+      "suasana": "geli",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "laugh",
+            "action": "talk",
+            "prop": "obj:ponsel_busa",
+            "x": 0.6
+          },
+          {
+            "id": "ibu_rina",
+            "expression": "sad",
+            "action": "cry",
+            "prop": "none",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "dodo",
+        "text": "Virusnya sudah mati Bu, sekarang wangi aroma lemon!",
+        "gaya": "polos"
+      }
+    },
+    {
+      "narasi": "Ibu Rina hanya bisa terduduk lemas memandangi ponsel kesayangannya yang kini meneteskan busa sabun wangi.",
+      "suasana": "pasrah",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "crying",
+            "action": "sit",
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "dodo",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "handphone",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "dodo",
+          "prop": "handphone"
+        },
+        "objects": [
+          {
+            "id": "ponsel_busa"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Kalau kamu jadi Ibu Rina di rumah, kamu bakal tertawa atau menangis? Jawab A atau B!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_rina",
+            "expression": "worried",
+            "action": "talk",
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "dodo",
+            "expression": "shy",
+            "action": "look_around",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "ibu_rina",
+        "text": "Kamu pintar nak, tapi bukan virus itu maksudnya!",
+        "gaya": "pasrah geli"
+      }
+    },
+    {
+      "narasi": "Niat baik selalu butuh pemahaman tepat agar tidak runyam. Besok Mbah ceritakan kisah lucu lain, subscribe Mbah Dongeng ya!",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dodo",
+            "expression": "laugh",
+            "action": "wave",
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "ibu_rina",
+            "expression": "laugh",
+            "action": "wave",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-12T15:08:29+07:00",
+  "published": {},
+  "updated": "2026-12-12T15:08:29+07:00",
+  "cek_naskah": [
+    "'handphone' (inti cerita) hanya tampil di 2 dari 17 adegan"
+  ]
+}
