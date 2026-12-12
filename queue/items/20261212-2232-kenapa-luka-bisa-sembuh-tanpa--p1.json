@@ -1,0 +1,866 @@
+{
+  "id": "20261212-2232-kenapa-luka-bisa-sembuh-tanpa--p1",
+  "series": "20261212-2232-kenapa-luka-bisa-sembuh-tanpa-",
+  "format": "animasi",
+  "judul": "Kenapa Luka Bisa Sembuh Tanpa Obat Ajaib?",
+  "genre": "Edukasi",
+  "moral": "Tubuh manusia memiliki pasukan imun luar biasa yang selalu sigap melindungi kita dari kuman dan virus berbahaya.",
+  "format_konten": "edukasi",
+  "topik_no": 74,
+  "topik": "Cara kerja sistem imun melawan virus dan bakteri",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa demam kita bisa turun sendiri saat flu?",
+  "konteks": "Danu belajar mengenali kehebatan sistem kekebalan tubuh yang melindungi manusia dari serangan kuman setiap detik.",
+  "pertanyaan_komentar": "Kalian lebih sering kena flu saat musim hujan atau kemarau? Pilih: HUJAN atau KEMARAU!",
+  "judul_youtube": "Ternyata Ada Jutaan Tentara di Dalam Tubuh Kita!",
+  "thumb_teks": [
+    "ADA PASUKAN",
+    "DI TUBUH KITA!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "sistem imun",
+    "kesehatan anak",
+    "edukasi sains",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "danu": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#d89c6d",
+      "shirt": "#227093",
+      "pants": "#341f97",
+      "hairColor": "#1e272c",
+      "outfit": "seragam_sd",
+      "tambahan": []
+    },
+    "drlinda": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f7d794",
+      "shirt": "#ffffff",
+      "pants": "#57606f",
+      "glasses": true,
+      "hairColor": "#2f3542",
+      "outfit": "dokter",
+      "tambahan": []
+    },
+    "__objects": {
+      "model_virus": {
+        "nama": "Model Virus Berduri",
+        "kata": [
+          "virus",
+          "duri",
+          "kuman"
+        ],
+        "skala": "kecil",
+        "gerak": "melayang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.25
+            ],
+            "c": "#eb4d4b",
+            "glow": false,
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.18
+            ],
+            "c": "#ff7979",
+            "glow": false,
+            "p": [
+              0,
+              0.28,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.18
+            ],
+            "c": "#ff7979",
+            "glow": false,
+            "p": [
+              0,
+              -0.28,
+              0
+            ],
+            "r": [
+              180,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.18
+            ],
+            "c": "#ff7979",
+            "glow": false,
+            "p": [
+              0.28,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              -90
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.18
+            ],
+            "c": "#ff7979",
+            "glow": false,
+            "p": [
+              -0.28,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      "model_bakteri": {
+        "nama": "Model Bakteri Kapsul",
+        "kata": [
+          "bakteri",
+          "kapsul"
+        ],
+        "skala": "kecil",
+        "gerak": "goyang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "capsule",
+            "d": [
+              0.16,
+              0.42
+            ],
+            "c": "#6ab04c",
+            "glow": false,
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              45
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "c": "#badc58",
+            "glow": false,
+            "p": [
+              0.08,
+              0.12,
+              0.15
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "c": "#badc58",
+            "glow": false,
+            "p": [
+              -0.08,
+              -0.12,
+              0.15
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "model_imun": {
+        "nama": "Model Sel Imun Penjaga",
+        "kata": [
+          "sel imun",
+          "antibodi",
+          "penjaga",
+          "pasukan"
+        ],
+        "skala": "kecil",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.3
+            ],
+            "c": "#38ada9",
+            "glow": true,
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.22,
+              0.05
+            ],
+            "c": "#82ccdd",
+            "glow": false,
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "r": [
+              70,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kenapa luka lecet dan demam bisa sembuh sendiri?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Dokter, kenapa kemarin saya batuk sekarang sudah lincah lagi?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Danu menatap lututnya yang sembuh di ruang periksa klinik desa yang tenang.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 30,
+            "prop": "obj:model_imun",
+            "to_x": -0.8,
+            "x": -0.8
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.8,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Itu berkat pasukan khusus di darahmu yang berpatroli tanpa henti.",
+        "gaya": "tersenyum"
+      }
+    },
+    {
+      "narasi": "Dokter Linda segera mengambil sebuah replika bola merah berduri dari atas mejanya.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "pick_up",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.8,
+            "x": -0.8
+          },
+          {
+            "id": "drlinda",
+            "expression": "calm",
+            "action": "carry",
+            "facing": -30,
+            "prop": "obj:model_virus",
+            "to_x": 0.8,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Benda berduri ini contoh virus yang suka menyelinap bikin batuk.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Danu melangkah mendekat dengan mata membulat penuh rasa penasaran yang meluap-luap.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.2,
+            "x": -0.8
+          },
+          {
+            "id": "drlinda",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "obj:model_virus",
+            "to_x": 0.8,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Ih, bentuknya seram! Terus gimana tubuh mengusir monster kecil itu?",
+        "gaya": "cemas"
+      }
+    },
+    {
+      "narasi": "Dokter Linda meletakkan benda berduri itu lalu mengambil model kapsul hijau yang mengilap.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "neutral",
+            "action": "pick_up",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.2,
+            "x": -0.2
+          },
+          {
+            "id": "drlinda",
+            "expression": "calm",
+            "action": "carry",
+            "facing": -30,
+            "prop": "obj:model_bakteri",
+            "to_x": 0.8,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Bakteri jahat bentuk kapsul ini juga bisa menyelinap lewat makanan kotor.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Mereka berdua berjalan keluar menuju teras puskesmas yang menghadap taman pepohonan rindang.",
+      "suasana": "segar",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -1.5
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "obj:model_imun",
+            "to_x": 0.5,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Sinar matahari pagi menyinari replika sel imun bercahaya biru yang dipegang dokter.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 30,
+            "prop": "obj:model_virus",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "obj:model_imun",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Ini sel darah putih, satpam tangguh yang siap menelan kuman pengganggu.",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Danu menggaruk pipinya sambil mengingat momen saat badannya sempat terasa sangat panas.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:model_virus",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "drlinda",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "obj:model_imun",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Tapi kenapa waktu kuman masuk, tubuh saya mendadak demam panas?",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Dokter Linda tersenyum ramah memberikan pencerahan penting yang jarang diketahui orang awam.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "obj:model_virus",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Demam itu tanda tubuh sengaja menaikkan suhu agar virus lemah!",
+        "gaya": "meyakinkan"
+      }
+    },
+    {
+      "narasi": "Mereka kemudian melangkah menyusuri jalan kampung menuju warung buah segar di ujung.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.2,
+            "x": -1.2
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 1.2,
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Deretan jeruk kuning dan sayuran segar terpajang rapi menyambut kedatangan mereka berdua.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:model_imun",
+            "to_x": -0.4,
+            "x": -0.4
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Makan bergizi dan tidur cukup itu bahan bakar pasukan imunmu.",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Danu mengangguk paham menyadari betapa hebatnya ciptaan Tuhan di dalam tubuhnya sendiri.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.4,
+            "x": -0.4
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Mulai sekarang aku rajin cuci tangan biar tentaraku menang!",
+        "gaya": "riang"
+      }
+    },
+    {
+      "narasi": "Dokter Linda mengingatkan bahwa jika sakit tidak membaik, periksa ke dokter sangat dianjurkan.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.4,
+            "x": -0.4
+          },
+          {
+            "id": "drlinda",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "drlinda"
+        }
+      },
+      "dialog": {
+        "speaker": "drlinda",
+        "text": "Tepat sekali, jaga kebersihan dan sayangi tubuhmu setiap hari ya.",
+        "gaya": "bijak"
+      }
+    },
+    {
+      "narasi": "Danu menoleh ke arah kamera dengan senyum riang membagikan semangat sehat pada kawan-kawan.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Kalau teman-teman, biasanya sering flu saat musim hujan atau kemarau?",
+        "gaya": "antusias"
+      }
+    },
+    {
+      "narasi": "Tubuh kita punya pelindung hebat, rawatlah dengan istirahat dan pola hidup bersih.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.3,
+            "x": -0.3
+          },
+          {
+            "id": "drlinda",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng ceritakan rahasia tubuh manusia yang tak kalah ajaib, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-12T22:32:58+07:00",
+  "published": {},
+  "updated": "2026-12-12T22:34:07+07:00",
+  "narator": {
+    "nama": "Gacrux",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
