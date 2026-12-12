@@ -1,0 +1,654 @@
+{
+  "id": "20261212-2047-rahasia-payung-kuning-halte-ko-p1",
+  "series": "20261212-2047-rahasia-payung-kuning-halte-ko",
+  "format": "animasi",
+  "judul": "Rahasia Payung Kuning Halte Kota",
+  "genre": "Drama Romantis",
+  "moral": "Keberanian mengungkapkan ketulusan adalah kunci menyelamatkan cinta sejati sebelum penyesalan datang terlambat.",
+  "format_konten": "inspiratif",
+  "topik_no": 28,
+  "topik": "Drama romantis singkat",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bisa-bisanya baru berani jujur saat bus bandara sudah mau berangkat?",
+  "konteks": "Fajar berkejaran dengan waktu di terminal kota untuk menghentikan kepergian gadis yang diam-diam ia kagumi.",
+  "pertanyaan_komentar": "Kalau kamu naksir seseorang, kamu Tim A pendam rasa atau Tim B langsung nyatakan cinta? Jawab A atau B!",
+  "judul_youtube": "Ternyata Rahasia Payung Kuning Mengubah Takdir Mereka!",
+  "thumb_teks": [
+    "JANGAN",
+    "PERGI DULU!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "drama romantis",
+    "mbah dongeng",
+    "kisah cinta",
+    "cerita inspiratif"
+  ],
+  "cast": {
+    "fajar": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#e2b38a",
+      "shirt": "#2d5a88",
+      "pants": "#2b2b2b",
+      "glasses": true,
+      "hairColor": "#1a1a1a"
+    },
+    "nisa": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "long",
+      "hat": "kerudung",
+      "skin": "#f5c7a9",
+      "shirt": "#d9777f",
+      "pants": "#4a5568",
+      "hairColor": "#1a1a1a",
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "payung_kuning": {
+        "nama": "Payung Lipat Kuning",
+        "kata": [
+          "payung",
+          "payung kuning"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.7
+            ],
+            "c": "#8b5a2b",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.55,
+              0.3
+            ],
+            "c": "#f1c40f",
+            "p": [
+              0,
+              0.3,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.05
+            ],
+            "c": "#d4ac0d",
+            "p": [
+              0,
+              0.45,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.06,
+              0.02
+            ],
+            "c": "#e67e22",
+            "p": [
+              0,
+              -0.35,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Fajar menerobos kerumunan terminal kota yang sangat padat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "worried",
+            "action": "run",
+            "facing": 30,
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Tunggu Nisa, jangan berangkat dulu!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Nisa berdiri di depan pintu bus bandara, memegang payung kuning dengan mata nanar berkaca-kaca.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tas",
+            "x": 1.2,
+            "prop2": "obj:payung_kuning"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "nisa"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Kenapa kamu baru datang sekarang, Mas?",
+        "gaya": "bergetar"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari tiga ratus hari lalu di halte kota yang diguyur hujan deras.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "x": -1
+          },
+          {
+            "id": "nisa",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": -30,
+            "x": 1,
+            "prop": "payung"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Saat itu Nisa kedinginan menunggu angkutan, lalu seorang pemuda berkacamata menyodorkan payung kuning miliknya tanpa ragu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "rain",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 0.2,
+            "x": -0.8,
+            "prop": "obj:payung_kuning"
+          },
+          {
+            "id": "nisa",
+            "expression": "shy",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.9,
+            "prop": "payung"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "fajar",
+          "prop": "obj:payung_kuning"
+        }
+      }
+    },
+    {
+      "narasi": "Sejak pertemuan itu, payung kuning selalu berpindah tangan bergantian di antara mereka berdua setiap pagi.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "to_x": -0.2,
+            "x": -1.2
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 1.2,
+            "x": 0.2,
+            "prop": "obj:payung_kuning"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Mereka kerap singgah di warung kopi seberang jalan, menikmati secangkir teh hangat sambil bertukar tawa.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "laugh",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8,
+            "prop": "obj:payung_kuning"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Besok giliran aku ya yang bawakan payung ini.",
+        "gaya": "manis"
+      }
+    },
+    {
+      "narasi": "Namun keduanya sama-sama memendam rasa, terjebak gengsi dan takut merusak persahabatan manis yang sedang terjalin.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "shy",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "nisa",
+            "expression": "shy",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8,
+            "prop": "payung"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "fajar"
+        }
+      }
+    },
+    {
+      "narasi": "Hingga kemarin petang di warung kopi, pemilik kedai menyerahkan payung kuning itu bersama sepucuk surat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0,
+            "prop2": "obj:payung_kuning"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "fajar"
+        }
+      }
+    },
+    {
+      "narasi": "Nisa pamit pindah tugas ke luar pulau karena mengira Fajar hanya menganggapnya teman biasa.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "stand",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Aku bodoh, kenapa selama ini aku diam saja!",
+        "gaya": "menyesal"
+      }
+    },
+    {
+      "narasi": "Fajar sadar keraguannya telah menjadi jurang besar yang hampir memisahkan mereka berdua untuk selamanya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 1.5,
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Ia mengayuh sepedanya sekuat tenaga menembus padatnya jalan raya kota tanpa memedulikan terik matahari menyengat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 30,
+            "prop": "sepeda",
+            "to_x": 2,
+            "x": -2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "fajar"
+        }
+      }
+    },
+    {
+      "narasi": "Kembali ke terminal, mesin bus bandara sudah meraung keras hendak melaju meninggalkan pelataran parkir.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "worried",
+            "action": "run",
+            "facing": 30,
+            "x": -1.2
+          },
+          {
+            "id": "nisa",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": -30,
+            "prop": "tas",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Fajar melangkah mendekat dengan napas terengah-engah, menggenggam gagang payung kuning yang sama.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "nervous",
+            "action": "walk",
+            "facing": 30,
+            "to_x": -0.2,
+            "x": -1,
+            "prop": "obj:payung_kuning"
+          },
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": -30,
+            "prop": "tas",
+            "x": 0.8,
+            "to_x": 4.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "nisa"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Untuk apa kamu mengejarku sampai sejauh ini?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Fajar menatap mata Nisa dengan penuh ketegasan yang tak pernah ia tunjukkan sebelumnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.2,
+            "prop": "obj:payung_kuning"
+          },
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": -30,
+            "x": 0.8,
+            "prop": "payung",
+            "to_x": 4.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Jangan pergi, aku ingin menjaga payung ini bersamamu selamanya.",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Nisa tersenyum haru, menarik kopernya mundur dari pintu bus dan memutuskan untuk tetap tinggal.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.2,
+            "prop": "obj:payung_kuning"
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -30,
+            "prop": "tas",
+            "to_x": 0.4,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "nisa"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Terima kasih Mas, aku juga ingin kita selalu bersama.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Ketulusan cinta butuh keberanian untuk diungkapkan sebelum terlambat ditelan rasa penyesalan. Menurut kamu, kamu Tim A pendam rasa atau Tim B nyatakan cinta?",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 20,
+            "x": -0.3,
+            "prop": "obj:payung_kuning"
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "x": 0.3,
+            "prop": "payung"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng ceritakan kisah rahasia tetangga yang tak kalah seru, jangan lupa subscribe ya!",
+      "suasana": "senang",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.3
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.3,
+            "prop": "payung"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-12T20:47:00+07:00",
+  "published": {},
+  "updated": "2026-12-12T20:47:00+07:00",
+  "cek_naskah": [
+    "'payung' (inti cerita) hanya tampil di 6 dari 17 adegan"
+  ]
+}
