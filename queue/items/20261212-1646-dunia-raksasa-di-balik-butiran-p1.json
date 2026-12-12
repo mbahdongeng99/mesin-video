@@ -1,0 +1,858 @@
+{
+  "id": "20261212-1646-dunia-raksasa-di-balik-butiran-p1",
+  "series": "20261212-1646-dunia-raksasa-di-balik-butiran",
+  "format": "animasi",
+  "judul": "Dunia Raksasa di Balik Butiran Gula",
+  "genre": "Edukasi Petualangan",
+  "moral": "Dunia mikro menyimpan keajaiban tersembunyi yang membuktikan bahwa hal-hal terkecil di sekitar kita memiliki struktur yang menakjubkan.",
+  "format_konten": "edukasi",
+  "topik_no": 104,
+  "topik": "Petualangan mikroskop (melihat benda sehari-hari dari sudut pandang seukuran semut)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apa jadinya kalau tubuhmu tiba-tiba mengecil seukuran semut di atas meja makan?",
+  "konteks": "Tari dan Kak Rama menjelajahi benda dapur sehari-hari lewat kacamata simulasi lensa mikroskop raksasa.",
+  "pertanyaan_komentar": "Lebih seru menjelajahi bongkahan gula atau melompat di kubah air? Jawab A atau B!",
+  "judul_youtube": "Ternyata Butiran Gula Sebesar Gedung Bertingkat!",
+  "thumb_teks": [
+    "TUBUH MENGECIL",
+    "GULA JADI RAKSASA"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "edukasi sains",
+    "mikroskop",
+    "fakta unik",
+    "animasi anak",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "tari": {
+      "age": "child",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f2c199",
+      "shirt": "#ff5252",
+      "pants": "#2c3e50",
+      "hairColor": "#212121",
+      "tambahan": []
+    },
+    "kakrama": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#e0ab76",
+      "shirt": "#ffffff",
+      "pants": "#37474f",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "ilmuwan",
+      "tambahan": []
+    },
+    "__objects": {
+      "kristalgula": {
+        "nama": "Bongkahan Kristal Gula",
+        "kata": [
+          "gula",
+          "kristal",
+          "bongkahan",
+          "balok"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              2.4,
+              2.4,
+              2.4
+            ],
+            "c": "#e0f7fa",
+            "glow": true,
+            "p": [
+              0,
+              1.2,
+              0
+            ],
+            "r": [
+              15,
+              25,
+              10
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              1.8,
+              1.8,
+              1.8
+            ],
+            "c": "#ffffff",
+            "glow": false,
+            "p": [
+              1.2,
+              0.9,
+              -0.5
+            ],
+            "r": [
+              -10,
+              35,
+              15
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              1.4,
+              1.4,
+              1.4
+            ],
+            "c": "#b2ebf2",
+            "glow": true,
+            "p": [
+              -1.1,
+              0.7,
+              0.6
+            ],
+            "r": [
+              20,
+              -15,
+              30
+            ]
+          }
+        ]
+      },
+      "tetesair": {
+        "nama": "Kubah Tetes Air",
+        "kata": [
+          "air",
+          "tetes",
+          "kubah",
+          "embun"
+        ],
+        "skala": "besar",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              2.2
+            ],
+            "c": "#80d8ff",
+            "glow": true,
+            "p": [
+              0,
+              1.6,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              2.0,
+              0.25
+            ],
+            "c": "#40c4ff",
+            "glow": false,
+            "p": [
+              0,
+              0.3,
+              0
+            ],
+            "r": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "stomatadaun": {
+        "nama": "Pori Stomata Daun",
+        "kata": [
+          "daun",
+          "pori",
+          "stomata",
+          "pintu"
+        ],
+        "skala": "besar",
+        "gerak": "goyang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              4.0,
+              0.4,
+              3.0
+            ],
+            "c": "#43a047",
+            "glow": false,
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.35,
+              1.8
+            ],
+            "c": "#7cb342",
+            "glow": false,
+            "p": [
+              -0.6,
+              0.5,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.35,
+              1.8
+            ],
+            "c": "#7cb342",
+            "glow": false,
+            "p": [
+              0.6,
+              0.5,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              -15
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "duniamikro": {
+        "nama": "Alam Miniatur Mikroskopis",
+        "langit": "#1a237e",
+        "tanah": "#2e7d32",
+        "dalam_ruangan": false,
+        "jumlah": 3,
+        "benda": [
+          "kristalgula",
+          "tetesair",
+          "stomatadaun"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Pernahkah kalian membayangkan apa yang dilihat seekor semut kecil di meja makan?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -0.6
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "kristalgula"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Kak, kenapa semut betah banget merayap di butiran gula?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kak Rama tersenyum lalu memasangkan helm simulasi mikroskop canggih ke kepala Tari.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.6
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "work",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "kakrama",
+        "text": "Ayo kita ciutkan pandangan kita sejuta kali lebih dekat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Seketika pemandangan berubah drastis bagai tersedot masuk ke dunia lain yang sangat asing.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -1.2
+          },
+          {
+            "id": "kakrama",
+            "expression": "determined",
+            "action": "stand",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "kristalgula"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Di depan mereka menjulang balok kaca persegi raksasa yang berkilauan memantulkan cahaya putih.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "point",
+            "x": -1.0
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:kristalgula"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "kristalgula"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tari terperangah menatap bongkahan megah bersudut rapi yang tampak seperti istana permata es.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "walk",
+            "x": -1.0,
+            "to_x": 3.0
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "kristalgula"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Wah, gunung es berkilau ini apa, Kak Rama?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kak Rama mengetuk permukaan balok keras itu sambil tertawa renyah melihat kebingungan adiknya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.8
+          },
+          {
+            "id": "kakrama",
+            "expression": "laugh",
+            "action": "talk",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "kristalgula"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Gula pasir ternyata bukan butiran bundar halus, melainkan susunan prisma kristal yang sangat teratur.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.8,
+            "prop": "kotak",
+            "carry_prop": true
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "kristalgula"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kakrama",
+        "text": "Mata kita melihatnya bulat, padahal bentuk aslinya kotak teratur.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka kemudian melangkah menyusuri permukaan meja menuju benda bening yang bergetar lembut.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "walk",
+            "x": -1.5,
+            "to_x": 2.5
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "walk",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "tetesair"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sebuah kubah air raksasa berdiri kokoh tanpa tumpah seperti balon karet yang sangat kenyal.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "point",
+            "x": -0.8
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:tetesair"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "tetesair"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tari menyentuh dinding air yang membal lentur tanpa membasahi ujung jemari mungilnya sama sekali.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "laugh",
+            "action": "work",
+            "x": -0.5
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "tetesair"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Airnya membal seperti trampolin raksasa, Kak!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kak Rama menjelaskan fenomena tegangan permukaan yang mengikat molekul air menjadi bola utuh.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "kakrama",
+            "expression": "determined",
+            "action": "talk",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "tetesair"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kakrama",
+        "text": "Tegangan permukaan membuat tetesan air saling merangkul sangat erat.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Petualangan mikro berlanjut ketika mereka melompat ke atas sehelai daun seledri segar.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "jump",
+            "x": -1.0
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "walk",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:stomatadaun"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "stomatadaun"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Lantai hijau zamrud di bawah kaki mereka dipenuhi celah kecil yang membuka dan menutup teratur.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -0.7
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "latar": "duniamikro",
+        "objects": [
+          {
+            "id": "stomatadaun"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Pori-pori mungil bernama stomata itu tampak seperti bibir yang bernapas menghirup udara segar dapur.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.6
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "stomatadaun"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kakrama",
+        "text": "Inilah jendela tempat daun bernapas dan membuat makanannya sendiri.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tari melepas helm simulasi dan kembali memandang toples kaca dapur dengan penuh kekaguman.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "talk",
+            "x": -0.4
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Dunia kecil ternyata punya rahasia yang luar biasa luas!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Hal sekecil butiran debu pun menyimpan keteraturan semesta yang luar biasa rumit dan indah.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "look_around",
+            "x": -0.5
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan rahasia alam yang jauh lebih mencengangkan, jangan lupa subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "laugh",
+            "action": "wave",
+            "x": -0.4
+          },
+          {
+            "id": "kakrama",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-12T16:46:32+07:00",
+  "published": {},
+  "updated": "2026-12-12T16:47:35+07:00",
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
