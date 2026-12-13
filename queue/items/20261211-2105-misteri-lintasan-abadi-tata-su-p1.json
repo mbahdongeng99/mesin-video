@@ -668,10 +668,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-11T21:05:55+07:00",
-  "published": {},
-  "updated": "2026-12-11T21:17:13+07:00",
+  "published": {
+    "youtube": {
+      "id": "S0FbUutIdHw",
+      "url": "https://youtube.com/shorts/S0FbUutIdHw",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "2210607082998570",
+      "url": "https://www.facebook.com/1411853605354264/videos/2210607082998570",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ATOD_Fu1uvhBPlVY8naZ0f3\"}}"
+    }
+  },
+  "updated": "2026-12-13T19:16:43+07:00",
   "narator": {
     "nama": "Leda",
     "jenis": "perempuan"
@@ -681,5 +696,6 @@
   ],
   "duration": 139.7,
   "thumb_t": 3.33,
-  "ready_at": "2026-12-11T21:17:13+07:00"
+  "ready_at": "2026-12-11T21:17:13+07:00",
+  "published_day": "2026-12-13"
 }
