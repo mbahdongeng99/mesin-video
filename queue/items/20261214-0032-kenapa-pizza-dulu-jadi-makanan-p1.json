@@ -1,0 +1,771 @@
+{
+  "id": "20261214-0032-kenapa-pizza-dulu-jadi-makanan-p1",
+  "series": "20261214-0032-kenapa-pizza-dulu-jadi-makanan",
+  "format": "animasi",
+  "judul": "Kenapa Pizza Dulu Jadi Makanan Paling Diremehkan?",
+  "genre": "Edukasi Cerita Sejarah",
+  "moral": "Sesuatu yang sederhana dan dipandang sebelah mata bisa menjadi mahakarya mendunia jika diolah dengan kreativitas serta ketulusan.",
+  "format_konten": "edukasi",
+  "topik_no": 115,
+  "topik": "Sejarah singkat asal-usul makanan favorit anak (es krim, cokelat, pizza)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Tahukah kamu kalau pizza dulunya cuma makanan orang miskin yang dibuang?",
+  "konteks": "Bayu mengira pizza adalah makanan mewah bangsawan Eropa sejak zaman dulu, namun Chef Doni membongkar fakta sejarah aslinya.",
+  "pertanyaan_komentar": "Kalau kamu disuruh milih pizza seumur hidup, kamu pilih A topping keju atau B topping daging?",
+  "judul_youtube": "Ternyata Pizza Dulu Makanan Paling Diremehkan di Dunia!",
+  "thumb_teks": [
+    "PIZZA DULUNYA",
+    "MAKANAN BUANGAN?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "sejarah pizza",
+    "asal usul makanan",
+    "fakta unik",
+    "mbah dongeng",
+    "edukasi kuliner"
+  ],
+  "cast": {
+    "bayu": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#d59b6b",
+      "shirt": "#2563eb",
+      "pants": "#1e293b",
+      "hairColor": "#1c1917",
+      "outfit": "seragam_smp"
+    },
+    "chefdoni": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "hat": "topi_koki",
+      "skin": "#e2b38a",
+      "shirt": "#f8fafc",
+      "pants": "#0f172a",
+      "glasses": true,
+      "hairColor": "#0f172a",
+      "mustache": true,
+      "outfit": "koki"
+    },
+    "__objects": {
+      "pizzamewah": {
+        "nama": "Loyang Pizza Margherita",
+        "kata": [
+          "pizza",
+          "loyang",
+          "makanan"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.35,
+              0.35,
+              0.04
+            ],
+            "c": "#d97706",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.32,
+              0.32,
+              0.02
+            ],
+            "c": "#dc2626",
+            "p": [
+              0,
+              0.02,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.08
+            ],
+            "c": "#fef08a",
+            "p": [
+              -0.1,
+              0.04,
+              -0.05
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.07
+            ],
+            "c": "#fef08a",
+            "p": [
+              0.1,
+              0.04,
+              0.08
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.05,
+              0.01,
+              0.08
+            ],
+            "c": "#16a34a",
+            "p": [
+              0.02,
+              0.04,
+              -0.08
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.01,
+              0.07
+            ],
+            "c": "#16a34a",
+            "p": [
+              -0.08,
+              0.04,
+              0.09
+            ]
+          }
+        ]
+      },
+      "rotikuno": {
+        "nama": "Roti Pipih Kuno",
+        "kata": [
+          "roti",
+          "pipih",
+          "adonan"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.28,
+              0.28,
+              0.03
+            ],
+            "c": "#b45309",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.22,
+              0.22,
+              0.01
+            ],
+            "c": "#78350f",
+            "p": [
+              0,
+              0.02,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Pernahkah kalian membayangkan makanan seenak ini dulunya justru dianggap makanan kelas rendahan?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 0,
+            "x": -0.8
+          },
+          {
+            "id": "chefdoni",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bayu"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Chef, masa pizza semewah ini katanya makanan kaum melarat?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Bayu menatap loyang pizza di meja dapur restoran sambil mengernyitkan dahinya tak percaya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.7
+          },
+          {
+            "id": "chefdoni",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "chefdoni"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "chefdoni",
+        "text": "Beneran, Bayu! Ratusan tahun lalu bangsawan bahkan ogah menyentuhnya.",
+        "gaya": "santai"
+      }
+    },
+    {
+      "narasi": "Chef Doni tersenyum lalu mengambil adonan roti pipih tanpa topping dari atas meja racikan.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "determined",
+            "action": "carry",
+            "facing": -20,
+            "x": 0.5,
+            "prop": "obj:rotikuno"
+          },
+          {
+            "id": "bayu",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 20,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "chefdoni"
+        }
+      },
+      "dialog": {
+        "speaker": "chefdoni",
+        "text": "Asalnya dari kota Napoli di Italia sekitar abad kedelapan belas.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Kala itu, buruh miskin pelabuhan butuh sarapan murah meriah yang cepat dimakan sambil jalan.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 0,
+            "x": -1.2,
+            "to_x": 2.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "bayu"
+        },
+        "objects": [
+          {
+            "id": "rotikuno"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Mereka hanya memanggang roti pipih sederhana berlumur lemak babi, bawang putih, serta garam.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.6,
+            "prop": "obj:rotikuno"
+          },
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "chefdoni"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Ih, belum ada saus tomat merah dan keju lumer?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Chef Doni tertawa kecil lalu menjelaskan alasan mengejutkan di balik buah tomat zaman dulu.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -25,
+            "x": 0.5
+          },
+          {
+            "id": "bayu",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 25,
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "chefdoni"
+        },
+        "objects": [
+          {
+            "id": "rotikuno"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "chefdoni",
+        "text": "Orang kaya waktu itu takut tomat karena dikira buah beracun!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Karena warga miskin kelaparan, mereka memberanikan diri mencoba memakan buah tomat di atas roti.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:rotikuno"
+        },
+        "objects": [
+          {
+            "id": "rotikuno"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Ternyata rasanya sangat lezat, aman dimakan, dan langsung menjadi makanan jalanan paling digemari rakyat.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 20,
+            "x": -0.6
+          },
+          {
+            "id": "chefdoni",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bayu"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Lalu kenapa orang kaya dan raja akhirnya ikut makan?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Chef Doni mengangkat loyang pizza warna-warni yang baru matang dengan harum semerbak.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "determined",
+            "action": "carry",
+            "facing": -30,
+            "x": 0.5,
+            "prop": "obj:pizzamewah"
+          },
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "chefdoni"
+        }
+      },
+      "dialog": {
+        "speaker": "chefdoni",
+        "text": "Tahun seribu delapan ratus delapan puluh sembilan, ratu Italia berkunjung!",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Ratu Margherita dari Italia merasa bosan memakan hidangan istana Prancis yang serba kaku.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "chefdoni"
+        }
+      }
+    },
+    {
+      "narasi": "Sang ratu memesan makanan jalanan lokal, lalu koki bernama Raffaele Esposito menciptakan mahakarya.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "happy",
+            "action": "work",
+            "facing": -30,
+            "x": 0.6
+          },
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "chefdoni"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "chefdoni",
+        "text": "Dia pakai tiga warna lambang bendera Italia bersatu!",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Tomat merah, keju mozzarella putih, dan daun basil hijau ditata cantik di atas adonan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "happy",
+            "action": "point",
+            "facing": -20,
+            "x": 0.5,
+            "prop": "obj:rotikuno"
+          },
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 20,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "chefdoni"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Wah, makanya dinamakan pizza margherita sesuai nama ratunya?",
+        "gaya": "kagum"
+      }
+    },
+    {
+      "narasi": "Ratu Margherita sangat menyukai rasa pizza itu, hingga kabarnya langsung menyebar ke seluruh penjuru benua.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "chefdoni",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.6
+          },
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "chefdoni"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "chefdoni",
+        "text": "Tepat sekali, sejak saat itu derajat pizza naik drastis!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Imigran Italia kemudian membawanya ke Amerika, hingga akhirnya pizza digemari anak-anak di seluruh dunia.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "carry",
+            "facing": 0,
+            "x": -0.4,
+            "prop": "obj:pizzamewah"
+          },
+          {
+            "id": "chefdoni",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "obj:pizzamewah"
+        }
+      }
+    },
+    {
+      "narasi": "Bayu tersenyum lebar menyadari hal sederhana dari jalanan bisa berubah menjadi mahakarya mendunia.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Kalian tim topping keju lumer atau daging? Jawab A atau B!",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Jangan remehkan hal kecil di sekitarmu, karena kreativitas tulus bisa mengubah segalanya jadi luar biasa.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -20,
+            "x": -0.5
+          },
+          {
+            "id": "chefdoni",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 20,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "pizzamewah"
+          }
+        ]
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-14T00:32:10+07:00",
+  "published": {},
+  "updated": "2026-12-14T00:33:20+07:00",
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
