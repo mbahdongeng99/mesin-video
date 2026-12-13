@@ -1,0 +1,627 @@
+{
+  "id": "20261213-1843-misteri-kapsul-waktu-di-bengke-p1",
+  "series": "20261213-1843-misteri-kapsul-waktu-di-bengke",
+  "format": "animasi",
+  "judul": "Misteri Kapsul Waktu di Bengkel Mas Daffa",
+  "genre": "Petualangan Fiksi Ilmiah",
+  "moral": "Kasih sayang tulus keluarga selalu mampu menghadirkan keajaiban terindah melampaui keterbatasan hidup.",
+  "format_konten": "kejutan",
+  "topik_no": 129,
+  "topik": "Petualangan mesin waktu ke zaman purba atau masa depan yang penuh imajinasi",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kapsul besi berkarat ini mendadak menyala dan mengunci pintu otomatis!",
+  "konteks": "Alif mengira dirinya terlempar melintasi zaman berkat mesin waktu buatan kakaknya.",
+  "pertanyaan_komentar": "Zaman purba atau masa depan yang mau kamu datangi? Jawab A atau B!",
+  "judul_youtube": "Ternyata Mesin Waktu Kakek Menyimpan Rahasia Ini!",
+  "thumb_teks": [
+    "MESIN WAKTU",
+    "PENUH RAHASIA!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "mesin waktu",
+    "dinosaurus",
+    "robot",
+    "cerita viral",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "alif": {
+      "age": "child",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e0ac69",
+      "shirt": "#e74c3c",
+      "pants": "#2980b9",
+      "build": "kurus",
+      "hairColor": "#1a1a1a"
+    },
+    "daffa": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "wavy",
+      "skin": "#d4a373",
+      "shirt": "#2c3e50",
+      "pants": "#7f8c8d",
+      "hairColor": "#2c3e50",
+      "outfit": "montir"
+    },
+    "bumaya": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#e0ac69",
+      "shirt": "#8e44ad",
+      "pants": "#ecf0f1",
+      "hairColor": "#1a1a1a",
+      "skirt": true,
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "roket_terbang": {
+        "nama": "Roket Masa Depan",
+        "kata": [
+          "roket",
+          "mobil terbang"
+        ],
+        "skala": "sedang",
+        "gerak": "melayang",
+        "posisi": "langit",
+        "model": "roket",
+        "warna": "#e67e22"
+      }
+    },
+    "__latar": {
+      "purba_valley": {
+        "nama": "Lembah Purba",
+        "langit": "#f39c12",
+        "tanah": "#27ae60",
+        "dalam_ruangan": false,
+        "benda": []
+      },
+      "future_city": {
+        "nama": "Kota Masa Depan",
+        "langit": "#2c3e50",
+        "tanah": "#16a085",
+        "dalam_ruangan": false,
+        "benda": []
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kapsul besi berkarat itu mendadak menyala dan mengunci pintu otomatis!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "alif"
+        }
+      }
+    },
+    {
+      "narasi": "Alif berteriak panik saat tombol-tombol mesin waktu berputar tak terkendali di dalam ruangan.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "daffa",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "daffa",
+        "text": "Pegang sabuk pengamanmu erat-erat, Alif!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kilatan cahaya menyilaukan meledak, melemparkan kapsul itu jauh melintasi lorong waktu yang gelap gulita.",
+      "suasana": "mencekam",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "alif"
+        }
+      }
+    },
+    {
+      "narasi": "Pintu kapsul terbuka perlahan di padang rumput purba berhawa hangat dan sangat asing.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 30,
+            "x": -1.5,
+            "to_x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "latar": "purba_valley"
+      }
+    },
+    {
+      "narasi": "Tiba-tiba seekor dinosaurus hijau berwajah lucu melangkah mendekat sambil mengibaskan ekor pendeknya menggemaskan.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "worried",
+            "action": "point",
+            "facing": 30,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "latar": "purba_valley"
+      },
+      "dialog": {
+        "speaker": "alif",
+        "text": "Kak, ada dinosaurus nyata mendekat ke sini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Melalui pelantang suara, Daffa tersenyum menenangkan ketakutan adiknya dari seberang sambungan radio.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "x": -1
+          },
+          {
+            "id": "daffa",
+            "expression": "neutral",
+            "action": "talk"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "latar": "purba_valley"
+      },
+      "dialog": {
+        "speaker": "daffa",
+        "text": "Dia jinak kok, julurkan tanganmu pelan-pelan ke kepalanya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Alif tertawa kegirangan saat dinosaurus lucu itu bersin dan mengusapkan hidungnya yang lembut.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "latar": "purba_valley"
+      }
+    },
+    {
+      "narasi": "Belum sempat bermain lama, alarm mesin waktu kembali berdering kencang menarik kapsul melesat cepat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "surprised",
+            "action": "run",
+            "facing": -30,
+            "x": 0.5
+          },
+          {
+            "id": "daffa",
+            "expression": "neutral",
+            "action": "talk"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "latar": "purba_valley"
+      },
+      "dialog": {
+        "speaker": "daffa",
+        "text": "Bersiaplah, kita melompat ke seribu tahun mendatang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pemandangan berganti seketika menjadi kota megah penuh gedung kaca dan roket melayang di langit.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "khusus",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "happy",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        },
+        "latar": "future_city",
+        "objects": [
+          {
+            "id": "roket_terbang"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "alif",
+        "text": "Luar biasa, langitnya dipenuhi banyak roket canggih!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Sebuah robot pelayan futuristik mendekat dengan mata berkedip ramah menyodorkan minuman kotak dingin.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "khusus",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 30,
+            "x": -1,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "latar": "future_city"
+      },
+      "dialog": {
+        "speaker": "alif",
+        "text": "Kak Daffa, robot masa depan ini sangat ramah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kapsul bergetar hebat saat tuas penarik waktu otomatis membawa Alif kembali pulang.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "khusus",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "determined",
+            "action": "sit",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "daffa",
+            "expression": "neutral",
+            "action": "talk"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        },
+        "latar": "future_city"
+      },
+      "dialog": {
+        "speaker": "daffa",
+        "text": "Pegang erat-erat, kita kembali ke bumi sekarang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di luar bengkel, warga kampung berkumpul panik mendengar suara getaran dahsyat dari dalam.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Pintu bengkel didobrak, menampakkan kapsul berasap di tengah deretan layar proyektor empat dimensi.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 30,
+            "x": -2,
+            "to_x": 2
+          },
+          {
+            "id": "daffa",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Warga terperangah mendapati mesin waktu itu hanyalah simulator rongsokan ciptaan tangan kreatif Daffa.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "daffa",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 1
+          },
+          {
+            "id": "bumaya",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "daffa",
+        "text": "Ini cuma simulator buatan sendiri untuk adikku, Bu.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Daffa rela merakit rongsokan berbulan-bulan demi membahagiakan adiknya yang baru sembuh sakit berat.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "happy",
+            "action": "hug",
+            "facing": 30,
+            "x": 0
+          },
+          {
+            "id": "daffa",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "alif",
+        "text": "Ini pengalaman paling membahagiakan seumur hidupku, Kak!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua warga tersentuh menyadari cinta tulus seorang kakak melampaui segala keterbatasan harta mereka.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "daffa",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.5
+          },
+          {
+            "id": "bumaya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "daffa",
+        "text": "Senyum bahagia Alif adalah rezeki terbesar bagi hidupku.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kasih sayang tulus keluarga selalu mampu menghadirkan keajaiban terindah dalam hidup kita sehari-hari.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "daffa",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Kamu lebih pilih ke zaman purba atau masa depan? Tulis A untuk purba, B untuk masa depan! Besok Mbah Dongeng ceritakan kisah yang lebih menakjubkan, jangan lupa subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "alif",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-13T18:43:07+07:00",
+  "published": {},
+  "updated": "2026-12-13T18:44:13+07:00",
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
