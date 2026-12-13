@@ -613,15 +613,18 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-13T18:43:07+07:00",
   "published": {},
-  "updated": "2026-12-13T18:44:13+07:00",
+  "updated": "2026-12-13T18:53:16+07:00",
   "narator": {
     "nama": "Iapetus",
     "jenis": "laki-laki"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 138.2,
+  "thumb_t": 1.78,
+  "ready_at": "2026-12-13T18:53:16+07:00"
 }
