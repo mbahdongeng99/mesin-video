@@ -227,6 +227,8 @@ def ringkasan(days=7) -> dict:
     cur = _snap_near(today) or snapshot()
     prev = _snap_near(today - dt.timedelta(days=days)) or {}
     prev2 = _snap_near(today - dt.timedelta(days=2 * days)) or {}
+    if prev2.get("taken") == prev.get("taken"):
+        prev2 = {}
     idx = _item_index()
     week_start = today - dt.timedelta(days=days)
     rows = []
@@ -286,6 +288,7 @@ def ringkasan(days=7) -> dict:
 
     def delta(a, b):
         return None if a is None or b is None else a - b
+    # (an empty snapshot gives None, so "minggu lalu" shows "-" until two weeks of data exist)
 
     yt_daily = cur.get("youtube", {}).get("analytics_daily", [])
     wk = [d for d in yt_daily if d["day"] > week_start.isoformat()]

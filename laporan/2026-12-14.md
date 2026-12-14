@@ -5,7 +5,7 @@ Periode Sel 8 Des - Sen 14 Des 2026 (data diambil 2026-12-14 06:33 WIB)
 
 | | YouTube | Facebook |
 |---|---|---|
-| Views minggu ini | 13,4 rb (minggu lalu 0) | 1,7 rb |
+| Views minggu ini | 13,4 rb (minggu lalu -) | 1,7 rb |
 | Total views semua video | 22,4 rb | 2,5 rb |
 | Subscriber / pengikut | 29 (+18) | 2 (+2) |
 | Rata-rata ditonton | - dtk (-%) | - |
