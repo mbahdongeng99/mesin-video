@@ -852,10 +852,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-12T22:32:58+07:00",
-  "published": {},
-  "updated": "2026-12-12T23:03:41+07:00",
+  "published": {
+    "youtube": {
+      "id": "x5_GR__r138",
+      "url": "https://youtube.com/shorts/x5_GR__r138",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1023757270230946",
+      "url": "https://www.facebook.com/1411853605354264/videos/1023757270230946",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ALg9ZkcB2cg0_6HJKS5IuL8\"}}"
+    }
+  },
+  "updated": "2026-12-14T19:18:54+07:00",
   "narator": {
     "nama": "Gacrux",
     "jenis": "perempuan"
@@ -865,5 +880,6 @@
   ],
   "duration": 153.0,
   "thumb_t": 21.94,
-  "ready_at": "2026-12-12T23:03:41+07:00"
+  "ready_at": "2026-12-12T23:03:41+07:00",
+  "published_day": "2026-12-14"
 }
