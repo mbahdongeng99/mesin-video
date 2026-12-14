@@ -1,0 +1,563 @@
+{
+  "id": "20261215-0641-ternyata-kuali-gosong-rama-baw-p1",
+  "series": "20261215-0641-ternyata-kuali-gosong-rama-baw",
+  "format": "animasi",
+  "judul": "Ternyata Kuali Gosong Rama Bawa Berkah",
+  "genre": "inspiratif",
+  "moral": "Kegagalan dan musibah bukanlah akhir segalanya, melainkan cara hidup menempa kita menjadi lebih tangguh.",
+  "format_konten": "inspiratif",
+  "topik_no": 80,
+  "topik": "Kisah inspiratif bangkit dari kegagalan",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kuali usahanya meledak hangus, tapi kenapa pria ini malah sukses besar?",
+  "konteks": "Kisah nyata perjuangan dua sahabat perantau yang mengubah musibah kebakaran warung menjadi titik balik kesuksesan.",
+  "pertanyaan_komentar": "Kalau bisnismu hancur lebur, kamu pilih MENYERAH atau BANGKIT?",
+  "judul_youtube": "Ternyata Kuali Gosong Rama Bawa Berkah!",
+  "thumb_teks": [
+    "KUALI GOSONG",
+    "MODAL HABIS!",
+    "BANGKIT LAGI?"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "kisah inspiratif",
+    "bangkit dari gagal",
+    "motivasi sukses",
+    "mbah dongeng",
+    "persahabatan"
+  ],
+  "cast": {
+    "rama": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#d59b6f",
+      "shirt": "#e67e22",
+      "pants": "#2c3e50",
+      "hairColor": "#1a1a1a",
+      "outfit": "pedagang"
+    },
+    "rian": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#e2b38a",
+      "shirt": "#27ae60",
+      "pants": "#34495e",
+      "hairColor": "#222222",
+      "outfit": "ojol"
+    },
+    "__objects": {
+      "motorrian": {
+        "nama": "Motor Rian",
+        "kata": [
+          "motor"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "motor",
+        "warna": "#27ae60"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kuali nasi goreng Rama tiba-tiba meledak gosong dan terbakar!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "crying",
+            "action": "squat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rama"
+        },
+        "objects": [
+          {
+            "id": "motorrian"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rama",
+        "text": "Habis semua modal pinjamanku malam ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua ini berawal ketika Rama nekat merantau ke kota demi membuka usaha kuliner impiannya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "determined",
+            "action": "walk",
+            "prop": "tas",
+            "x": -2.0,
+            "to_x": 2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Rian sang sahabat setia menyambutnya dengan tulus dan meminjamkan pojok kontrakannya untuk tempat tinggal.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "rama",
+            "expression": "happy",
+            "action": "walk",
+            "prop": "tas",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Tenang Ram, kita berjuang bareng di perantauan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Hari-hari pertama berjualan di pinggir jalan raya berjalan sangat berat tanpa seorang pembeli pun singgah.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "sad",
+            "action": "walk",
+            "x": 0.0,
+            "to_x": 4.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Rama mulai cemas karena tabungan menipis, sementara uang sewa gerobak harus tetap dibayar penuh.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "worried",
+            "action": "phone",
+            "prop": "handphone",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "rama",
+        "text": "Tolong beri waktu sepekan lagi bayar sewa gerobak.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tak mau menyerah begitu saja, Rama terus mencoba meracik bumbu rempah baru di dapur kontrakan.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "determined",
+            "action": "work",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Hingga malam kelabu itu tiba, kompor gas tua mengalami kebocoran hebat saat minyak sedang mendidih.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "surprised",
+            "action": "jump",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Kobaran api menghanguskan kuali kesayangan serta seluruh persediaan bahan makanan tanpa sempat Rama selamatkan.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "crying",
+            "action": "squat",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "rama"
+        }
+      }
+    },
+    {
+      "narasi": "Rian bergegas datang memadamkan sisa bara lalu memeluk sahabatnya yang terduduk lesu di trotoar.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "sad",
+            "action": "hug",
+            "facing": -30,
+            "x": 0.2
+          },
+          {
+            "id": "rama",
+            "expression": "crying",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Alhamdulillah kamu selamat Ram, harta masih bisa dicari lagi!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Namun rasa putus asa melanda pikiran Rama hingga ia mengurung diri seharian di kamar sempit.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "sad",
+            "action": "sit",
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "rama",
+        "text": "Mungkin aku memang tidak berbakat jualan makanan.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiba-tiba Rian pulang menarik tangan Rama keluar menuju halaman parkir sambil tersenyum penuh keyakinan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "walk",
+            "x": 0.5,
+            "to_x": 4.5
+          },
+          {
+            "id": "rama",
+            "expression": "surprised",
+            "action": "walk",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Rian ternyata rela menggadaikan BPKB motor kesayangannya demi membelikan kuali baja pengganti yang kokoh.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "point",
+            "facing": -30,
+            "x": 0.6
+          },
+          {
+            "id": "rama",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "motorrian"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Ambil kuali ini Ram, jangan biarkan mimpimu padam!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Air mata Rama menetes deras menyaksikan pengorbanan sahabat yang begitu tulus mempercayai kemampuannya.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "crying",
+            "action": "hug",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "rama"
+        }
+      }
+    },
+    {
+      "narasi": "Dengan semangat membara yang terlahir kembali, Rama meracik menu nasi goreng aroma asap khas.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "determined",
+            "action": "work",
+            "prop": "keranjang",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Keajaiban datang ketika seorang pembuat konten makanan mencicipi masakannya dan memuji cita rasanya setinggi langit.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "laugh",
+            "action": "work",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Kini warung Rama selalu dipadati antrean panjang dan berhasil menebus kembali motor sahabat tercintanya.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "x": -0.7
+          },
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "dance",
+            "facing": -30,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "motorrian"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rama",
+        "text": "Kegagalan kemarin ternyata jalan membuka pintu rezeki kita!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kalau usahamu hancur lebur saat ini, kamu pilih MENYERAH atau BANGKIT kembali?",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 20,
+            "x": -0.5
+          },
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Kegagalan adalah pupuk keberhasilan, teruslah melangkah dan subscribe Mbah Dongeng untuk kisah hebat lainnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rama",
+            "expression": "laugh",
+            "action": "wave",
+            "x": -0.3
+          },
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-15T06:41:34+07:00",
+  "published": {},
+  "updated": "2026-12-15T06:41:34+07:00",
+  "cek_naskah": [
+    "adegan 5: 'gerobak' disebut tapi tidak tampil"
+  ]
+}

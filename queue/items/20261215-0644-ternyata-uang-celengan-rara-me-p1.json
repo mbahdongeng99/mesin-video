@@ -1,0 +1,692 @@
+{
+  "id": "20261215-0644-ternyata-uang-celengan-rara-me-p1",
+  "series": "20261215-0644-ternyata-uang-celengan-rara-me",
+  "format": "animasi",
+  "judul": "Ternyata Uang Celengan Rara Menghilang",
+  "genre": "Edukasi Keuangan",
+  "moral": "Pahami inflasi dan lindungi tabungan sejak dini agar nilai uang tidak tergerus waktu.",
+  "format_konten": "edukasi",
+  "topik_no": 85,
+  "topik": "Penjelasan konsep inflasi, pajak, dan asuransi",
+  "part": 1,
+  "parts": 1,
+  "hook": "Celengan Rara mendadak terasa ringan meski isinya penuh!",
+  "konteks": "Rara kebingungan uang jajannya tidak cukup lagi membeli mainan favorit.",
+  "pertanyaan_komentar": "Kamu pilih MENABUNG di celengan atau INVESTASI?",
+  "judul_youtube": "Ternyata Ini Alasan Uang Celengan Bisa Terasa Menyusut!",
+  "thumb_teks": [
+    "UANG",
+    "MENYUSUT?",
+    "KOK BISA!"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "inflasi",
+    "pajak",
+    "asuransi",
+    "keuangan"
+  ],
+  "cast": {
+    "rara": {
+      "age": "child",
+      "gender": "female",
+      "hair": "pigtails",
+      "skin": "#fcd3c3",
+      "shirt": "#ff6b6b",
+      "pants": "#4ecdc4",
+      "hairColor": "#4a2e1b",
+      "outfit": "seragam_sd",
+      "skirt": true
+    },
+    "pak_budi": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#d4a373",
+      "shirt": "#2b2d42",
+      "pants": "#8d99ae",
+      "batik": true,
+      "beard": true,
+      "glasses": true,
+      "hairColor": "#111111",
+      "mustache": true,
+      "outfit": "kantor"
+    },
+    "ibu_sri": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#e2b38a",
+      "shirt": "#e056fd",
+      "pants": "#686de0",
+      "hairColor": "#333333",
+      "outfit": "pedagang"
+    },
+    "__objects": {
+      "celengan_ayam": {
+        "nama": "Celengan Ayam",
+        "kata": [
+          "celengan",
+          "ayam",
+          "tabungan",
+          "uang"
+        ],
+        "skala": "kecil",
+        "gerak": "goyang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.4
+            ],
+            "c": "#f1c40f",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.15,
+              0.3
+            ],
+            "c": "#e67e22",
+            "p": [
+              0.3,
+              0.1,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              -90
+            ]
+          }
+        ]
+      },
+      "buku_tabungan": {
+        "nama": "Buku Tabungan",
+        "kata": [
+          "buku",
+          "asuransi",
+          "pajak"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#ffffff"
+      }
+    },
+    "__latar": {
+      "pasar_tradisional": {
+        "nama": "Pasar Tradisional",
+        "langit": "#fffaed",
+        "tanah": "#dcdde1",
+        "dalam_ruangan": false,
+        "jumlah": 5,
+        "benda": [
+          "celengan_ayam"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Rara sangat kaget saat mengangkat celengan ayam kesayangannya yang terasa sangat ringan.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "surprised",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "rara"
+        },
+        "objects": [
+          {
+            "id": "celengan_ayam"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Kenapa celenganku jadi ringan padahal isinya penuh?",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Pak Budi tersenyum ramah lalu menghampiri Rara yang sedang bingung memegang celengan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "x": -1.0
+          },
+          {
+            "id": "pak_budi",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -30,
+            "to_x": 1.0,
+            "x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "pak_budi"
+        },
+        "objects": [
+          {
+            "id": "celengan_ayam"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "pak_budi",
+        "text": "Bukan celengannya yang hilang, tapi nilai uangnya tergerus.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Pak Budi mengajak Rara berjalan ke pasar pagi untuk melihat langsung harga barang.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": -0.5,
+            "x": -2.0
+          },
+          {
+            "id": "pak_budi",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 1.0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "rara"
+        }
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Wah, ramai sekali pasar hari ini Ayah.",
+        "gaya": "santai"
+      }
+    },
+    {
+      "narasi": "Mereka berhenti di depan lapak Ibu Sri yang sedang melayani banyak pembeli. \"Silakan dibeli kuenya, harga bahan pokok sedang naik!\"",
+      "suasana": "ramai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 20,
+            "x": -1.0
+          },
+          {
+            "id": "ibu_sri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -20,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Rara terkejut mendengar penjelasan Ibu Sri tentang harga barang yang terus merangkak naik.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 20,
+            "x": -1.0
+          },
+          {
+            "id": "ibu_sri",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -20,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rara"
+        }
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Kenapa harga kue ini jadi lebih mahal dari kemarin?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Ibu Sri tersenyum ramah menjawab pertanyaan Rara dengan sabar dan telaten. \"Itulah namanya inflasi, nilai uang turun dan harga barang naik.\"",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu_sri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -20,
+            "x": 1.0,
+            "prop": "obj:celengan_ayam"
+          },
+          {
+            "id": "pak_budi",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "ibu_sri",
+          "prop": "obj:celengan_ayam"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Budi menambahkan bahwa uang di celengan jika didiamkan saja nilainya akan berkurang.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_budi",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:celengan_ayam"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_budi",
+        "text": "Makanya kita harus paham cara mengelola keuangan dengan bijak.",
+        "gaya": "menasehati"
+      }
+    },
+    {
+      "narasi": "Mereka lalu melanjutkan perjalanan menuju kantor pelayanan untuk memahami konsep pajak.",
+      "suasana": "berjalan",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 1.0,
+            "x": -1.0
+          },
+          {
+            "id": "pak_budi",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 2.0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "pak_budi"
+        },
+        "objects": [
+          {
+            "id": "buku_tabungan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Kalau pajak yang kita bayar itu untuk apa Ayah?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Di depan gedung kantor, Pak Budi menjelaskan manfaat pajak bagi fasilitas umum bersama.",
+      "suasana": "informatif",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_budi",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "buku_tabungan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "pak_budi",
+        "text": "Pajak dipakai untuk membangun jalan, sekolah, dan fasilitas umum.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Rara mengangguk paham mendengar penjelasan sang ayah yang sangat mudah dimengerti.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "x": -1.0
+          },
+          {
+            "id": "pak_budi",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "buku_tabungan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Oh begitu, jadi pajak itu gotong royong warga ya.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Perjalanan berlanjut ke balai warga untuk membahas pentingnya perlindungan asuransi.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 0.0,
+            "x": -2.0
+          },
+          {
+            "id": "pak_budi",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 1.0,
+            "x": -1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "buku_tabungan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Kalau asuransi itu gunanya untuk apa lagi Ayah?",
+        "gaya": "bertanya"
+      }
+    },
+    {
+      "narasi": "Pak Budi memegang buku catatan kecil menjelaskan asuransi sebagai jaring pengaman risiko.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_budi",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "buku_tabungan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "pak_budi",
+        "text": "Asuransi melindungi kita dari risiko tak terduga di masa depan.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Rara mulai memahami bahwa mengatur uang bukan sekadar menyimpan di celengan saja.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "room",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:celengan_ayam"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "buku_tabungan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Sekarang aku tahu pentingnya inflasi, pajak, dan asuransi.",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Mulai hari ini Rara berjanji akan belajar mengelola keuangan bersama keluarganya dengan baik.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": -1.0
+          },
+          {
+            "id": "pak_budi",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_budi",
+        "text": "Hebat anak Ayah, teruslah belajar hal baru setiap hari.",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Pahami keuangan sejak dini agar masa depan keluarga selalu aman dan sejahtera.",
+      "suasana": "inspiratif",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Yuk atur uangmu dengan bijak mulai sekarang!",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng ceritakan kisah yang lebih seru lagi, yuk subscribe biar nggak ketinggalan!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rara",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "rara",
+        "text": "Subscribe Mbah Dongeng ya kawan!",
+        "gaya": "ramah"
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-15T06:44:25+07:00",
+  "published": {},
+  "updated": "2026-12-15T06:45:33+07:00",
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
