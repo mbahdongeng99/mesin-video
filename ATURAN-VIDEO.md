@@ -62,3 +62,6 @@ Contoh video ramai (500 rb tayangan): "Apa jadinya kalau... TIDAK MAKAN TEPUNG D
 - Jangan pernah upload ulang video yang sudah tayang (upload ulang Kotak Kayu hanya dapat 3 views).
 - Satu pola cerita yang sama (mis. "bos kaya bersujud di depan orang miskin") maksimal 1 kali per minggu.
 - pertanyaan_komentar selalu berupa pilihan yang bisa dijawab 1 kata.
+- (14 Des 2026) Janji judul harus terlihat di detik pertama: benda/kejadian yang disebut judul tampil besar di beat pertama dengan
+  tokoh bereaksi kuat. Benda inti cerita otomatis dipasang di beat pertama oleh mesin.
+- (14 Des 2026) Pertanyaan komentar menyebut pilihan jawaban sebagai kata, bukan huruf A/B.

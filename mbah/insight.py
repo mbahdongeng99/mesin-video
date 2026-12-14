@@ -184,10 +184,13 @@ def snapshot() -> dict:
 
 def _snap_near(day: dt.date):
     """Snapshot paling dekat ke `day` (pada atau sebelum hari itu)."""
+    snaps = sorted(INSIGHT.glob("*.json"))
     best = None
-    for p in sorted(INSIGHT.glob("*.json")):
+    for p in snaps:
         if p.stem <= day.isoformat():
             best = p
+    if best is None and snaps and snaps[0].stem < (now_wib().date() - dt.timedelta(days=3)).isoformat():
+        best = snaps[0]           # first weeks: the oldest snapshot is the best baseline we have
     return read_json(best) if best else None
 
 
@@ -239,7 +242,9 @@ def ringkasan(days=7) -> dict:
             "baru": bool(pub and pub.date() > week_start), "jam": pub.strftime("%H:%M") if pub else "",
             "durasi": v.get("duration_s"), "views": v["views"],
             "views_minggu_ini": v["views"] - ytv_prev.get(vid, {}).get("views", 0) if prev else None,
-            "likes": v["likes"], "komentar": v["comments"],
+            "likes": v["likes"],
+            # the channel posts Mbah's question as the first comment: count only viewers' comments
+            "komentar": max(0, v["comments"] - (1 if (it.get("published", {}).get("youtube", {}).get("komentar") == "ok") else 0)),
             "rata_tonton_detik": a.get("averageViewDuration"), "rata_tonton_persen": a.get("averageViewPercentage"),
             "menit_ditonton": a.get("estimatedMinutesWatched"), "share": a.get("shares"),
             "subs_dari_video": a.get("subscribersGained"),
