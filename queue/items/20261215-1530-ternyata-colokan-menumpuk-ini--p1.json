@@ -606,15 +606,18 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-15T15:30:42+07:00",
   "published": {},
-  "updated": "2026-12-15T15:31:47+07:00",
+  "updated": "2026-12-15T15:43:47+07:00",
   "narator": {
     "nama": "Achird",
     "jenis": "laki-laki"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 128.1,
+  "thumb_t": 3.69,
+  "ready_at": "2026-12-15T15:43:47+07:00"
 }
