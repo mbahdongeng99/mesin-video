@@ -678,15 +678,18 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-15T06:44:25+07:00",
   "published": {},
-  "updated": "2026-12-15T06:45:33+07:00",
+  "updated": "2026-12-15T07:02:49+07:00",
   "narator": {
     "nama": "Charon",
     "jenis": "laki-laki"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 147.1,
+  "thumb_t": 4.37,
+  "ready_at": "2026-12-15T07:02:49+07:00"
 }
