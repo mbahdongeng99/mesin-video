@@ -1,0 +1,624 @@
+{
+  "id": "20261215-0906-ternyata-salah-bawa-laporan-sk-p1",
+  "series": "20261215-0906-ternyata-salah-bawa-laporan-sk",
+  "format": "animasi",
+  "judul": "Ternyata Salah Bawa Laporan Skripsi Kampus!",
+  "genre": "komedi",
+  "moral": "Selalu periksa kembali isi bawaan sebelum berangkat agar kecerobohan kecil tidak memicu kepanikan dan rasa malu.",
+  "format_konten": "lucu",
+  "topik_no": 31,
+  "topik": "Cerita relatable kehidupan sekolah dan kuliah",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apa jadinya kalau map skripsi tebalmu tertukar buku gambar dinosaurus adik?",
+  "konteks": "Kepanikan Aris saat membuka map laporan tugas akhir di hadapan dosen penguji yang galak.",
+  "pertanyaan_komentar": "Kalau kalian berada di posisi Aris, pilih LANGSUNG KABUR atau TERSENYUM?",
+  "judul_youtube": "Ternyata Salah Bawa Laporan Skripsi Kampus!",
+  "thumb_teks": [
+    "SALAH BAWA",
+    "MAP SKRIPSI!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "cerita lucu",
+    "kuliah relate",
+    "skripsi",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "aris": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#d99f78",
+      "shirt": "#ffffff",
+      "pants": "#2c3e50",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1e272e",
+      "outfit": "kantor"
+    },
+    "dosen_ratna": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#e8b896",
+      "shirt": "#6c5ce7",
+      "pants": "#2d3436",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#2d3436",
+      "outfit": "guru",
+      "skirt": true
+    },
+    "mimi": {
+      "age": "child",
+      "gender": "female",
+      "hair": "pigtails",
+      "skin": "#f2c4a2",
+      "shirt": "#ff7675",
+      "pants": "#fdcb6e",
+      "hairColor": "#2d3436",
+      "skirt": true
+    },
+    "__objects": {
+      "angkot_biru": {
+        "nama": "Angkot Biru Kota",
+        "kata": [
+          "angkot",
+          "kendaraan"
+        ],
+        "skala": "sedang",
+        "gerak": "maju",
+        "posisi": "tanah",
+        "model": "angkot",
+        "warna": "#0984e3"
+      },
+      "papan_jadwal": {
+        "nama": "Papan Pengumuman Sidang",
+        "kata": [
+          "papan"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#2d3436"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Aris melongo panik saat membuka map tugas di depan dosen!",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "dosen_ratna",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "angkot_biru"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Waduh, kenapa isi map skripsi saya jadi gambar dinosaurus begini?!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dosen penguji Bu Ratna membetulkan kacamatanya dengan tatapan tajam menusuk.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dosen_ratna",
+            "expression": "angry",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "aris",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "dosen_ratna"
+        }
+      },
+      "dialog": {
+        "speaker": "dosen_ratna",
+        "text": "Saudara Aris, sejak kapan dinosaurus bertanduk jadi bahan kajian skripsi kamu?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua peristiwa memalukan ini berawal saat subuh buta di ruang tengah rumah Aris.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "sleep",
+            "action": "work",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Semalaman Aris begadang merapikan skripsinya hingga matanya terasa sangat berat mengantuk.",
+      "suasana": "lelah",
+      "shot": {
+        "setting": "room",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "calm",
+            "action": "stretch",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Akhirnya naskah ujian selesai, tinggal dibawa ke kampus pagi ini.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di samping mejanya, adik perempuannya yang masih kecil asyik mewarnai hewan purba.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mimi",
+            "expression": "happy",
+            "action": "work",
+            "facing": -30,
+            "x": 0.7
+          },
+          {
+            "id": "aris",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Aduh Mimi pintar menggambar, nanti kalau Mas lulus kita beli es krim!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Karena jarum jam dinding berdetak semakin mepet, Aris langsung menyambar map bersampul biru.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "worried",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Ia berlari kencang menyusuri gang sempit demi mengejar angkot kota menuju kampus.",
+      "suasana": "terburu-buru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "nervous",
+            "action": "run",
+            "facing": 90,
+            "x": -2.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "angkot_biru"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Gawat, sepuluh menit lagi pintu ruang ujian tertutup rapat untukku!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di dalam angkot kota yang padat penumpang, Aris duduk cemas sambil mendekap tasnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": 0,
+            "naik": "angkot_biru"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:angkot_biru"
+        },
+        "objects": [
+          {
+            "id": "angkot_biru"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tiba di kampus, kakinya gemetar melangkah masuk ke ruang dosen penguji skripsi.",
+      "suasana": "gugup",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "nervous",
+            "action": "walk",
+            "facing": 45,
+            "to_x": -0.6,
+            "x": -2.2
+          },
+          {
+            "id": "dosen_ratna",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "papan_jadwal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Selamat pagi Bu Ratna, saya siap mempresentasikan laporan skripsi saya.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bu Ratna menyilangkan tangan di meja kayu lalu meminta berkas penelitian itu.",
+      "suasana": "tegas",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dosen_ratna",
+            "expression": "neutral",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "aris",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "dosen_ratna",
+        "text": "Silakan serahkan berkas laporan penelitian kamu ke meja saya sekarang.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Begitu map dibuka lebar, tampak coretan krayon bergambar dinosaurus ceria sedang tersenyum.",
+      "suasana": "konyol",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 0,
+            "x": -0.6
+          },
+          {
+            "id": "dosen_ratna",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "aris"
+        }
+      }
+    },
+    {
+      "narasi": "Suasana seketika hening sebelum tawa renyah Bu Ratna mendadak pecah menggema.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dosen_ratna",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "aris",
+            "expression": "shy",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "dosen_ratna",
+        "text": "Gambarnya sangat lucu, tapi di mana lembar analisis data skripsimu?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di tengah kepanikan, gawai di saku celana Aris tiba-tiba berdering nyaring.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "nervous",
+            "action": "phone",
+            "facing": 0,
+            "prop": "handphone",
+            "x": -0.6
+          },
+          {
+            "id": "dosen_ratna",
+            "expression": "laugh",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Halo Mimi, apa?! Lembar skripsi Mas tertinggal di atas meja makan?!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Wajah Aris memerah padam menahan rasa canggung di hadapan dosen pengujinya.",
+      "suasana": "malu",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "shy",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.6
+          },
+          {
+            "id": "dosen_ratna",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "aris",
+        "text": "Maaf beribu maaf Bu, adik saya keliru menukar map tugas!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Beruntung Bu Ratna berhati bijak dan memberinya izin bergegas pulang mengambil berkas aslinya.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dosen_ratna",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "aris",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -90,
+            "to_x": -2.2,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Kalau kalian mengalami nasib sial Aris, pilih LANGSUNG KABUR atau TERSENYUM?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "shy",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Selalu periksa barangmu; besok Mbah ceritakan kisah sekolah seru lainnya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "aris",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-15T09:06:28+07:00",
+  "published": {},
+  "updated": "2026-12-15T09:07:28+07:00",
+  "narator": {
+    "nama": "Leda",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
