@@ -610,15 +610,18 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-15T09:06:28+07:00",
   "published": {},
-  "updated": "2026-12-15T09:07:28+07:00",
+  "updated": "2026-12-15T09:19:23+07:00",
   "narator": {
     "nama": "Leda",
     "jenis": "perempuan"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 127.0,
+  "thumb_t": 3.74,
+  "ready_at": "2026-12-15T09:19:23+07:00"
 }
