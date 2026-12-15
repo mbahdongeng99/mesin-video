@@ -1,0 +1,645 @@
+{
+  "id": "20261215-2114-ternyata-biskuit-ajaib-ini-bik-p1",
+  "series": "20261215-2114-ternyata-biskuit-ajaib-ini-bik",
+  "format": "animasi",
+  "judul": "Ternyata Biskuit Ajaib Ini Bikin Rian Bisa Terbang!",
+  "genre": "Komedi Fantasi",
+  "moral": "Kebaikan kecil yang tulus akan selalu mendatangkan pertolongan di saat yang paling tak terduga.",
+  "format_konten": "lucu",
+  "topik_no": 113,
+  "topik": "Kisah pahlawan cilik dengan kekuatan super unik yang membantu masalah sehari-hari",
+  "part": 1,
+  "parts": 1,
+  "hook": "Tiba-tiba Rian melayang setinggi pohon mangga gara-gara makan biskuit sisa warung!",
+  "konteks": "Kisah pahlawan cilik yang iseng menolong warga desa dengan kekuatan terbang.",
+  "pertanyaan_komentar": "Kalian pilih BISA TERBANG atau PUNYA INVISIBILITAS?",
+  "judul_youtube": "Ternyata Biskuit Ajaib Ini Bikin Rian Bisa Terbang!",
+  "thumb_teks": [
+    "RIAN",
+    "TERBANG!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "cerita lucu",
+    "pahlawan cilik",
+    "mbah dongeng",
+    "animasi indonesia",
+    "biskuit ajaib"
+  ],
+  "cast": {
+    "rian": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f5d0b1",
+      "shirt": "#ff5722",
+      "pants": "#2196f3",
+      "hairColor": "#3e2723",
+      "outfit": "seragam_sd"
+    },
+    "ibu": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#e0ac69",
+      "shirt": "#9c27b0",
+      "pants": "#4a148c",
+      "batik": true,
+      "hairColor": "#000000",
+      "hatColor": "#c96b8f"
+    },
+    "pak_rt": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "peci",
+      "skin": "#c68642",
+      "shirt": "#ffeb3b",
+      "pants": "#795548",
+      "beard": true,
+      "build": "gemuk",
+      "glasses": true,
+      "hairColor": "#ffffff",
+      "mustache": true
+    },
+    "__objects": {
+      "biskuit": {
+        "nama": "Biskuit Ajaib",
+        "kata": [
+          "biskuit",
+          "kue",
+          "biskuitnya"
+        ],
+        "skala": "kecil",
+        "gerak": "melayang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.2,
+              0.05
+            ],
+            "c": "#ffcc00"
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "warung": {
+        "nama": "Warung Kelontong",
+        "langit": "#87ceeb",
+        "tanah": "#d2b48c",
+        "dalam_ruangan": false,
+        "jumlah": 1,
+        "benda": []
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Rian melesat ke udara, panik memegang kantong plastik berisi biskuit kuning bergemerlapan.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "jump",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "obj:biskuit",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Waduh, aku kok malah naik ke atas genteng!",
+        "gaya": "kaget"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari keisengan Rian membeli biskuit kedaluwarsa di warung kelontong Bu Siti.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "obj:biskuit",
+            "to_x": 1,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Biskuit apa ini ya? Gambarnya bintang emas.",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Tanpa pikir panjang, Rian langsung melahap satu keping biskuit itu di pinggir jalan raya.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 0,
+            "prop": "obj:biskuit",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "rian",
+          "prop": "obj:biskuit"
+        }
+      }
+    },
+    {
+      "narasi": "Sekejap mata, tubuhnya terasa ringan seperti kapas dan kakinya terangkat dari tanah.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "jump",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Tolong! Sepatuku lepas dari tanah!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Dari bawah, Ibu berteriak menyuruh Rian turun karena ayam peliharaan hampir lepas. \"Rian, jangan main layangan terus di atas genteng!\"",
+      "suasana": "marah",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu",
+            "expression": "angry",
+            "action": "talk",
+            "facing": -30,
+            "prop": "keranjang",
+            "to_x": -1,
+            "x": -1,
+            "carry_prop": true
+          },
+          {
+            "id": "rian",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 1,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "ibu"
+        }
+      }
+    },
+    {
+      "narasi": "Rian menjawab kalau dia tidak main layangan, tapi memang sedang terbang melayang.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 1,
+            "x": 1
+          },
+          {
+            "id": "ibu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -1,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Ibu, aku bukan main layangan, aku beneran bisa terbang!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Pak RT yang lewat di bawah kaget melihat anak tetangga nongkrong di awan.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_rt",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "tongkat",
+            "to_x": -1,
+            "x": -1
+          },
+          {
+            "id": "rian",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 1,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "pak_rt"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_rt",
+        "text": "Wah, hebat benar anak zaman sekarang pakai gayanya Superman!",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Tiba-tiba topi Pak RT tertiup angin kencang dan tersangkut di ujung pohon mangga tinggi.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_rt",
+            "expression": "sad",
+            "action": "point",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "pak_rt"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_rt",
+        "text": "Aduh, peci kesayangan saya nyangkut di pohon!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Melihat itu, jiwa pahlawan super dadakan Rian langsung terpanggil untuk beraksi.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "determined",
+            "action": "jump",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Tenang Pak RT, pahlawan cilik siap ambilkan!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Dengan sekali ayunan tangan, Rian meluncur cepat menuju puncak pohon mangga.",
+      "suasana": "hebat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "walk",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 2,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "rian"
+        }
+      }
+    },
+    {
+      "narasi": "Peci hitam Pak RT berhasil diambil dengan mudah tanpa merusak satu pun daun mangga.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Nih Pak RT, pecinya sudah selamat!",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Warga kampung bersorak gembira melihat aksi heroik Rian si anak ajaib.",
+      "suasana": "meriah",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_rt",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "to_x": -1,
+            "x": -1
+          },
+          {
+            "id": "ibu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 1,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "pak_rt"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_rt",
+        "text": "Wah, terima kasih banyak Rian si anak hebat!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Namun, tiba-tiba efek biskuitnya mulai habis di tengah udara.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 0,
+            "prop": "obj:biskuit",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Eh, kok badannya makin berat lagi!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Brukk! Rian jatuh tepat di atas tumpukan jerami empuk milik petani.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "laugh",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "rian"
+        }
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Untung empuk, kalau tidak bisa encok ini!",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Ibu datang membawakan sisa biskuit dan memperingatkan agar tidak sembarangan jajan. \"Makanya jangan asal makan kue kedaluwarsa, Rian.\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ibu",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "obj:biskuit",
+            "to_x": -1,
+            "x": -1
+          },
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 1,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "ibu"
+        }
+      }
+    },
+    {
+      "narasi": "Kalian pilih BISA TERBANG atau PUNYA INVISIBILITAS? Tulis di komentar ya!",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "rian"
+        }
+      }
+    },
+    {
+      "narasi": "Kebaikan kecil selalu membawa berkah, besok Mbah ceritakan kisah kocak lainnya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "rian"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-15T21:14:31+07:00",
+  "published": {},
+  "updated": "2026-12-15T21:15:47+07:00",
+  "narator": {
+    "nama": "Gacrux",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
