@@ -1,0 +1,670 @@
+{
+  "id": "20261216-2026-ternyata-kardus-paket-gilang-d-p1",
+  "series": "20261216-2026-ternyata-kardus-paket-gilang-d",
+  "format": "animasi",
+  "judul": "Ternyata Kardus Paket Gilang Dijaga Sosok Berbulu!",
+  "genre": "Misteri Komedi",
+  "moral": "Kebaikan tulus dan kejujuran tidak pernah memandang rupa luar seseorang, jangan berprasangka buruk sebelum tahu kebenarannya.",
+  "format_konten": "kejutan",
+  "topik_no": 23,
+  "topik": "Cerita horor dan kisah misteri",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bayangan raksasa menghadang motor kurir malam-malam, apa maunya?",
+  "konteks": "Gilang panik saat motornya mogok dan dihampiri sosok berbulu lebat di kebun sepi.",
+  "pertanyaan_komentar": "Kamu pilih LARI KETAKUTAN atau DUDUK BERBINCANG bareng sosok misterius?",
+  "judul_youtube": "Ternyata Kardus Paket Gilang Dijaga Sosok Berbulu!",
+  "thumb_teks": [
+    "KARDUS PAKET",
+    "DIJAGA GENDERUWO?"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "cerita misteri",
+    "plot twist",
+    "kisah viral",
+    "mbah dongeng",
+    "shorts horor lucu"
+  ],
+  "cast": {
+    "gilang": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "hat": "helm",
+      "skin": "#e2b38a",
+      "shirt": "#16a34a",
+      "pants": "#1f2937",
+      "build": "kurus",
+      "hairColor": "#1e293b",
+      "outfit": "ojol"
+    },
+    "gendru": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "afro",
+      "skin": "#292524",
+      "shirt": "#44403c",
+      "pants": "#1c1917",
+      "beard": true,
+      "build": "gemuk",
+      "hairColor": "#171717",
+      "species": "genderuwo",
+      "tambahan": [
+        {
+          "s": "cone",
+          "d": [
+            0.05,
+            0.16
+          ],
+          "c": "#f8fafc",
+          "glow": false,
+          "on": "kepala",
+          "p": [
+            -0.18,
+            -0.22,
+            0.38
+          ],
+          "r": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "s": "cone",
+          "d": [
+            0.05,
+            0.16
+          ],
+          "c": "#f8fafc",
+          "glow": false,
+          "on": "kepala",
+          "p": [
+            0.18,
+            -0.22,
+            0.38
+          ],
+          "r": [
+            180,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "__objects": {
+      "motor_gilang": {
+        "nama": "Sepeda Motor Kurir",
+        "kata": [
+          "motor",
+          "sepeda motor"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "motor",
+        "warna": "#2563eb"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Bayangan raksasa berbulu hitam mendadak menghadang laju motor Gilang malam ini!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "x": -1.2,
+            "prop": "kotak"
+          },
+          {
+            "id": "gendru",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "gendru"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sepeda motor Gilang mendadak mati total persis di depan rimbunnya kebun pisang tua yang gelap.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "worried",
+            "action": "kick",
+            "facing": 20,
+            "x": -1.1,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Haduh, kenapa motorku malah mogok di tengah jalan gelap begini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dari balik semak belukar yang bergoyang lebat, terdengar suara dengusan napas berat mendekat perlahan.",
+      "suasana": "misterius",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 0,
+            "x": -1.0,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Aduh gawat, suara menyeramkan apa itu di balik pepohonan?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Sosok berbulu hitam legam setinggi dua meter melangkah keluar sambil mendekap benda cokelat misterius.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gendru",
+            "expression": "calm",
+            "action": "walk",
+            "facing": -25,
+            "x": 2.2
+          },
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 25,
+            "x": -1.0,
+            "prop": "kotak",
+            "to_x": 3.0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "gendru",
+        "text": "Tunggu sebentar kawan muda, tolong jangan buru-buru kabur dulu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Sekujur tubuh Gilang gemetar hebat mengira nyawanya akan tamat di tangan penunggu kebun angker.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 20,
+            "x": -0.9,
+            "prop": "kotak"
+          },
+          {
+            "id": "gendru",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -20,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Tolong ampuni saya mbah, saya cuma seorang kurir paket biasa!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Makhluk berbulu lebat itu justru melangkah semakin dekat lalu mengulurkan tangannya yang amat kekar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gendru",
+            "expression": "calm",
+            "action": "walk",
+            "facing": -20,
+            "x": 0.8
+          },
+          {
+            "id": "gilang",
+            "expression": "nervous",
+            "action": "walk",
+            "facing": 20,
+            "x": -0.8,
+            "prop": "kotak",
+            "to_x": 3.2,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Gilang memejamkan mata rapat-rapat sambil menahan napas karena dirundung rasa ketakutan setengah mati.",
+      "suasana": "takut",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 0,
+            "x": -0.6,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Jangan lukai saya mbah, saya masih punya banyak tanggungan keluarga!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bukannya menyerang, makhluk raksasa itu justru meletakkan sebuah kardus besar di atas jok motor.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gendru",
+            "expression": "happy",
+            "action": "carry",
+            "facing": -30,
+            "x": 0.6
+          },
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.7,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gendru",
+        "text": "Kardus paket berhargamu ini tadi terjatuh di tikungan jalan sana.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mata Gilang langsung terbelalak menyadari benda itu adalah paket pelanggan yang sempat tercecer tadi.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 20,
+            "x": -0.6,
+            "prop": "kotak"
+          },
+          {
+            "id": "gendru",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "gilang",
+          "prop": "kotak"
+        }
+      }
+    },
+    {
+      "narasi": "Sosok berbulu itu tersenyum lebar menampakkan taring panjang yang ternyata tampak sangat ramah sekali.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gendru",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -25,
+            "x": 0.5
+          },
+          {
+            "id": "gilang",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 25,
+            "x": -0.6,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "gendru",
+        "text": "Aku mengejarmu dari kejauhan hanya berniat mengembalikan titipan penting ini.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Rasa ngeri di hati Gilang seketika sirna berganti rasa kagum mendalam atas ketulusan tersebut.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 20,
+            "x": -0.5,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Ya ampun, terima kasih banyak sudah menyelamatkan paket pelanggan saya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bahkan makhluk berbulu ramah itu segera mendorong motor mogok Gilang dengan tenaga sangat perkasa.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "road",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gendru",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "x": 0.3
+          },
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "x": -0.8,
+            "prop": "kotak",
+            "to_x": 3.2
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:motor_gilang"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Hanya dalam beberapa langkah santai saja, mereka berdua akhirnya tiba di depan warung terang.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8,
+            "prop": "kotak",
+            "carry_prop": true
+          },
+          {
+            "id": "gendru",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Gilang yang bersyukur langsung membelikan sepiring pisang goreng hangat dan dua gelas teh manis.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "carry",
+            "facing": 30,
+            "x": -0.7,
+            "prop": "kotak"
+          },
+          {
+            "id": "gendru",
+            "expression": "laugh",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "gendru",
+        "text": "Wah harum sekali, pisang goreng renyah ini kesukaanku sejak dulu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Ternyata rupa menyeramkan belum tentu berhati jahat, semua prasangka buruk tadi terbukti keliru besar.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 0,
+            "x": -0.5,
+            "prop": "kotak"
+          },
+          {
+            "id": "gendru",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -20,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "gilang",
+        "text": "Kalian pilih LARI KETAKUTAN atau DUDUK BERBINCANG bersama teman baru?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kebaikan sejati tak pernah memandang rupa, besok Mbah ceritakan kisah ajaib lainnya, subscribe Mbah ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gilang",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.6,
+            "prop": "kotak"
+          },
+          {
+            "id": "gendru",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "motor_gilang"
+          }
+        ]
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-16T20:26:25+07:00",
+  "published": {},
+  "updated": "2026-12-16T20:26:25+07:00",
+  "cek_naskah": [
+    "adegan 12: 'mendorong' tidak terlihat"
+  ]
+}
