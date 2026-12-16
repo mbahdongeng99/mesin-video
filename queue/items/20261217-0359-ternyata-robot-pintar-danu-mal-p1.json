@@ -576,15 +576,18 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-17T03:59:12+07:00",
   "published": {},
-  "updated": "2026-12-17T04:00:15+07:00",
+  "updated": "2026-12-17T04:10:06+07:00",
   "narator": {
     "nama": "Aoede",
     "jenis": "perempuan"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 146.8,
+  "thumb_t": 1.67,
+  "ready_at": "2026-12-17T04:10:06+07:00"
 }
