@@ -1,0 +1,667 @@
+{
+  "id": "20261216-1207-ternyata-timer-tomat-ini-bikin-p1",
+  "series": "20261216-1207-ternyata-timer-tomat-ini-bikin",
+  "format": "animasi",
+  "judul": "Ternyata Timer Tomat Ini Bikin Arga Juara Kelas!",
+  "genre": "edukasi",
+  "moral": "Belajar efektif bukan tentang durasi yang lama tanpa henti, melainkan fokus mendalam yang diselingi istirahat teratur.",
+  "format_konten": "edukasi",
+  "topik_no": 66,
+  "topik": "Teknik manajemen waktu dan fokus belajar",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa belajar semalaman suntuk justru bikin nilai ujian jeblok dan kepala pusing?",
+  "konteks": "Arga frustrasi karena belajar lima jam tanpa henti tapi otaknya macet saat ujian esok harinya.",
+  "pertanyaan_komentar": "Kalau belajar, kamu tipe BELAJAR SEMALAMAN atau FOKUS DICICIL?",
+  "judul_youtube": "Ternyata Timer Tomat Ini Bikin Arga Juara Kelas!",
+  "thumb_teks": [
+    "BELAJAR BERJAM-JAM",
+    "MALAH JEBLOK?",
+    "INI RAHASIANYA"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "manajemen waktu",
+    "tips belajar",
+    "pomodoro",
+    "mbah dongeng",
+    "edukasi"
+  ],
+  "cast": {
+    "arga": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#f1f5f9",
+      "pants": "#64748b",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1e293b",
+      "outfit": "seragam_sma"
+    },
+    "ratna": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#ebd0be",
+      "shirt": "#059669",
+      "pants": "#1e293b",
+      "hairColor": "#0f172a"
+    },
+    "__objects": {
+      "papan_tulis": {
+        "nama": "Papan Jadwal Belajar",
+        "kata": [
+          "papan",
+          "jadwal",
+          "papan tulis"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#334155"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Arga membanting buku tebalnya ke atas meja belajar karena kepalanya mendadak berasap menatap timer merah.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "angry",
+            "action": "stand",
+            "facing": 0,
+            "x": -0.5,
+            "prop": "buku"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Mata Arga merah padam menahan rasa kantuk luar biasa setelah semalaman suntuk menghafal rumus fisika.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "arga"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Lima jam belajar, tapi satu rumus pun tak tersisa di kepalaku!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratna melangkah masuk membawa segelas air putih hangat sambil tersenyum tenang melihat sepupunya frustrasi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "calm",
+            "action": "walk",
+            "facing": -30,
+            "x": 2.0,
+            "to_x": 6.0
+          },
+          {
+            "id": "arga",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Mbak Ratna mengangkat timer tomat kecil di meja lalu memutar kuncinya hingga terdengar bunyi berdetak.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "happy",
+            "action": "work",
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "sit",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "ratna",
+        "text": "Otakmu bukan mesin fotokopi yang bisa menyala tanpa jeda istirahat, Arga.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arga mengerutkan dahi bingung menatap benda merah mungil yang sedang berputar pelan di tangan Ratna.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "ratna",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Tapi ujian akhir sekolah tinggal hitungan hari, Mbak!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratna mengajak Arga berjalan ke ruang belajar keluarga yang terang untuk menjelaskan strategi fokus.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "x": -0.5,
+            "to_x": 3.5
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sebuah papan tulis putih penuh coretan waktu dipajang rapi di dinding samping jendela ruang keluarga.",
+      "suasana": "terang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "determined",
+            "action": "point",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "ratna",
+        "text": "Kenalkan Teknik Pomodoro, jurus fokus manusia paling legendaris di dunia.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Ratna menuliskan angka dua puluh lima menit tebal-tebal dengan spidol hitam di permukaan papan tulis.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "happy",
+            "action": "work",
+            "facing": -20,
+            "x": -0.5
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": 20,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:papan_tulis"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Ratna menjelaskan bahwa fokus otak manusia hanya mampu bekerja maksimal selama dua puluh lima menit.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "calm",
+            "action": "work",
+            "facing": -30,
+            "x": -0.5,
+            "prop": "handphone"
+          },
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "ratna",
+        "text": "Fokus penuh tanpa ponsel selama dua puluh lima menit, lalu istirahat lima menit.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arga menggeleng tidak percaya karena merasa waktu istirahat lima menit itu terlalu cepat dan sia-sia.",
+      "suasana": "ragu",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "x": 1.2
+          },
+          {
+            "id": "ratna",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Mana sempat paham rumus rumit kalau cuma belajar sebentar begitu?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka berpindah ke meja warung kopi depan rumah untuk membuktikan konsentrasi pikiran dalam suasana nyata.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Mbak Ratna menaruh timer tomat lalu menantang Arga menyelesaikan tiga soal fisika tanpa menyentuh gawainya.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "determined",
+            "action": "point",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "arga",
+            "expression": "determined",
+            "action": "work",
+            "prop": "buku",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Arga mencoret kertas dengan gesit tanpa gangguan sedikit pun hingga bel timer tomat berdering kencang.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 0,
+            "x": 0.8
+          },
+          {
+            "id": "ratna",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Luar biasa, tiga soal sulit selesai tepat sebelum bel berbunyi!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mbak Ratna tersenyum lebar menepuk pundak Arga sambil menyuruhnya berdiri merenggangkan otot yang kaku.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratna",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "stretch",
+            "facing": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "ratna",
+        "text": "Saat istirahat lima menit, otakmu justru sedang merapikan memori baru.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Arga kini tersenyum lega menyadari kunci belajar cerdas adalah membagi waktu bukan memforsir tenaga.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.5
+          },
+          {
+            "id": "ratna",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Belajar efektif menuntut konsentrasi tajam yang diselingi rehat sejenak agar daya ingat bertahan lama.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.5
+          },
+          {
+            "id": "ratna",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Kalau kamu sendiri, lebih cocok teknik BELAJAR SEMALAMAN atau FOKUS DICICIL pakai timer?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "calm",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Tulis jawabanmu di kolom komentar dan subscribe Mbah Dongeng biar makin pintar tiap hari!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.4
+          },
+          {
+            "id": "ratna",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-16T12:07:36+07:00",
+  "published": {},
+  "updated": "2026-12-16T12:08:41+07:00",
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
