@@ -1,0 +1,590 @@
+{
+  "id": "20261217-0359-ternyata-robot-pintar-danu-mal-p1",
+  "series": "20261217-0359-ternyata-robot-pintar-danu-mal",
+  "format": "animasi",
+  "judul": "Ternyata Robot Pintar Danu Malah Hormat ke Sapu!",
+  "genre": "Edukasi Sains",
+  "moral": "Kecerdasan buatan belajar mengenali dunia dari data pola, sedangkan robotika mewujudkannya dalam tindakan fisik.",
+  "format_konten": "edukasi",
+  "topik_no": 6,
+  "topik": "Penjelasan teknologi AI dan robotika",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa robot pintar bisa salah mengira sapu jadi seekor kucing?",
+  "konteks": "Danu belajar langsung dari Kak Maya tentang perbedaan cara kerja sistem mekanik robotika dan kecerdasan buatan.",
+  "pertanyaan_komentar": "Kamu pilih punya ROBOT PEMBERSIH atau ROBOT PENGAWAL?",
+  "judul_youtube": "Ternyata Robot Pintar Danu Malah Hormat ke Sapu!",
+  "thumb_teks": [
+    "ROBOT PINTAR",
+    "SALAH LIHAT SAPU?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "teknologi ai",
+    "robotika",
+    "mbah dongeng",
+    "edukasi sains",
+    "fakta robot"
+  ],
+  "cast": {
+    "danu": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e0ac69",
+      "shirt": "#ffffff",
+      "pants": "#3b82f6",
+      "hairColor": "#1e293b",
+      "outfit": "seragam_sma"
+    },
+    "maya": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f5d0b5",
+      "shirt": "#ffffff",
+      "pants": "#334155",
+      "glasses": true,
+      "hairColor": "#0f172a",
+      "outfit": "ilmuwan"
+    },
+    "__objects": {
+      "papan_tulis": {
+        "nama": "Papan Tulis Lab",
+        "kata": [
+          "papan tulis"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#f8fafc"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Robot rakitan Danu mendadak membungkuk sopan ke arah sapu ijuk!",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "jump",
+            "x": -1.2
+          },
+          {
+            "id": "maya",
+            "expression": "laugh",
+            "action": "stand",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Danu menggaruk kepala dengan kebingungan melihat kelakuan ganjil robot beroda rakitan kebanggaannya itu.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "nervous",
+            "action": "look_around",
+            "x": -1.2
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "talk",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "maya"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Kameranya keliru mengira serabut sapu itu bulu kucing yang sedang berjongkok santai!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pemuda itu panik bukan main karena pameran inovasi teknologi sekolah akan dimulai dua hari lagi.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "talk",
+            "x": -0.8
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "stand",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Padahal program kecerdasan buatan di memori prosesornya sudah saya jejali ribuan baris data!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kak Maya memencet tombol saklar darurat sembari tersenyum ramah menenangkan siswa berbakat di hadapannya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "stand",
+            "x": -0.8
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "maya"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Robotika itu fisik mekanik penggerak, sedangkan kecerdasan buatan adalah kemampuan membaca pola informasi.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kak Maya bergegas melangkah ke papan tulis untuk menggambar bagan alur algoritma penglihatan mesin komputer.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "walk",
+            "x": -1.5,
+            "to_x": 2.5
+          },
+          {
+            "id": "maya",
+            "expression": "determined",
+            "action": "point",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:papan_tulis"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sensor kamera robot hanya menangkap jutaan titik piksel acak yang membentuk pola garis berbulu.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "talk",
+            "x": -0.8
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "danu"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Berarti komputer belum sungguh-sungguh memahami bentuk benda seperti mata manusia ya Kak?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka segera membawa robot beroda itu ke halaman sekolah untuk menguji kepekaan sensor geraknya.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "walk",
+            "x": -2.0,
+            "to_x": 2.0
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "walk",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Roda penggerak robot meluncur lincah menghindari tiang bendera memakai pantulan gelombang sensor suara ultrasonik.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "stand",
+            "x": -1.2
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "talk",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "maya"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Itulah kehebatan robotika, mengubah sinyal listrik jadi gerakan mekanis nyata di dunia fisik!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Namun robot mendadak berbelok tajam meluncur deras menuju ember pel penuh air di selasar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "talk",
+            "x": -0.8,
+            "prop": "ember",
+            "carry_prop": true
+          },
+          {
+            "id": "maya",
+            "expression": "surprised",
+            "action": "point",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Gawat sekali, sensor optiknya tertipu kilau pantulan sinar matahari di genangan ember!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Danu melompat sigap menangkap bodi robot tepat sebelum tercebur ke dalam ember air sabun.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "pick_up",
+            "x": 0.2,
+            "prop": "ember"
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "talk",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "maya"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Kecerdasan buatan butuh dilatih dengan beragam kondisi cahaya agar tidak gampang terkecoh ilusi!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Keduanya bergegas kembali ke ruang bengkel membawa ratusan foto sapu dan ember dari berbagai sudut.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "carry",
+            "x": -1.0,
+            "prop": "ember"
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "walk",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "danu",
+          "prop": "ember"
+        }
+      }
+    },
+    {
+      "narasi": "Danu mengetik perintah klasifikasi gambar baru ke dalam sistem pembelajaran mesin laptop dengan sangat tekun.",
+      "suasana": "antusias",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "work",
+            "x": -0.6,
+            "prop": "ember"
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "work",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "danu"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Sekarang data bayangan sapu dan bentuk ember sudah lengkap tersusun rapi di algoritma!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Algoritma kecerdasan buatan itu bekerja kilat membedakan ciri fisik sabut ijuk dan plastik ember.",
+      "suasana": "menakjubkan",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "work",
+            "x": -0.8,
+            "prop": "ember"
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "point",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Saat diuji kembali di lantai, robot melaju mulus melewati sapu dan ember tanpa salah langkah.",
+      "suasana": "puas",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "wave",
+            "x": -1.2,
+            "prop": "ember"
+          },
+          {
+            "id": "maya",
+            "expression": "laugh",
+            "action": "talk",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "maya"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Hebat sekali, sekarang robotmu mampu berpikir mandiri mengenali lingkungan sekitarnya dengan tepat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Robotika memberi tubuh untuk bergerak, sedangkan kecerdasan buatan memberi pikiran untuk mengenali pola dunia nyata.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.6
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Kalian pilih punya ROBOT PEMBERSIH atau ROBOT PENGAWAL? Tulis di komentar ya, besok Mbah ceritakan rahasia teknologi seru lainnya, jangan lupa subscribe Mbah Dongeng!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "laugh",
+            "action": "wave",
+            "x": -0.7
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-17T03:59:12+07:00",
+  "published": {},
+  "updated": "2026-12-17T04:00:15+07:00",
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
