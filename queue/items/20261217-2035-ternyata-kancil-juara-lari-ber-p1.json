@@ -1,0 +1,594 @@
+{
+  "id": "20261217-2035-ternyata-kancil-juara-lari-ber-p1",
+  "series": "20261217-2035-ternyata-kancil-juara-lari-ber",
+  "format": "animasi",
+  "judul": "Ternyata Kancil Juara Lari Berkat Helm Balap!",
+  "genre": "Komedi Fabel",
+  "moral": "Kecerdasan dan persiapan matang bisa mengalahkan kesombongan.",
+  "format_konten": "kejutan",
+  "topik_no": 124,
+  "topik": "Kisah dongeng klasik dengan akhir cerita alternatif yang lucu dan tak terduga",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kancil menolak lari tanpa helm balapnya!",
+  "konteks": "Kisah klasik lari cepat kancil dan siput dengan sentuhan modern yang menggelitik.",
+  "pertanyaan_komentar": "Kamu pilih LARI KENCANG atau JALAN SANTAI?",
+  "judul_youtube": "Ternyata Kancil Pakai Helm Balap!",
+  "thumb_teks": [
+    "KANCIL",
+    "PAKAI HELM"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "kancil",
+    "siput",
+    "dongeng",
+    "lucu"
+  ],
+  "cast": {
+    "kancil": {
+      "age": "teen",
+      "gender": "male",
+      "skin": "#d2a679",
+      "shirt": "#ff5722",
+      "pants": "#ff9800",
+      "species": "kancil"
+    },
+    "siput": {
+      "age": "old",
+      "gender": "male",
+      "skin": "#8bc34a",
+      "shirt": "#4caf50",
+      "pants": "#2e7d32",
+      "species": "kura_kura"
+    },
+    "buaya": {
+      "age": "adult",
+      "gender": "male",
+      "skin": "#607d8b",
+      "shirt": "#37474f",
+      "pants": "#263238",
+      "species": "buaya"
+    },
+    "__objects": {
+      "helm": {
+        "nama": "Helm Balap Kilap",
+        "kata": [
+          "helm",
+          "helm balap"
+        ],
+        "skala": "kecil",
+        "gerak": "putar",
+        "posisi": "tanah",
+        "model": "helikopter",
+        "warna": "#e91e63"
+      }
+    },
+    "__latar": {
+      "arena_lomba": {
+        "nama": "Arena Balap Desa",
+        "langit": "#87ceeb",
+        "tanah": "#8bc34a",
+        "benda": []
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kancil memamerkan helm balap mewah di garis start, membuat siput geleng kepala.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "happy",
+            "action": "run",
+            "x": -1.0
+          },
+          {
+            "id": "siput",
+            "expression": "neutral",
+            "action": "stand",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "helm"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Siap adu lari tercepat hari ini?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siput tersenyum tenang sambil merapikan tempurungnya di bawah terik matahari pagi.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siput",
+            "expression": "happy",
+            "action": "talk",
+            "x": 1.0
+          },
+          {
+            "id": "kancil",
+            "expression": "neutral",
+            "action": "stand",
+            "x": -1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "siput",
+        "text": "Pelan tapi pasti, kawan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Buaya meniup peluit panjang tanda lomba lari segera dimulai. \"Satu, dua, tiga, lari!\"",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "buaya",
+            "expression": "neutral",
+            "action": "run",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Kancil langsung melesat kencang meninggalkan debu tebal di jalur balap.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "happy",
+            "action": "run",
+            "x": -2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Dadah, siput lambat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siput berjalan santai tanpa beban sambil menikmati angin sepoi-sepoi.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siput",
+            "expression": "happy",
+            "action": "walk",
+            "x": 0.0,
+            "to_x": 4.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "siput",
+        "text": "Nikmati saja perjalanannya.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kancil berhenti mendadak di tengah jalan karena bingung arah jalur lomba.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "worried",
+            "action": "look_around",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Waduh, jalannya ke mana ini?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kancil menatap helm balapnya yang ternyata memiliki peta digital canggih.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "surprised",
+            "action": "talk",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "helm"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Untung helm ini ada GPS-nya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siput terus merayap melewati kerumunan warga desa yang memberi sorak semangat.",
+      "suasana": "ramai",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siput",
+            "expression": "happy",
+            "action": "walk",
+            "x": -1.0,
+            "to_x": 3.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "siput",
+        "text": "Terima kasih dukungannya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kancil berlari kembali setelah menemukan arah jalur yang benar berkat helm.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "happy",
+            "action": "run",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "helm"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Aku kejar lagi sekarang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Buaya menunggu di garis akhir sambil memakan camilan ringan dengan santai.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "buaya",
+            "expression": "neutral",
+            "action": "sit",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kancil mendekati garis finish dengan kecepatan penuh tanpa ragu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "determined",
+            "action": "run",
+            "x": -1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Sebentar lagi sampai!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siba-tiba siput sudah berada tepat di depan garis finish duluan.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siput",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.0
+          },
+          {
+            "id": "kancil",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Lho, kok kamu sudah di sini?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Siput tertawa kecil dan menunjukkan bahwa dia naik ojek online keliling desa.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siput",
+            "expression": "laugh",
+            "action": "talk",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "siput",
+        "text": "Aku naik ojol tadi, lebih cepat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kancil tertawa ngakak menyadari helm balap canggihnya kalah cerdas dari ojek siput.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "laugh",
+            "action": "stand",
+            "x": -1.0
+          },
+          {
+            "id": "siput",
+            "expression": "happy",
+            "action": "stand",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "helm"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Wah, aku kalah cerdik kali ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Buaya mengangkat tangan siput sebagai pemenang lomba lari paling unik abad ini. \"Pemenangnya adalah siput santai!\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "buaya",
+            "expression": "happy",
+            "action": "run",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Kisah ini mengajarkan kita bahwa kecerdikan mengalahkan kecepatan fisik semata.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "happy",
+            "action": "wave",
+            "x": -1.0
+          },
+          {
+            "id": "siput",
+            "expression": "happy",
+            "action": "wave",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Sampai jumpa di perlombaan seru berikutnya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kamu pilih LARI KENCANG atau JALAN SANTAI? Jawab di kolom komentar ya.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "happy",
+            "action": "run",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Jangan lupa tulis pilihanmu di bawah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan kisah hewan unik lainnya, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "kancil",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "kancil",
+        "text": "Subscribe Mbah Dongeng biar nggak ketinggalan!",
+        "gaya": ""
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-17T20:35:10+07:00",
+  "published": {},
+  "updated": "2026-12-17T20:36:05+07:00",
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
