@@ -1,0 +1,651 @@
+{
+  "id": "20261218-0211-ternyata-rompi-menyala-ini-sel-p1",
+  "series": "20261218-0211-ternyata-rompi-menyala-ini-sel",
+  "format": "animasi",
+  "judul": "Ternyata Rompi Menyala Ini Selamatkan Nyawa Bimo!",
+  "genre": "Edukasi Cerita",
+  "moral": "Perlengkapan keselamatan kerja bukan sekadar pajangan, melainkan pelindung nyata agar kita pulang ke rumah dengan selamat.",
+  "format_konten": "edukasi",
+  "topik_no": 47,
+  "topik": "Video panduan keselamatan kerja (K3)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bimo nekat masuk dermaga sibuk tanpa perlengkapan, nyaris tertabrak!",
+  "konteks": "Edukasi pentingnya standar K3 di area kerja pelabuhan, jalan raya, dan pasar.",
+  "pertanyaan_komentar": "Kamu pilih utamakan PAKAI ROMPI atau PAKAI HELM?",
+  "judul_youtube": "Ternyata Rompi Menyala Ini Selamatkan Nyawa Bimo!",
+  "thumb_teks": [
+    "NYARIS DITABRAK",
+    "GARA-GARA ROMPI!"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "keselamatan kerja",
+    "k3 pelabuhan",
+    "mbah dongeng",
+    "edukasi anak"
+  ],
+  "cast": {
+    "bimo": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#2b5c8f",
+      "pants": "#1f2421",
+      "build": "kurus",
+      "hairColor": "#1a1a1a"
+    },
+    "salmah": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "helm_proyek",
+      "skin": "#d99b6e",
+      "shirt": "#ff6600",
+      "pants": "#2c3e50",
+      "hairColor": "#222222",
+      "outfit": "pekerja_proyek"
+    },
+    "__objects": {
+      "truk_kontainer": {
+        "nama": "Truk Kontainer Pelabuhan",
+        "kata": [
+          "truk",
+          "kontainer"
+        ],
+        "skala": "besar",
+        "gerak": "maju",
+        "posisi": "tanah",
+        "model": "truk",
+        "warna": "#d63031"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Satu langkah sembrono Bimo di dermaga pelabuhan hampir saja mengundang bencana besar yang fatal.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "salmah",
+            "expression": "nervous",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "truk_kontainer"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Klakson raksasa truk kontainer meraung kencang memecah hiruk-pikuk pelabuhan yang sangat ramai.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:truk_kontainer"
+        },
+        "objects": [
+          {
+            "id": "truk_kontainer"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Mpok Salmah bergegas menarik kerah baju pemuda magang itu tepat sebelum ban menyentuh kakinya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "angry",
+            "action": "pick_up",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          },
+          {
+            "id": "bimo",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "truk_kontainer"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "salmah",
+        "text": "Bimo, kamu cari mati jalan di jalur buta truk begini?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bimo terduduk lemas sambil mengelus dadanya yang berdegup sangat kencang karena kaget.",
+      "suasana": "takut",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          },
+          {
+            "id": "salmah",
+            "expression": "determined",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Aduh, sopirnya buta apa gimana Mpok, masa saya sebesar ini tidak kelihatan?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mpok Salmah langsung menggeleng tegas sambil mengangkat rompi hijau menyala dari dalam keranjang kerja.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "determined",
+            "action": "carry",
+            "facing": 30,
+            "prop": "keranjang",
+            "x": -0.4
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "salmah",
+        "text": "Baju gelapmu menyatu dengan aspal basah, kamu tak tampak dari kabin tinggi sopir!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mpok Salmah menjelaskan rahasia garis perak pada rompi yang memantulkan cahaya lampu kendaraan seketika.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Wah, strip abu-abu ini berkilau terang saat terkena sinar lampu ya Mpok?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka kemudian berjalan keluar dermaga menuju tepi jalan raya bongkar muat yang padat angkutan.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.6,
+            "to_x": 3.4
+          },
+          {
+            "id": "bimo",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Di tepi jalan raya, seorang pekerja pengatur lalu lintas melambaikan tongkat dengan seragam senada.",
+      "suasana": "terang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "happy",
+            "action": "point",
+            "facing": 30,
+            "prop": "tongkat",
+            "x": -0.5
+          },
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "salmah",
+        "text": "Petugas jalan dan tukang parkir juga wajib pakai agar pengendara sigap mengerem dari jauh.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bimo penasaran mengamati helm kuning kokoh yang bertengger melindungi kepala mandor tangguh itu.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          },
+          {
+            "id": "salmah",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Kalau helm keras ini fungsinya cuma buat gaya atau ada rahasianya juga?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Langkah mereka berdua kini berbelok memasuki lorong pasar induk grosir yang penuh muatan barang.",
+      "suasana": "ramai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.5,
+            "to_x": 3.5
+          },
+          {
+            "id": "bimo",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Tiba-tiba sebuah keranjang buah kayu jatuh meluncur dari tumpukan bak mobil pedagang pasar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "worried",
+            "action": "jump",
+            "facing": -30,
+            "prop": "keranjang",
+            "x": 0.5
+          },
+          {
+            "id": "salmah",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bimo",
+          "prop": "keranjang"
+        }
+      }
+    },
+    {
+      "narasi": "Ujung kayu keras menabrak batok helm Mpok Salmah lalu terpental jatuh tanpa melukai kepalanya.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "happy",
+            "action": "point",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "salmah",
+        "text": "Cangkang helm meredam benturan benda jatuh supaya tulang tengkorak kita tidak retak, Bimo!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bimo menyentuh helm itu dan langsung menyadari betapa pentingnya alat pelindung diri dalam pekerjaan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "determined",
+            "action": "walk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4,
+            "to_x": 4.4
+          },
+          {
+            "id": "salmah",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Ternyata keselamatan bukan beban repot, tapi tiket pulang selamat ke rumah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mpok Salmah tersenyum bangga lalu memasangkan rompi dan helm cadangan ke tubuh pemuda itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "happy",
+            "action": "carry",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Kini Bimo melangkah dengan rasa percaya diri tinggi di tengah padatnya aktivitas pasar pelabuhan.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": 0,
+            "to_x": 4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Kalau kamu sedang melintasi area kerja sibuk, kamu pilih utamakan PAKAI ROMPI atau PAKAI HELM?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "calm",
+            "action": "point",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.3
+          },
+          {
+            "id": "salmah",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Utamakan selalu keselamatan kerja di mana pun berada, jangan lupa subscribe Mbah Dongeng ya teman-teman!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "salmah",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "bimo",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-18T02:11:56+07:00",
+  "published": {},
+  "updated": "2026-12-18T02:13:17+07:00",
+  "narator": {
+    "nama": "Leda",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
