@@ -1,0 +1,707 @@
+{
+  "id": "20261219-0400-ternyata-koin-emas-mitologi-od-p1",
+  "series": "20261219-0400-ternyata-koin-emas-mitologi-od",
+  "format": "animasi",
+  "judul": "Ternyata Koin Emas Mitologi Odin Simpan Rahasia",
+  "genre": "Fantasi Inspiratif",
+  "moral": "Keserakahan hanya akan mendatangkan penyesalan, sedangkan kejujuran membawa ketenangan dan rezeki sejati.",
+  "format_konten": "inspiratif",
+  "topik_no": 15,
+  "topik": "Mitologi Yunani, Nordik, atau Nusantara",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bimo terkejut melihat koin emas miliknya tiba-tiba melayang dan memancarkan cahaya terang di tengah pasar!",
+  "konteks": "Cerita inspiratif tentang pedagang pasar yang menemukan koin misterius titisan dewa Nordik.",
+  "pertanyaan_komentar": "Kamu pilih KEMBALIKAN atau SIMPAN koin itu?",
+  "judul_youtube": "Ternyata Koin Emas Mitologi Odin Simpan Rahasia!",
+  "thumb_teks": [
+    "KOIN EMAS",
+    "BERCAHAYA?"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "mitologi",
+    "nordik",
+    "koin",
+    "inspiratif",
+    "cerita"
+  ],
+  "cast": {
+    "bimo": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e5bc99",
+      "shirt": "#225588",
+      "pants": "#333333",
+      "hairColor": "#111111",
+      "outfit": "pedagang"
+    },
+    "nyoman": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "blangkon",
+      "skin": "#d8a47f",
+      "shirt": "#883322",
+      "pants": "#554433",
+      "batik": true,
+      "beard": true,
+      "glasses": true,
+      "hairColor": "#dddddd",
+      "mustache": true
+    },
+    "__objects": {
+      "koin": {
+        "nama": "Koin Emas Odin",
+        "kata": [
+          "koin",
+          "koin emas",
+          "harta"
+        ],
+        "skala": "kecil",
+        "gerak": "putar",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.4,
+              0.4,
+              0.08
+            ],
+            "c": "#f1c40f",
+            "glow": true,
+            "p": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "peta": {
+        "nama": "Peta Kuno",
+        "kata": [
+          "peta"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "peta",
+        "warna": "#e67e22"
+      }
+    },
+    "__latar": {
+      "pasar_khusus": {
+        "nama": "Pasar Tradisional Kuno",
+        "langit": "#ffcc88",
+        "tanah": "#d2b48c",
+        "dalam_ruangan": false,
+        "jumlah": 5,
+        "benda": [
+          "koin"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Bimo berteriak kencang saat koin emas di meja warungnya mendadak melayang tinggi ke udara.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bimo"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Wah, koin apa ini? Kok bisa terbang sendiri?",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Semua pengunjung pasar mendadak menghentikan langkah mereka dan menatap takjub ke arah cahaya menyilaukan itu.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 30,
+            "x": -1.0
+          },
+          {
+            "id": "nyoman",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Cahaya apa itu? Indah sekali dan hangat.",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Semua ini berawal saat Bimo menemukan koin tua itu terselip di dalam tumpukan karung beras dagangannya.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:koin"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Wah, sepertinya ini koin kuno yang sangat berharga.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Kakek Nyoman yang sedang melintas langsung mendekat dan memperhatikan simbol unik yang terukir di koin itu.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 20,
+            "x": -0.8
+          },
+          {
+            "id": "nyoman",
+            "expression": "calm",
+            "action": "walk",
+            "facing": -20,
+            "to_x": 0.8,
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "nyoman"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Anak muda, tahukah kau dari mana asal koin itu?",
+        "gaya": "tenang"
+      }
+    },
+    {
+      "narasi": "Bimo menggeleng pelan sambil memegang koin emas yang terasa hangat di telapak tangannya.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -20,
+            "x": -0.8,
+            "prop": "obj:koin"
+          },
+          {
+            "id": "nyoman",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 20,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Tidak tahu, Kek. Saya menemukannya di bawah tumpukan karung.",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Kakek Nyoman tersenyum bijak lalu menceritakan kisah mitologi kuno tentang koin milik Dewa Odin.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nyoman",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Itu koin peninggalan leluhur pembawa kebijaksanaan dan kejujuran.",
+        "gaya": "bercerita"
+      }
+    },
+    {
+      "narasi": "Bimo mendengarkan dengan penuh perhatian, sementara koin di tangannya perlahan berputar membentuk pola cahaya.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:koin"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Luar biasa, pantas saja rasanya hangat dan menenangkan.",
+        "gaya": "kagum"
+      }
+    },
+    {
+      "narasi": "Kakek Nyoman mengingatkan bahwa koin itu hanya akan memilih orang yang berhati tulus dan jujur.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nyoman",
+            "expression": "calm",
+            "action": "point",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Gunakanlah untuk kebaikan, maka hidupmu akan selalu diberkahi.",
+        "gaya": "menasihati"
+      }
+    },
+    {
+      "narasi": "Bimo mengangguk mantap berjanji akan menggunakan rezeki itu untuk membantu sesama warga kampung.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Baik Kek, saya akan bagikan kepada yang membutuhkan.",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Seketika koin tersebut memancarkan kilau terang terakhir lalu berubah menjadi peta petunjuk jalan kebaikan.",
+      "suasana": "magis",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:peta"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "koin"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Eh, koinnya berubah menjadi peta penunjuk jalan!",
+        "gaya": "terkejut"
+      }
+    },
+    {
+      "narasi": "Peta itu menunjukkan lokasi sumber air bersih yang sangat dibutuhkan oleh warga desa sebelah.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "point",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:peta"
+          },
+          {
+            "id": "nyoman",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Itu panggilan mulia, Bimo. Segeralah berangkat menolong mereka.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Bimo tanpa ragu menutup warungnya sebentar dan bersiap membawa peta ajaib itu bersama Kakek Nyoman.",
+      "suasana": "bersemangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 20,
+            "to_x": 1.0,
+            "x": -1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "bimo"
+        },
+        "objects": [
+          {
+            "id": "peta"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Mari Kek, kita berangkat sekarang untuk menolong warga.",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Perjalanan mereka ditempuh dengan penuh senyum dan keikhlasan membantu sesama tanpa mengharap imbalan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 0.5,
+            "x": -1.5
+          },
+          {
+            "id": "nyoman",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 1.5,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "peta"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Kebaikan yang tulus pasti akan kembali kepada diri kita.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Akhirnya mereka berhasil menemukan sumber air jernih dan mengalirkan kebahagiaan bagi seluruh warga desa.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "nyoman",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "peta"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Hore! Warga desa sekarang tidak akan kekurangan air lagi!",
+        "gaya": "gembira"
+      }
+    },
+    {
+      "narasi": "Kisah ini membuktikan bahwa kejujuran dan ketulusan hati selalu mendatangkan rezeki tak terduga.",
+      "suasana": "inspiratif",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:koin"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "peta"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Harta terbaik adalah ketika kita bisa bermanfaat bagi orang lain.",
+        "gaya": "tenang"
+      }
+    },
+    {
+      "narasi": "Ingat ya, koin kejujuran tidak pernah salah memilih pemiliknya yang berhati mulia.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nyoman",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.0,
+            "prop": "obj:koin"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "nyoman"
+        },
+        "objects": [
+          {
+            "id": "peta"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nyoman",
+        "text": "Sampai jumpa di petualangan Mbah Dongeng berikutnya ya!",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Jangan lupa pilih jawabanmu di komentar dan subscribe Mbah Dongeng biar nggak ketinggalan cerita seru lainnya!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "nyoman",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "peta"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Subscribe Mbah Dongeng ya kawan-kawan!",
+        "gaya": "ceria"
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-19T04:00:50+07:00",
+  "published": {},
+  "updated": "2026-12-19T04:00:50+07:00",
+  "cek_naskah": [
+    "adegan 3: 'karung' disebut tapi tidak tampil",
+    "adegan 5: 'karung' disebut tapi tidak tampil"
+  ]
+}
