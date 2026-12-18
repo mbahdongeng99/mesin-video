@@ -1,0 +1,624 @@
+{
+  "id": "20261218-1432-ternyata-dinosaurus-pintar-ini-p1",
+  "series": "20261218-1432-ternyata-dinosaurus-pintar-ini",
+  "format": "animasi",
+  "judul": "Ternyata Dinosaurus Pintar Ini Ikut Ujian Matematika!",
+  "genre": "Komedi",
+  "moral": "Kejutan tak terduga bisa terjadi di mana saja, tetapi rasa ingin tahu dan ketulusan belajar selalu membawa keceriaan bagi semua orang.",
+  "format_konten": "lucu",
+  "topik_no": 105,
+  "topik": "Cerita 'Bagaimana Jika' untuk anak-anak (bagaimana jika dinosaurus masih hidup hari ini)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Dinosaurus hijau tiba-tiba duduk manis di bangku kelas delapan!",
+  "konteks": "Suasana sekolah mendadak heboh karena murid baru yang sangat tidak biasa mengikuti ujian matematika.",
+  "pertanyaan_komentar": "Kamu pilih LARI atau MENYAPA jika ada dinosaurus di kelas?",
+  "judul_youtube": "Ternyata Dinosaurus Pintar Ini Ikut Ujian Matematika!",
+  "thumb_teks": [
+    "DINOSAURUS",
+    "IKUT",
+    "UJIAN SEKOLAH?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "dinosaurus",
+    "sekolah",
+    "lucu",
+    "mbahdongeng"
+  ],
+  "cast": {
+    "tono": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f5d0b1",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "glasses": true,
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_smp"
+    },
+    "dino": {
+      "age": "teen",
+      "gender": "male",
+      "skin": "#27ae60",
+      "shirt": "#e74c3c",
+      "pants": "#f1c40f",
+      "hairColor": "#000000",
+      "species": "dinosaurus",
+      "tambahan": [
+        {
+          "s": "sphere",
+          "d": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "c": "#ffffff"
+        }
+      ]
+    },
+    "bulik": {
+      "age": "old",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#e2b38a",
+      "shirt": "#e67e22",
+      "pants": "#d35400",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#7f8c8d",
+      "outfit": "guru",
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "papan_tulis": {
+        "nama": "Papan Tulis Sekolah",
+        "kata": [
+          "papan",
+          "tulis",
+          "soal"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis"
+      },
+      "buku_tulis": {
+        "nama": "Buku Smp",
+        "kata": [
+          "buku",
+          "tugas",
+          "pelajaran"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.05,
+              0.4
+            ],
+            "c": "#ffffff",
+            "p": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Semua ini berawal ketika seekor dinosaurus hijau tiba-tiba masuk ke ruang kelas kami.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dino",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dino"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tono yang duduk di bangku depan langsung melotot kaget melihat teman sebangku barunya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 30,
+            "x": -1
+          },
+          {
+            "id": "dino",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "tono",
+        "text": "Duh, kenapa kamu duduk di sebelahku sih?",
+        "gaya": "terkejut"
+      }
+    },
+    {
+      "narasi": "Dino tersenyum lebar sambil memegang pensil kecil dengan cakar besarnya yang lucu.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dino",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 1
+          },
+          {
+            "id": "tono",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "dino",
+        "text": "Aku mau ikut ujian matematika hari ini, Tono!",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Bu Lik berjalan masuk membawa setumpuk lembar soal ujian dengan wajah penuh wibawa.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bulik",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 0,
+            "x": 2
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:papan_tulis"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Bu Lik berhenti di depan meja dan menatap tajam ke arah makhluk hijau berukuran besar itu. \"Tunggu dulu, siapa kamu yang duduk di barisan belakang?\"",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bulik",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "dino",
+            "expression": "shy",
+            "action": "sit",
+            "facing": 0,
+            "x": 15
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Dino mengacungkan cakarnya ke udara dengan sangat bersemangat menjawab pertanyaan Bu Guru.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dino",
+            "expression": "happy",
+            "action": "point",
+            "facing": 0,
+            "x": 1
+          },
+          {
+            "id": "bulik",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "dino",
+        "text": "Saya murid baru dari jaman purba, Bu Guru!",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Seluruh kelas tertawa lepas mendengar jawaban polos dari si dinosaurus hijau yang menggemaskan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "laugh",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "dino",
+            "expression": "laugh",
+            "action": "sit",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "orbit"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Lik tersenyum tipis lalu membagikan lembar soal ujian matematika ke meja mereka berdua.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bulik",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "to_x": -1,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "buku_tulis"
+          },
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tono mulai mengerjakan soal dengan serius sementara Dino menatap kertas penuh kebingungan.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "dino",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dino",
+        "text": "Wah, angka-angka ini susah sekali aku hitung.",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Tono dengan baik hati bergeser mendekat untuk membantu Dino memahami rumus matematika dasar.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": -1
+          },
+          {
+            "id": "dino",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "tono",
+        "text": "Tenang saja, biar aku ajari cara menghitungnya.",
+        "gaya": "menolong"
+      }
+    },
+    {
+      "narasi": "Mereka berdua belajar bersama dengan penuh semangat di bawah sorotan lampu kelas.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "dino",
+            "expression": "happy",
+            "action": "sit",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Waktu ujian akhirnya selesai dan lembar jawaban dikumpulkan ke depan meja guru.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bulik",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Bu Lik memeriksa lembar jawaban Dino dengan senyuman lebar yang sangat mengejutkan. \"Luar biasa! Nilai ujianmu ternyata sempurna, Dino!\"",
+      "suasana": "senang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bulik",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Dino melonjak kegirangan hingga membuat meja kelas sedikit bergetar karena gembira.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dino",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Tono ikut bertepuk tangan bangga melihat prestasi teman barunya yang sangat unik ini.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kisah ini membuktikan bahwa belajar bersama siapa saja selalu mendatangkan kebahagiaan.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tono",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "dino",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan yang lebih seru, subscribe biar nggak ketinggalan ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bulik",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-18T14:32:33+07:00",
+  "published": {},
+  "updated": "2026-12-18T14:33:37+07:00",
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
