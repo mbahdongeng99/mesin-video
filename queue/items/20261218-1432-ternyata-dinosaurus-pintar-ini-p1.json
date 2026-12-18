@@ -610,15 +610,17 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "terlalu_pendek",
   "created": "2026-12-18T14:32:33+07:00",
   "published": {},
-  "updated": "2026-12-18T14:33:37+07:00",
+  "updated": "2026-12-18T14:43:12+07:00",
   "narator": {
     "nama": "Achird",
     "jenis": "laki-laki"
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 99.0,
+  "thumb_t": 2.06
 }
