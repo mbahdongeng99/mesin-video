@@ -1,0 +1,729 @@
+{
+  "id": "20261219-0007-ternyata-ini-rahasia-cepat-bis-p1",
+  "series": "20261219-0007-ternyata-ini-rahasia-cepat-bis",
+  "format": "animasi",
+  "judul": "Ternyata Ini Rahasia Cepat Bisa Bahasa Asing!",
+  "genre": "Edukasi",
+  "moral": "Keberanian berlatih dan menguasai kata dasar harian adalah kunci utama cepat mahir bahasa asing.",
+  "format_konten": "edukasi",
+  "topik_no": 17,
+  "topik": "Belajar bahasa asing untuk pemula",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bimo kelimpungan diajak ngobrol bahasa asing sama turis di pasar!",
+  "konteks": "Belajar bahasa asing untuk pemula jadi gampang kalau tahu kata kunci harian dan berani praktik.",
+  "pertanyaan_komentar": "Kamu kalau belajar bahasa asing pilih LATIHAN BICARA LANGSUNG atau HAFAL KAMUS TEBAL?",
+  "judul_youtube": "Ternyata Ini Rahasia Cepat Bisa Bahasa Asing!",
+  "thumb_teks": [
+    "CEPAT BISA",
+    "BAHASA ASING!"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "belajar bahasa",
+    "bahasa inggris pemula",
+    "tips belajar",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bimo": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_sma"
+    },
+    "mpok_leha": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#d8a47f",
+      "shirt": "#9b59b6",
+      "pants": "#34495e",
+      "hairColor": "#2c3e50",
+      "outfit": "pedagang",
+      "hatColor": "#c96b8f"
+    },
+    "pak_jack": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#ffdbac",
+      "shirt": "#e74c3c",
+      "pants": "#ecf0f1",
+      "beard": true,
+      "glasses": true,
+      "hairColor": "#f1c40f"
+    },
+    "__objects": {
+      "papan_kosakata": {
+        "nama": "Papan Kosakata",
+        "kata": [
+          "papan",
+          "gambar"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#27ae60"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Bimo panik setengah mati disapa turis asing di pasar!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.8
+          },
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bimo"
+        },
+        "objects": [
+          {
+            "id": "papan_kosakata"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Waduh, dia ngomong apa ya? Aku bingung!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Mpok Leha pedagang buah langsung datang menolong dengan bahasa Inggris santai. \"Don't worry, the bank is near the station!\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mpok_leha",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -30,
+            "prop": "keranjang",
+            "to_x": 0.2,
+            "x": -1.5,
+            "carry_prop": true
+          },
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mpok_leha"
+        }
+      }
+    },
+    {
+      "narasi": "Bimo terperangah heran melihat pedagang pasar bisa lancar bicara bahasa asing.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.8
+          },
+          {
+            "id": "mpok_leha",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "keranjang",
+            "to_x": 0,
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Mpok Leha kok hebat banget sih bisa bahasa asing?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Mpok Leha tertawa renyah sambil meletakkan buah mangga di meja jualannya. \"Kuncinya bukan hafal kamus tebal, Bimo, tapi keberanian!\"",
+      "suasana": "santai",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mpok_leha",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.2
+          },
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "mpok_leha"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Jack tersenyum ramah lalu membeberkan tiga trik cepat menguasai bahasa baru.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "buku",
+            "to_x": 0,
+            "x": 0.5
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "pak_jack"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_jack",
+        "text": "Belajar bahasa asing itu mudah jika tahu rahasianya!",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Pertama, prioritaskan menguasai seratus kata yang paling sering dipakai percakapan harian.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_jack",
+            "expression": "determined",
+            "action": "point",
+            "facing": -30,
+            "prop": "buku",
+            "to_x": 0,
+            "x": 0.6
+          },
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "pak_jack"
+        },
+        "objects": [
+          {
+            "id": "papan_kosakata"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "pak_jack",
+        "text": "Fokus kata kerja utama dan kata tanya penting dulu!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Kata sederhana seperti berapa dan di mana sudah cukup membuka komunikasi awal.",
+      "suasana": "ringan",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          },
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bimo"
+        },
+        "objects": [
+          {
+            "id": "papan_kosakata"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Jadi tak perlu hafal ribuan kata rumit sekaligus?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Mpok Leha mengangguk mantap sambil memperagakan cara menawar buah kepada pembeli. \"Betul! Yang penting pesanmu sampai dan orang paham.\"",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mpok_leha",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 30,
+            "prop": "keranjang",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mpok_leha"
+        }
+      }
+    },
+    {
+      "narasi": "Kedua, tiru pengucapan penutur asli tanpa pusing memikirkan rumus tata bahasa.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.5
+          },
+          {
+            "id": "bimo",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "pak_jack"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_jack",
+        "text": "Bayi belajar bicara dengan meniru, bukan menghafal teori!",
+        "gaya": "meyakinkan"
+      }
+    },
+    {
+      "narasi": "Jangan pernah malu atau takut salah saat mencoba mengucapkan kalimat baru.",
+      "suasana": "ragu",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "shy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "pak_jack",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Aku sering takut ditertawakan kalau salah ucap, Mister.",
+        "gaya": "ragu"
+      }
+    },
+    {
+      "narasi": "Pak Jack menjelaskan bahwa bahasa tubuh sangat membantu memperjelas maksud ucapan kita.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.4
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "pak_jack"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_jack",
+        "text": "Gunakan isyarat tangan, lawan bicaramu pasti memahami maksudmu!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Bimo membusungkan dada lalu memberanikan diri mencoba bertanya arah kepada Pak Jack.",
+      "suasana": "antusias",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "pak_jack",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Where is the post office, Mister Jack?",
+        "gaya": "percaya_diri"
+      }
+    },
+    {
+      "narasi": "Pak Jack mengacungkan jempol bangga karena ucapan Bimo terdengar jelas dan tepat.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_jack",
+            "expression": "laugh",
+            "action": "talk",
+            "efek": "cahaya",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.5
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "pak_jack"
+        }
+      },
+      "dialog": {
+        "speaker": "pak_jack",
+        "text": "Luar biasa! Kamu sudah bisa berkomunikasi dengan baik!",
+        "gaya": "gembira"
+      }
+    },
+    {
+      "narasi": "Ketiga, ubah pengaturan bahasa ponselmu agar terbiasa melihat kata asing harian. \"Jadikan bahasa baru bagian dari kegiatan harianmu, Bimo!\"",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mpok_leha",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "handphone",
+            "to_x": 0,
+            "x": -0.4
+          },
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "phone",
+            "facing": 30,
+            "prop": "handphone",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "mpok_leha"
+        }
+      }
+    },
+    {
+      "narasi": "Bimo tersenyum lega karena paham belajar bahasa asing ternyata sangat menyenangkan.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "prop": "tas",
+            "to_x": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bimo"
+        }
+      },
+      "dialog": {
+        "speaker": "bimo",
+        "text": "Mulai hari ini aku tidak takut lagi bicara bahasa asing!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Nah, kalau kamu belajar bahasa asing, pilih LATIHAN BICARA LANGSUNG atau HAFAL KAMUS TEBAL?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "point",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.5
+          },
+          {
+            "id": "mpok_leha",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kunci menguasai bahasa baru adalah keberanian berlatih harian tanpa takut salah. Besok Mbah ceritakan kisah edukasi seru lainnya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bimo",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -0.6
+          },
+          {
+            "id": "mpok_leha",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-19T00:07:19+07:00",
+  "published": {},
+  "updated": "2026-12-19T00:08:37+07:00",
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
