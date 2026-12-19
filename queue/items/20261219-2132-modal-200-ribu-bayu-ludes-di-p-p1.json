@@ -1424,7 +1424,7 @@
   "state": "approved",
   "created": "2026-12-19T21:32:56+07:00",
   "published": {},
-  "updated": "2026-12-19T21:46:37+07:00",
+  "updated": "2026-12-19T22:00:56+07:00",
   "benda_wajib": [
     {
       "ref": "obj:termos_kopi",
@@ -1520,5 +1520,5 @@
   ],
   "duration": 112.8,
   "thumb_t": 1.8,
-  "ready_at": "2026-12-19T21:46:37+07:00"
+  "ready_at": "2026-12-19T22:00:56+07:00"
 }
