@@ -1,6 +1,6 @@
 {
   "periode": "Min 13 Des - Sab 19 Des 2026",
-  "snapshot": "2026-12-19T21:02:49+07:00",
+  "snapshot": "2026-12-19T21:07:12+07:00",
   "pembanding": "2026-12-12T06:40:46+07:00",
   "errors": {
     "youtube_analytics": "403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 953686685186 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=953686685186 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\",\n    \"error"
