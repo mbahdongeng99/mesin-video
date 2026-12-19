@@ -626,10 +626,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-20T02:02:13+07:00",
   "published": {},
-  "updated": "2026-12-20T02:05:32+07:00",
+  "updated": "2026-12-20T02:15:53+07:00",
   "benda_wajib": [
     {
       "ref": "obj:amplop_cokelat",
@@ -648,5 +648,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 129.6,
+  "thumb_t": 21.17,
+  "ready_at": "2026-12-20T02:15:53+07:00"
 }
