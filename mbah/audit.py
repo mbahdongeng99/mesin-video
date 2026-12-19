@@ -56,6 +56,21 @@ NASKAH:
 {naskah}
 """
 
+BUAT_SCHEMA = {"type": "object", "properties": {"benda": {"type": "array", "items": {"type": "object", "properties": {
+    "nama": S(), "skala": {"type": "string", "enum": ["kecil", "sedang", "besar", "raksasa"]},
+    "parts": {"type": "array", "minItems": 3, "items": {"type": "object", "properties": {
+        "s": {"type": "string", "enum": SHAPES}, "d": NUMS, "p": NUMS, "r": NUMS, "c": S(description="hex"),
+        "glow": {"type": "boolean"}}, "required": ["s", "d", "p", "c"]}}}, "required": ["nama", "skala", "parts"]}}},
+    "required": ["benda"]}
+
+BUAT = """Buat model 3D sederhana dari bentuk dasar untuk setiap benda di bawah (untuk film animasi kartun anak, warna cerah).
+Bentuk dasar s: box d=[lebar,tinggi,tebal] | sphere d=[jari2] | cylinder d=[jari2 atas, jari2 bawah, tinggi] | cone d=[jari2, tinggi] |
+torus d=[jari2, tebal] | capsule d=[jari2, panjang]. p = posisi pusat [x,y,z] (y ke atas, alas benda di y=0), r = rotasi derajat [x,y,z],
+c = warna hex, glow true untuk bagian menyala/memantul. Skala kecil: muat di kotak 0,6 x 0,6 x 0,6 (dipegang tangan).
+Pakai 4-20 bagian supaya jelas dikenali dari jauh (contoh helm = sphere kuning dipotong + torus pinggiran + box lidah depan;
+rompi = 2 box hijau stabilo badan depan + 2 box strip perak glow melintang + 2 box bahu; lilin = cylinder putih + cone api kuning glow).
+Benda: {daftar}"""
+
 PROP_IDS = ["gerobak", "sepeda", "karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"]
 
 
@@ -123,8 +138,24 @@ def run(model, beats, cast, judul, thumb=()):
     wujud = ", ".join(PROP_IDS + [f"{k} ({v.get('nama', k)})" for k, v in objs.items()])
     res = gemini.generate_json(model, PROMPT.format(tokoh=tokoh, wujud=wujud, judul=judul, thumb=" / ".join(thumb or []),
                                                     naskah=_naskah(beats)), SCHEMA, temperature=0.2)
+    benda = res.get("benda") or []
+    def _ok(b):
+        return any(p.get("s") in SHAPES and p.get("d") for p in b.get("parts") or [])
+    perlu = [b for b in benda if (b.get("wujud_ada") or "").strip().lower() not in PROP_IDS + list(objs) and not _ok(b)]
+    if perlu:                  # the auditor lists what is missing; build those in a second, focused call
+        daftar = "; ".join(f"{b['nama']} (skala {b.get('skala') or 'kecil'})" for b in perlu)
+        try:
+            made = {m["nama"].lower(): m for m in gemini.generate_json(model, BUAT.format(daftar=daftar), BUAT_SCHEMA,
+                                                                      temperature=0.4).get("benda") or []}
+        except Exception as e:  # noqa: BLE001
+            print("Buat wujud benda gagal:", str(e)[:200])
+            made = {}
+        for k, b in enumerate(perlu):
+            m = made.get(b["nama"].lower()) or (list(made.values())[k] if len(made) == len(perlu) else None)
+            if m:
+                b["parts"], b["skala"] = m.get("parts"), b.get("skala") or m.get("skala")
     wajib = []
-    for b in res.get("benda") or []:
+    for b in benda:
         adegan = sorted({i for i in b.get("adegan") or [] if 1 <= i <= len(beats)})
         if not adegan and not b.get("di_judul"):
             continue
