@@ -1,0 +1,671 @@
+{
+  "id": "20261219-1003-ternyata-ember-bocor-ini-bisa--p1",
+  "series": "20261219-1003-ternyata-ember-bocor-ini-bisa-",
+  "format": "animasi",
+  "judul": "Ternyata Ember Bocor Ini Bisa Selamatkan Rumah Ibu Siti!",
+  "genre": "Edukasi Keluarga",
+  "moral": "Kreativitas memanfaatkan barang bekas di rumah dapat menyelesaikan masalah besar tanpa biaya.",
+  "format_konten": "edukasi",
+  "topik_no": 88,
+  "topik": "Life hacks untuk pekerjaan rumah tangga",
+  "part": 1,
+  "parts": 1,
+  "hook": "Air lantai dapur meluap karena ember di rumah mendadak rusak!",
+  "konteks": "Ibu Siti panik melihat air tumpah dari ember rumah tangga yang berlubang besar.",
+  "pertanyaan_komentar": "Kamu pilih TAMBAL atau BUANG ember rusak?",
+  "judul_youtube": "Ternyata Ember Bocor Ini Bisa Disulap Jadi Alat Canggih!",
+  "thumb_teks": [
+    "EMBER BOCOR",
+    "JANGAN DIBUANG!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "lifehacks",
+    "rumah",
+    "kreatif",
+    "tips"
+  ],
+  "cast": {
+    "siti": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#e5a973",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "skirt": true
+    },
+    "budi": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "hat": "caping",
+      "skin": "#f5d0b1",
+      "shirt": "#e74c3c",
+      "pants": "#f1c40f",
+      "hairColor": "#4a2810",
+      "outfit": "seragam_sd"
+    },
+    "pak_rt": {
+      "age": "old",
+      "gender": "male",
+      "hair": "short",
+      "hat": "peci",
+      "skin": "#d29061",
+      "shirt": "#27ae60",
+      "pants": "#34495e",
+      "batik": true,
+      "beard": true,
+      "build": "gemuk",
+      "glasses": true,
+      "hairColor": "#ffffff",
+      "mustache": true
+    },
+    "__objects": {
+      "ember_bocor": {
+        "nama": "Ember Bocor",
+        "kata": [
+          "ember",
+          "bocor",
+          "air",
+          "lubang"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.3,
+              0.25,
+              0.5
+            ],
+            "c": "#e67e22",
+            "p": [
+              0,
+              0.25,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.05,
+              0.1,
+              0.05
+            ],
+            "c": "#ffffff",
+            "p": [
+              0.15,
+              0.1,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "selang_air": {
+        "nama": "Selang Air",
+        "kata": [
+          "selang",
+          "air",
+          "kran"
+        ],
+        "skala": "kecil",
+        "gerak": "melayang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "torus",
+            "d": [
+              0.4,
+              0.05
+            ],
+            "c": "#2980b9",
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "dapur_rumah": {
+        "nama": "Dapur Rumah Sederhana",
+        "langit": "#f5f6fa",
+        "tanah": "#dcdde1",
+        "dalam_ruangan": true,
+        "dinding": "#fbc531",
+        "jumlah": 1,
+        "benda": [
+          "ember_bocor"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Air meluber deras di lantai dapur rumah Ibu Siti akibat ember pecah!",
+      "suasana": "panik",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:selang_air"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Ibu Siti teriak kaget melihat genangan air semakin tinggi menutupi lantai ubin.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:selang_air"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Duh, bagaimana ini? Embernya malah jebol parah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Budi anak lelakinya datang berlari membawa sapu lidi dari teras rumah.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "surprised",
+            "action": "run",
+            "facing": 30,
+            "x": -2.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "budi"
+        }
+      }
+    },
+    {
+      "narasi": "Budi menatap lubang besar di dasar ember plastik berwarna oranye terang.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "neutral",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Jangan dibuang dulu, Bu! Benda ini masih bisa dipakai.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiba-tiba Pak RT melintas di depan rumah sambil membawa selang air panjang.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_rt",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -30,
+            "to_x": 1.0,
+            "x": -1.5,
+            "prop": "obj:ember_bocor"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "pak_rt",
+          "prop": "obj:ember_bocor"
+        },
+        "objects": [
+          {
+            "id": "selang_air"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Ibu Siti memanggil Pak RT untuk meminta bantuan mengatasi masalah ember.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "neutral",
+            "action": "wave",
+            "facing": 0,
+            "x": -1.0,
+            "prop": "obj:ember_bocor"
+          },
+          {
+            "id": "pak_rt",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Pak RT, punya trik jitu tidak buat ember bocor begini?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pak RT tersenyum lebar lalu menjelaskan cara mudah daur ulang barang rumah tangga. \"Gampang sekali! Cukup pakai lilin panas dan tutup botol plastik bekas.\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_rt",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Budi mengambil tutup botol plastik dari kantong seragam sekolahnya dengan antusias.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "happy",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Wah, Budi punya banyak tutup botol bekas di kamar!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka mulai memanaskan bagian pinggir tutup botol menggunakan korek api kecil.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "neutral",
+            "action": "work",
+            "facing": 0,
+            "x": -0.5,
+            "prop": "ember"
+          },
+          {
+            "id": "budi",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Plastik leleh menempel sempurna menutupi lubang pada dasar ember plastik tersebut.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0,
+            "prop": "ember",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "siti",
+          "prop": "ember"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Ibu Siti menuangkan air ke dalam ember untuk membuktikan hasil tambalannya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "carry",
+            "facing": 0,
+            "x": 0,
+            "prop": "ember"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          },
+          {
+            "id": "selang_air"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Luar biasa! Tidak ada setetes air pun yang keluar dari lubang itu.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "x": -0.5,
+            "prop": "obj:selang_air"
+          },
+          {
+            "id": "budi",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Hebat sekali! Embernya kembali utuh dan tidak bocor lagi.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Budi tertawa gembira melihat trik sederhana rumah tangga berhasil dipraktikkan.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "happy",
+            "action": "dance",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Pak RT mengacungkan jempol tanda bangga atas kerja sama ibu dan anak itu. \"Kreativitas kecil seperti ini hemat biaya dan selamatkan lingkungan!\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_rt",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Barang rusak di rumah tidak harus selalu dibuang jika kita tahu triknya.",
+      "suasana": "inspiratif",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": -0.5,
+            "prop": "ember",
+            "carry_prop": true
+          },
+          {
+            "id": "budi",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "ember_bocor"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Kamu pilih TAMBAL atau BUANG barang rusak di rumahmu?",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Kamu pilih TAMBAL atau BUANG barang rusak di rumah?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan life hacks unik lainnya, subscribe biar nggak ketinggalan ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0,
+            "prop": "ember"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-19T10:03:27+07:00",
+  "published": {},
+  "updated": "2026-12-19T10:03:27+07:00",
+  "cek_naskah": [
+    "'ember' (inti cerita) hanya tampil di 5 dari 17 adegan"
+  ]
+}
