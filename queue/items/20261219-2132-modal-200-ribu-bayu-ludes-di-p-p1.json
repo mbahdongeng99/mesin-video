@@ -1,0 +1,1521 @@
+{
+  "id": "20261219-2132-modal-200-ribu-bayu-ludes-di-p-p1",
+  "series": "20261219-2132-modal-200-ribu-bayu-ludes-di-p",
+  "format": "animasi",
+  "judul": "Modal 200 Ribu Bayu Ludes di Pelabuhan?",
+  "genre": "Inspiratif",
+  "moral": "Memulai bisnis bukan soal besarnya modal, melainkan kejelian melihat kebutuhan orang dan keberanian belajar dari kegagalan.",
+  "format_konten": "inspiratif",
+  "topik_no": 86,
+  "topik": "Cara memulai bisnis kecil dari nol",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apakah uang sisa dua ratus ribu rupiah bisa menyelamatkan masa depan seorang pemuda perantau?",
+  "konteks": "Kisah perjuangan Bayu membangun usaha minuman keliling dari nol di pelabuhan tanpa terlilit utang modal.",
+  "pertanyaan_komentar": "Kalau kalian punya uang terakhir, lebih baik MODAL NEKAT atau RISET DULU?",
+  "judul_youtube": "Modal 200 Ribu Bayu Ludes di Pelabuhan?",
+  "thumb_teks": [
+    "MODAL 200 RIBU",
+    "BISA UNTUNG?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "bisnis pemula",
+    "inspirasi",
+    "ide usaha",
+    "pelabuhan",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bayu": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#d89e72",
+      "shirt": "#2980b9",
+      "pants": "#2c3e50",
+      "build": "kurus",
+      "hairColor": "#1c1c1c"
+    },
+    "riko": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#e0ab76",
+      "shirt": "#e67e22",
+      "pants": "#34495e",
+      "glasses": true,
+      "hairColor": "#2c3e50"
+    },
+    "__objects": {
+      "termos_kopi": {
+        "nama": "termos kopi",
+        "kata": [
+          "termos dagangannya",
+          "termos tua",
+          "termos"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.08,
+              0.3
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#FF4757"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.082,
+              0.082,
+              0.08
+            ],
+            "p": [
+              0,
+              0.18,
+              0
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.08,
+              0.05
+            ],
+            "p": [
+              0,
+              0.325,
+              0
+            ],
+            "c": "#FF4757"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.05,
+              0.015
+            ],
+            "p": [
+              0,
+              0.35,
+              0
+            ],
+            "c": "#CED6E0"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.06,
+              0.06,
+              0.08
+            ],
+            "p": [
+              0,
+              0.39,
+              0
+            ],
+            "c": "#3742FA"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.03,
+              0.008
+            ],
+            "p": [
+              0,
+              0.44,
+              0
+            ],
+            "c": "#FFA502",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.02,
+              0.02,
+              0.015
+            ],
+            "p": [
+              0,
+              0.38,
+              0.06
+            ],
+            "c": "#70A1FF",
+            "glow": true
+          }
+        ]
+      },
+      "lembaran_uang_modal": {
+        "nama": "lembaran uang modal",
+        "kata": [
+          "dua ratus ribu rupiah",
+          "uang",
+          "seratus ribu rupiah",
+          "lembaran uang"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.05,
+              0.14
+            ],
+            "p": [
+              0,
+              0.025,
+              0
+            ],
+            "c": "#2ED573"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.052,
+              0.142
+            ],
+            "p": [
+              0,
+              0.026,
+              0
+            ],
+            "c": "#FFA502"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.005,
+              0.14
+            ],
+            "p": [
+              0.02,
+              0.053,
+              0.01
+            ],
+            "c": "#1E90FF",
+            "r": [
+              0,
+              6,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.006
+            ],
+            "p": [
+              0.02,
+              0.056,
+              0.01
+            ],
+            "c": "#FFD32A"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.005,
+              0.14
+            ],
+            "p": [
+              -0.04,
+              0.06,
+              -0.02
+            ],
+            "c": "#00D2D3",
+            "r": [
+              3,
+              -12,
+              2
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.025,
+              0.025,
+              0.01
+            ],
+            "p": [
+              0.18,
+              0.005,
+              0.08
+            ],
+            "c": "#FFB142",
+            "glow": true
+          }
+        ]
+      },
+      "sachet_bubuk_minuman": {
+        "nama": "sachet bubuk minuman",
+        "kata": [
+          "bubuk minuman"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.18,
+              0.28,
+              0.035
+            ],
+            "p": [
+              0,
+              0.14,
+              0
+            ],
+            "c": "#FF6B81"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.18,
+              0.025,
+              0.01
+            ],
+            "p": [
+              0,
+              0.27,
+              0
+            ],
+            "c": "#FFA502"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.18,
+              0.025,
+              0.01
+            ],
+            "p": [
+              0,
+              0.013,
+              0
+            ],
+            "c": "#FFA502"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.015,
+              0.008,
+              0.04
+            ],
+            "p": [
+              -0.085,
+              0.25,
+              0
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "p": [
+              0,
+              0.14,
+              0.018
+            ],
+            "c": "#FF7F50"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.02,
+              0.04
+            ],
+            "p": [
+              0.02,
+              0.18,
+              0.018
+            ],
+            "c": "#2ED573",
+            "r": [
+              0,
+              0,
+              -35
+            ]
+          }
+        ]
+      },
+      "wadah_minuman_manis": {
+        "nama": "wadah minuman manis",
+        "kata": [
+          "wadah minuman manis",
+          "wadah"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.06,
+              0.22
+            ],
+            "p": [
+              0,
+              0.11,
+              0
+            ],
+            "c": "#FFEAA7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.075,
+              0.068,
+              0.08
+            ],
+            "p": [
+              0,
+              0.11,
+              0
+            ],
+            "c": "#FD79A8"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.085
+            ],
+            "p": [
+              0,
+              0.22,
+              0
+            ],
+            "c": "#74B9FF"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.082,
+              0.008
+            ],
+            "p": [
+              0,
+              0.22,
+              0
+            ],
+            "c": "#0984E3"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.01,
+              0.01,
+              0.26
+            ],
+            "p": [
+              0.02,
+              0.24,
+              0
+            ],
+            "c": "#6C5CE7",
+            "r": [
+              5,
+              0,
+              -12
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.014
+            ],
+            "p": [
+              0.02,
+              0.025,
+              0.02
+            ],
+            "c": "#2D3436"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.014
+            ],
+            "p": [
+              -0.02,
+              0.02,
+              -0.01
+            ],
+            "c": "#2D3436"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.014
+            ],
+            "p": [
+              0.01,
+              0.035,
+              -0.025
+            ],
+            "c": "#2D3436"
+          }
+        ]
+      },
+      "es_batu_mencair": {
+        "nama": "es batu mencair",
+        "kata": [
+          "es batunya"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.12,
+              0.1,
+              0.12
+            ],
+            "p": [
+              0,
+              0.06,
+              0
+            ],
+            "c": "#81ECEC",
+            "glow": true,
+            "r": [
+              2,
+              8,
+              -4
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.065
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#55EFC4",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.05,
+              0.06
+            ],
+            "p": [
+              0.08,
+              0.03,
+              -0.04
+            ],
+            "c": "#81ECEC",
+            "glow": true,
+            "r": [
+              -5,
+              20,
+              10
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.22,
+              0.008
+            ],
+            "p": [
+              0,
+              0.004,
+              0
+            ],
+            "c": "#00CEC9",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.09,
+              0.008
+            ],
+            "p": [
+              -0.12,
+              0.004,
+              0.09
+            ],
+            "c": "#00CEC9",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.018
+            ],
+            "p": [
+              0.14,
+              0.015,
+              0.1
+            ],
+            "c": "#00CEC9",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.012
+            ],
+            "p": [
+              -0.08,
+              0.012,
+              -0.13
+            ],
+            "c": "#00CEC9",
+            "glow": true
+          }
+        ]
+      },
+      "kapal_kargo_pelabuhan": {
+        "nama": "kapal kargo pelabuhan",
+        "kata": [
+          "kapal"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              4,
+              1.2,
+              16
+            ],
+            "p": [
+              0,
+              0.6,
+              0
+            ],
+            "c": "#1E3799"
+          },
+          {
+            "s": "cone",
+            "d": [
+              2,
+              3.5
+            ],
+            "p": [
+              0,
+              0.6,
+              8.5
+            ],
+            "c": "#EA2027",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              3.8,
+              0.1,
+              15
+            ],
+            "p": [
+              0,
+              1.25,
+              0
+            ],
+            "c": "#4A69BD"
+          },
+          {
+            "s": "box",
+            "d": [
+              3.2,
+              1.8,
+              2.5
+            ],
+            "p": [
+              0,
+              2.1,
+              -4.5
+            ],
+            "c": "#F8EFBA"
+          },
+          {
+            "s": "box",
+            "d": [
+              3.4,
+              0.8,
+              1.8
+            ],
+            "p": [
+              0,
+              3.3,
+              -4.5
+            ],
+            "c": "#F8EFBA"
+          },
+          {
+            "s": "box",
+            "d": [
+              3.42,
+              0.3,
+              0.8
+            ],
+            "p": [
+              0,
+              3.4,
+              -3.9
+            ],
+            "c": "#00D2D3",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.35,
+              0.4,
+              1.5
+            ],
+            "p": [
+              0,
+              4,
+              -5.2
+            ],
+            "c": "#EA2027"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.38,
+              0.06
+            ],
+            "p": [
+              0,
+              4.3,
+              -5.2
+            ],
+            "c": "#FFD32A"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.1,
+              0.9,
+              2.4
+            ],
+            "p": [
+              -0.9,
+              1.7,
+              -1
+            ],
+            "c": "#EA2027"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.1,
+              0.9,
+              2.4
+            ],
+            "p": [
+              0.9,
+              1.7,
+              -1
+            ],
+            "c": "#0652DD"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.1,
+              0.9,
+              2.4
+            ],
+            "p": [
+              -0.9,
+              1.7,
+              2
+            ],
+            "c": "#009432"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.1,
+              0.9,
+              2.4
+            ],
+            "p": [
+              0.9,
+              1.7,
+              2
+            ],
+            "c": "#EE5A24"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.1,
+              0.9,
+              2.4
+            ],
+            "p": [
+              -0.9,
+              2.6,
+              0.5
+            ],
+            "c": "#F79F1F"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.12,
+              2.2
+            ],
+            "p": [
+              0,
+              2.3,
+              4.2
+            ],
+            "c": "#FFC312"
+          }
+        ]
+      },
+      "cangkir_kertas_kopi": {
+        "nama": "cangkir kertas kopi",
+        "kata": [
+          "cangkir kertas"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.065,
+              0.048,
+              0.18
+            ],
+            "p": [
+              0,
+              0.09,
+              0
+            ],
+            "c": "#FDFEFE"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.06,
+              0.054,
+              0.07
+            ],
+            "p": [
+              0,
+              0.085,
+              0
+            ],
+            "c": "#D35400"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.022
+            ],
+            "p": [
+              0,
+              0.085,
+              0.058
+            ],
+            "c": "#27AE60"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.069,
+              0.067,
+              0.025
+            ],
+            "p": [
+              0,
+              0.185,
+              0
+            ],
+            "c": "#2C3E50"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.06,
+              0.066,
+              0.015
+            ],
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "c": "#2C3E50"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.02,
+              0.008,
+              0.015
+            ],
+            "p": [
+              0,
+              0.205,
+              0.05
+            ],
+            "c": "#E74C3C"
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Bayu tertunduk lesu menatap termos dagangannya terguling di dermaga pelabuhan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "look_around",
+            "x": 0.5,
+            "prop": "obj:termos_kopi",
+            "prop2": "obj:lembaran_uang_modal"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      }
+    },
+    {
+      "narasi": "Semua ini berawal saat tabungan terakhirnya tersisa dua ratus ribu rupiah saja.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "kamar_anak",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "sit",
+            "x": -0.8,
+            "prop": "obj:lembaran_uang_modal"
+          },
+          {
+            "id": "riko",
+            "expression": "neutral",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Besok sewa kamar kita harus dibayar, Rik.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko mengingatkan agar sisa uang itu tidak dihabiskan untuk membeli makanan cepat saji.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "talk",
+            "x": 0.5
+          },
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "sit",
+            "x": -0.8,
+            "prop": "obj:lembaran_uang_modal"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Putar jadi usaha kecil, jangan menyerah dulu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka bergegas ke warung kelontong untuk membeli bubuk minuman aneka rasa dengan modal pas-pasan.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "warung",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "pick_up",
+            "prop": "keranjang",
+            "x": -0.5,
+            "prop2": "obj:lembaran_uang_modal"
+          },
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "look_around",
+            "x": 0.6,
+            "prop": "obj:sachet_bubuk_minuman"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Kita buat es manis warna-warni yang sedang tren.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Keesokan harinya, Bayu membawa wadah minuman manis itu menjajakannya di gerbang pelabuhan.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "walk",
+            "prop": "keranjang",
+            "x": -2.0,
+            "to_x": 2.0,
+            "carry_prop": true,
+            "prop2": "obj:lembaran_uang_modal"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:wadah_minuman_manis"
+        },
+        "objects": [
+          {
+            "id": "wadah_minuman_manis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sayangnya hingga siang bolong tiba, tidak ada satu pun kuli dermaga yang membeli dagangannya.",
+      "suasana": "kecewa",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "sad",
+            "action": "sit",
+            "x": 0.0,
+            "prop": "obj:lembaran_uang_modal",
+            "prop2": "obj:wadah_minuman_manis"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Es batunya mencair habis, membuat Bayu kehilangan separuh modal berharga yang ia pertaruhkan.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "cry",
+            "x": 0.0,
+            "prop": "obj:lembaran_uang_modal",
+            "prop2": "obj:wadah_minuman_manis"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "es_batu_mencair"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Kenapa tidak ada yang mau beli minumanku?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko datang menghampiri sambil mengamati para pekerja bongkar muat kapal yang sedang beristirahat.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "neutral",
+            "action": "look_around",
+            "x": -0.8
+          },
+          {
+            "id": "bayu",
+            "expression": "sad",
+            "action": "sit",
+            "x": 0.6,
+            "prop": "obj:lembaran_uang_modal"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "kapal_kargo_pelabuhan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Lihat mereka, Bayu, mereka lelah dan mengantuk.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bayu baru menyadari para buruh membutuhkan minuman kopi hitam panas, bukan es sirup manis.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "talk",
+            "x": 0.6,
+            "prop": "obj:lembaran_uang_modal"
+          },
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "stand",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Aku menjual apa yang kusuka, bukan kebutuhan mereka!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dengan sisa uang seratus ribu rupiah, mereka meminjam termos tua milik pemilik kos.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "pick_up",
+            "x": -0.4,
+            "prop": "obj:termos_kopi",
+            "prop2": "obj:lembaran_uang_modal"
+          },
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "work",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "obj:termos_kopi"
+        }
+      }
+    },
+    {
+      "narasi": "Bayu menyeduh kopi tubruk pekat yang wangi dan menyusun cangkir kertas secara rapi.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "work",
+            "x": 0.0,
+            "prop": "obj:termos_kopi",
+            "prop2": "obj:cangkir_kertas_kopi"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Subuh buta sebelum kapal bersandar, Bayu sudah berdiri di dermaga menyapa para buruh muatan.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "calm",
+            "action": "wave",
+            "prop": "tas",
+            "x": 0.2,
+            "prop2": "obj:termos_kopi"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "kapal_kargo_pelabuhan"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Aroma kopi panas mengepul menarik puluhan pekerja pelabuhan yang kedinginan setelah semalaman melaut.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "work",
+            "x": -0.3,
+            "prop": "obj:termos_kopi",
+            "prop2": "obj:cangkir_kertas_kopi"
+          },
+          {
+            "id": "riko",
+            "expression": "laugh",
+            "action": "wave",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Hanya dalam dua jam, seluruh air panas di dalam termos tandas dan ludes dibeli.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "laugh",
+            "action": "jump",
+            "x": -0.3,
+            "prop": "obj:termos_kopi",
+            "prop2": "obj:cangkir_kertas_kopi"
+          },
+          {
+            "id": "riko",
+            "expression": "laugh",
+            "action": "carry",
+            "prop": "kotak",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Kopimu habis tak bersisa, Bayu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bayu menghitung lembaran uang hasil jualan sambil mencatat setiap pengeluaran dan keuntungan bersihnya.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "calm",
+            "action": "work",
+            "x": 0.0,
+            "prop": "obj:lembaran_uang_modal",
+            "prop2": "buku"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Uang sewa aman, modal kita kembali berlipat.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bisnis besar selalu dimulai dari memahami apa yang orang lain butuhkan di sekitar kita.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.4
+          },
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Kalau kamu punya modal pas-pasan, pilih MODAL NEKAT atau RISET DULU? Besok Mbah ceritakan kisah inspiratif lain, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "laugh",
+            "action": "wave",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-19T21:32:56+07:00",
+  "published": {},
+  "updated": "2026-12-19T21:38:32+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:termos_kopi",
+      "nama": "termos kopi",
+      "adegan": [
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:lembaran_uang_modal",
+      "nama": "lembaran uang modal",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        15
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:sachet_bubuk_minuman",
+      "nama": "sachet bubuk minuman",
+      "adegan": [
+        4
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:wadah_minuman_manis",
+      "nama": "wadah minuman manis",
+      "adegan": [
+        5,
+        6,
+        7
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:es_batu_mencair",
+      "nama": "es batu mencair",
+      "adegan": [
+        7
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kapal_kargo_pelabuhan",
+      "nama": "kapal kargo pelabuhan",
+      "adegan": [
+        8,
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:cangkir_kertas_kopi",
+      "nama": "cangkir kertas kopi",
+      "adegan": [
+        11,
+        13,
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "buku",
+      "nama": "buku catatan pengeluaran",
+      "adegan": [
+        15
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
