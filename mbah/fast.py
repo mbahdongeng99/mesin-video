@@ -26,6 +26,8 @@ def pick_new(cfg):
             cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
             cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
             audit.ensure(it, cfg)
+            if it.get("benda_wajib") is None:     # audit not done (API busy): no render without it
+                continue
             masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(),
                                           it.get("cast", {}).get("__objects"), it.get("benda_wajib"))
             if masalah:                      # Jo's rule: no video when animation misses the script
@@ -59,6 +61,8 @@ def prep(item_id):
     cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
     cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
     audit.ensure(it, cfg)
+    if it.get("benda_wajib") is None:
+        raise SystemExit("Audit benda belum bisa jalan (API sibuk); dicoba lagi di jadwal berikutnya")
     masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(),
                                   it.get("cast", {}).get("__objects"), it.get("benda_wajib"))
     if masalah:

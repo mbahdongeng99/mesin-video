@@ -715,7 +715,7 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "tahan",
   "created": "2026-12-19T00:07:19+07:00",
   "published": {},
   "updated": "2026-12-19T00:18:19+07:00",
@@ -728,5 +728,6 @@
   ],
   "duration": 135.1,
   "thumb_t": 3.25,
-  "ready_at": "2026-12-19T00:18:19+07:00"
+  "ready_at": "2026-12-19T00:18:19+07:00",
+  "catatan_tahan": "Dirender sebelum audit benda AI dan judul seragam \"Ternyata\" (19 Des); diganti video baru."
 }

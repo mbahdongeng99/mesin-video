@@ -30,7 +30,7 @@ SCHEMA = {"type": "object", "properties": {"benda": {"type": "array", "items": {
 }, "required": ["nama", "kata", "adegan", "di_judul", "wujud_ada"]}}}, "required": ["benda"]}
 
 PROMPT = """Kamu pengawas kualitas film animasi pendek. Penonton kesal kalau narator menyebut sebuah benda tapi bendanya
-tidak terlihat di layar. Baca judul dan naskah per adegan di bawah, lalu daftar SEMUA benda konkret (barang, pakaian khusus,
+tidak terlihat di layar. Baca judul dan naskah SATU PER SATU per adegan di bawah (jangan ada adegan yang dilewati), lalu daftar SEMUA benda konkret (barang, pakaian khusus,
 alat, makanan, hewan kecil, kendaraan, bangunan khusus) yang disebut atau dipakai, yang penonton harapkan TERLIHAT.
 Abaikan bagian tubuh biasa (tangan, kepala, dada), pakaian biasa (baju, celana), hal abstrak (waktu, rasa, ilmu), dan
 tempat umum (pasar, jalan, rumah) karena itu latar.
@@ -137,7 +137,7 @@ def run(model, beats, cast, judul, thumb=()):
     tokoh = ", ".join(k for k in cast if not k.startswith("__"))
     wujud = ", ".join(PROP_IDS + [f"{k} ({v.get('nama', k)})" for k, v in objs.items()])
     res = gemini.generate_json(model, PROMPT.format(tokoh=tokoh, wujud=wujud, judul=judul, thumb=" / ".join(thumb or []),
-                                                    naskah=_naskah(beats)), SCHEMA, temperature=0.2)
+                                                    naskah=_naskah(beats)), SCHEMA, temperature=0.0)
     benda = res.get("benda") or []
     def _ok(b):
         return any(p.get("s") in SHAPES and p.get("d") for p in b.get("parts") or [])

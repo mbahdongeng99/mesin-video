@@ -50,6 +50,8 @@ def produce_animasi(cfg):
         cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
         cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
         audit.ensure(it, cfg)
+        if it.get("benda_wajib") is None:     # audit not done (API busy): no render without it, try next run
+            continue
         masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(), it.get("cast", {}).get("__objects"),
                                       it.get("benda_wajib"))
         it["cek_naskah"] = masalah or ["cocok"]
