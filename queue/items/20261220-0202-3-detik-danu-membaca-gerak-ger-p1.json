@@ -1,0 +1,652 @@
+{
+  "id": "20261220-0202-3-detik-danu-membaca-gerak-ger-p1",
+  "series": "20261220-0202-3-detik-danu-membaca-gerak-ger",
+  "format": "animasi",
+  "judul": "3 Detik Danu Membaca Gerak-Gerik Pelamar Kantor",
+  "genre": "Edukasi",
+  "moral": "Kepekaan membaca bahasa tubuh dan mikroekspresi membantu kita memahami emosi asli seseorang tanpa berprasangka buruk.",
+  "format_konten": "edukasi",
+  "topik_no": 69,
+  "topik": "Bahasa tubuh (body language) dan mikroekspresi",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bisa tidak ya menebak orang bohong cuma dari matanya?",
+  "konteks": "Danu belajar mengenali bahasa tubuh dan mikroekspresi demi membuktikan keaslian laporan di kantor.",
+  "pertanyaan_komentar": "Lebih gampang menebak kebohongan dari MATA atau TANGAN?",
+  "judul_youtube": "3 Detik Danu Membaca Gerak-Gerik Pelamar Kantor",
+  "thumb_teks": [
+    "BONGKAR BOHONG",
+    "DALAM 3 DETIK?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "bahasa tubuh",
+    "psikologi",
+    "mikroekspresi",
+    "edukasi",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "danu": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#e0ac69",
+      "shirt": "#2c3e50",
+      "pants": "#1a252f",
+      "hairColor": "#1f1f1f",
+      "outfit": "kantor"
+    },
+    "bumaya": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bob",
+      "skin": "#f1c27d",
+      "shirt": "#962d22",
+      "pants": "#2c3e50",
+      "glasses": true,
+      "hairColor": "#2c3e50",
+      "outfit": "kantor",
+      "skirt": true
+    },
+    "tomi": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#d68910",
+      "shirt": "#27ae60",
+      "pants": "#34495e",
+      "build": "kurus",
+      "hairColor": "#1a1a1a"
+    },
+    "__objects": {
+      "amplop_cokelat": {
+        "nama": "amplop cokelat",
+        "kata": [
+          "amplop cokelat",
+          "amplop"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.25,
+              0.02
+            ],
+            "p": [
+              0,
+              0.125,
+              0
+            ],
+            "c": "#c88a4b"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.38,
+              0.15,
+              0.022
+            ],
+            "p": [
+              0,
+              0.1,
+              0.001
+            ],
+            "c": "#b5793d",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.18,
+              0.021
+            ],
+            "p": [
+              0,
+              0.2,
+              0.002
+            ],
+            "c": "#b5793d",
+            "r": [
+              0,
+              0,
+              45
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Bisakah kamu tahu seseorang sedang berbohong hanya dari matanya?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "stand",
+            "x": -0.8
+          },
+          {
+            "id": "bumaya",
+            "expression": "calm",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Aku pasti bisa menebak kebohongannya hari ini, Bu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Nasib magang Danu dipertaruhkan jika gagal membaca gerak-gerik pelamar mencurigakan di kantor.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "neutral",
+            "action": "talk",
+            "x": 0.8
+          },
+          {
+            "id": "danu",
+            "expression": "worried",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bumaya",
+        "text": "Kata-kata bisa menipu, tapi bahasa tubuh sulit berbohong!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tomi masuk membawa amplop cokelat dengan senyum lebar, mengaku kehilangan berkas penting.",
+      "suasana": "curiga",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tomi",
+            "expression": "laugh",
+            "action": "walk",
+            "x": 2.5,
+            "to_x": 6.5,
+            "prop": "obj:amplop_cokelat"
+          },
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Senyumnya ramah sekali, dia pasti orang yang sangat jujur.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bu Maya menunjuk sudut mata Tomi yang datar tanpa kerutan sama sekali.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "calm",
+            "action": "point",
+            "x": 0.6
+          },
+          {
+            "id": "tomi",
+            "expression": "laugh",
+            "action": "stand",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bumaya",
+        "text": "Senyum tulus selalu menggerakkan otot sekitar mata, Danu.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Danu mengamati gerak-gerik Tomi saat mereka berjalan melintasi lobi mall yang ramai.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "mall",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "walk",
+            "x": -1.2,
+            "to_x": 2.8
+          },
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "walk",
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Mengapa kamu menatap ke atas kanan sebelum mulai menjawab?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tomi mengusap hidungnya berulang kali sambil mengedipkan mata sangat cepat karena cemas.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "mall",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "work",
+            "x": 0.0
+          },
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Danu teringat bahwa sentuhan di hidung menandakan lonjakan hormon stres saat berbohong.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "mall",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "talk",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "worried",
+            "action": "stand",
+            "x": 0.5,
+            "prop": "obj:amplop_cokelat"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Kamu sedang gelisah menyembunyikan sesuatu di balik amplop itu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Saat Tomi menyangkal, salah satu bahunya naik sebelah menandakan ketidakyakinan ucapan bibirnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "mall",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "calm",
+            "action": "talk",
+            "x": -1.5
+          },
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "stand",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bumaya",
+        "text": "Bahu asimetris membuktikan ketidakcocokan antara pikiran dan ucapan seseorang.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tomi melangkah kian cepat menuju pintu keluar jalan raya menghindari pertanyaan Danu.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tomi",
+            "expression": "worried",
+            "action": "run",
+            "x": 1.2
+          },
+          {
+            "id": "danu",
+            "expression": "surprised",
+            "action": "walk",
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Danu memperhatikan ujung sepatu Tomi yang mengarah lurus ke pintu keluar gedung.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "talk",
+            "x": -1.0
+          },
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "look_around",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Arah kakinya membuktikan alam bawah sadarnya ingin segera kabur!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Danu segera melangkah menghadang langkah Tomi tepat di trotoar pinggir jalan raya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "determined",
+            "action": "walk",
+            "x": 0.3,
+            "to_x": 4.3
+          },
+          {
+            "id": "tomi",
+            "expression": "surprised",
+            "action": "stand",
+            "x": 1.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Tunggu Tomi, hadapi masalahmu tanpa perlu merasa takut disalahkan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tomi tertegun lalu menunduk lesu saat Danu menepuk pundaknya dengan sangat lembut.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "calm",
+            "action": "stand",
+            "x": -0.2
+          },
+          {
+            "id": "tomi",
+            "expression": "sad",
+            "action": "stand",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Mereka kembali ke kantor, Tomi akhirnya meletakkan amplop cokelat di atas meja.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "calm",
+            "action": "talk",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "neutral",
+            "action": "stand",
+            "x": 0.8,
+            "prop": "obj:amplop_cokelat"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bumaya",
+        "text": "Tangan terbuka menandakan seseorang telah siap berkata jujur tanpa beban.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Rupanya berkas itu cuma terselip di saku jaket karena kepanikan semata.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "laugh",
+            "action": "talk",
+            "x": -0.6
+          },
+          {
+            "id": "tomi",
+            "expression": "shy",
+            "action": "stand",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "danu",
+        "text": "Bahasa tubuh membongkar rasa takutmu, bukan niat berbuat jahat.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Danu akhirnya berhasil lulus ujian magang berkat kejelian membaca mikroekspresi lawan bicaranya.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bumaya",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.7
+          },
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bumaya",
+        "text": "Kerja bagus Danu, kepekaanmu berhasil menyelamatkan situasi genting hari ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Lebih mudah menebak kebohongan dari MATA atau TANGAN? Tulis di komentar, besok Mbah ceritakan kisah seru lain, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danu",
+            "expression": "happy",
+            "action": "wave",
+            "x": -0.5
+          },
+          {
+            "id": "bumaya",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-20T02:02:13+07:00",
+  "published": {},
+  "updated": "2026-12-20T02:05:32+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:amplop_cokelat",
+      "nama": "amplop cokelat",
+      "adegan": [
+        3,
+        7,
+        13
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
