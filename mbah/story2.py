@@ -393,9 +393,9 @@ def write_story(cfg) -> list[dict]:
             data = _gen(cfg, prompt(recent, fmt, topic, done) + extra, basic)
         parts = data.get("parts") or []
         has_obj = bool(_objects(data.get("objects") or []))
-        if parts and has_obj and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):
+        if parts and (has_obj or attempt > 0) and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):
             break
-        if parts and not has_obj:     # the story's own object must be on screen (kantong semar, robot): ask again
+        if parts and not has_obj and attempt == 0:   # ask once for story objects; after that the AI audit builds them
             print("Naskah tanpa benda cerita, ulang")
             extra = ("\n\nPERHATIAN: naskah sebelumnya TIDAK punya benda cerita (objects kosong atau tanpa parts). "
                      "Isi objects dengan benda inti cerita (model custom + parts, atau model siap pakai) dan pasang di objek tiap beat terkait.")

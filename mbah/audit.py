@@ -9,7 +9,7 @@ cek_naskah.problems() sebelum render; kalau masih ada yang hilang, video ditahan
 import json
 import re
 
-from . import gemini
+from . import gemini  # noqa: F401  (kept for tests)
 
 S = lambda **kw: {"type": "string", **kw}
 SHAPES = ["box", "sphere", "cylinder", "cone", "torus", "capsule"]
@@ -130,14 +130,19 @@ def place(shot, ref, holder, objs):
         shot["objects"] = ([o for o in shot.get("objects") or []] + [{"id": ref[4:]}])[-4:]
 
 
-def run(model, beats, cast, judul, thumb=()):
+def _ask(cfg, text, schema):
+    from . import story2          # main text model first, then the backups when it is busy or out of quota
+    return story2._gen(cfg, text, schema)
+
+
+def run(cfg, beats, cast, judul, thumb=()):
     """Audit one part. Adds missing story objects to cast['__objects'], places every named object in its scenes,
     and returns the list of required objects [{ref, nama, adegan, di_judul}] for cek_naskah.problems()."""
     objs = cast.setdefault("__objects", {})
     tokoh = ", ".join(k for k in cast if not k.startswith("__"))
     wujud = ", ".join(PROP_IDS + [f"{k} ({v.get('nama', k)})" for k, v in objs.items()])
-    res = gemini.generate_json(model, PROMPT.format(tokoh=tokoh, wujud=wujud, judul=judul, thumb=" / ".join(thumb or []),
-                                                    naskah=_naskah(beats)), SCHEMA, temperature=0.0)
+    res = _ask(cfg, PROMPT.format(tokoh=tokoh, wujud=wujud, judul=judul, thumb=" / ".join(thumb or []),
+                                  naskah=_naskah(beats)), SCHEMA)
     benda = res.get("benda") or []
     def _ok(b):
         return any(p.get("s") in SHAPES and p.get("d") for p in b.get("parts") or [])
@@ -145,8 +150,7 @@ def run(model, beats, cast, judul, thumb=()):
     if perlu:                  # the auditor lists what is missing; build those in a second, focused call
         daftar = "; ".join(f"{b['nama']} (skala {b.get('skala') or 'kecil'})" for b in perlu)
         try:
-            made = {m["nama"].lower(): m for m in gemini.generate_json(model, BUAT.format(daftar=daftar), BUAT_SCHEMA,
-                                                                      temperature=0.4).get("benda") or []}
+            made = {m["nama"].lower(): m for m in _ask(cfg, BUAT.format(daftar=daftar), BUAT_SCHEMA).get("benda") or []}
         except Exception as e:  # noqa: BLE001
             print("Buat wujud benda gagal:", str(e)[:200])
             made = {}
@@ -198,7 +202,7 @@ def ensure(it, cfg) -> None:
     if it.get("benda_wajib") is not None:
         return
     try:
-        it["benda_wajib"] = run(cfg["text_model"], it["beats"], it["cast"], it.get("judul_youtube") or it.get("judul", ""),
+        it["benda_wajib"] = run(cfg, it["beats"], it["cast"], it.get("judul_youtube") or it.get("judul", ""),
                                 it.get("thumb_teks"))
     except Exception as e:  # noqa: BLE001
         print("Audit benda gagal:", str(e)[:300])
@@ -220,6 +224,6 @@ if __name__ == "__main__":     # uji: python -m mbah.audit <item_id>
     import sys
     from .common import get_item, load_config
     it = get_item(sys.argv[1])
-    w = run(load_config()["text_model"], it["beats"], it["cast"], it.get("judul_youtube") or it["judul"], it.get("thumb_teks"))
+    w = run(load_config(), it["beats"], it["cast"], it.get("judul_youtube") or it["judul"], it.get("thumb_teks"))
     print(json.dumps(w, ensure_ascii=False, indent=1))
     print("masalah:", problems(it["beats"], w))
