@@ -996,6 +996,14 @@ function placeObjects(sh) {
     let z = o.z ?? (veh ? (ridden ? -0.3 : huge ? -9 : -3.5) : d.skala === "raksasa" ? -45 : big ? -6 : room ? -0.6 : 0.2);
     let y = o.y ?? (d.gerak === "melayang" ? 1.2 : 0);
     if (sky && o.z == null) { z = veh ? -22 : -60; y = veh ? 10 : 22; x = o.x ?? (i % 2 ? 9 : -9); if (!veh) m.scale.setScalar(d.skala === "raksasa" ? 0.4 : 3); }
+    if (d.skala === "kecil" && !veh && !sky && o.y == null) {   // a small thing set down: on a little wooden table, not half in the ground
+      const tb = new THREE.Group(), wood = toon("#8b5a2b");
+      const top = withOutline(new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.07, 0.6), wood), 0.015); top.position.y = 0.82; tb.add(top);
+      for (const [lx, lz] of [[-0.38, -0.24], [0.38, -0.24], [-0.38, 0.24], [0.38, 0.24]]) {
+        const leg = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.8, 0.06), wood); leg.position.set(lx, 0.4, lz); tb.add(leg); }
+      tb.position.set(x, 0, z); tb.traverse(q => { if (q.isMesh) { q.castShadow = true; q.receiveShadow = true; } }); scene.add(tb);
+      y += 0.86 + (OBJ_SIZE.kecil * 0.5);
+    }
     m.position.set(x, y, z); m.rotation.y = (o.ry || 0) * Math.PI / 180;
     m.userData.baseY = m.position.y; m.userData.baseX = x; m.userData.baseZ = z;
     m.traverse(q => { if (q.isMesh) { q.castShadow = true; q.receiveShadow = true; } });
@@ -1119,7 +1127,9 @@ function animateActor(a, t, k, others) {
     a.body.position.y = Math.abs(Math.sin(t * 7.5 + ph)) * 0.06; a.body.rotation.x = 0.06;
   }
   if (act === "sit") { a.body.position.y = -0.22; a.legs.forEach(l => l.rotation.x = -1.45); a.arms.forEach(ar => { ar.rotation.x = -0.5; }); }
-  if (act === "cry") { a.headG.rotation.x = 0.3; a.body.position.y += Math.abs(Math.sin(t * 6)) * 0.02; a.arms.forEach((ar, i) => { ar.rotation.x = -1.9; ar.rotation.z = (i ? -1 : 1) * 0.5; }); }
+  if (act === "cry") { a.headG.rotation.x = 0.3; a.body.position.y += Math.abs(Math.sin(t * 6)) * 0.02; a.arms.forEach((ar, i) => {   // a hand that holds something stays down: no object pushed into the face
+    const holds = i ? (c.prop && c.prop !== "none") : (c.prop2 && c.prop2 !== "none"); if (holds) return;
+    ar.rotation.x = -1.9; ar.rotation.z = (i ? -1 : 1) * 0.5; }); }
   if (act === "point") { a.arms[1].rotation.x = -1.5; a.arms[1].rotation.z = -0.2; }
   if (act === "hug") { a.arms.forEach((ar, i) => { ar.rotation.x = -1.3; ar.rotation.z = (i ? 1 : -1) * 0.6; }); }
   if (act === "wave") { a.arms[1].rotation.x = -0.3; a.arms[1].rotation.z = -2.4 + Math.sin(t * 9) * 0.35; }
@@ -1351,7 +1361,7 @@ const VEHICLES = {
 // Each story can define its own objects (volcano, planet, dinosaur, bell, robot, car...) as a list of basic shapes.
 // They come in cast.__objects; a size class makes any units the writer used come out right.
 let OBJDEFS = {}, sceneObjs = {};
-const OBJ_SIZE = { kecil: 0.4, sedang: 1.3, besar: 3.2, raksasa: 26 };
+const OBJ_SIZE = { kecil: 0.55, sedang: 1.3, besar: 3.2, raksasa: 26 };   // small things a bit larger than life: readable on a phone
 function shapeMesh(p, outline = 0) {   // one basic shape from a story's own description (objects, extra character parts)
   const n = (p.d || []).map(Number); const a = n[0] || 0.5, b = n[1] || 0.5, c = n[2] || 0.5;
   let geo;
@@ -1452,8 +1462,9 @@ function makeProp(kind) {
 }
 
 function frame(kind, tgt, ang, from) {
-  const dist = { wide: 15, medium: 8, two_shot: 9.5, close: 4.4, extreme_close: 3.0 }[kind] || 15;
-  const lookY = { wide: 2.9, medium: 1.9, two_shot: 1.9, close: 1.95, extreme_close: 2.0 }[kind] || 2.9;
+  // vertical 9:16 frame: closer than a 16:9 film so people fill the screen (wide shows the place, people about 1/4 of the height)
+  const dist = { wide: 10.5, medium: 6.2, two_shot: 7.4, close: 4.0, extreme_close: 3.0 }[kind] || 10.5;
+  const lookY = { wide: 2.3, medium: 1.75, two_shot: 1.75, close: 1.95, extreme_close: 2.0 }[kind] || 2.3;
   let h = { wide: 2.6, medium: 2.1, two_shot: 2.2, close: 2.1, extreme_close: 2.05 }[kind] || 2.6;
   if (from === "low") h -= 0.9; if (from === "high") h += 2.5;
   return { dist, lookY, h, ang };
@@ -1476,9 +1487,9 @@ window.renderAt = (t, absT) => {
   const io = kind === "insert" && cam.target && sceneObjs[String(cam.target).replace(/^obj:/, "")];
   const ia = kind === "insert" && !io && (actors[cam.target] || list.find(x => x.propObj));
   if (io) {   // close-up of a story object standing in the scene
-    const P = io.position.clone(), sz = io.userData.size; P.y += sz * 0.5;
-    const dd = sz * 2.1 * (1.12 - 0.12 * ke);
-    camera.position.set(P.x + Math.sin(0.35) * dd, P.y + sz * 0.35, P.z + Math.cos(0.35) * dd); camera.lookAt(P.x, P.y - sz * 0.12, P.z);
+    const P = io.position.clone(), sz = io.userData.size; if (!io.userData.hand) P.y += sz * 0.5;
+    const dd = Math.max(1.7, sz * 2.4) * (1.12 - 0.12 * ke);   // a little above, looking down: no ground-level shots of legs
+    camera.position.set(P.x + Math.sin(0.35) * dd, P.y + Math.max(0.55, sz * 0.6), P.z + Math.cos(0.35) * dd); camera.lookAt(P.x, P.y - sz * 0.25, P.z);
   } else if (ia && ia.propObj) {   // close-up of the key object (bell, sack, bucket...): big in frame, slow push in
     const P = new THREE.Vector3(); ia.propObj.getWorldPosition(P);
     if (ia.propObj.userData.push) P.y += 0.9;
