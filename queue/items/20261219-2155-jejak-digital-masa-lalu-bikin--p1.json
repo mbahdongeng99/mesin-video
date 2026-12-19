@@ -1,0 +1,659 @@
+{
+  "id": "20261219-2155-jejak-digital-masa-lalu-bikin--p1",
+  "series": "20261219-2155-jejak-digital-masa-lalu-bikin-",
+  "format": "animasi",
+  "judul": "Jejak Digital Masa Lalu Bikin Fajar Panik!",
+  "genre": "Edukasi Remaja",
+  "moral": "Berhati-hatilah dengan apa yang kita unggah di internet karena jejak digital akan selalu terekam dan bisa memengaruhi masa depan kita.",
+  "format_konten": "edukasi",
+  "topik_no": 99,
+  "topik": "Etika berinternet dan jejak digital",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa Fajar tiba-tiba pucat melihat handphone miliknya di kelas?",
+  "konteks": "Fajar panik karena foto masa lalunya yang konyol tersebar luas di internet.",
+  "pertanyaan_komentar": "HAPUS atau BIARKAN?",
+  "judul_youtube": "Jangan Asal Unggah! Bahaya Jejak Digital Fajar",
+  "thumb_teks": [
+    "FOTO LAMA",
+    "BIKIN PANIK!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "jejak digital",
+    "etika internet",
+    "media sosial",
+    "edukasi remaja"
+  ],
+  "cast": {
+    "fajar": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e8beac",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "glasses": true,
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_smp"
+    },
+    "bu_sri": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#d8a47f",
+      "shirt": "#e74c3c",
+      "pants": "#7f8c8d",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#333333",
+      "outfit": "guru"
+    },
+    "__objects": {
+      "handphone": {
+        "nama": "Handphone",
+        "kata": [
+          "handphone",
+          "hp",
+          "ponsel",
+          "layar"
+        ],
+        "skala": "kecil",
+        "gerak": "melayang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.7,
+              0.05
+            ],
+            "c": "#111111"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.65,
+              0.02
+            ],
+            "c": "#3498db",
+            "p": [
+              0,
+              0,
+              0.03
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "kelas": {
+        "nama": "Ruang Kelas Sekolah",
+        "langit": "#87ceeb",
+        "tanah": "#d2b48c",
+        "dalam_ruangan": true,
+        "dinding": "#f5f5f5",
+        "jumlah": 4,
+        "benda": []
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Ponsel Fajar bergetar kencang menampilkan foto masa kecilnya yang sangat memalukan sekali.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0,
+            "prop": "handphone"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "fajar"
+        },
+        "objects": [
+          {
+            "id": "handphone"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Duh, kenapa foto ini bisa muncul lagi di internet!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Fajar langsung mencoba menghapus unggahan lama itu dengan jari yang bergetar hebat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": 0,
+            "prop": "handphone"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Sudah dihapus, tapi kenapa jumlah yang melihat makin banyak?",
+        "gaya": "cemas"
+      }
+    },
+    {
+      "narasi": "Bu Sri berjalan mendekati meja Fajar sambil membawa buku absensi kelas dengan tenang.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": -1,
+            "prop": "buku"
+          },
+          {
+            "id": "bu_sri",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 1,
+            "x": 2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_sri",
+        "text": "Ada apa Fajar, pagi-pagi sudah terlihat gelisah begitu?",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Fajar menunjukkan layar ponselnya kepada Bu Sri dengan wajah memerah menahan malu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "crying",
+            "action": "talk",
+            "facing": 0,
+            "x": -1,
+            "prop": "obj:handphone",
+            "prop2": "handphone"
+          },
+          {
+            "id": "bu_sri",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Foto jelek saya waktu kecil tersebar luas di internet, Bu.",
+        "gaya": "sedih"
+      }
+    },
+    {
+      "narasi": "Bu Sri tersenyum ramah lalu menjelaskan bahwa internet merekam semua data dengan cepat.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "bu_sri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_sri",
+        "text": "Itulah yang dinamakan jejak digital, Fajar. Semua yang diunggah sulit hilang.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Fajar mendengarkan dengan seksama penjelasan gurunya mengenai bahaya jejak digital tersebut.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "bu_sri",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Jadi meskipun sudah dihapus, orang lain tetap bisa melihatnya ya, Bu?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Bu Sri mengangguk pelan memberikan pemahaman penting tentang cara kerja server internet.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "bu_sri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_sri",
+        "text": "Betul sekali. Salinan data bisa disimpan orang lain sebelum kita menghapusnya.",
+        "gaya": "bijak"
+      }
+    },
+    {
+      "narasi": "Teman-teman sekelas mulai berbisik dan melihat ke arah Fajar secara bergantian.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "shy",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Mati aku, semua teman-teman sekarang jadi tahu foto masa kecilku.",
+        "gaya": "malu"
+      }
+    },
+    {
+      "narasi": "Fajar merasa sangat menyesal karena dulu tidak berpikir panjang sebelum mengunggah foto.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "sad",
+            "action": "sit",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "fajar"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Harusnya dulu aku lebih bijak menggunakan media sosial.",
+        "gaya": "menyesal"
+      }
+    },
+    {
+      "narasi": "Bu Sri menepuk pundak Fajar untuk memberikan semangat agar tidak terus bersedih.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 0,
+            "x": -1
+          },
+          {
+            "id": "bu_sri",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_sri",
+        "text": "Jadikan ini pelajaran berharga untuk masa depanmu dalam bermedia sosial.",
+        "gaya": "menyemangati"
+      }
+    },
+    {
+      "narasi": "Fajar menarik napas panjang lalu mulai merapikan ponselnya dari meja belajar.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "calm",
+            "action": "pick_up",
+            "facing": 0,
+            "x": 0,
+            "prop": "handphone"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Baik Bu, mulai sekarang saya akan berpikir sebelum mengunggah sesuatu.",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Suasana kelas kembali kondusif saat bel tanda pelajaran baru mulai berbunyi nyaring.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Ayo, kita mulai fokus belajar lagi teman-teman!",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Jejak digital di internet tidak akan pernah bisa hilang sepenuhnya dalam waktu singkat.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bu_sri",
+            "expression": "calm",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bu_sri",
+        "text": "Bijaklah dalam membagikan informasi pribadi di ruang publik digital.",
+        "gaya": "menasihati"
+      }
+    },
+    {
+      "narasi": "Fajar tersenyum dan berjanji pada dirinya sendiri untuk selalu menjaga etika berinternet.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Internet yang sehat dimulai dari kesadaran diri kita sendiri.",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Pesan hari ini mari kita jaga jempol kita agar tidak merugikan diri sendiri.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Jangan lupa saring sebelum membagikan informasi ya.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Ingatlah selalu pesan Mbah Dongeng untuk menjaga perilaku di dunia maya dengan baik.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Sampai jumpa di cerita edukasi Mbah Dongeng berikutnya!",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Kisah seru lainnya akan hadir besok, subscribe Mbah Dongeng biar nggak ketinggalan ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "fajar",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "fajar",
+        "text": "Tekan tombol subscribe dan ikuti terus petualangan kami!",
+        "gaya": "ramah"
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-19T21:55:39+07:00",
+  "published": {},
+  "updated": "2026-12-19T21:58:20+07:00",
+  "benda_wajib": [
+    {
+      "ref": "handphone",
+      "nama": "ponsel",
+      "adegan": [
+        1,
+        2,
+        4,
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "buku",
+      "nama": "buku absensi",
+      "adegan": [
+        3
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Gacrux",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
