@@ -1,0 +1,891 @@
+{
+  "id": "20261219-2359-jangan-petik-bunga-kristal-di--p1",
+  "series": "20261219-2359-jangan-petik-bunga-kristal-di-",
+  "format": "animasi",
+  "judul": "Jangan Petik Bunga Kristal di Hutan Larangan!",
+  "genre": "Petualangan Fantasi",
+  "moral": "Jangan berprasangka buruk terhadap ketegasan seseorang sebelum memahami niat perlindungan di baliknya.",
+  "format_konten": "kejutan",
+  "topik_no": 26,
+  "topik": "Petualangan fantasi dan sihir",
+  "part": 1,
+  "parts": 1,
+  "hook": "Mengapa Ratu Penyihir melarang bunga kristal dipetik?",
+  "konteks": "Tari nekat menerobos Hutan Larangan demi menyelamatkan adiknya, tetapi niat Ratu penjaga justru mengejutkan.",
+  "pertanyaan_komentar": "MAAFKAN atau CURIGA?",
+  "judul_youtube": "Jangan Petik Bunga Kristal di Hutan Larangan!",
+  "thumb_teks": [
+    "JANGAN PETIK",
+    "BUNGA INI!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "cerita fantasi",
+    "hutan terlarang",
+    "kisah haru",
+    "plot twist",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "tari": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#e2b38a",
+      "shirt": "#2980b9",
+      "pants": "#2c3e50",
+      "hairColor": "#2d3436"
+    },
+    "ratu_elena": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "wavy",
+      "hat": "mahkota",
+      "skin": "#f5d6ba",
+      "shirt": "#8e44ad",
+      "pants": "#4a235a",
+      "hairColor": "#f1c40f",
+      "outfit": "ratu",
+      "skirt": true
+    },
+    "peri_lili": {
+      "age": "child",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#ffeaa7",
+      "shirt": "#00cec9",
+      "pants": "#0984e3",
+      "build": "kurus",
+      "hairColor": "#fab1a0",
+      "skirt": true,
+      "species": "peri"
+    },
+    "__objects": {
+      "bunga_kristal": {
+        "nama": "Bunga Kristal",
+        "kata": [
+          "bunga",
+          "bunga kristal",
+          "kristal",
+          "kelopak",
+          "tanaman"
+        ],
+        "skala": "kecil",
+        "gerak": "melayang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.4
+            ],
+            "c": "#27ae60",
+            "glow": false,
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.14
+            ],
+            "c": "#00d2d3",
+            "glow": true,
+            "p": [
+              0,
+              0.45,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.1,
+              0.2
+            ],
+            "c": "#54a0ff",
+            "glow": true,
+            "p": [
+              0.1,
+              0.45,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              45
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.1,
+              0.2
+            ],
+            "c": "#54a0ff",
+            "glow": true,
+            "p": [
+              -0.1,
+              0.45,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              -45
+            ]
+          }
+        ]
+      },
+      "botol_ramuan": {
+        "nama": "Botol Kaca Ajaib",
+        "kata": [
+          "botol",
+          "botol kaca"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.1,
+              0.25
+            ],
+            "c": "#dfe6e9",
+            "glow": true,
+            "p": [
+              0,
+              0.12,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.04,
+              0.04,
+              0.08
+            ],
+            "c": "#e17055",
+            "glow": false,
+            "p": [
+              0,
+              0.27,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Tangan Tari gemetar hebat saat kobaran sihir biru mengepungnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "ratu_elena",
+            "expression": "angry",
+            "action": "magic",
+            "efek": "sihir",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "tari"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Jika gagal membawa pulang bunga kristal malam ini, nyawa adiknya takkan tertolong lagi.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "crying",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "x": -1,
+            "to_x": 3
+          },
+          {
+            "id": "ratu_elena",
+            "expression": "determined",
+            "action": "stand",
+            "efek": "sihir",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Tolong izinkan aku mengambil setangkai bunga kristal ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Namun Ratu Elena mengangkat tangannya tinggi-tinggi, memancarkan percikan sihir yang menggelegar ke seluruh penjuru hutan.",
+      "suasana": "tegas",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratu_elena",
+            "expression": "angry",
+            "action": "carry",
+            "efek": "sihir",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          },
+          {
+            "id": "tari",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "ratu_elena",
+        "text": "Manusia serakah sepertimu tidak pantas menyentuh pusaka suci kerajaanku!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Sosok peri kecil bersayap perak tiba-tiba melesat keluar dari balik rimbun dedaunan pohon purba.",
+      "suasana": "misterius",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "peri_lili",
+            "expression": "surprised",
+            "action": "jump",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          },
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 10,
+            "prop": "none",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tari berusaha melompat maju meraih kelopak kristal berkilauan, tetapi hempasan angin peri mementalkannya ke tanah.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "sad",
+            "action": "jump",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "peri_lili",
+            "expression": "determined",
+            "action": "magic",
+            "efek": "cahaya",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Adikku sedang sakit keras dan butuh bunga ini sekarang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Peri Lili justru terbang berputar kencang sambil menaburkan debu sihir gemerlap yang menyilaukan pandangan mata Tari.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "peri_lili",
+            "expression": "happy",
+            "action": "dance",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.3
+          },
+          {
+            "id": "tari",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 20,
+            "prop": "none",
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "orbit"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tanpa menyerah, Tari merangkak bangkit menerobos semak berduri tajam demi menyelamatkan keluarganya dari marabahaya besar.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "hutan",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "x": -1.2,
+            "to_x": 2.8
+          },
+          {
+            "id": "ratu_elena",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "tari"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Kilatan cahaya menyilaukan mendadak menyeret mereka bertiga masuk ke dalam aula megah istana misterius.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratu_elena",
+            "expression": "calm",
+            "action": "stand",
+            "efek": "sihir",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          },
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 20,
+            "prop": "none",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Pilar batu kristal menjulang tinggi memperlihatkan takhta megah berhiaskan permata yang memancarkan energi magis murni.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratu_elena",
+            "expression": "determined",
+            "action": "talk",
+            "efek": "sihir",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "tari",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "ratu_elena",
+        "text": "Lihatlah getah beracun hitam pekat yang menetes dari tangkainya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tari tertegun pucat melihat tetesan cairan hitam mendesis membakar lantai marmer istana yang dingin itu.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "peri_lili",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "tari"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Astaga, jadi tanaman kristal ini sebenarnya beracun mematikan?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Ratu Elena merapal mantra kuno, menyalurkan sinar ungu lembut untuk memurnikan racun berbahaya dari kelopak.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratu_elena",
+            "expression": "calm",
+            "action": "magic",
+            "efek": "sihir",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "tari",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:bunga_kristal"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Getah beracun seketika lenyap menguap berganti tetesan embun bening bercahaya yang tampak sangat menyejukkan jiwa.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "peri_lili",
+            "expression": "happy",
+            "action": "dance",
+            "efek": "cahaya",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          },
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "look_around",
+            "facing": 20,
+            "prop": "none",
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "orbit"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Sang Ratu menampung embun suci itu ke dalam sebuah botol kaca ajaib berkilau perak.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "ratu_elena",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "obj:botol_ramuan",
+            "x": 0.6
+          },
+          {
+            "id": "tari",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "bunga_kristal"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "ratu_elena",
+        "text": "Bunga mentah membunuh, tetapi embun murni inilah penawar sejati adikmu.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tari menangis haru menyadari amarah sang Ratu semata-mata demi melindunginya dari bahaya kematian sia-sia.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "istana",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "crying",
+            "action": "cry",
+            "facing": 30,
+            "prop": "obj:botol_ramuan",
+            "x": -0.6
+          },
+          {
+            "id": "ratu_elena",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "tari"
+        }
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Terima kasih banyak Ratu, maafkan kecerobohanku yang berburuk sangka.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Peri Lili mengibaskan sayap mungilnya, mengantar Tari kembali ke tepian sungai desa dengan sangat sekejap.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "sungai",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "peri_lili",
+            "expression": "happy",
+            "action": "wave",
+            "efek": "cahaya",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -30,
+            "prop": "obj:botol_ramuan",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Jangan buru-buru menghakimi ketegasan orang lain sebelum tahu niat mulia yang tersimpan di balik larangannya.",
+      "suasana": "bahagia",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 0,
+            "prop": "obj:botol_ramuan",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "tari"
+        }
+      },
+      "dialog": {
+        "speaker": "tari",
+        "text": "Adikku akhirnya sembuh dan bisa tersenyum riang kembali!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kalau kalian berada di posisi Tari, MAAFKAN atau CURIGA? Tulis di komentar dan subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tari",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "tari"
+        },
+        "objects": [
+          {
+            "id": "botol_ramuan"
+          }
+        ]
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-19T23:59:47+07:00",
+  "published": {},
+  "updated": "2026-12-20T00:02:14+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:bunga_kristal",
+      "nama": "bunga kristal",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:botol_ramuan",
+      "nama": "botol kaca ajaib",
+      "adegan": [
+        13
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
