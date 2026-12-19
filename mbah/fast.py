@@ -5,7 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import anim, cek_naskah
+from . import anim, audit, cek_naskah
 from .common import WORK, get_item, load_config, now_wib, save_item
 from .main import _release
 
@@ -25,7 +25,9 @@ def pick_new(cfg):
             cek_naskah.fix(it["beats"], it.get("judul", ""), it.get("cast", {}).get("__objects"))
             cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
             cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
-            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(), it.get("cast", {}).get("__objects"))
+            audit.ensure(it, cfg)
+            masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(),
+                                          it.get("cast", {}).get("__objects"), it.get("benda_wajib"))
             if masalah:                      # Jo's rule: no video when animation misses the script
                 it["state"], it["cek_naskah"] = "perlu_perbaikan", masalah
                 save_item(it)
@@ -34,6 +36,7 @@ def pick_new(cfg):
                 it["state"], it["cek_naskah"] = "terlalu_pendek", [f"{story2.spoken_words(it['beats'])} kata"]
                 save_item(it)
                 continue
+            save_item(it)            # keep the audit (new story objects, placements) for prep
             return it["id"]
         if attempt < 3:
             story2.write_story(cfg)
@@ -55,7 +58,9 @@ def prep(item_id):
     cek_naskah.fix(it["beats"], it.get("judul", ""), it.get("cast", {}).get("__objects"))
     cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
     cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
-    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(), it.get("cast", {}).get("__objects"))
+    audit.ensure(it, cfg)
+    masalah = cek_naskah.problems(it["beats"], it.get("judul", ""), it.get("cast", {}).keys(),
+                                  it.get("cast", {}).get("__objects"), it.get("benda_wajib"))
     if masalah:
         raise SystemExit(f"Naskah vs animasi tidak cocok: {masalah}")
     os.environ["PREP_ONLY"] = "1"

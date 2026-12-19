@@ -65,3 +65,10 @@ Contoh video ramai (500 rb tayangan): "Apa jadinya kalau... TIDAK MAKAN TEPUNG D
 - (14 Des 2026) Janji judul harus terlihat di detik pertama: benda/kejadian yang disebut judul tampil besar di beat pertama dengan
   tokoh bereaksi kuat. Benda inti cerita otomatis dipasang di beat pertama oleh mesin.
 - (14 Des 2026) Pertanyaan komentar menyebut pilihan jawaban sebagai kata, bukan huruf A/B.
+- (19 Des 2026) Pengecekan benda kini memakai AI: setiap benda konkret di judul, narasi, dan dialog didaftar, dibuatkan wujudnya
+  bila belum ada, dipasang di adegan yang menyebutnya (benda judul di minimal 60 persen adegan), lalu dicek ulang. Video yang masih
+  ada benda hilang ditahan (perlu_perbaikan) dan tidak diposting.
+- (19 Des 2026) Judul tidak boleh berpola sama berturut-turut (mesin melarang kata pembuka yang dipakai 2 kali di 10 judul terakhir).
+  Latar utama tidak boleh sama dengan latar yang paling sering dipakai 6 video terakhir.
+- (19 Des 2026) Cerita wajib punya tujuan, taruhan, hambatan, dan misteri yang baru terjawab di akhir; edukasi ditemukan lewat
+  kejadian, bukan ceramah.

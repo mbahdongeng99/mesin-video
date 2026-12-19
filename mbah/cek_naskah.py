@@ -223,8 +223,10 @@ def fix_names(beats, judul="", cast_ids=()):
                 b["dialog"]["text"] = pat.sub(good, b["dialog"].get("text", ""))
 
 
-def problems(beats, judul="", cast_ids=(), objs=None):
+def problems(beats, judul="", cast_ids=(), objs=None, wajib=None):
+    from . import audit
     out = name_problems(beats, judul, cast_ids)
+    out += audit.problems(beats, wajib)
     shown = set()
     for i, b in enumerate(beats, 1):
         t = _text(b); ws = set(_words(t))

@@ -154,7 +154,33 @@ def strategi() -> str:
             + body + "\n") if body else ""
 
 
-def prompt(recent: list[str], fmt: str = "inspiratif", topic: dict | None = None) -> str:
+def variasi(done: list[dict]) -> str:
+    """Repetition guard from the last videos: title openings and the settings that keep coming back."""
+    from collections import Counter
+    last = [i for i in done if i.get("beats")][-6:]
+    titles = [i.get("judul_youtube") or i.get("judul") or "" for i in done][-10:]
+    first = Counter(t.split()[0].lower() for t in titles if t.split())
+    sets = Counter(b["shot"]["setting"] for i in last for b in i["beats"])
+    top = [k for k, _ in sets.most_common(5)]
+    out = ["VARIASI (penonton bosan kalau mirip video sebelumnya):",
+           "- 10 judul terakhir: " + " | ".join(titles),
+           "- Judul baru JANGAN diawali kata " + ", ".join(f'"{w}"' for w, n in first.items() if n >= 2) +
+           " dan jangan berpola sama dengan judul-judul itu." if any(n >= 2 for n in first.values()) else "",
+           f"- Latar yang terlalu sering dipakai 6 video terakhir: {', '.join(top)}. Latar UTAMA cerita ini harus tempat lain "
+           "(pilih dari daftar yang jarang dipakai, atau buat latar khusus yang unik untuk cerita ini), dan minimal 3 tempat berbeda."]
+    return "\n".join(x for x in out if x) + "\n"
+
+
+CERITA = """CERITA YANG BIKIN PENASARAN (wajib, juga untuk edukasi):
+- Tokoh utama punya TUJUAN jelas dan taruhan nyata (apa yang hilang/rusak/memalukan kalau gagal), disebut di 10 detik pertama.
+- Buka dengan MISTERI atau MASALAH yang sedang terjadi; jawabannya ditahan sampai 20 persen terakhir (open loop).
+- Hambatan makin berat: minimal 2 kali rencana tokoh gagal atau ada kejutan sebelum berhasil. Jangan langsung dijelaskan orang pintar.
+- Edukasi bukan ceramah: faktanya ditemukan tokoh lewat percobaan/kejadian di layar, bukan dijelaskan panjang oleh guru/mandor.
+- Akhir ada twist kecil atau balasan lucu/haru yang tidak tertebak. Tidak ada adegan yang hanya "menjelaskan" lebih dari 2 beat berturut-turut.
+"""
+
+
+def prompt(recent: list[str], fmt: str = "inspiratif", topic: dict | None = None, done: list[dict] | None = None) -> str:
     avoid = "\n".join(f"- {t}" for t in recent) or "- (belum ada)"
     return f"""Kamu penulis video pendek viral untuk akun "Mbah Dongeng" (YouTube Shorts, Reels).
 Buat SATU naskah ORISINAL (bukan dongeng terkenal). Latar Indonesia sehari-hari (desa, kota, pasar, sekolah, pelabuhan,
@@ -164,7 +190,8 @@ perantauan). Tokoh BERAGAM usia, gender, dan profesi; jangan selalu bapak/ibu tu
 {SENSITIF if topic and "SENSITIF" in (topic.get("catatan") or "") else ""}
 Jangan mirip judul/tema yang sudah dipakai:
 {avoid}
-
+{variasi(done or [])}
+{CERITA}
 GAYA NARASI (narator bercerita dengan suara normal dan santai, seperti orang bercerita ke teman):
 - Pembuka harus bikin penasaran dalam 3 detik (ikuti arahan FORMAT di atas).
 - Kalimat pendek, berirama, mudah diikuti. Boleh pengulangan untuk efek ("deras, deras, deras").
@@ -354,7 +381,7 @@ def write_story(cfg) -> list[dict]:
     extra, best = "", None
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
         try:
-            data = _gen(cfg, prompt(recent, fmt, topic) + extra, SCHEMA)
+            data = _gen(cfg, prompt(recent, fmt, topic, done) + extra, SCHEMA)
         except Exception as e:   # the API refusing the bigger schema must not stop the day's video: write without story objects
             if "400" not in str(e) and "INVALID_ARGUMENT" not in str(e):
                 raise
@@ -363,7 +390,7 @@ def write_story(cfg) -> list[dict]:
             ci = SCHEMA["properties"]["cast"]["items"]
             basic["properties"]["cast"] = {**SCHEMA["properties"]["cast"], "items": {**ci, "properties": {
                 k: v for k, v in ci["properties"].items() if k != "tambahan"}}}
-            data = _gen(cfg, prompt(recent, fmt, topic) + extra, basic)
+            data = _gen(cfg, prompt(recent, fmt, topic, done) + extra, basic)
         parts = data.get("parts") or []
         has_obj = bool(_objects(data.get("objects") or []))
         if parts and has_obj and all(len(p.get("beats") or []) >= min_beats and spoken_words(p.get("beats")) >= min_words(cfg) for p in parts):

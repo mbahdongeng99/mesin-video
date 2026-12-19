@@ -1,0 +1,22 @@
+name: Uji audit benda
+on:
+  push:
+    branches: [claude/project-thread-tbgxit]
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests PyYAML
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for id in 20261218-0211-ternyata-rompi-menyala-ini-sel-p1 20261219-1003-ternyata-ember-bocor-ini-bisa--p1; do
+            python -m mbah.audit "$id" || true
+          done
+          python -c "
+          from mbah import story2, common
+          done = sorted(common.items(), key=lambda x: x['created'])
+          print(story2.prompt(['x'], 'edukasi', None, done)[-200:])"
