@@ -1,0 +1,913 @@
+{
+  "id": "20261220-2020-3-menit-sebelum-bohlam-galih-d-p1",
+  "series": "20261220-2020-3-menit-sebelum-bohlam-galih-d",
+  "format": "animasi",
+  "judul": "3 Menit Sebelum Bohlam Galih Diuji Juri!",
+  "genre": "Edukasi Sains Sejarah",
+  "moral": "Kegagalan bukanlah akhir, melainkan ribuan langkah proses belajar menuju keberhasilan sejati.",
+  "format_konten": "edukasi",
+  "topik_no": 9,
+  "topik": "Biografi penemu dan ilmuwan dunia",
+  "part": 1,
+  "parts": 1,
+  "hook": "Tiga menit lagi juri tiba, kenapa bohlam buatan Galih meletup hitam?",
+  "konteks": "Galih mempraktikkan rahasia filamen bambu karbon Thomas Edison demi menyelamatkan proyek sains pameran pelabuhannya.",
+  "pertanyaan_komentar": "Kalau kamu jadi ilmuwan hebat, pilih ciptakan ALAT TERBANG atau MESIN WAKTU?",
+  "judul_youtube": "3 Menit Sebelum Bohlam Galih Diuji Juri!",
+  "thumb_teks": [
+    "BOHLAM MELETUP",
+    "SEBELUM LOMBA!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "thomas edison",
+    "penemu lampu",
+    "eksperimen sains",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "galih": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#d29a6e",
+      "shirt": "#ffffff",
+      "pants": "#2c3e50",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "ilmuwan"
+    },
+    "rani": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#c68642",
+      "shirt": "#e67e22",
+      "pants": "#34495e",
+      "hairColor": "#2c2c2c",
+      "outfit": "montir"
+    },
+    "__objects": {
+      "bohlam_lampu": {
+        "nama": "bohlam lampu",
+        "kata": [
+          "bohlam",
+          "kaca bohlam",
+          "lampu",
+          "lampu pijar"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.02
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#37474f"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.065,
+              0.065,
+              0.07
+            ],
+            "p": [
+              0,
+              0.055,
+              0
+            ],
+            "c": "#b0bec5"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.067,
+              0.008
+            ],
+            "p": [
+              0,
+              0.035,
+              0
+            ],
+            "c": "#cfd8dc"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.067,
+              0.008
+            ],
+            "p": [
+              0,
+              0.055,
+              0
+            ],
+            "c": "#cfd8dc"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.067,
+              0.008
+            ],
+            "p": [
+              0,
+              0.075,
+              0
+            ],
+            "c": "#cfd8dc"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.09,
+              0.065,
+              0.06
+            ],
+            "p": [
+              0,
+              0.12,
+              0
+            ],
+            "c": "#fff59d",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.14
+            ],
+            "p": [
+              0,
+              0.24,
+              0
+            ],
+            "c": "#ffee58",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.004,
+              0.004,
+              0.07
+            ],
+            "p": [
+              -0.025,
+              0.18,
+              0
+            ],
+            "c": "#f57f17"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.004,
+              0.004,
+              0.07
+            ],
+            "p": [
+              0.025,
+              0.18,
+              0
+            ],
+            "c": "#f57f17"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.025,
+              0.006
+            ],
+            "p": [
+              0,
+              0.22,
+              0
+            ],
+            "c": "#ff6f00",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.015,
+              0.07
+            ],
+            "p": [
+              -0.08,
+              0.28,
+              0.09
+            ],
+            "c": "#ffffff",
+            "glow": true,
+            "r": [
+              25,
+              -25,
+              20
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.015
+            ],
+            "p": [
+              -0.065,
+              0.33,
+              0.08
+            ],
+            "c": "#ffffff",
+            "glow": true
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.015,
+              0.05
+            ],
+            "p": [
+              0,
+              0.41,
+              0
+            ],
+            "c": "#fff176",
+            "glow": true
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.015,
+              0.05
+            ],
+            "p": [
+              -0.17,
+              0.26,
+              0
+            ],
+            "c": "#fff176",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.015,
+              0.05
+            ],
+            "p": [
+              0.17,
+              0.26,
+              0
+            ],
+            "c": "#fff176",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              -90
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Tiga menit lagi juri tiba, tapi bohlam Galih meletup gosong!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:bohlam_lampu",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "galih"
+        }
+      }
+    },
+    {
+      "narasi": "Pameran sains pelabuhan taruhannya besar, piala dan beasiswa sekolah impian Galih bisa melayang sia-sia.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.8
+          },
+          {
+            "id": "rani",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "galih"
+        }
+      },
+      "dialog": {
+        "speaker": "galih",
+        "text": "Kawat tembaga ini leleh lagi, bagaimana ini Kak!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Rani yang sedang mengecek mesin perahu buru-buru menghampiri adiknya yang mulai panik memegangi kaca bohlam.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.8
+          },
+          {
+            "id": "rani",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rani"
+        }
+      },
+      "dialog": {
+        "speaker": "rani",
+        "text": "Tenang, jangan langsung menyerah sebelum mencoba cara lain.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Galih teringat kisah Thomas Edison, ilmuwan pantang menyerah yang mencoba ribuan bahan demi sebutir cahaya lampu.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "determined",
+            "action": "point",
+            "facing": 20,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.5
+          },
+          {
+            "id": "rani",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "galih",
+          "prop": "obj:bohlam_lampu"
+        }
+      }
+    },
+    {
+      "narasi": "Galih lekas mengganti kawat dengan seutas benang katun tebal yang dicelupkan cairan perak khusus.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.7
+          },
+          {
+            "id": "rani",
+            "expression": "nervous",
+            "action": "work",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "galih"
+        }
+      },
+      "dialog": {
+        "speaker": "galih",
+        "text": "Edison pernah gagal ribuan kali, aku baru dua kali!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Begitu kabel baterai ditempelkan kembali, percikan api menyambar dan benang katun langsung lenyap jadi abu.",
+      "suasana": "kecewa",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 30,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.7
+          },
+          {
+            "id": "rani",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rani"
+        }
+      },
+      "dialog": {
+        "speaker": "rani",
+        "text": "Kapas terlalu cepat terbakar karena ada oksigen di dalam kaca.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka berdua berjalan cepat menuju tepian dermaga mencari serat alami yang lebih tahan terhadap panas.",
+      "suasana": "terburu-buru",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 0,
+            "prop": "obj:bohlam_lampu",
+            "to_x": 0.5,
+            "x": -1.5
+          },
+          {
+            "id": "rani",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 1.2,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Di semak tepi pantai, Rani menemukan serpihan batang bambu kering yang tersapu ombak air laut.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "rani",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rani"
+        }
+      },
+      "dialog": {
+        "speaker": "rani",
+        "text": "Bambu punya serat kuat, coba arangkan dulu seratnya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Galih membakar serat bambu itu tanpa api terbuka sampai menghitam legam menjadi filamen karbon padat.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "rani",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "galih"
+        }
+      },
+      "dialog": {
+        "speaker": "galih",
+        "text": "Persis catatan sejarah Edison pada tahun seribu delapan ratusan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka berlari kembali ke ruang bengkel pelabuhan sambil meniup serat bambu yang sudah dingin itu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "determined",
+            "action": "run",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.2,
+            "x": -2
+          },
+          {
+            "id": "rani",
+            "expression": "nervous",
+            "action": "run",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 1.2,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Dengan hati-hati, Galih memasang serat bambu karbon ke dalam bohlam kaca kedap udara rakitannya.",
+      "suasana": "waspada",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "nervous",
+            "action": "talk",
+            "facing": 20,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.5
+          },
+          {
+            "id": "rani",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "galih"
+        }
+      },
+      "dialog": {
+        "speaker": "galih",
+        "text": "Semoga kali ini listriknya mengalir tanpa membakar habis seratnya.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Langkah kaki para juri pameran sains terdengar makin mendekat di luar pintu ruangan kerja mereka.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "nervous",
+            "action": "work",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "rani",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rani"
+        }
+      },
+      "dialog": {
+        "speaker": "rani",
+        "text": "Sambungkan sakelarnya sekarang, juri sudah di depan pintu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Klik sakelar ditekan, dan keajaiban filamen bambu berpendar kuning terang tanpa meletup ataupun terbakar gosong.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.6
+          },
+          {
+            "id": "rani",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "galih"
+        }
+      },
+      "dialog": {
+        "speaker": "galih",
+        "text": "Berhasil menyala terang seperti lampu pijar pertama Edison!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Rani bersorak gembira menyaksikan cahaya hangat yang berpijar stabil menerangi seluruh meja kerja yang berantakan.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 30,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.6
+          },
+          {
+            "id": "rani",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "rani"
+        }
+      },
+      "dialog": {
+        "speaker": "rani",
+        "text": "Bambu karbon tahan panas berjam-jam karena struktur seratnya padat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Para juri bertepuk tangan kagum saat memasuki ruangan yang benderang oleh penemuan bersejarah sang ilmuwan.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "rani",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Edison bukan sekadar penemu lampu, melainkan teladan ketekunan yang membuktikan kegagalan adalah jalan menuju penemuan sejati.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 0,
+            "prop": "obj:bohlam_lampu",
+            "x": -0.4
+          },
+          {
+            "id": "rani",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Menurutmu, kalau kamu jadi penemu, mau ciptakan ALAT TERBANG atau MESIN WAKTU? Tulis di komentar ya! Jangan putus asa saat gagal, subscribe Mbah Dongeng untuk cerita seru lainnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "galih",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "rani",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-20T20:20:29+07:00",
+  "published": {},
+  "updated": "2026-12-20T20:31:15+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:bohlam_lampu",
+      "nama": "bohlam lampu",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        13,
+        14,
+        16
+      ],
+      "di_judul": true
+    }
+  ],
+  "narator": {
+    "nama": "Leda",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
