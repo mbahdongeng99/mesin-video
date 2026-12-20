@@ -635,10 +635,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-20T12:02:16+07:00",
   "published": {},
-  "updated": "2026-12-20T12:06:37+07:00",
+  "updated": "2026-12-20T12:14:12+07:00",
   "benda_wajib": [
     {
       "ref": "obj:botol_air",
@@ -675,5 +675,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 107.6,
+  "thumb_t": 27.86,
+  "ready_at": "2026-12-20T12:14:12+07:00"
 }
