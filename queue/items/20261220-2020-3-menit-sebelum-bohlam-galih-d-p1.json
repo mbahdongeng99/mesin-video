@@ -879,10 +879,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-20T20:20:29+07:00",
   "published": {},
-  "updated": "2026-12-20T20:31:15+07:00",
+  "updated": "2026-12-20T20:41:21+07:00",
   "benda_wajib": [
     {
       "ref": "obj:bohlam_lampu",
@@ -909,5 +909,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 143.7,
+  "thumb_t": 101.48,
+  "ready_at": "2026-12-20T20:41:21+07:00"
 }
