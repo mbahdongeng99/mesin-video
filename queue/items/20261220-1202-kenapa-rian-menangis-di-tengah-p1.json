@@ -1,0 +1,679 @@
+{
+  "id": "20261220-1202-kenapa-rian-menangis-di-tengah-p1",
+  "series": "20261220-1202-kenapa-rian-menangis-di-tengah",
+  "format": "animasi",
+  "judul": "Kenapa Rian Menangis di Tengah Lapangan Bola?",
+  "genre": "Drama Inspiratif",
+  "moral": "Mengelola emosi saat kecewa dan marah membutuhkan ruang tenang agar kita bisa berpikir jernih tanpa merugikan diri sendiri.",
+  "format_konten": "inspiratif",
+  "topik_no": 127,
+  "topik": "Cerita tentang cara mengelola emosi saat marah, sedih, atau kecewa",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa Rian Menangis di Tengah Lapangan Bola?",
+  "konteks": "Rian kehilangan kendali emosi setelah timnya kalah dalam pertandingan penting.",
+  "pertanyaan_komentar": "MARAH atau TENANG?",
+  "judul_youtube": "Kenapa Rian Menangis di Tengah Lapangan Bola?",
+  "thumb_teks": [
+    "RIAN MENANGIS",
+    "DI LAPANGAN"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "emosi",
+    "marah",
+    "sepakbola",
+    "remaja",
+    "inspirasi"
+  ],
+  "cast": {
+    "rian": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e8b89d",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "outfit": "atlet"
+    },
+    "dewi": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f5cba7",
+      "shirt": "#e74c3c",
+      "pants": "#ecf0f1",
+      "hairColor": "#4a2306"
+    },
+    "pak_tono": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "topi",
+      "skin": "#d4ac0d",
+      "shirt": "#27ae60",
+      "pants": "#7f8c8d",
+      "batik": true,
+      "beard": true,
+      "glasses": true,
+      "hairColor": "#ffffff",
+      "mustache": true,
+      "outfit": "guru"
+    },
+    "__objects": {
+      "bola_sepak": {
+        "nama": "Bola Sepak",
+        "kata": [
+          "bola",
+          "bola sepak"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.4
+            ],
+            "c": "#ffffff"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "c": "#000000",
+            "p": [
+              0,
+              0.35,
+              0
+            ]
+          }
+        ]
+      },
+      "botol_air": {
+        "nama": "Botol Air",
+        "kata": [
+          "botol",
+          "air"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.15,
+              0.6
+            ],
+            "c": "#3498db"
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "lapangan_bola": {
+        "nama": "Lapangan Bola",
+        "langit": "#87ceeb",
+        "tanah": "#27ae60",
+        "dalam_ruangan": false,
+        "jumlah": 1,
+        "benda": [
+          "bola_sepak"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Rian menjerit keras dan menendang botol air di lapangan karena sangat marah.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "angry",
+            "action": "kick",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "rian"
+        },
+        "latar": "lapangan_bola",
+        "objects": [
+          {
+            "id": "bola_sepak"
+          },
+          {
+            "id": "botol_air"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Aku benci kekalahan ini! Semuanya hancur!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Semua penonton terdiam melihat kemarahan Rian yang meledak-ledak di rumput hijau.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dewi",
+            "expression": "worried",
+            "action": "stand",
+            "x": -1.0
+          },
+          {
+            "id": "rian",
+            "expression": "crying",
+            "action": "sit",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "latar": "lapangan_bola",
+        "objects": [
+          {
+            "id": "bola_sepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari pertandingan final antarkelas yang sangat menegangkan tadi sore.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "determined",
+            "action": "stand",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola",
+        "objects": [
+          {
+            "id": "bola_sepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Rian memegang bola dengan penuh semangat sebelum tendangan penalti penentuan dimulai.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "neutral",
+            "action": "stand",
+            "x": 0.0,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "rian",
+          "prop": "obj:bola_sepak"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Sayang sekali tendangan Rian melambung jauh di atas mistar gawang lawan.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "jump",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "latar": "lapangan_bola",
+        "objects": [
+          {
+            "id": "bola_sepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Peluit panjang berbunyi tanda pertandingan usai dan tim Rian harus menelan kekalahan.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dewi",
+            "expression": "sad",
+            "action": "stand",
+            "x": -0.8
+          },
+          {
+            "id": "rian",
+            "expression": "crying",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola",
+        "objects": [
+          {
+            "id": "bola_sepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Rian merasa sangat kecewa dan dikuasai emosi negatif yang membuatnya ingin marah.",
+      "suasana": "marah",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "angry",
+            "action": "stand",
+            "x": 0.0,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "rian"
+        },
+        "latar": "lapangan_bola"
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Ini tidak adil! Kenapa aku gagal di saat akhir?",
+        "gaya": "kesal"
+      }
+    },
+    {
+      "narasi": "Dewi datang mendekat dengan membawa botol air dingin untuk menenangkan temannya itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dewi",
+            "expression": "calm",
+            "action": "walk",
+            "to_x": -0.5,
+            "x": -1.5
+          },
+          {
+            "id": "rian",
+            "expression": "sad",
+            "action": "stand",
+            "x": 0.5,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:botol_air"
+        },
+        "latar": "lapangan_bola",
+        "objects": [
+          {
+            "id": "botol_air"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dewi menyodorkan botol air dan meminta Rian menarik napas panjang secara perlahan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dewi",
+            "expression": "calm",
+            "action": "talk",
+            "x": -0.5,
+            "prop": "obj:botol_air"
+          },
+          {
+            "id": "rian",
+            "expression": "sad",
+            "action": "stand",
+            "x": 0.5,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola"
+      },
+      "dialog": {
+        "speaker": "dewi",
+        "text": "Tenangkan dirimu dulu, Rian. Marah tidak menyelesaikan masalah.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Pak Tono sang guru olahraga menghampiri mereka dengan senyuman bijak di tepi lapangan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_tono",
+            "expression": "calm",
+            "action": "walk",
+            "to_x": 0.0,
+            "x": -2.0,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "pak_tono"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Pak Tono menjelaskan bahwa emosi adalah hal normal, namun cara mengelolanya yang penting. \"Saat emosi datang, ambil jeda sepuluh detik sebelum bertindak.\"",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_tono",
+            "expression": "calm",
+            "action": "talk",
+            "x": 0.0
+          },
+          {
+            "id": "rian",
+            "expression": "surprised",
+            "action": "stand",
+            "x": 1.2,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Rian mulai mencoba teknik pernapasan perut sesuai saran Pak Tono dengan tenang.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "calm",
+            "action": "stretch",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "rian"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Detak jantung Rian yang tadinya cepat kini mulai melambat dan kembali normal.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Pikiran Rian menjadi jernih dan ia menyadari kesalahannya karena tidak sabar.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola"
+      },
+      "dialog": {
+        "speaker": "rian",
+        "text": "Aku minta maaf ya teman-teman, tadi aku tidak bisa mengontrol diri.",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Dewi dan Pak Tono tersenyum hangat melihat Rian sudah bisa menguasai emosinya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dewi",
+            "expression": "happy",
+            "action": "wave",
+            "x": -1.0
+          },
+          {
+            "id": "pak_tono",
+            "expression": "happy",
+            "action": "stand",
+            "x": 1.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "crane"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Mengelola emosi dengan baik membuat jiwa kita jauh lebih tenang menghadapi kegagalan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.0,
+            "prop": "obj:bola_sepak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Pilih di kolom komentar: saat marah pilih MARAH atau TENANG? Beritahu Mbah ya!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "latar": "lapangan_bola"
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan kisah yang lebih seru lagi, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "khusus",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "rian",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "rian"
+        },
+        "latar": "lapangan_bola"
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-20T12:02:16+07:00",
+  "published": {},
+  "updated": "2026-12-20T12:06:37+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:botol_air",
+      "nama": "botol air",
+      "adegan": [
+        1,
+        8,
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:bola_sepak",
+      "nama": "bola",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "di_judul": true
+    }
+  ],
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
