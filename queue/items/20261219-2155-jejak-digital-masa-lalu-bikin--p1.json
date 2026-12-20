@@ -624,10 +624,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-19T21:55:39+07:00",
-  "published": {},
-  "updated": "2026-12-19T22:11:16+07:00",
+  "published": {
+    "youtube": {
+      "id": "DAQIKK47KLM",
+      "url": "https://youtube.com/shorts/DAQIKK47KLM",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1177973118548870",
+      "url": "https://www.facebook.com/1411853605354264/videos/1177973118548870",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AHkJB0TG-OJyhrHXSCe7eTO\"}}"
+    }
+  },
+  "updated": "2026-12-20T19:16:24+07:00",
   "benda_wajib": [
     {
       "ref": "handphone",
@@ -658,5 +673,6 @@
   ],
   "duration": 162.4,
   "thumb_t": 4.27,
-  "ready_at": "2026-12-19T22:11:16+07:00"
+  "ready_at": "2026-12-19T22:11:16+07:00",
+  "published_day": "2026-12-20"
 }
