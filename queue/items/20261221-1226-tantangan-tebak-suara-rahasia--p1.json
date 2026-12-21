@@ -835,10 +835,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-21T12:26:31+07:00",
   "published": {},
-  "updated": "2026-12-21T12:31:05+07:00",
+  "updated": "2026-12-21T12:41:28+07:00",
   "benda_wajib": [
     {
       "ref": "obj:es_lilin",
@@ -874,5 +874,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 151.0,
+  "thumb_t": 3.43,
+  "ready_at": "2026-12-21T12:41:28+07:00"
 }
