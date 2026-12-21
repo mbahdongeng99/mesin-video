@@ -849,10 +849,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-19T23:59:47+07:00",
-  "published": {},
-  "updated": "2026-12-20T00:13:19+07:00",
+  "published": {
+    "youtube": {
+      "id": "s2VjHaT5Z3U",
+      "url": "https://youtube.com/shorts/s2VjHaT5Z3U",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1950487516313901",
+      "url": "https://www.facebook.com/1411853605354264/videos/1950487516313901",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AnId7XMdSJ7MxOeB0adK9SA\"}}"
+    }
+  },
+  "updated": "2026-12-21T11:16:32+07:00",
   "benda_wajib": [
     {
       "ref": "obj:bunga_kristal",
@@ -890,5 +905,6 @@
   ],
   "duration": 136.0,
   "thumb_t": 73.55,
-  "ready_at": "2026-12-20T00:13:19+07:00"
+  "ready_at": "2026-12-20T00:13:19+07:00",
+  "published_day": "2026-12-21"
 }
