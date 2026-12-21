@@ -1,0 +1,878 @@
+{
+  "id": "20261222-0013-rahasia-kuas-ajaib-bikin-riko--p1",
+  "series": "20261222-0013-rahasia-kuas-ajaib-bikin-riko-",
+  "format": "animasi",
+  "judul": "Rahasia Kuas Ajaib Bikin Riko Terpana",
+  "genre": "edukasi",
+  "moral": "Keindahan alam seperti pelangi dan warna langit menyimpan rahasia sains menakjubkan yang bisa dibuktikan lewat percobaan sederhana.",
+  "format_konten": "edukasi",
+  "topik_no": 110,
+  "topik": "Penjelasan sederhana fenomena sehari-hari (kenapa langit berwarna biru, dari mana asal pelangi)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa langit siang berwarna biru padahal cahaya matahari tampak putih?",
+  "konteks": "Riko kebingungan mewarnai kanvas lomba lukis sebelum Bu Nina membongkar rahasia pembiasan cahaya langsung di dermaga tepi pantai.",
+  "pertanyaan_komentar": "LANGIT BIRU atau PELANGI INDAH?",
+  "judul_youtube": "Kenapa Langit Berwarna Biru dan Dari Mana Asal Pelangi?",
+  "thumb_teks": [
+    "LANGIT BIRU",
+    "DARI MANA",
+    "ASALNYA?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "langit biru",
+    "asal pelangi",
+    "edukasi sains",
+    "mbah dongeng",
+    "percobaan sains"
+  ],
+  "cast": {
+    "riko": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e0a97a",
+      "shirt": "#2980b9",
+      "pants": "#2c3e50",
+      "hairColor": "#1a1a1a",
+      "outfit": "seragam_sd"
+    },
+    "bunina": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#f3c59a",
+      "shirt": "#e67e22",
+      "pants": "#34495e",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#2c3e50",
+      "outfit": "guru",
+      "skirt": true,
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "kuas_lukis": {
+        "nama": "kuas lukis",
+        "kata": [
+          "kuas",
+          "kuas lukis"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.5
+            ],
+            "c": "#8B4513"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.06,
+              0.04,
+              0.1
+            ],
+            "c": "#C0C0C0",
+            "p": [
+              0,
+              0.3,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.15
+            ],
+            "c": "#A52A2A",
+            "p": [
+              0,
+              0.4,
+              0
+            ]
+          }
+        ]
+      },
+      "kanvas_gambar": {
+        "nama": "kanvas gambar",
+        "kata": [
+          "kanvas",
+          "kanvas gambar"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.8,
+              0.6,
+              0.05
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.84,
+              0.04,
+              0.08
+            ],
+            "c": "#D2B48C",
+            "p": [
+              0,
+              -0.3,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.84,
+              0.04,
+              0.08
+            ],
+            "c": "#D2B48C",
+            "p": [
+              0,
+              0.3,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.04,
+              0.64,
+              0.08
+            ],
+            "c": "#D2B48C",
+            "p": [
+              -0.4,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.04,
+              0.64,
+              0.08
+            ],
+            "c": "#D2B48C",
+            "p": [
+              0.4,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "cermin_saku": {
+        "nama": "cermin saku",
+        "kata": [
+          "cermin",
+          "cermin saku",
+          "kaca"
+        ],
+        "skala": "kecil",
+        "gerak": "putar",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.2,
+              0.02
+            ],
+            "c": "#FFD700"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              0.01
+            ],
+            "c": "#87CEEB",
+            "p": [
+              0,
+              0,
+              0.01
+            ],
+            "r": [
+              15,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kuas lukis Riko mendadak patah saat kanvas gambar miliknya nyaris kosong terancam didiskualifikasi lomba.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:kuas_lukis",
+            "to_x": -0.5,
+            "x": -0.5,
+            "prop2": "obj:kanvas_gambar"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "riko"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Gawat, warna langit aslinya itu sebenarnya apa sih?",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Riko bingung mencampur warna biru cerah karena matahari di atas kepalanya menyala putih kekuningan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "nervous",
+            "action": "point",
+            "facing": 25,
+            "prop": "buku",
+            "to_x": -0.8,
+            "x": -0.8
+          },
+          {
+            "id": "bunina",
+            "expression": "calm",
+            "action": "walk",
+            "facing": -25,
+            "prop": "none",
+            "to_x": 0.4,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Bu Nina datang tersenyum menepuk pundak Riko sambil membawa sebuah baskom berisi air bening.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "carry",
+            "facing": -30,
+            "prop": "ember",
+            "to_x": 0.3,
+            "x": 0.3
+          },
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.6,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bunina"
+        }
+      },
+      "dialog": {
+        "speaker": "bunina",
+        "text": "Ayo kita buktikan rahasianya langsung di dermaga pantai!",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Mereka bergegas melangkah menuju tepian dermaga pelabuhan nelayan yang basah disiram cahaya matahari terik.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 20,
+            "prop": "ember",
+            "to_x": 0.2,
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 20,
+            "prop": "none",
+            "to_x": 1.1,
+            "x": 0.1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "riko"
+        }
+      }
+    },
+    {
+      "narasi": "Di ujung dermaga Bu Nina meletakkan baskom air lalu menghadapkannya tepat menantang sinar mentari terik.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "determined",
+            "action": "work",
+            "facing": -25,
+            "prop": "ember",
+            "to_x": -0.2,
+            "x": -0.2
+          },
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 25,
+            "prop": "none",
+            "to_x": -1.1,
+            "x": -1.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Air laut asin tidak bisa bikin warna kan, Bu?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Bu Nina tertawa kecil sambil mencelupkan cermin saku miring di dalam genangan air bening baskom.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -20,
+            "prop": "ember",
+            "to_x": -0.1,
+            "x": -0.1,
+            "prop2": "obj:cermin_saku",
+            "carry_prop": true
+          },
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -1.0,
+            "x": -1.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bunina"
+        }
+      },
+      "dialog": {
+        "speaker": "bunina",
+        "text": "Bukan air laut, tapi pantulan cahaya yang kita bongkar!",
+        "gaya": "yakin"
+      }
+    },
+    {
+      "narasi": "Pantulan baskom diarahkan ke dinding putih gudang dermaga namun berkas cahayanya masih tetap buram.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "sad",
+            "action": "point",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.8,
+            "x": -0.8
+          },
+          {
+            "id": "bunina",
+            "expression": "worried",
+            "action": "work",
+            "facing": -20,
+            "prop": "ember",
+            "to_x": 0.1,
+            "x": 0.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Tuh kan gagal, dindingnya cuma kelihatan putih silau!",
+        "gaya": "kecewa"
+      }
+    },
+    {
+      "narasi": "Bu Nina memutar sudut kaca perlahan hingga sudut kemiringan cahaya memecah berkas sinar matahari.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "determined",
+            "action": "work",
+            "facing": -15,
+            "prop": "obj:cermin_saku",
+            "to_x": 0.0,
+            "x": 0.0
+          },
+          {
+            "id": "riko",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 15,
+            "prop": "none",
+            "to_x": -0.9,
+            "x": -0.9
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bunina",
+          "prop": "obj:cermin_saku"
+        }
+      }
+    },
+    {
+      "narasi": "Seketika dinding putih memancarkan garis merah jingga kuning hijau biru nila dan ungu berkilauan.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.7,
+            "x": -0.7
+          },
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.2,
+            "x": 0.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "riko"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Wah muncul pelangi ajaib di dinding putih ini!",
+        "gaya": "ceria"
+      }
+    },
+    {
+      "narasi": "Bu Nina menerangkan butiran air membiaskan sinar putih matahari menjadi tujuh gelombang warna terpisah.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -25,
+            "prop": "none",
+            "to_x": 0.1,
+            "x": 0.1
+          },
+          {
+            "id": "riko",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 25,
+            "prop": "none",
+            "to_x": -0.7,
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bunina"
+        }
+      },
+      "dialog": {
+        "speaker": "bunina",
+        "text": "Pelangi lahir saat tetesan air hujan membias cahaya matahari!",
+        "gaya": "mengajak"
+      }
+    },
+    {
+      "narasi": "Riko menggaruk kepala menatap kubah angkasa luas yang terbentang membiru megah di atas pelabuhan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "riko"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Lalu kenapa langitnya biru bukan ungu atau merah?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Bu Nina menunjuk molekul udara gas atmosfer yang bertebaran tak kasat mata di sekeliling mereka.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "point",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.2,
+            "x": 0.2
+          },
+          {
+            "id": "riko",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.6,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan",
+          "target": "bunina"
+        }
+      },
+      "dialog": {
+        "speaker": "bunina",
+        "text": "Warna biru gelombangnya paling pendek dan paling kuat dihamburkan!",
+        "gaya": "santai"
+      }
+    },
+    {
+      "narasi": "Cahaya biru bertubrukan dengan gas atmosfer lalu terpental ke segala arah menyelimuti seluruh bumi.",
+      "suasana": "takjub",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.4,
+            "x": -0.4
+          },
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.4,
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Paham, gelombang biru menabrak udara lalu menyebar rata!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Mereka berlari kembali ke pekarangan sekolah membawa inspirasi sains menakjubkan untuk menyelesaikan kanvas lomba.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -20,
+            "prop": "obj:kanvas_gambar",
+            "to_x": -0.3,
+            "x": 1.0
+          },
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "walk",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 1.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "riko",
+          "prop": "obj:kanvas_gambar"
+        }
+      }
+    },
+    {
+      "narasi": "Dengan sapuan kuas mantap Riko memadukan hamparan langit cerah bersama lengkungan busur warna spektakuler.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "work",
+            "facing": 0,
+            "prop": "obj:kuas_lukis",
+            "to_x": 0.0,
+            "x": 0.0,
+            "prop2": "obj:kanvas_gambar"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "riko"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Lukisan sains ini kupersembahkan untuk rahasia langit biru!",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Cahaya putih matahari menyimpan spektrum pelangi, sementara hamburan udara membirukan langit siang kita.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bunina",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.4,
+            "x": 0.4
+          },
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.4,
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kamu lebih suka memandang LANGIT BIRU atau PELANGI INDAH? Besok Mbah ceritakan rahasia alam yang lebih seru, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.0,
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out",
+          "target": "riko"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-22T00:13:39+07:00",
+  "published": {},
+  "updated": "2026-12-22T00:16:22+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:kuas_lukis",
+      "nama": "kuas lukis",
+      "adegan": [
+        1,
+        15
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kanvas_gambar",
+      "nama": "kanvas gambar",
+      "adegan": [
+        1,
+        14,
+        15
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "ember",
+      "nama": "baskom berisi air",
+      "adegan": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:cermin_saku",
+      "nama": "cermin saku",
+      "adegan": [
+        6,
+        8
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Gacrux",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
