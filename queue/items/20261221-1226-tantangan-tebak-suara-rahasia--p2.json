@@ -71,6 +71,666 @@
         "posisi": "tanah",
         "model": "perahu",
         "warna": "#8d6e63"
+      },
+      "es_lilin": {
+        "nama": "es lilin",
+        "kata": [
+          "es lilin"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.03,
+              0.18,
+              0.015
+            ],
+            "p": [
+              0,
+              0.09,
+              0
+            ],
+            "c": "#E5C189"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.13,
+              0.09,
+              0.05
+            ],
+            "p": [
+              0,
+              0.19,
+              0
+            ],
+            "c": "#55DD33"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.13,
+              0.09,
+              0.05
+            ],
+            "p": [
+              0,
+              0.28,
+              0
+            ],
+            "c": "#FFAA00"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.13,
+              0.09,
+              0.05
+            ],
+            "p": [
+              0,
+              0.37,
+              0
+            ],
+            "c": "#FF2A6D"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.025,
+              0.025,
+              0.13
+            ],
+            "p": [
+              0,
+              0.415,
+              0
+            ],
+            "c": "#FF2A6D",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.015
+            ],
+            "p": [
+              0.068,
+              0.25,
+              0.01
+            ],
+            "c": "#FFAA00",
+            "glow": true
+          }
+        ]
+      },
+      "batang_bambu": {
+        "nama": "batang bambu",
+        "kata": [
+          "bambu",
+          "batang bambu kuning tua"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.125,
+              0.8
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#44BB33"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.13,
+              0.02
+            ],
+            "p": [
+              0,
+              0.8,
+              0
+            ],
+            "c": "#88EE44",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.115,
+              0.12,
+              0.85
+            ],
+            "p": [
+              0,
+              1.225,
+              0
+            ],
+            "c": "#4CD038"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.125,
+              0.02
+            ],
+            "p": [
+              0,
+              1.65,
+              0
+            ],
+            "c": "#88EE44",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.11,
+              0.115,
+              0.9
+            ],
+            "p": [
+              0,
+              2.1,
+              0
+            ],
+            "c": "#55DC40"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.12,
+              0.02
+            ],
+            "p": [
+              0,
+              2.55,
+              0
+            ],
+            "c": "#88EE44",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.105,
+              0.11,
+              0.8
+            ],
+            "p": [
+              0,
+              2.95,
+              0
+            ],
+            "c": "#5EE645"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.025,
+              0.45
+            ],
+            "p": [
+              -0.2,
+              1.75,
+              0
+            ],
+            "c": "#3BA82C",
+            "r": [
+              0,
+              0,
+              50
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.35
+            ],
+            "p": [
+              -0.45,
+              1.98,
+              0
+            ],
+            "c": "#76FF44",
+            "r": [
+              0,
+              0,
+              75
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.025,
+              0.45
+            ],
+            "p": [
+              0.2,
+              2.65,
+              0
+            ],
+            "c": "#3BA82C",
+            "r": [
+              0,
+              0,
+              -50
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.35
+            ],
+            "p": [
+              0.45,
+              2.88,
+              0
+            ],
+            "c": "#76FF44",
+            "r": [
+              0,
+              0,
+              -75
+            ]
+          }
+        ]
+      },
+      "terompet_bambu": {
+        "nama": "terompet bambu",
+        "kata": [
+          "terompet bambu",
+          "terompet"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.035,
+              0.32
+            ],
+            "p": [
+              0,
+              0.12,
+              0
+            ],
+            "c": "#88AA33",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.02,
+              0.09
+            ],
+            "p": [
+              0,
+              0.12,
+              0.2
+            ],
+            "c": "#DDB866",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.09,
+              0.16
+            ],
+            "p": [
+              0,
+              0.12,
+              -0.22
+            ],
+            "c": "#668822",
+            "r": [
+              -90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.092,
+              0.012
+            ],
+            "p": [
+              0,
+              0.12,
+              -0.29
+            ],
+            "c": "#FFEE55",
+            "glow": true
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.038,
+              0.008
+            ],
+            "p": [
+              0,
+              0.12,
+              -0.05
+            ],
+            "c": "#BB8833"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.035,
+              0.006
+            ],
+            "p": [
+              0,
+              0.17,
+              0.05
+            ],
+            "c": "#FF2233",
+            "r": [
+              0,
+              90,
+              0
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.02,
+              0.07
+            ],
+            "p": [
+              0,
+              0.07,
+              0.05
+            ],
+            "c": "#FF2233",
+            "r": [
+              180,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "katak_sawah": {
+        "nama": "katak sawah",
+        "kata": [
+          "katak",
+          "katak mengantuk"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.13
+            ],
+            "p": [
+              0,
+              0.13,
+              0
+            ],
+            "c": "#33CC44"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "p": [
+              0,
+              0.11,
+              0.05
+            ],
+            "c": "#EEFFAA"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.045
+            ],
+            "p": [
+              -0.065,
+              0.23,
+              0.04
+            ],
+            "c": "#33CC44"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.028
+            ],
+            "p": [
+              -0.065,
+              0.24,
+              0.07
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.014
+            ],
+            "p": [
+              -0.065,
+              0.24,
+              0.092
+            ],
+            "c": "#111111"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.045
+            ],
+            "p": [
+              0.065,
+              0.23,
+              0.04
+            ],
+            "c": "#33CC44"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.028
+            ],
+            "p": [
+              0.065,
+              0.24,
+              0.07
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.014
+            ],
+            "p": [
+              0.065,
+              0.24,
+              0.092
+            ],
+            "c": "#111111"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.018
+            ],
+            "p": [
+              -0.08,
+              0.16,
+              0.08
+            ],
+            "c": "#FFAABB"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.018
+            ],
+            "p": [
+              0.08,
+              0.16,
+              0.08
+            ],
+            "c": "#FFAABB"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.035,
+              0.12
+            ],
+            "p": [
+              -0.12,
+              0.07,
+              -0.02
+            ],
+            "c": "#29A336",
+            "r": [
+              20,
+              -30,
+              45
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.035,
+              0.12
+            ],
+            "p": [
+              0.12,
+              0.07,
+              -0.02
+            ],
+            "c": "#29A336",
+            "r": [
+              20,
+              30,
+              -45
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.014,
+              0.014,
+              0.08
+            ],
+            "p": [
+              -0.07,
+              0.04,
+              0.08
+            ],
+            "c": "#2EB83C",
+            "r": [
+              15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.014,
+              0.014,
+              0.08
+            ],
+            "p": [
+              0.07,
+              0.04,
+              0.08
+            ],
+            "c": "#2EB83C",
+            "r": [
+              15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.045,
+              0.01,
+              0.04
+            ],
+            "p": [
+              -0.07,
+              0.005,
+              0.1
+            ],
+            "c": "#2EB83C"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.045,
+              0.01,
+              0.04
+            ],
+            "p": [
+              0.07,
+              0.005,
+              0.1
+            ],
+            "c": "#2EB83C"
+          }
+        ]
       }
     }
   },
@@ -110,6 +770,9 @@
         "objects": [
           {
             "id": "perahu_kayu"
+          },
+          {
+            "id": "batang_bambu"
           }
         ]
       }
@@ -127,7 +790,7 @@
             "expression": "determined",
             "action": "talk",
             "facing": 0,
-            "prop": "none",
+            "prop": "obj:es_lilin",
             "to_x": -0.5,
             "x": -0.5
           },
@@ -145,7 +808,12 @@
           "shot": "medium",
           "move": "dolly",
           "target": "arga"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       },
       "dialog": {
         "speaker": "arga",
@@ -184,7 +852,12 @@
           "shot": "close",
           "move": "static",
           "target": "nisa"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       },
       "dialog": {
         "speaker": "nisa",
@@ -222,7 +895,12 @@
         "camera": {
           "shot": "wide",
           "move": "pan"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       }
     },
     {
@@ -261,6 +939,9 @@
         "objects": [
           {
             "id": "perahu_kayu"
+          },
+          {
+            "id": "batang_bambu"
           }
         ]
       },
@@ -301,7 +982,12 @@
           "shot": "wide",
           "move": "follow",
           "target": "paman_harun"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       },
       "dialog": {
         "speaker": "nisa",
@@ -339,7 +1025,12 @@
         "camera": {
           "shot": "medium",
           "move": "dolly"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       }
     },
     {
@@ -373,7 +1064,12 @@
           "shot": "wide",
           "move": "push_in",
           "target": "arga"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       }
     },
     {
@@ -389,7 +1085,7 @@
             "expression": "laugh",
             "action": "pick_up",
             "facing": 0,
-            "prop": "none",
+            "prop": "obj:terompet_bambu",
             "to_x": -0.4,
             "x": -0.4
           },
@@ -407,7 +1103,12 @@
           "shot": "medium",
           "move": "dolly",
           "target": "arga"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       },
       "dialog": {
         "speaker": "arga",
@@ -428,7 +1129,7 @@
             "expression": "laugh",
             "action": "stand",
             "facing": 20,
-            "prop": "none",
+            "prop": "obj:katak_sawah",
             "to_x": -0.5,
             "x": -0.5
           },
@@ -462,9 +1163,10 @@
             "expression": "laugh",
             "action": "talk",
             "facing": -30,
-            "prop": "none",
+            "prop": "obj:terompet_bambu",
             "to_x": 0.6,
-            "x": 0.6
+            "x": 0.6,
+            "prop2": "obj:katak_sawah"
           },
           {
             "id": "arga",
@@ -501,7 +1203,7 @@
             "expression": "laugh",
             "action": "jump",
             "facing": 20,
-            "prop": "none",
+            "prop": "obj:es_lilin",
             "to_x": -0.7,
             "x": -0.7
           },
@@ -518,7 +1220,12 @@
         "camera": {
           "shot": "wide",
           "move": "orbit"
-        }
+        },
+        "objects": [
+          {
+            "id": "batang_bambu"
+          }
+        ]
       },
       "dialog": {
         "speaker": "arga",
@@ -666,8 +1373,65 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "perlu_perbaikan",
   "created": "2026-12-21T12:26:31+07:00",
   "published": {},
-  "updated": "2026-12-21T12:26:31+07:00"
+  "updated": "2026-12-21T20:39:18+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:es_lilin",
+      "nama": "es lilin",
+      "adegan": [
+        2,
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:perahu_kayu",
+      "nama": "perahu kayu",
+      "adegan": [
+        5
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:batang_bambu",
+      "nama": "batang bambu",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:terompet_bambu",
+      "nama": "terompet bambu",
+      "adegan": [
+        9,
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:katak_sawah",
+      "nama": "katak sawah",
+      "adegan": [
+        10,
+        11
+      ],
+      "di_judul": false
+    }
+  ],
+  "cek_naskah": [
+    "adegan 10: 'terompet bambu' disebut tapi tidak tampil"
+  ]
 }
