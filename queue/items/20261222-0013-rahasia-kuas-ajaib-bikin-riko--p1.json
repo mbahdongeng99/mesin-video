@@ -823,10 +823,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-22T00:13:39+07:00",
   "published": {},
-  "updated": "2026-12-22T02:12:57+07:00",
+  "updated": "2026-12-22T02:24:33+07:00",
   "benda_wajib": [
     {
       "ref": "obj:kuas_lukis",
@@ -874,5 +874,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 167.6,
+  "thumb_t": 5.15,
+  "ready_at": "2026-12-22T02:24:33+07:00"
 }
