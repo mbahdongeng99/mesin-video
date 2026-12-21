@@ -626,10 +626,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-20T02:02:13+07:00",
-  "published": {},
-  "updated": "2026-12-20T02:15:53+07:00",
+  "published": {
+    "youtube": {
+      "id": "KIUAMAfPrfM",
+      "url": "https://youtube.com/shorts/KIUAMAfPrfM",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1163519556659801",
+      "url": "https://www.facebook.com/1411853605354264/videos/1163519556659801",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AFf1M1jv0EXD93pFzCzYy9K\"}}"
+    }
+  },
+  "updated": "2026-12-21T19:16:36+07:00",
   "benda_wajib": [
     {
       "ref": "obj:amplop_cokelat",
@@ -651,5 +666,6 @@
   ],
   "duration": 129.6,
   "thumb_t": 21.17,
-  "ready_at": "2026-12-20T02:15:53+07:00"
+  "ready_at": "2026-12-20T02:15:53+07:00",
+  "published_day": "2026-12-21"
 }
