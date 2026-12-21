@@ -1,0 +1,673 @@
+{
+  "id": "20261221-1226-tantangan-tebak-suara-rahasia--p2",
+  "series": "20261221-1226-tantangan-tebak-suara-rahasia-",
+  "format": "animasi",
+  "judul": "Tantangan Tebak Suara Rahasia Bikin Arga Panik!",
+  "genre": "Komedi Kehidupan Sehari-hari",
+  "moral": "Jangan mudah berprasangka buruk atau takut pada hal asing sebelum memeriksa faktanya langsung secara teliti.",
+  "format_konten": "lucu",
+  "topik_no": 108,
+  "topik": "Tebak-tebakan suara hewan atau benda misterius yang interaktif",
+  "part": 2,
+  "parts": 2,
+  "hook": "Apa isi suara misterius yang bikin Arga dan Nisa gemetaran?",
+  "konteks": "Lanjutan penyelidikan Arga dan Nisa membongkar asal muasal bunyi aneh di tepi rumpun bambu sungai.",
+  "pertanyaan_komentar": "Menurut kalian lebih seram suara TOKEK RUMAH atau MUSANG POHON?",
+  "judul_youtube": "Bongkar Misteri Suara Rumpun Bambu! (Part 2)",
+  "thumb_teks": [
+    "TERNYATA BUKAN",
+    "MONSTER SUNGAI!"
+  ],
+  "thumb_label": "BONGKAR MISTERI",
+  "tags": [
+    "mbah dongeng",
+    "misteri terungkap",
+    "cerita seru",
+    "tebak suara anak"
+  ],
+  "cast": {
+    "arga": {
+      "age": "child",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#ff7043",
+      "pants": "#37474f",
+      "hairColor": "#1a1a1a",
+      "tambahan": []
+    },
+    "nisa": {
+      "age": "child",
+      "gender": "female",
+      "hair": "pigtails",
+      "skin": "#f5cba7",
+      "shirt": "#42a5f5",
+      "pants": "#1e88e5",
+      "hairColor": "#212121",
+      "skirt": true,
+      "tambahan": []
+    },
+    "paman_harun": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "hat": "caping",
+      "skin": "#d4a373",
+      "shirt": "#26a69a",
+      "pants": "#004d40",
+      "hairColor": "#263238",
+      "mustache": true,
+      "outfit": "nelayan",
+      "tambahan": []
+    },
+    "__objects": {
+      "perahu_kayu": {
+        "nama": "Perahu Kayu",
+        "kata": [
+          "perahu"
+        ],
+        "skala": "sedang",
+        "gerak": "maju",
+        "posisi": "tanah",
+        "model": "perahu",
+        "warna": "#8d6e63"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kemarin, suara melengking misterius dari seberang sungai menghentikan permainan tebak-tebakan seru Arga dan Nisa seketika.",
+      "suasana": "misterius",
+      "shot": {
+        "setting": "sungai",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.8,
+            "x": -0.8
+          },
+          {
+            "id": "nisa",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.8,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        },
+        "objects": [
+          {
+            "id": "perahu_kayu"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Rasa takut campur penasaran membuat Arga mencoba menirukan nada suara aneh itu sekuat tenaga.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "sungai",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.8,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "arga"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Ngiuung-kroook! Hei monster sungai, apakah kamu lapar ingin makan es lilin?",
+        "gaya": "lantang"
+      }
+    },
+    {
+      "narasi": "Nisa langsung membekap mulut Arga karena panik kalau suara tiruan konyol itu memancing bahaya besar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "sungai",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "angry",
+            "action": "walk",
+            "facing": -40,
+            "prop": "none",
+            "to_x": -0.2,
+            "x": 0.6
+          },
+          {
+            "id": "arga",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 40,
+            "prop": "none",
+            "to_x": -0.4,
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "nisa"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Jangan sembarangan panggil, nanti makhluk itu malah menyeberangi sungai mengejar kita!",
+        "gaya": "bisik"
+      }
+    },
+    {
+      "narasi": "Tak disangka, dari rimbun bambu terdengar balasan suara mendesing nyaring yang berirama naik turun teratur.",
+      "suasana": "misterius",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          },
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Paman Harun tersenyum tenang sambil mengarahkan haluan perahu kayunya mendekati tepian rumpun bambu yang bergoyang.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "sungai",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "paman_harun",
+            "expression": "calm",
+            "action": "work",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": 0,
+            "naik": "perahu_kayu"
+          },
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -1.2,
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "paman_harun"
+        },
+        "objects": [
+          {
+            "id": "perahu_kayu"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Paman Harun, jangan mendekat, nanti perahu kita diserang monster bertaring!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Paman Harun hanya tertawa pelan dan mengajak kedua anak itu melangkah menembus semak ilalang tepi ladang.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "paman_harun",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": -0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "nervous",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.2,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "paman_harun"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Kakiku gemetar, tapi aku penasaran setengah mati dengan wujud aslinya!",
+        "gaya": "gemetar"
+      }
+    },
+    {
+      "narasi": "Di tengah semak tepi ladang, mereka mendekati sebuah batang bambu kuning tua yang berlubang di tengahnya.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.6,
+            "x": -0.6
+          },
+          {
+            "id": "nisa",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Angin sore berhembus kencang melintasi rongga bambu itu, seketika menimbulkan dengungan melengking persis suara misterius tadi.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.7,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Arga melotot kaget saat melihat ada benda terompet bambu terselip rapi tepat di lubang batang tersebut.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "pick_up",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.4,
+            "x": -0.4
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "arga"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Astaga, ternyata cuma terompet bambu buatan anak gembala yang tertinggal ditiup angin!",
+        "gaya": "kaget"
+      }
+    },
+    {
+      "narasi": "Lebih lucunya lagi, seekor katak sawah kecil tampak bersarang di dalam corong terompet sambil mengedipkan matanya.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "laugh",
+            "action": "dance",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Pantas saja bunyinya bersahutan antara desingan tiupan angin terompet dan suara kuak katak yang bergetar lucu.",
+      "suasana": "riang",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          },
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.6,
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "nisa"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Pantesan aneh banget suaranya, gabungan terompet patah dan katak mengantuk!",
+        "gaya": "geli"
+      }
+    },
+    {
+      "narasi": "Mereka bertiga tertawa terbahak-bahak sampai perut Arga kram di bawah rindangnya pohon bambu tepi desa.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 20,
+            "prop": "none",
+            "to_x": -0.7,
+            "x": -0.7
+          },
+          {
+            "id": "nisa",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "to_x": 0.7,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "orbit"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Berarti tebakan kita berdua salah total, tak ada yang perlu bayar es!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Nisa menggelengkan kepala sambil mengelap air mata tawanya karena merasa sangat lega terbebas dari rasa takut.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          },
+          {
+            "id": "arga",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "nisa"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Tidak bisa, kamu tetap harus traktir aku karena tadi kamu yang terjatuh!",
+        "gaya": "canda"
+      }
+    },
+    {
+      "narasi": "Sebelum pulang, narator mengajak penonton menebak suara hewan lain yang paling sering bikin salah paham di rumah.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.6,
+            "x": -0.6
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.6,
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Menurut kalian, mana suara malam yang lebih seram bikin kaget, TOKEK RUMAH atau MUSANG POHON? Tulis jawabanmu!",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "determined",
+            "action": "point",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "arga"
+        }
+      }
+    },
+    {
+      "narasi": "Jangan terburu-buru takut pada hal asing sebelum memeriksa faktanya dengan teliti. Cerita seru berikutnya besok, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": -0.5,
+            "x": -0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0.5,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-21T12:26:31+07:00",
+  "published": {},
+  "updated": "2026-12-21T12:26:31+07:00"
+}
