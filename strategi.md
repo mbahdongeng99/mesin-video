@@ -1,7 +1,7 @@
 # Strategi minggu ini (diperbarui Claude setiap Senin dari laporan mingguan)
 # Isi di bawah garis dimasukkan ke prompt penulis naskah dan WAJIB diikuti. Durasi tidak diubah (keputusan Jo).
 ---
-Berlaku: 19 - 27 Des 2026 (koreksi tengah minggu). Dasar: data 19 Des dan masukan Jo. Views turun dari 1,2 rb ke di bawah 1 rb
+Berlaku: 19 - 27 Des 2026 (koreksi tengah minggu, diperpanjang di evaluasi 21 Des karena baru 2 video memakai mesin baru). Dasar: data 19 Des dan masukan Jo. Views turun dari 1,2 rb ke di bawah 1 rb
 pada 3 Short terakhir. Penyebab: semua 16 judul diawali "Ternyata" (strategi minggu lalu terlalu seragam), cerita terasa seperti
 ceramah dan tidak bikin penasaran, latar itu-itu saja, dan benda yang disebut naskah sering tidak tampil (mis. rompi dan helm di
 "Rompi Menyala").
@@ -21,3 +21,8 @@ ceramah dan tidak bikin penasaran, latar itu-itu saja, dan benda yang disebut na
    kantor, kamar anak) atau buat latar khusus yang unik untuk cerita (gua, kebun stroberi, terminal, stasiun, perpustakaan,
    lapangan bola, kolam renang). Pasar, warung, jalan, kelas, dan dapur hanya sebagai latar pendukung.
 6. KOMENTAR: pilihan jawaban ditulis sebagai kata ("KEMBALIKAN atau SIMPAN?") dan diucapkan narator sebelum ajakan subscribe.
+7. SERI. Belum ada satu pun seri sejak Malin Kundang (4 Des). Mesin sekarang otomatis membuat SERI 2 PART bila 4 cerita terakhir
+   tidak ada serinya. Part 1 harus berhenti di momen paling penasaran (bukan di tengah penjelasan), part 2 dibuka dengan rangkuman
+   1 kalimat lalu langsung lanjut ke aksi. Seri adalah alasan terkuat orang menekan subscribe.
+8. TOKOH YANG DIINGAT. Beri tokoh utama ciri khas yang mudah diingat (julukan, kebiasaan lucu, kalimat andalan yang diulang 2 kali),
+   supaya penonton merasa kenal dan mau menonton lagi.

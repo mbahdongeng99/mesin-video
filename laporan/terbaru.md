@@ -67,4 +67,20 @@ Periode Sel 15 Des - Sen 21 Des 2026 (data diambil 2026-12-21 06:18 WIB)
 
 ## Evaluasi dan strategi minggu depan
 
-_(diisi Claude setiap Senin pagi setelah membaca angka di atas)_
+**Angka utama (14 sampai 21 Des)**
+- YouTube: +15,9 rb views (minggu lalu +13,4 rb, naik 18 persen). Subscriber 29 jadi 42 (+13). Total views 38,3 rb.
+- Facebook: +949 putar (minggu lalu +1,7 rb, turun). Pengikut tetap 2.
+- Komentar penonton asli tetap sangat sedikit (0 sampai 2 per video).
+
+**Evaluasi sebagai ahli media sosial**
+- Kekhawatiran "di bawah 1 rb" kemarin sebagian karena umur video: video baru butuh 2 sampai 3 hari untuk mencapai angkanya. Ketiga video itu sekarang 1,04 rb, 1,10 rb, dan 1,44 rb. "Rompi Menyala" malah jadi yang tertinggi minggu ini (1,44 rb). Masalah sebenarnya tetap sama sejak 4 minggu: semua Short terkunci di 1,0 sampai 1,4 rb. Belum ada satu pun yang lolos ke dorongan berikutnya.
+- Baru 2 video yang memakai mesin baru dari 19 Des (pengecekan barang dengan AI, cerita wajib bikin penasaran, judul dan latar beragam, animasi lebih rapi): "Modal 200 Ribu" (962 views dalam 1 hari, Facebook 224 putar, rata-rata tonton 11,9 detik, termasuk yang terbaik di Facebook) dan "Jejak Digital Fajar" (487 views dalam 12 jam). Terlalu dini untuk dinilai, jadi strategi tidak saya rombak. Penilaian adil baru bisa dilakukan Senin depan, dengan ±14 video baru.
+- Di Facebook, yang konsisten di atas 150 putar adalah cerita dengan kejadian nyata atau lucu (Biskuit Ajaib 199, Kancil Helm Balap 206, Modal 200 Ribu 224). Edukasi di dalam kamar atau dapur hampir tidak diputar (0 sampai 37). Ini sejalan dengan strategi cerita dulu, ilmu kemudian.
+- Kekurangan terbesar untuk subscriber: tidak ada seri sejak Malin Kundang (4 Des), padahal seri adalah alasan utama orang menekan subscribe.
+- Data retensi YouTube masih kosong karena YouTube Analytics belum diaktifkan. Tanpa data itu kita menebak dari angka Facebook.
+
+**Yang sudah langsung saya terapkan**
+1. Kode: mesin otomatis membuat SERI 2 PART bila 4 cerita terakhir tidak ada serinya. Part 1 berakhir menggantung, dan ajakannya "Part 2 besok, subscribe biar nggak ketinggalan!".
+2. `strategi.md` diperpanjang sampai 27 Des, ditambah aturan seri dan tokoh yang mudah diingat (julukan, kebiasaan, kalimat andalan).
+
+**Yang dipantau minggu depan**: apakah video dari mesin baru bisa tembus di atas 1,5 rb views, dan apakah seri menaikkan subscriber.

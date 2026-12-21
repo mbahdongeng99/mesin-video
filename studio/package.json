@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "three": "0.170.0",
-    "playwright-core": "1.49.1"
+    "playwright-core": "1.49.1",
+    "three": "^0.170.0"
   }
 }

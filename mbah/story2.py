@@ -379,6 +379,12 @@ def write_story(cfg) -> list[dict]:
     print("Format konten:", fmt, "| topik:", topic and topic["topik"])
     min_beats = 12 if cfg.get("min_seconds", 61) >= 120 else 8
     extra, best = "", None
+    series = list(dict.fromkeys(i["series"] for i in done if i.get("series")))[-4:]
+    if series and all(max(i["parts"] for i in done if i.get("series") == sr) == 1 for sr in series):
+        # no series in the last 4 stories: this one is a 2-part series (cliffhanger -> viewers subscribe for part 2)
+        extra = ("\n\nWAJIB: cerita ini dibuat SERI 2 PART (parts berisi 2 part, masing-masing lengkap ±2 menit). Part 1 berakhir "
+                 "menggantung tepat di momen paling penasaran; ajakan terakhir part 1: \"Part 2 besok, subscribe biar nggak ketinggalan!\"")
+    base_extra = extra
     for attempt in range(3):     # the model sometimes stops early: insist on a full-length script
         try:
             data = _gen(cfg, prompt(recent, fmt, topic, done) + extra, SCHEMA)
@@ -397,7 +403,7 @@ def write_story(cfg) -> list[dict]:
             break
         if parts and not has_obj and attempt == 0:   # ask once for story objects; after that the AI audit builds them
             print("Naskah tanpa benda cerita, ulang")
-            extra = ("\n\nPERHATIAN: naskah sebelumnya TIDAK punya benda cerita (objects kosong atau tanpa parts). "
+            extra = base_extra + ("\n\nPERHATIAN: naskah sebelumnya TIDAK punya benda cerita (objects kosong atau tanpa parts). "
                      "Isi objects dengan benda inti cerita (model custom + parts, atau model siap pakai) dan pasang di objek tiap beat terkait.")
             continue
         got = [(len(p.get("beats") or []), spoken_words(p.get("beats"))) for p in parts]
@@ -406,7 +412,7 @@ def write_story(cfg) -> list[dict]:
             short = min(w for _, w in got)
             if best is None or short > best[0]:
                 best = (short, data)
-        extra = (f"\n\nPERHATIAN: naskah sebelumnya terlalu pendek ({', '.join(f'{b} beat, {w} kata' for b, w in got) or 'kosong'}). "
+        extra = base_extra + (f"\n\nPERHATIAN: naskah sebelumnya terlalu pendek ({', '.join(f'{b} beat, {w} kata' for b, w in got) or 'kosong'}). "
                  f"Tulis ulang LENGKAP: tiap part 16-18 beat dan 290-320 kata narasi + dialog, tiap narasi 12-20 kata. "
                  f"Kembangkan cerita: tambah adegan, detail, dan dialog; jangan dipadatkan.")
     else:   # three tries: keep the longest one if it still makes about 2 minutes (the backup model writes a bit short)
