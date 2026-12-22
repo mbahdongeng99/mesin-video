@@ -1,0 +1,1015 @@
+{
+  "id": "20261222-2118-rahasia-keris-pusaka-kakek-bik-p1",
+  "series": "20261222-2118-rahasia-keris-pusaka-kakek-bik",
+  "format": "animasi",
+  "judul": "Rahasia Keris Pusaka Kakek Bikin Geger Desa",
+  "genre": "Dongeng Modern / Komedi Misteri",
+  "moral": "Jangan berprasangka buruk terhadap tindakan seseorang sebelum memahami niat ketulusan di baliknya.",
+  "format_konten": "kejutan",
+  "topik_no": 29,
+  "topik": "Cerita rakyat dan dongeng Nusantara",
+  "part": 1,
+  "parts": 1,
+  "hook": "Bayu menemukan keris emas bercahaya milik kakeknya di sudut kamar.",
+  "konteks": "Bayu curiga kakeknya menyembunyikan identitas raja atau pencuri artefak kuno.",
+  "pertanyaan_komentar": "Menurutmu, kalau kamu menemukan benda antik kuno berharga, KEMBALIKAN ke museum atau SIMPAN sendiri di rumah?",
+  "judul_youtube": "Rahasia Keris Pusaka Kakek Bikin Geger Desa!",
+  "thumb_teks": [
+    "KERIS PUSAKA KAKEK",
+    "BISA BERCAHAYA?!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "keris pusaka",
+    "dongeng nusantara",
+    "mbah dongeng",
+    "cerita rakyat",
+    "twist hangat"
+  ],
+  "cast": {
+    "bayu": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e0ac69",
+      "shirt": "#2b5b84",
+      "pants": "#333333",
+      "hairColor": "#1a1a1a"
+    },
+    "kakek": {
+      "age": "old",
+      "gender": "male",
+      "hat": "blangkon",
+      "skin": "#c68642",
+      "shirt": "#5c3a21",
+      "pants": "#222222",
+      "batik": true,
+      "beard": true,
+      "hairColor": "#ffffff",
+      "mustache": true,
+      "outfit": "pendekar"
+    },
+    "siti": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f1c27d",
+      "shirt": "#e67e22",
+      "pants": "#333333",
+      "hairColor": "#2c1d11",
+      "skirt": true
+    },
+    "__objects": {
+      "keris_pusaka": {
+        "nama": "keris pusaka",
+        "kata": [
+          "keris pusaka",
+          "keris",
+          "keris sakti",
+          "keris legenda",
+          "keris bercahaya",
+          "keris emas",
+          "keris kayu ukiran"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.4,
+              0.03
+            ],
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "c": "#c0392b"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.02,
+              0.15
+            ],
+            "p": [
+              0,
+              0.07,
+              0.05
+            ],
+            "c": "#d4ac0d",
+            "r": [
+              20,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.12,
+              0.04,
+              0.06
+            ],
+            "p": [
+              0,
+              0.12,
+              0.03
+            ],
+            "c": "#d4ac0d"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.25,
+              0.02
+            ],
+            "p": [
+              0,
+              0.15,
+              -0.01
+            ],
+            "c": "#f1c40f",
+            "glow": true
+          }
+        ]
+      },
+      "batu": {
+        "nama": "batu",
+        "kata": [
+          "batu",
+          "batu candi"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.3
+            ],
+            "p": [
+              0,
+              0.3,
+              0
+            ],
+            "c": "#7f8c8d"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.2,
+              0.35
+            ],
+            "p": [
+              0.05,
+              0.1,
+              0.05
+            ],
+            "c": "#95a5a6"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.35,
+              0.25
+            ],
+            "p": [
+              -0.1,
+              0.15,
+              -0.05
+            ],
+            "c": "#bdc3c7"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.15
+            ],
+            "p": [
+              0.15,
+              0.1,
+              -0.1
+            ],
+            "c": "#7f8c8d"
+          }
+        ]
+      },
+      "blangkon": {
+        "nama": "blangkon",
+        "kata": [
+          "blangkon"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.2
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#1b4f72"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.22,
+              0.05
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#7d6608"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.05,
+              0.1
+            ],
+            "p": [
+              0,
+              0.1,
+              0.12
+            ],
+            "c": "#1b4f72",
+            "r": [
+              45,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.12,
+              0.03
+            ],
+            "p": [
+              0,
+              0.22,
+              0
+            ],
+            "c": "#7d6608"
+          }
+        ]
+      },
+      "lampu_led": {
+        "nama": "lampu led",
+        "kata": [
+          "lampu led"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.15,
+              0.1
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#34495e"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.1
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#bdc3c7"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.12
+            ],
+            "p": [
+              0,
+              0.26,
+              0
+            ],
+            "c": "#f39c12",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.02,
+              0.08,
+              0.02
+            ],
+            "p": [
+              -0.04,
+              0,
+              0
+            ],
+            "c": "#e74c3c"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.02,
+              0.08,
+              0.02
+            ],
+            "p": [
+              0.04,
+              0,
+              0
+            ],
+            "c": "#2ecc71"
+          }
+        ]
+      },
+      "magnet": {
+        "nama": "magnet",
+        "kata": [
+          "magnet",
+          "magnet kecilnya"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.08,
+              0.08
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#e74c3c"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.15,
+              0.08
+            ],
+            "p": [
+              -0.085,
+              0.075,
+              0
+            ],
+            "c": "#e74c3c"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.15,
+              0.08
+            ],
+            "p": [
+              0.085,
+              0.075,
+              0
+            ],
+            "c": "#3498db",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.08,
+              0.08
+            ],
+            "p": [
+              -0.085,
+              0,
+              0
+            ],
+            "c": "#f1c40f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.08,
+              0.08
+            ],
+            "p": [
+              0.085,
+              0,
+              0
+            ],
+            "c": "#f1c40f"
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Bayu gemetar hebat saat membuka kotak kayu tua milik kakeknya di sudut kamar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "prop": "kotak",
+            "x": 0,
+            "prop2": "obj:keris_pusaka"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      }
+    },
+    {
+      "narasi": "Di dalamnya terbaring keris pusaka berukir emas yang mendadak bercahaya terang saat disentuh.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "pick_up",
+            "prop": "obj:keris_pusaka",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "obj:keris_pusaka"
+        }
+      }
+    },
+    {
+      "narasi": "Bayu panik setengah mati dan langsung teringat berita pencurian artefak kerajaan Nusantara minggu lalu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "talk",
+            "prop": "obj:keris_pusaka",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Aduh kakek ternyata buronan pencuri barang antik kerajaan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tanpa pikir panjang Bayu memasukkan keris sakti itu ke dalam tas dan berlari ke luar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "run",
+            "prop": "tas",
+            "x": -Infinity,
+            "prop2": "obj:keris_pusaka"
+          },
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "run",
+            "prop": "tas",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "tas"
+        }
+      }
+    },
+    {
+      "narasi": "Dia harus mengembalikan keris legenda ini ke pelataran candi tua sebelum polisi datang menangkap kakeknya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "run",
+            "prop": "tas",
+            "x": -1.5,
+            "prop2": "obj:keris_pusaka"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "bayu"
+        }
+      }
+    },
+    {
+      "narasi": "Di tengah jalan pasar tradisional Siti menghadang Bayu karena melihat kilauan emas membumbung dari tasnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "tas",
+            "x": 0.5,
+            "prop2": "obj:keris_pusaka"
+          },
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "point",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "siti"
+        }
+      }
+    },
+    {
+      "narasi": "Siti menatap curiga dan menunjuk tas ransel hitam Bayu yang terus mengeluarkan cahaya emas ajaib.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "point",
+            "prop": "tas",
+            "x": 0.5,
+            "prop2": "obj:keris_pusaka"
+          },
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "stand",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Jangan halangi aku Siti ini rahasia sangat berbahaya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bayu menerobos keramaian pasar secepat kilat demi menyelamatkan nama baik kakeknya dari kejaran polisi.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "run",
+            "prop": "tas",
+            "x": -0.5
+          },
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -1.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "bayu"
+        }
+      }
+    },
+    {
+      "narasi": "Keringat dingin menetes saat Bayu akhirnya tiba di pelataran candi batu kuno yang sepi.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "look_around",
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:batu"
+        },
+        "objects": [
+          {
+            "id": "batu"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dia meletakkan keris bercahaya itu di atas batu candi sambil berdoa memohon ampunan para leluhur.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "squat",
+            "prop": "obj:keris_pusaka",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        },
+        "objects": [
+          {
+            "id": "batu"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Ampuni hamba leluhur kakek saya cuma khilaf!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiba-tiba langkah kaki berat bergema dan sosok pria berpakaian pendekar lengkap dengan blangkon muncul.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "kakek",
+            "expression": "determined",
+            "action": "walk",
+            "prop": "obj:blangkon",
+            "x": -1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "kakek"
+        }
+      }
+    },
+    {
+      "narasi": "Kakek berdiri gagah menatap Bayu yang sudah menangis ketakutan di depan pelataran candi.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "cry",
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "kakek",
+            "expression": "neutral",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Kakek jujur saja kakek ini keturunan raja atau buronan?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kakek malah tertawa terbahak-bahak sampai terbatuk-batuk lalu mengambil keris emas itu dari batu candi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "pick_up",
+            "prop": "obj:keris_pusaka",
+            "x": 0.8
+          },
+          {
+            "id": "kakek",
+            "expression": "laugh",
+            "action": "pick_up",
+            "prop": "none",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "kakek"
+        },
+        "objects": [
+          {
+            "id": "batu"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "kakek",
+        "text": "Hahaha ini cuma keris kayu ukiran kakek untuk drama sekolah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kakek menekan tombol rahasia di gagang keris dan mematikan lampu LED serta magnet kecilnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "stand",
+            "prop": "obj:keris_pusaka",
+            "x": 0.8
+          },
+          {
+            "id": "kakek",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "obj:lampu_led",
+            "x": -0.2,
+            "prop2": "obj:magnet"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "kakek"
+        }
+      },
+      "dialog": {
+        "speaker": "kakek",
+        "text": "Kakek pasang lampu LED dan magnet supaya menarik!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kakek rupanya perajin alat peraga kesenian dongeng Nusantara yang sengaja memasang efek modern agar anak-anak suka.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "calm",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.8
+          },
+          {
+            "id": "kakek",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "none",
+            "x": -0.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "kakek"
+        }
+      },
+      "dialog": {
+        "speaker": "kakek",
+        "text": "Kakek mau tampil jadi pendekar dongeng sore ini di balai desa!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bayu bernapas lega dan tersenyum bangga melihat karya menakjubkan sang kakek. Jangan mudah berprasangka sebelum tahu kebenarannya. Menurutmu, KEMBALIKAN atau SIMPAN benda bersejarah? Besok Mbah ceritakan kisah ajaib lainnya, subscribe Mbah Dongeng ya!",
+      "suasana": "lega",
+      "shot": {
+        "setting": "candi",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "kakek",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-22T21:18:35+07:00",
+  "published": {},
+  "updated": "2026-12-22T21:22:43+07:00",
+  "benda_wajib": [
+    {
+      "ref": "kotak",
+      "nama": "kotak kayu",
+      "adegan": [
+        1
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:keris_pusaka",
+      "nama": "keris pusaka",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        13,
+        14
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "tas",
+      "nama": "tas",
+      "adegan": [
+        4,
+        6,
+        7
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:batu",
+      "nama": "batu",
+      "adegan": [
+        9,
+        10,
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:blangkon",
+      "nama": "blangkon",
+      "adegan": [
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:lampu_led",
+      "nama": "lampu led",
+      "adegan": [
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:magnet",
+      "nama": "magnet",
+      "adegan": [
+        14
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}

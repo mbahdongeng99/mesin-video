@@ -1,0 +1,766 @@
+{
+  "id": "20261222-2045-teka-teki-sepeda-ontel-bikin-g-p1",
+  "series": "20261222-2045-teka-teki-sepeda-ontel-bikin-g",
+  "format": "animasi",
+  "judul": "Teka-Teki Sepeda Ontel Bikin Gani Taruhan Bakso!",
+  "genre": "Edukasi Filosofi",
+  "moral": "Identitas sejati bukan sekadar susunan benda mati, melainkan nilai sejarah, ingatan, dan makna yang kita berikan padanya.",
+  "format_konten": "edukasi",
+  "topik_no": 20,
+  "topik": "Eksperimen pikiran (thought experiment) filosofis",
+  "part": 1,
+  "parts": 1,
+  "hook": "Apakah benda yang diganti total masih benda yang sama?",
+  "konteks": "Gani kebingungan memecahkan teka-teki filosofi Kapal Theseus saat merestorasi sepeda warisan kakek.",
+  "pertanyaan_komentar": "ASLI atau PALSU?",
+  "judul_youtube": "Teka-Teki Sepeda Ontel Bikin Gani Taruhan Bakso!",
+  "thumb_teks": [
+    "SEPEDA INI",
+    "ASLI ATAU PALSU?"
+  ],
+  "thumb_label": "TEBAK FILOSOFI",
+  "tags": [
+    "edukasi filosofi",
+    "kapal theseus",
+    "eksperimen pikiran",
+    "mbah dongeng",
+    "cerita viral"
+  ],
+  "cast": {
+    "gani": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#dca87d",
+      "shirt": "#2b5c8f",
+      "pants": "#333333",
+      "build": "kurus",
+      "hairColor": "#1a1a1a",
+      "outfit": "seragam_sma"
+    },
+    "budewi": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#e0af87",
+      "shirt": "#c0392b",
+      "pants": "#2c3e50",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#222222",
+      "outfit": "kantor",
+      "skirt": true
+    },
+    "__objects": {
+      "sepeda_ontel": {
+        "nama": "Sepeda Ontel",
+        "kata": [
+          "sepeda",
+          "ontel"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "sepeda",
+        "warna": "#3e2723"
+      },
+      "papan_tulis": {
+        "nama": "Papan Tulis",
+        "kata": [
+          "papan",
+          "gambar"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "papan_tulis",
+        "warna": "#2e7d32"
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Gani mempertaruhkan semangkuk bakso demi membuktikan sepedanya masih asli warisan kakek tercinta.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "determined",
+            "action": "point",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -1
+          },
+          {
+            "id": "budewi",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "gani"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gani",
+        "text": "Ini bukti sepeda kakekku masih utuh!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Namun Bu Dewi tersenyum sambil menunjuk rantai dan stang yang baru saja diganti.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -1
+          },
+          {
+            "id": "budewi",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "budewi"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budewi",
+        "text": "Bukankah rodanya kemarin kamu beli di loak?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Gani tertegun menyadari bahwa hampir semua onderdil sepeda itu telah diganti satu per satu.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "gani"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gani",
+        "text": "Waduh, kalau begitu taruhanku bisa melayang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka berdua berjalan menuju halaman sekolah sambil mendorong sepeda tua yang tampak berkilau itu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 20,
+            "prop": "sepeda",
+            "x": -2.5,
+            "to_x": 1.5
+          },
+          {
+            "id": "budewi",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 20,
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:sepeda_ontel"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Di halaman sekolah, Gani mencoba meyakinkan Bu Dewi dengan memeriksa kerangka besi yang kokoh.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "determined",
+            "action": "pick_up",
+            "facing": 45,
+            "prop": "sepeda",
+            "x": -1
+          },
+          {
+            "id": "budewi",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -45,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "gani"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gani",
+        "text": "Rangka besinya kan masih bawaan asli kakek!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Namun Bu Dewi mengingatkan bahwa rangka itu pun pernah patah dan dilas plat baru.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -1
+          },
+          {
+            "id": "budewi",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "budewi"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budewi",
+        "text": "Tujuh puluh persen logamnya sudah pelat pengganti.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Rasa ingin tahu mendorong mereka masuk ke dalam kelas untuk membedah teka-teki tersebut.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": -1.2,
+            "to_x": 2.8
+          },
+          {
+            "id": "budewi",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "budewi"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Bu Dewi segera menggambar perahu kuno Yunani di papan tulis hitam dengan kapur putih.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -1.2
+          },
+          {
+            "id": "budewi",
+            "expression": "happy",
+            "action": "work",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budewi",
+        "text": "Pernah dengar paradoks Kapal Theseus, Gani?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Gani menyimak seksama penjelasan tentang kayu kapal yang terus diganti saat berlayar mengarungi lautan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": 20,
+            "prop": "sepeda",
+            "x": -1.2
+          },
+          {
+            "id": "budewi",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "budewi"
+        },
+        "objects": [
+          {
+            "id": "papan_tulis"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budewi",
+        "text": "Jika semua papan diganti, apakah kapalnya tetap sama?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Gani tiba-tiba teringat kotak onderdil rongsokan di warung yang menyimpan seluruh bagian lama sepedanya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -1
+          },
+          {
+            "id": "budewi",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gani",
+        "text": "Bagian lama sepeda kakek terkumpul di kotak ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kedua mata Gani terbelalak saat memikirkan teka-teki filosofis yang semakin rumit dan membingungkan kepalanya.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "gani"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gani",
+        "text": "Kalau dirakit lagi, mana sepeda kakek yang asli?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bu Dewi menepuk pundak pemuda itu dengan tatapan penuh kebijaksanaan seorang guru yang mengayomi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "sepeda",
+            "x": -0.8
+          },
+          {
+            "id": "budewi",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "budewi"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budewi",
+        "text": "Sepeda asli adalah yang terus hidup menemanimu berjuang.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Gani tersenyum lega karena menyadari identitas bukan cuma soal kumpulan baut dan besi berkarat.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": -0.5
+          },
+          {
+            "id": "budewi",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": -20,
+            "prop": "none",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "gani"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "gani",
+        "text": "Berarti taruhan bakso kita seri ya, Bu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Ternyata filosofi kuno membantu kita memahami bahwa kenangan dan jiwalah yang membuat sesuatu abadi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 20,
+            "prop": "sepeda",
+            "x": -0.6
+          },
+          {
+            "id": "budewi",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "gani"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Menurut kalian, sepeda yang baru atau tumpukan rongsokan lama yang layak disebut asli?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "calm",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "gani",
+          "prop": "sepeda"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tulis pilihanmu ASLI atau PALSU di komentar, lalu subscribe Mbah Dongeng untuk cerita seru lainnya!",
+      "suasana": "senang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "gani",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "prop": "sepeda",
+            "x": -0.5
+          },
+          {
+            "id": "budewi",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "sepeda_ontel"
+          }
+        ]
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-22T20:45:32+07:00",
+  "published": {},
+  "updated": "2026-12-22T21:03:46+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:sepeda_ontel",
+      "nama": "sepeda ontel",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        15
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": null,
+      "nama": "semangkuk bakso",
+      "adegan": [
+        1,
+        13
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:papan_tulis",
+      "nama": "papan tulis",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": null,
+      "nama": "kapur tulis putih",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "kotak",
+      "nama": "kotak onderdil rongsokan",
+      "adegan": [
+        10
+      ],
+      "di_judul": false
+    }
+  ],
+  "cek_naskah": [
+    "'semangkuk bakso' disebut naskah tapi tidak bisa dibuat wujudnya",
+    "'kapur tulis putih' disebut naskah tapi tidak bisa dibuat wujudnya"
+  ]
+}
