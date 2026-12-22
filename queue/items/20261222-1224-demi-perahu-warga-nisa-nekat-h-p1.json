@@ -1647,10 +1647,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-22T12:24:09+07:00",
   "published": {},
-  "updated": "2026-12-22T12:28:44+07:00",
+  "updated": "2026-12-22T12:37:24+07:00",
   "benda_wajib": [
     {
       "ref": "obj:perahu_nelayan",
@@ -1751,5 +1751,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 125.3,
+  "thumb_t": 48.38,
+  "ready_at": "2026-12-22T12:37:24+07:00"
 }
