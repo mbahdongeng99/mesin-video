@@ -879,10 +879,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-20T20:20:29+07:00",
-  "published": {},
-  "updated": "2026-12-20T20:41:21+07:00",
+  "published": {
+    "youtube": {
+      "id": "cg1fOUqJykw",
+      "url": "https://youtube.com/shorts/cg1fOUqJykw",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1163512109792701",
+      "url": "https://www.facebook.com/1411853605354264/videos/1163512109792701",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A9VycgCijzfsUou27DpsXli\"}}"
+    }
+  },
+  "updated": "2026-12-22T19:16:35+07:00",
   "benda_wajib": [
     {
       "ref": "obj:bohlam_lampu",
@@ -912,5 +927,6 @@
   ],
   "duration": 143.7,
   "thumb_t": 101.48,
-  "ready_at": "2026-12-20T20:41:21+07:00"
+  "ready_at": "2026-12-20T20:41:21+07:00",
+  "published_day": "2026-12-22"
 }
