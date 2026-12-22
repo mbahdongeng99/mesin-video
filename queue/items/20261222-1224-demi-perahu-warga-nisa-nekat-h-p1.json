@@ -1,0 +1,1755 @@
+{
+  "id": "20261222-1224-demi-perahu-warga-nisa-nekat-h-p1",
+  "series": "20261222-1224-demi-perahu-warga-nisa-nekat-h",
+  "format": "animasi",
+  "judul": "Demi Perahu Warga, Nisa Nekat Hadapi Gunungan Sampah!",
+  "genre": "Inspiratif Lingkungan",
+  "moral": "Kepedulian terhadap lingkungan dimulai dari tindakan nyata mendaur ulang sampah demi menjaga masa depan bersama.",
+  "format_konten": "inspiratif",
+  "topik_no": 59,
+  "topik": "Kampanye peduli lingkungan dan daur ulang",
+  "part": 1,
+  "parts": 2,
+  "hook": "Satu jam sebelum air pasang, gunungan sampah plastik mengancam dermaga kampung nelayan!",
+  "konteks": "Nisa berpacu dengan waktu membuktikan bahwa sampah plastik pesisir bisa didaur ulang menjadi tanggul pelindung sebelum ombak besar datang menghantam.",
+  "pertanyaan_komentar": "Kira-kira warga ikut MEMBANTU atau PASRAH?",
+  "judul_youtube": "Detik-Detik Gunungan Sampah Hancurkan Perahu Nelayan!",
+  "thumb_teks": [
+    "DETIK-DETIK",
+    "DERMAGA HANCUR"
+  ],
+  "thumb_label": "BAHAYA BESAR!",
+  "tags": [
+    "daur ulang",
+    "peduli lingkungan",
+    "cerita inspiratif",
+    "pesisir",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "nisa": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "braid",
+      "skin": "#e0a97a",
+      "shirt": "#2e7d32",
+      "pants": "#1b5e20",
+      "glasses": true,
+      "hairColor": "#212121",
+      "tambahan": []
+    },
+    "dimas": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "curly",
+      "hat": "topi",
+      "skin": "#c68642",
+      "shirt": "#f57c00",
+      "pants": "#37474f",
+      "build": "kurus",
+      "hairColor": "#1a1a1a",
+      "outfit": "nelayan",
+      "tambahan": []
+    },
+    "__objects": {
+      "perahu_nelayan": {
+        "nama": "perahu nelayan",
+        "kata": [
+          "perahu",
+          "perahu nelayan",
+          "perahu ayahnya",
+          "perahu kayu nelayan"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              3.2,
+              0.8,
+              1.2
+            ],
+            "p": [
+              0,
+              0.5,
+              0
+            ],
+            "c": "#3498DB"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.7,
+              1.4
+            ],
+            "p": [
+              1.9,
+              0.5,
+              0
+            ],
+            "c": "#E74C3C",
+            "r": [
+              0,
+              0,
+              -90
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              2.6,
+              0.15,
+              1.0
+            ],
+            "p": [
+              0,
+              0.8,
+              0
+            ],
+            "c": "#F1C40F"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.0,
+              1.1,
+              0.9
+            ],
+            "p": [
+              -0.6,
+              1.4,
+              0
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.1,
+              0.15,
+              1.0
+            ],
+            "p": [
+              -0.6,
+              2.0,
+              0
+            ],
+            "c": "#E67E22"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              1.8
+            ],
+            "p": [
+              0.5,
+              1.7,
+              0
+            ],
+            "c": "#7F8C8D"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.15,
+              0.25
+            ],
+            "p": [
+              0.5,
+              2.7,
+              0
+            ],
+            "c": "#2ECC71",
+            "glow": true
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.22,
+              0.06
+            ],
+            "p": [
+              -0.6,
+              1.4,
+              0.5
+            ],
+            "c": "#E74C3C",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.3,
+              0.05
+            ],
+            "p": [
+              -0.6,
+              1.5,
+              -0.46
+            ],
+            "c": "#34495E",
+            "glow": true
+          }
+        ]
+      },
+      "dermaga_kayu": {
+        "nama": "dermaga kayu",
+        "kata": [
+          "dermaga",
+          "dermaga kayu",
+          "muara dermaga"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              2.2
+            ],
+            "p": [
+              -1.4,
+              1.1,
+              -0.8
+            ],
+            "c": "#8E44AD"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              2.2
+            ],
+            "p": [
+              -1.4,
+              1.1,
+              0.8
+            ],
+            "c": "#8E44AD"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              2.2
+            ],
+            "p": [
+              0,
+              1.1,
+              -0.8
+            ],
+            "c": "#8E44AD"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              2.2
+            ],
+            "p": [
+              0,
+              1.1,
+              0.8
+            ],
+            "c": "#8E44AD"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              2.2
+            ],
+            "p": [
+              1.4,
+              1.1,
+              -0.8
+            ],
+            "c": "#8E44AD"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              2.2
+            ],
+            "p": [
+              1.4,
+              1.1,
+              0.8
+            ],
+            "c": "#8E44AD"
+          },
+          {
+            "s": "box",
+            "d": [
+              3.6,
+              0.18,
+              2.0
+            ],
+            "p": [
+              0,
+              2.15,
+              0
+            ],
+            "c": "#D35400"
+          },
+          {
+            "s": "box",
+            "d": [
+              3.6,
+              0.1,
+              0.12
+            ],
+            "p": [
+              0,
+              2.3,
+              -0.95
+            ],
+            "c": "#F39C12"
+          },
+          {
+            "s": "box",
+            "d": [
+              3.6,
+              0.1,
+              0.12
+            ],
+            "p": [
+              0,
+              2.3,
+              0.95
+            ],
+            "c": "#F39C12"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.15,
+              0.45
+            ],
+            "p": [
+              1.5,
+              2.4,
+              0.7
+            ],
+            "c": "#F1C40F"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.16,
+              0.04
+            ],
+            "p": [
+              1.5,
+              2.35,
+              0.7
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          }
+        ]
+      },
+      "gunungan_sampah_plastik": {
+        "nama": "gunungan sampah plastik",
+        "kata": [
+          "gunungan sampah",
+          "sampah",
+          "tumpukan botol",
+          "kantong plastik",
+          "limbah plastik",
+          "sampah kotor",
+          "ranting kayu",
+          "plastik bekas",
+          "cacahan botol plastik",
+          "plastik kresek",
+          "botol tebal"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              1.1
+            ],
+            "p": [
+              0,
+              0.6,
+              0
+            ],
+            "c": "#2ECC71"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.75
+            ],
+            "p": [
+              -0.5,
+              0.6,
+              0.3
+            ],
+            "c": "#E74C3C"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.8
+            ],
+            "p": [
+              0.5,
+              0.5,
+              -0.3
+            ],
+            "c": "#3498DB"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.8,
+              0.9
+            ],
+            "p": [
+              0.1,
+              1.0,
+              0
+            ],
+            "c": "#F1C40F"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.14,
+              0.14,
+              0.5
+            ],
+            "p": [
+              -0.4,
+              1.2,
+              0.2
+            ],
+            "c": "#9B59B6",
+            "r": [
+              25,
+              30,
+              -20
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.16,
+              0.16,
+              0.55
+            ],
+            "p": [
+              0.3,
+              1.1,
+              -0.2
+            ],
+            "c": "#1ABC9C",
+            "r": [
+              -40,
+              15,
+              45
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.45,
+              0.25
+            ],
+            "p": [
+              0.1,
+              1.4,
+              0.1
+            ],
+            "c": "#E67E22",
+            "r": [
+              15,
+              45,
+              -10
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.22,
+              0.06
+            ],
+            "p": [
+              -0.3,
+              0.4,
+              -0.6
+            ],
+            "c": "#E91E63",
+            "r": [
+              60,
+              10,
+              0
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.1,
+              0.4
+            ],
+            "p": [
+              0.4,
+              0.7,
+              0.5
+            ],
+            "c": "#F39C12",
+            "r": [
+              75,
+              -25,
+              10
+            ]
+          }
+        ]
+      },
+      "balok_tanggul_daur_ulang": {
+        "nama": "balok tanggul daur ulang",
+        "kata": [
+          "balok tanggul",
+          "balok",
+          "tanggul",
+          "balok daur ulang",
+          "balok penahan ombak"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.48,
+              0.24,
+              0.24
+            ],
+            "p": [
+              0,
+              0.12,
+              0
+            ],
+            "c": "#16A085"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "p": [
+              -0.14,
+              0.26,
+              0
+            ],
+            "c": "#2ECC71"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "p": [
+              0.14,
+              0.26,
+              0
+            ],
+            "c": "#2ECC71"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.49,
+              0.04,
+              0.04
+            ],
+            "p": [
+              0,
+              0.18,
+              0.125
+            ],
+            "c": "#F1C40F",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.49,
+              0.04,
+              0.04
+            ],
+            "p": [
+              0,
+              0.18,
+              -0.125
+            ],
+            "c": "#F1C40F",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.16
+            ],
+            "p": [
+              0,
+              0.25,
+              0
+            ],
+            "c": "#E74C3C",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      "mesin_pemanas_peleleh_pl": {
+        "nama": "mesin pemanas peleleh plastik",
+        "kata": [
+          "mesin pemanas sederhana",
+          "mesin pemanas"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.0,
+              0.8,
+              0.8
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#34495E"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.4,
+              0.4,
+              0.6
+            ],
+            "p": [
+              0,
+              1.1,
+              0
+            ],
+            "c": "#E67E22"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.35,
+              0.5
+            ],
+            "p": [
+              0,
+              1.65,
+              0
+            ],
+            "c": "#F39C12",
+            "r": [
+              180,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.08,
+              0.08,
+              0.35
+            ],
+            "p": [
+              0,
+              0.3,
+              0.45
+            ],
+            "c": "#BDC3C7",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.12,
+              0.06
+            ],
+            "p": [
+              0.3,
+              0.6,
+              0.41
+            ],
+            "c": "#E74C3C",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.12,
+              0.06
+            ],
+            "p": [
+              -0.3,
+              0.6,
+              0.41
+            ],
+            "c": "#2ECC71",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.18,
+              0.05
+            ],
+            "p": [
+              0,
+              0.6,
+              0.41
+            ],
+            "c": "#3498DB",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.4,
+              0.08
+            ],
+            "p": [
+              -0.45,
+              0.95,
+              0
+            ],
+            "c": "#95A5A6"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.07
+            ],
+            "p": [
+              -0.45,
+              1.2,
+              0
+            ],
+            "c": "#E74C3C"
+          }
+        ]
+      },
+      "alat_cetakan_penekan_bal": {
+        "nama": "alat cetakan penekan balok",
+        "kata": [
+          "alat penekan",
+          "cetakan"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.42,
+              0.06,
+              0.32
+            ],
+            "p": [
+              0,
+              0.03,
+              0
+            ],
+            "c": "#2C3E50"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.32,
+              0.22,
+              0.24
+            ],
+            "p": [
+              0,
+              0.16,
+              0
+            ],
+            "c": "#3498DB"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.015,
+              0.36
+            ],
+            "p": [
+              -0.17,
+              0.22,
+              -0.12
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.015,
+              0.36
+            ],
+            "p": [
+              0.17,
+              0.22,
+              -0.12
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.015,
+              0.36
+            ],
+            "p": [
+              -0.17,
+              0.22,
+              0.12
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.015,
+              0.36
+            ],
+            "p": [
+              0.17,
+              0.22,
+              0.12
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.05,
+              0.3
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#E67E22"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.12
+            ],
+            "p": [
+              0,
+              0.46,
+              0
+            ],
+            "c": "#95A5A6"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.015,
+              0.3
+            ],
+            "p": [
+              0,
+              0.52,
+              0
+            ],
+            "c": "#F1C40F",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              -0.15,
+              0.52,
+              0
+            ],
+            "c": "#E74C3C"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0.15,
+              0.52,
+              0
+            ],
+            "c": "#E74C3C"
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Air pasang mulai naik, dermaga kayu terancam hancur!",
+      "suasana": "panik",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "worried",
+            "action": "look_around",
+            "prop": "none",
+            "x": -1.2
+          },
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "run",
+            "prop": "keranjang",
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari tumpukan botol dan kantong plastik yang menyumbat seluruh muara pantai desa.",
+      "suasana": "prihatin",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "sad",
+            "action": "pick_up",
+            "prop": "karung",
+            "x": -0.8
+          },
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Sampah ini makin tebal dan membendung air laut!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dimas menunjuk perahu ayahnya yang terjepit di antara himpitan sampah kotor dan ranting kayu tajam.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "point",
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Jangan cemas, kita ubah limbah plastik ini jadi penyelamat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Nisa punya tekad kuat membersihkan pantai sekaligus menyulap sampah menjadi balok tanggul penahan ombak yang kokoh.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "walk",
+            "prop": "karung",
+            "x": -1.5,
+            "to_x": 2.5,
+            "carry_prop": true,
+            "prop2": "obj:balok_tanggul_daur_ulang"
+          },
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "walk",
+            "prop": "keranjang",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:gunungan_sampah_plastik"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Jika tanggul gagal dibuat sore ini, perahu nelayan modal nafkah seluruh warga dipastikan karam terbawa arus.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "sad",
+            "action": "stand",
+            "prop": "obj:balok_tanggul_daur_ulang",
+            "x": 0.7
+          },
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "karung",
+            "x": -0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Mana mungkin plastik bekas mampu menahan amukan ombak besar?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Nisa segera menyalakan mesin pemanas sederhana di halaman bengkel untuk mencairkan cacahan botol plastik bekas.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "work",
+            "prop": "obj:mesin_pemanas_peleleh_pl",
+            "x": -0.5,
+            "prop2": "obj:alat_cetakan_penekan_bal"
+          },
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "look_around",
+            "prop": "ember",
+            "x": 1.1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Kuncinya adalah kepadatan saat dicetak dengan alat penekan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Percobaan pertama gagal total ketika cetakan dibuka dan lelehan plastik rapuh pecah berkeping-keping.",
+      "suasana": "kecewa",
+      "shot": {
+        "setting": "bawah_laut",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "cry",
+            "prop": "obj:alat_cetakan_penekan_bal",
+            "x": -0.4
+          },
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Waktu kita habis, air laut mulai pasang sekarang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bukannya menyerah, Nisa menyadari kesalahan perbandingan antara jenis plastik kresek dan botol tebal yang dicairkan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "pick_up",
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "dimas",
+            "expression": "calm",
+            "action": "carry",
+            "prop": "ember",
+            "x": 0.9
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Nisa mencampur pasir pantai bersih ke dalam adonan plastik untuk menambah massa dan kepadatan cetakan.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "work",
+            "prop": "obj:alat_cetakan_penekan_bal",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "work",
+            "prop": "ember",
+            "x": 0.9
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Pasir membuat ikatan plastik jauh lebih keras membatu!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Keduanya mengangkut puluhan balok hasil daur ulang menuju garis pantai yang kian tergerus gelombang pasang.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "carry",
+            "prop": "kotak",
+            "x": 0.3,
+            "prop2": "obj:balok_tanggul_daur_ulang"
+          },
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "carry",
+            "prop": "kotak",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "dimas",
+          "prop": "obj:balok_tanggul_daur_ulang"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          },
+          {
+            "id": "dermaga_kayu"
+          },
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Namun gelombang mendadak menghantam keras, merobohkan susunan awal balok dan menyeret Dimas hingga terjatuh.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "cry",
+            "prop": "obj:balok_tanggul_daur_ulang",
+            "x": 0.8
+          },
+          {
+            "id": "nisa",
+            "expression": "worried",
+            "action": "run",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Tolong aku Nisa, ombaknya terlalu bertenaga!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Nisa sigap menarik tangan sahabatnya sebelum pusaran air menyeret tubuh Dimas ke celah bebatuan karang.",
+      "suasana": "dramatis",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "nervous",
+            "action": "hug",
+            "prop": "none",
+            "x": -0.2
+          },
+          {
+            "id": "dimas",
+            "expression": "calm",
+            "action": "sit",
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Tenang Dimas, pegang erat dan jangan lepaskan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Di kejauhan, gulungan ombak raksasa kedua terlihat mendekati muara dermaga dengan suara gemuruh mengerikan.",
+      "suasana": "menakutkan",
+      "shot": {
+        "setting": "harbor",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "point",
+            "prop": "none",
+            "x": 0.6
+          },
+          {
+            "id": "nisa",
+            "expression": "worried",
+            "action": "look_around",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "dermaga_kayu"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Lihat di sana, ombak terbesar datang menghantam kita!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Balok daur ulang yang tersisa belum cukup banyak untuk melindungi seluruh deretan perahu kayu nelayan desa.",
+      "suasana": "genting",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "kotak",
+            "x": -0.4,
+            "carry_prop": true,
+            "prop2": "obj:balok_tanggul_daur_ulang"
+          },
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "perahu_nelayan"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Kita kunci balok ini mengelilingi perahu utama!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tepat saat itu, puluhan langkah kaki terdengar berlari cepat menuju pesisir sambil membawa keranjang sampah plastik.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "surprised",
+            "action": "look_around",
+            "prop": "keranjang",
+            "x": -0.5
+          },
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "nisa",
+          "prop": "keranjang"
+        },
+        "objects": [
+          {
+            "id": "gunungan_sampah_plastik"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Apakah warga datang MEMBANTU atau justru meminta Nisa MENYERAH? Tulis jawabanmu di komentar sekarang!",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Lanjutannya besok sore, jangan sampai ketinggalan kelanjutannya, segera subscribe akun Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "laugh",
+            "action": "wave",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-22T12:24:09+07:00",
+  "published": {},
+  "updated": "2026-12-22T12:28:44+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:perahu_nelayan",
+      "nama": "perahu nelayan",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        14
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:dermaga_kayu",
+      "nama": "dermaga kayu",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:gunungan_sampah_plastik",
+      "nama": "gunungan sampah plastik",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        15
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:balok_tanggul_daur_ulang",
+      "nama": "balok tanggul daur ulang",
+      "adegan": [
+        4,
+        5,
+        10,
+        11,
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:mesin_pemanas_peleleh_pl",
+      "nama": "mesin pemanas peleleh plastik",
+      "adegan": [
+        6
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:alat_cetakan_penekan_bal",
+      "nama": "alat cetakan penekan balok",
+      "adegan": [
+        6,
+        7,
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "keranjang",
+      "nama": "keranjang sampah warga",
+      "adegan": [
+        15
+      ],
+      "di_judul": false
+    }
+  ],
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}

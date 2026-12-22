@@ -1,0 +1,572 @@
+{
+  "id": "20261222-1224-demi-perahu-warga-nisa-nekat-h-p2",
+  "series": "20261222-1224-demi-perahu-warga-nisa-nekat-h",
+  "format": "animasi",
+  "judul": "Demi Perahu Warga, Nisa Nekat Hadapi Gunungan Sampah!",
+  "genre": "Inspiratif Lingkungan",
+  "moral": "Kepedulian terhadap lingkungan dimulai dari tindakan nyata mendaur ulang sampah demi menjaga masa depan bersama.",
+  "format_konten": "inspiratif",
+  "topik_no": 59,
+  "topik": "Kampanye peduli lingkungan dan daur ulang",
+  "part": 2,
+  "parts": 2,
+  "hook": "Ombak besar menerjang pesisir, ratusan balok plastik diuji kekuatannya!",
+  "konteks": "Rangkuman kemarin: Nisa dan Dimas berjuang membuat tanggul daur ulang sebelum air pasang menghancurkan perahu nelayan.",
+  "pertanyaan_komentar": "Kalian pilih DAUR ULANG atau BUANG SEMBARANGAN?",
+  "judul_youtube": "Tanggul Plastik Nisa Selamatkan Kampung Nelayan!",
+  "thumb_teks": [
+    "TANGGUL PLASTIK",
+    "PENYELAMAT DESA"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "kreasi plastik",
+    "daur ulang sampah",
+    "cerita inspiratif",
+    "solusi lingkungan",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "nisa": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "braid",
+      "skin": "#e0a97a",
+      "shirt": "#2e7d32",
+      "pants": "#1b5e20",
+      "glasses": true,
+      "hairColor": "#212121",
+      "tambahan": []
+    },
+    "dimas": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "curly",
+      "hat": "topi",
+      "skin": "#c68642",
+      "shirt": "#f57c00",
+      "pants": "#37474f",
+      "build": "kurus",
+      "hairColor": "#1a1a1a",
+      "outfit": "nelayan",
+      "tambahan": []
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kemarin, Nisa dan Dimas terancam amukan ombak pasang besar saat berusaha menyelamatkan perahu nelayan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "stand",
+            "prop": "kotak",
+            "x": -0.4,
+            "carry_prop": true
+          },
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Ternyata warga kampung datang berbondong-bondong membawa karung plastik serta alat pencetak manual tambahan.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "jump",
+            "prop": "karung",
+            "x": 0.7
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Lihat Nisa, seluruh warga datang membantu kita!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Melihat kegigihan dua remaja itu, para nelayan tua tergerak membersihkan sampah demi keselamatan kampung sendiri.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "work",
+            "prop": "ember",
+            "x": -0.4
+          },
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "carry",
+            "prop": "karung",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Ayo susun baloknya bertingkat seperti dinding benteng!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Mereka mencetak ratusan balok daur ulang dengan cepat menggunakan campuran pasir basah dan plastik leleh.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "determined",
+            "action": "work",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "work",
+            "prop": "none",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Deretan balok padat warna-warni kini tersusun kokoh mengitari dermaga dan menahan aliran sampah liar.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "harbor",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "point",
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "calm",
+            "action": "stand",
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Tembok balok ini benar-benar keras luar biasa!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiba-tiba gemuruh ombak pasang menghantam keras benteng balok plastik dengan suara dentuman memekakkan telinga.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "seaside",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "worried",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "look_around",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Air berbuih naik tinggi, namun dinding daur ulang itu bergeming kokoh tanpa retak sedikit pun.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "seaside",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "laugh",
+            "action": "jump",
+            "prop": "none",
+            "x": 0.6
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Perahu-perahu kita selamat dari amukan gelombang pasang!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Sampah yang sebelumnya menjadi musuh menakutkan kini berhasil diubah menjadi pelindung setia seluruh warga kampung.",
+      "suasana": "haru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "night",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Plastik bukan sampah saat kita tahu cara mendaur ulangnya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Keesokan paginya, suasana pesisir pantai berubah drastis menjadi bersih, asri, dan bebas dari bau busuk.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "calm",
+            "action": "walk",
+            "prop": "none",
+            "x": -1.2,
+            "to_x": 2.8
+          },
+          {
+            "id": "dimas",
+            "expression": "calm",
+            "action": "walk",
+            "prop": "none",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Anak-anak sekolah berdatangan melihat tanggul inovatif yang kini diwarnai cerah layaknya taman bermain pesisir.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "buku",
+            "x": -0.5
+          },
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "point",
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Kalian juga bisa memilah sampah mulai dari rumah masing-masing!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Koperasi desa bahkan mulai memproduksi balok ramah lingkungan itu untuk dijual sebagai pengganti bata semen.",
+      "suasana": "bangga",
+      "shot": {
+        "setting": "market",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "carry",
+            "prop": "kotak",
+            "x": 0.4
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Banyak yang berminat membeli balok daur ulang buatan kita!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pendapatan dari penjualan balok dipakai merawat mesin pencacah dan menyediakan tempat sampah terpilah di dermaga.",
+      "suasana": "syukur",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "calm",
+            "action": "talk",
+            "prop": "none",
+            "x": -0.4
+          },
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Dimas tersenyum memandangi perahu ayahnya yang kini bersandar aman tanpa takut tergores serpihan limbah tajam.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "wave",
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Terima kasih Nisa, kamu membuktikan sampah bisa menjadi berkah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Alam selalu memberi yang terbaik jika manusia mau merawat dan bijak mengelola apa yang digunakannya.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "calm",
+            "action": "stand",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "calm",
+            "action": "stand",
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "nisa",
+        "text": "Bumi ini rumah kita, rawatlah sebelum semuanya terlambat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kalian pilih ikut DAUR ULANG sampah atau MEMBIARKAN laut rusak? Tulis pilihanmu di kolom komentar ya!",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "talk",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Pesan Mbah, jagalah kebersihan bumi mulai dari langkah kecil kita. Subscribe Mbah Dongeng agar tidak ketinggalan cerita seru lainnya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nisa",
+            "expression": "laugh",
+            "action": "wave",
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "dimas",
+            "expression": "laugh",
+            "action": "wave",
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-22T12:24:09+07:00",
+  "published": {},
+  "updated": "2026-12-22T12:24:09+07:00"
+}
