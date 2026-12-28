@@ -75,6 +75,92 @@
         "posisi": "tanah",
         "model": "papan_tulis",
         "warna": "#2e7d32"
+      },
+      "semangkuk_bakso": {
+        "nama": "semangkuk bakso",
+        "kata": [
+          "bakso"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.3,
+              0.2,
+              0.2
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "c": "#8B4513",
+            "p": [
+              0,
+              0.1,
+              0
+            ]
+          }
+        ]
+      },
+      "perahu": {
+        "nama": "perahu",
+        "kata": [
+          "perahu"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.5,
+              0.2,
+              0.3
+            ],
+            "c": "#8B5A2B"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.4
+            ],
+            "c": "#D2B48C",
+            "p": [
+              0,
+              0.2,
+              0
+            ]
+          }
+        ]
+      },
+      "kapur_putih": {
+        "nama": "kapur putih",
+        "kata": [
+          "kapur"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.1
+            ],
+            "c": "#FFFFFF"
+          }
+        ]
       }
     }
   },
@@ -93,7 +179,8 @@
             "action": "point",
             "facing": 30,
             "prop": "sepeda",
-            "x": -1
+            "x": -1,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -135,7 +222,8 @@
             "action": "look_around",
             "facing": 30,
             "prop": "sepeda",
-            "x": -1
+            "x": -1,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -177,7 +265,8 @@
             "action": "stand",
             "facing": 0,
             "prop": "sepeda",
-            "x": -0.5
+            "x": -0.5,
+            "prop2": "obj:semangkuk_bakso"
           }
         ],
         "camera": {
@@ -212,7 +301,8 @@
             "facing": 20,
             "prop": "sepeda",
             "x": -2.5,
-            "to_x": 1.5
+            "to_x": 1.5,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -249,7 +339,8 @@
             "action": "pick_up",
             "facing": 45,
             "prop": "sepeda",
-            "x": -1
+            "x": -1,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -291,7 +382,8 @@
             "action": "look_around",
             "facing": 30,
             "prop": "sepeda",
-            "x": -1
+            "x": -1,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -334,7 +426,8 @@
             "facing": 0,
             "prop": "sepeda",
             "x": -1.2,
-            "to_x": 2.8
+            "to_x": 2.8,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -371,14 +464,15 @@
             "action": "look_around",
             "facing": 30,
             "prop": "sepeda",
-            "x": -1.2
+            "x": -1.2,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
             "expression": "happy",
             "action": "work",
             "facing": 0,
-            "prop": "none",
+            "prop": "obj:kapur_putih",
             "x": 0.5
           }
         ],
@@ -389,6 +483,9 @@
         "objects": [
           {
             "id": "papan_tulis"
+          },
+          {
+            "id": "perahu"
           }
         ]
       },
@@ -412,7 +509,8 @@
             "action": "sit",
             "facing": 20,
             "prop": "sepeda",
-            "x": -1.2
+            "x": -1.2,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -571,7 +669,8 @@
             "action": "jump",
             "facing": 0,
             "prop": "sepeda",
-            "x": -0.5
+            "x": -0.5,
+            "prop2": "obj:semangkuk_bakso"
           },
           {
             "id": "budewi",
@@ -706,6 +805,113 @@
   "state": "scripted",
   "created": "2026-12-22T20:45:32+07:00",
   "published": {},
-  "updated": "2026-12-28T07:37:19+07:00",
-  "benda_wajib": null
+  "updated": "2026-12-28T08:54:38+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:semangkuk_bakso",
+      "nama": "semangkuk bakso",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:sepeda_ontel",
+      "nama": "sepeda ontel",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:sepeda_ontel",
+      "nama": "rantai",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:sepeda_ontel",
+      "nama": "stang",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:sepeda_ontel",
+      "nama": "roda",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:sepeda_ontel",
+      "nama": "rangka besi",
+      "adegan": [
+        5
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:perahu",
+      "nama": "perahu",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:papan_tulis",
+      "nama": "papan tulis hitam",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kapur_putih",
+      "nama": "kapur putih",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "kotak",
+      "nama": "kotak onderdil",
+      "adegan": [
+        10
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
 }
