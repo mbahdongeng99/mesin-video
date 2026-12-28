@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:56:21+07:00",
+  "updated": "2026-12-28T11:16:31+07:00",
   "budget": {
     "spent_usd_month": 0.01,
     "cap_usd_month": 8.6,
@@ -8,6 +8,6 @@
     "level": "aman"
   },
   "to_review": [],
-  "stock_ready": 0,
+  "stock_ready": 2,
   "recent_errors": []
 }
