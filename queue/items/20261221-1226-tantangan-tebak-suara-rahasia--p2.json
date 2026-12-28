@@ -893,8 +893,9 @@
           }
         ],
         "camera": {
-          "shot": "wide",
-          "move": "pan"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:batang_bambu"
         },
         "objects": [
           {
@@ -1138,15 +1139,16 @@
             "expression": "laugh",
             "action": "dance",
             "facing": -20,
-            "prop": "none",
+            "prop": "obj:terompet_bambu",
             "to_x": 0.5,
             "x": 0.5
           }
         ],
         "camera": {
-          "shot": "close",
-          "move": "static",
-          "target": "arga"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "nisa",
+          "prop": "obj:terompet_bambu"
         }
       }
     },
@@ -1376,6 +1378,61 @@
   "state": "scripted",
   "created": "2026-12-21T12:26:31+07:00",
   "published": {},
-  "updated": "2026-12-28T07:37:19+07:00",
-  "benda_wajib": null
+  "updated": "2026-12-28T07:43:09+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:es_lilin",
+      "nama": "es lilin",
+      "adegan": [
+        2,
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:perahu_kayu",
+      "nama": "perahu kayu",
+      "adegan": [
+        5
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:batang_bambu",
+      "nama": "batang bambu",
+      "adegan": [
+        7,
+        8,
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:terompet_bambu",
+      "nama": "terompet bambu",
+      "adegan": [
+        9,
+        10,
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:katak_sawah",
+      "nama": "katak sawah",
+      "adegan": [
+        10,
+        11
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
 }
