@@ -802,10 +802,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-22T20:45:32+07:00",
-  "published": {},
-  "updated": "2026-12-28T09:05:30+07:00",
+  "published": {
+    "youtube": {
+      "id": "m3CrtUpnRIs",
+      "url": "https://youtube.com/shorts/m3CrtUpnRIs",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1902967194316290",
+      "url": "https://www.facebook.com/1411853605354264/videos/1902967194316290",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A0fOhEsRmHLKWLsft-oY9oi\"}}"
+    }
+  },
+  "updated": "2026-12-28T19:16:34+07:00",
   "benda_wajib": [
     {
       "ref": "obj:semangkuk_bakso",
@@ -916,5 +931,6 @@
   ],
   "duration": 120.8,
   "thumb_t": 11.59,
-  "ready_at": "2026-12-28T09:05:30+07:00"
+  "ready_at": "2026-12-28T09:05:30+07:00",
+  "published_day": "2026-12-28"
 }
