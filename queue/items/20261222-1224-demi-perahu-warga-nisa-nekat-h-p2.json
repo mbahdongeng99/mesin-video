@@ -1440,10 +1440,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-22T12:24:09+07:00",
   "published": {},
-  "updated": "2026-12-28T10:20:42+07:00",
+  "updated": "2026-12-28T10:51:06+07:00",
   "benda_wajib": [
     {
       "ref": "obj:tanggul_plastik",
@@ -1524,5 +1524,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 140.8,
+  "thumb_t": 44.75,
+  "ready_at": "2026-12-28T10:51:06+07:00"
 }
