@@ -72,3 +72,6 @@ Contoh video ramai (500 rb tayangan): "Apa jadinya kalau... TIDAK MAKAN TEPUNG D
   Latar utama tidak boleh sama dengan latar yang paling sering dipakai 6 video terakhir.
 - (19 Des 2026) Cerita wajib punya tujuan, taruhan, hambatan, dan misteri yang baru terjawab di akhir; edukasi ditemukan lewat
   kejadian, bukan ceramah.
+- (28 Des 2026) Data adegan dibersihkan otomatis sebelum render (tokoh ganda, posisi tidak valid), dan naskah yang gagal render
+  3 kali disisihkan supaya tidak menghentikan antrean. (Satu naskah rusak sempat membuat posting berhenti 24-28 Des.)
+- (28 Des 2026) Judul YouTube memakai pertanyaan rasa penasaran tentang hal sehari-hari; isi video tetap cerita.

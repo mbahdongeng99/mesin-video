@@ -67,4 +67,20 @@ Periode Sel 22 Des - Sen 28 Des 2026 (data diambil 2026-12-28 06:09 WIB)
 
 ## Evaluasi dan strategi minggu depan
 
-_(diisi Claude setiap Senin pagi setelah membaca angka di atas)_
+**Masalah terbesar minggu ini: posting berhenti 4 hari**
+- Sejak 24 Des siang sampai 28 Des pagi tidak ada video yang tayang (±8 slot terlewat). Penyebabnya satu naskah ("Rahasia Keris Pusaka") berisi data adegan rusak: tokoh yang sama tercatat 2 kali dan posisinya "-Infinity". Render gagal, lalu mesin mencoba naskah yang sama setiap 2 jam. Selain itu, part 2 dua seri tertahan oleh pengecekan barang karena barang baru dari audit belum dipasang di semua adegan yang menyebutnya.
+- Sudah diperbaiki: data adegan dibersihkan otomatis, naskah yang gagal render 3 kali disisihkan, barang dari audit dipasang di semua adegan yang menyebutnya, dan wujud barang yang gagal dibuat dicoba ulang satu per satu. Naskah yang tertahan sudah diaudit ulang, dan part 2 "Tantangan Tebak Suara" lolos lalu dirender.
+- Karena 4 hari kosong, views YouTube minggu ini hanya +6,1 rb (minggu lalu +15,9 rb). Subscriber tetap naik 42 jadi 52.
+
+**Evaluasi mesin baru (9 video sejak 20 Des)**
+- Facebook naik tajam: rata-rata ±225 putar per Reel (sebelumnya ±60), dan semua video baru di atas 130 putar (Gunungan Sampah 290, Rian 282, Tebak Suara 274). Cerita yang bikin penasaran berhasil di Facebook.
+- YouTube justru turun: rata-rata ±780 views (sebelumnya ±1,18 rb). Yang tertinggi "Modal 200 Ribu" (1,12 rb), "Tebak Suara" (1,07 rb), dan "Bunga Kristal" (1,02 rb). Yang terendah "Kenapa Langit Berwarna Biru" (399), "3 Detik Danu" (438), dan "Kenapa Rian Menangis" (502).
+- Dugaan sebagai ahli: penonton YouTube Shorts memilih dari judul dan detik pertama. Selama 3 minggu, judul yang paling stabil di YouTube adalah pertanyaan penasaran tentang hal sehari-hari (pizza, celengan, colokan: 1,0 sampai 1,2 rb). Judul fantasi atau dramatis lebih rendah. Facebook kebalikannya: menang di cerita. Karena itu strateginya digabung: isi tetap cerita, tapi judul dan pembukanya pertanyaan penasaran sehari-hari.
+- Ini masih dugaan karena data retensi YouTube belum ada. YouTube Analytics belum diaktifkan, jadi saya tidak bisa melihat di detik ke berapa penonton YouTube pergi.
+
+**Yang sudah langsung saya terapkan**
+1. Perbaikan macet posting (lihat di atas).
+2. `strategi.md` minggu 28 Des sampai 3 Jan: judul berupa pertanyaan penasaran sehari-hari plus nama tokoh (contoh: "Kenapa Uang Jajan Arga Selalu Habis Sebelum Siang?"), isi tetap cerita dengan tujuan, taruhan, dan kegagalan. Judul fantasi dan legenda dihindari.
+3. Dua pelajaran permanen ditambahkan ke aturan video.
+
+**Dipantau minggu depan**: YouTube kembali ke atas 1 rb dengan Facebook tetap di atas 200, dan posting tidak boleh bolong lagi.

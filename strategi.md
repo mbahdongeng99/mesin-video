@@ -1,28 +1,19 @@
 # Strategi minggu ini (diperbarui Claude setiap Senin dari laporan mingguan)
 # Isi di bawah garis dimasukkan ke prompt penulis naskah dan WAJIB diikuti. Durasi tidak diubah (keputusan Jo).
 ---
-Berlaku: 19 - 27 Des 2026 (koreksi tengah minggu, diperpanjang di evaluasi 21 Des karena baru 2 video memakai mesin baru). Dasar: data 19 Des dan masukan Jo. Views turun dari 1,2 rb ke di bawah 1 rb
-pada 3 Short terakhir. Penyebab: semua 16 judul diawali "Ternyata" (strategi minggu lalu terlalu seragam), cerita terasa seperti
-ceramah dan tidak bikin penasaran, latar itu-itu saja, dan benda yang disebut naskah sering tidak tampil (mis. rompi dan helm di
-"Rompi Menyala").
+Berlaku: 28 Des 2026 - 3 Jan 2027. Dasar: laporan 28 Des. Video mesin baru (sejak 20 Des): Facebook naik tajam (rata-rata
+±225 putar per Reel, sebelumnya ±60), tapi YouTube turun (rata-rata ±780 views, sebelumnya ±1,18 rb). Di YouTube, judul berupa
+pertanyaan rasa penasaran tentang hal sehari-hari ("Kenapa ...", "Apa jadinya kalau ...") paling stabil di 1,0-1,3 rb; judul
+fantasi/dramatis ("Jangan Petik Bunga Kristal...", "Kenapa Rian Menangis...") lebih rendah. Di Facebook, CERITA yang menang.
+Jadi: isi tetap cerita (untuk Facebook), judul dan pembuka memakai rasa penasaran sehari-hari (untuk YouTube).
 
-1. JUDUL BERAGAM. Jangan diawali "Ternyata". Pakai pola yang berbeda-beda: pertanyaan langsung ("Kenapa Rara Dilarang Masuk
-   Kelas?"), tantangan ("Bertahan 24 Jam Tanpa HP"), angka ("3 Detik Sebelum Truk Lewat"), ancaman ("Jangan Buka Kotak Ini!"),
-   atau pengakuan tokoh ("Aku Kira Kakek Bohong"). Judul berisi tokoh + masalah konkret, bukan nama benda saja.
-2. CERITA DULU, ILMU KEMUDIAN. Setiap video adalah cerita dengan tokoh yang punya tujuan, taruhan, dan hambatan. Fakta edukasi
-   muncul sebagai kunci penyelesaian masalah, ditemukan tokoh sendiri lewat percobaan. Dilarang adegan guru/mandor/orang pintar
-   menjelaskan panjang.
-3. OPEN LOOP. Detik pertama memunculkan pertanyaan yang hanya terjawab di akhir (misteri, taruhan, hitungan mundur).
-   Tiap 10-15 detik ada kejutan kecil; jawabannya di 20 persen terakhir.
-4. BENDA YANG DISEBUT WAJIB TAMPIL. Setiap benda yang disebut narator/tokoh harus didaftarkan di "objects" (benda cerita) dan
-   dipakai tokoh di adegan itu. Mesin sekarang memeriksa ulang dengan AI dan MENAHAN video yang bendanya tidak tampil, jadi sebut
-   hanya benda yang memang penting; jangan menumpuk banyak benda di satu cerita.
-5. LATAR BARU. Pakai tempat yang jarang dipakai (pelabuhan, pantai, hutan, sungai, candi, istana, bawah laut, luar angkasa, mall,
-   kantor, kamar anak) atau buat latar khusus yang unik untuk cerita (gua, kebun stroberi, terminal, stasiun, perpustakaan,
-   lapangan bola, kolam renang). Pasar, warung, jalan, kelas, dan dapur hanya sebagai latar pendukung.
-6. KOMENTAR: pilihan jawaban ditulis sebagai kata ("KEMBALIKAN atau SIMPAN?") dan diucapkan narator sebelum ajakan subscribe.
-7. SERI. Belum ada satu pun seri sejak Malin Kundang (4 Des). Mesin sekarang otomatis membuat SERI 2 PART bila 4 cerita terakhir
-   tidak ada serinya. Part 1 harus berhenti di momen paling penasaran (bukan di tengah penjelasan), part 2 dibuka dengan rangkuman
-   1 kalimat lalu langsung lanjut ke aksi. Seri adalah alasan terkuat orang menekan subscribe.
-8. TOKOH YANG DIINGAT. Beri tokoh utama ciri khas yang mudah diingat (julukan, kebiasaan lucu, kalimat andalan yang diulang 2 kali),
-   supaya penonton merasa kenal dan mau menonton lagi.
+1. JUDUL = PERTANYAAN PENASARAN SEHARI-HARI + TOKOH. Contoh: "Kenapa Uang Jajan Arga Selalu Habis Sebelum Siang?",
+   "Apa Jadinya Kalau Rara Tidak Pakai HP Seminggu?", "Kenapa Es Teh Nisa Cepat Cair di Pelabuhan?". Topik dekat dengan kehidupan
+   semua orang (uang jajan, HP, makanan, sekolah, keluarga, kebiasaan). Hindari judul fantasi/legenda dan kata "menangis".
+   Kata pembuka tidak boleh sama dengan 2 judul terakhir (mesin menjaga ini).
+2. CERITA DULU, ILMU KEMUDIAN (tetap). Tokoh punya tujuan, taruhan, gagal minimal 2 kali; fakta ditemukan lewat kejadian.
+3. PEMBUKA 3 DETIK menjawab janji judul: tokoh dan benda yang disebut judul langsung terlihat, tokoh bereaksi kuat.
+4. SERI 2 PART tetap (mesin membuat otomatis). Part 1 berhenti di momen paling penasaran.
+5. Latar beragam dan benda yang disebut wajib tampil (dijaga mesin).
+6. KOMENTAR: pilihan jawaban sebagai kata, diucapkan narator sebelum ajakan subscribe.
+7. TOKOH YANG DIINGAT: julukan, kebiasaan lucu, atau kalimat andalan yang diulang 2 kali.
