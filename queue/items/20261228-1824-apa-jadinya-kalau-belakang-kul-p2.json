@@ -1,0 +1,652 @@
+{
+  "id": "20261228-1824-apa-jadinya-kalau-belakang-kul-p2",
+  "series": "20261228-1824-apa-jadinya-kalau-belakang-kul",
+  "format": "animasi",
+  "judul": "Apa Jadinya Kalau Belakang Kulkas Dimas Panas?",
+  "genre": "Edukasi",
+  "moral": "Kulkas bekerja dengan memindahkan hawa panas dari dalam ke luar, sehingga bagian belakangnya memerlukan sirkulasi udara yang cukup agar tidak cepat rusak.",
+  "format_konten": "edukasi",
+  "topik_no": 121,
+  "topik": "Penjelasan cara kerja benda di sekitar rumah (kulkas, penyedot debu, mesin cuci)",
+  "part": 2,
+  "parts": 2,
+  "hook": "Kenapa kulkas disebut pembuang hawa panas dan bukan pembuat dingin?",
+  "konteks": "Mas Joko membongkar rahasia pipa kulkas yang panas dan menyelamatkan puding Dimas.",
+  "pertanyaan_komentar": "Pernahkah kamu meraba belakang kulkas di rumahmu sendiri?",
+  "judul_youtube": "Rahasia Pipa Panas Kulkas Dimas Terbongkar! (Part 2)",
+  "thumb_teks": [
+    "BUKAN BIKIN DINGIN",
+    "TAPI BUANG PANAS!"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "sains anak",
+    "cara kerja kulkas",
+    "termodinamika sederhana",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "dimas": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#ff9800",
+      "pants": "#37474f",
+      "build": "kurus",
+      "hairColor": "#212121"
+    },
+    "masjoko": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "hat": "topi",
+      "skin": "#c68642",
+      "shirt": "#1565c0",
+      "pants": "#263238",
+      "hairColor": "#111111",
+      "mustache": true,
+      "outfit": "montir"
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kemarin puding lomba Dimas terancam rusak karena kulkas dapur mendadak berdengung kencang.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "talk",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Puding manggaku belum beku sama sekali, Mas Joko!",
+        "gaya": "cemas"
+      }
+    },
+    {
+      "narasi": "Mas Joko tertawa kecil sambil mengeluarkan obeng panjang dari saku celananya.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "laugh",
+            "action": "talk",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Tenang Dimas, kulkasmu tidak akan meledak sedikit pun!",
+        "gaya": "tenang"
+      }
+    },
+    {
+      "narasi": "Dimas masih gemetar berdiri menjaga mangkuk puding di atas meja dapur.",
+      "suasana": "ragu",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "talk",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "work",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Tapi pipa belakangnya panas sekali seperti wajan gorengan!",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Mas Joko menunjuk tabung kompresor dan pipa pipa tembaga di belakang.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "point",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Kulkas itu sebenarnya mesin pemindah panas, bukan pembuat dingin!",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Dimas menggaruk dagunya bingung menatap susunan pipa berkelok di hadapannya.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "talk",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Wah, ini sih benar-benar tidak masuk akal!",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Mas Joko menjelaskan ada cairan khusus bernama refrigeran yang terus mengalir.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "calm",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "talk",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Cairan ini menyerap seluruh hawa panas dari dalam kulkas!",
+        "gaya": "santai"
+      }
+    },
+    {
+      "narasi": "Hawa panas makanan disedot cairan itu, lalu dipompa ke pipa belakang.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "point",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Panasnya lalu dibuang keluar lewat jeruji besi belakang ini!",
+        "gaya": "jelas"
+      }
+    },
+    {
+      "narasi": "Mata Dimas terbelalak menyadari kenapa belakang kulkas selalu terasa sangat panas.",
+      "suasana": "terpukau",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "talk",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Berarti belakang kulkas memang wajib panas untuk membuang gerah?",
+        "gaya": "paham"
+      }
+    },
+    {
+      "narasi": "Mas Joko mengangguk mantap sambil menunjuk tumpukan kardus di pojok dapur.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "look_around",
+            "x": -0.5,
+            "prop": "kotak"
+          },
+          {
+            "id": "masjoko",
+            "expression": "determined",
+            "action": "point",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Betul sekali, tapi lihat kardus tebal yang menempel ini!",
+        "gaya": "mengingatkan"
+      }
+    },
+    {
+      "narasi": "Dimas baru ingat ia menumpuk kardus mie instan menghimpit kulkasnya.",
+      "suasana": "malu",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "shy",
+            "action": "talk",
+            "x": -0.5,
+            "prop": "kotak",
+            "carry_prop": true
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Kemarin kuberi kardus biar dapur kelihatan rapi dan sempit!",
+        "gaya": "menyesal"
+      }
+    },
+    {
+      "narasi": "Kardus tebal itu menjebak hawa panas sehingga terperangkap dan memantul masuk.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "x": -0.5,
+            "prop": "kotak",
+            "carry_prop": true
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "talk",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Karena tidak bisa keluar, panasnya malah kembali memanaskan pudingmu!",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Mereka berdua kompak menggeser kardus bekas keluar menuju teras rumah.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "carry",
+            "x": -1.0,
+            "prop": "kotak"
+          },
+          {
+            "id": "masjoko",
+            "expression": "determined",
+            "action": "carry",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Ayo kita bersihkan tumpukan kardus ini sekarang juga!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Mas Joko memajukan kulkas sepuluh sentimeter memberi celah aliran udara bebas.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "work",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Kulkas butuh jarak agar panasnya leluasa terbuang ke ruangan!",
+        "gaya": "puas"
+      }
+    },
+    {
+      "narasi": "Seketika dengungan kompresor terdengar halus dan udara dalam kulkas mendingin drastis.",
+      "suasana": "senang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "talk",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Hore, uap dinginnya mulai keluar membekukan puding manggaku!",
+        "gaya": "riang"
+      }
+    },
+    {
+      "narasi": "Dua jam kemudian, puding mangga berhasil membeku sempurna dan beraroma harum.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "laugh",
+            "action": "talk",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Pudingnya kenyal manis, siap kuantar ke meja juri lomba!",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Mas Joko tersenyum lebar sambil menadahkan piring kecil di hadapan Dimas.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "stand",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "laugh",
+            "action": "talk",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Sebagai upah ilmu servis kulkas, bagi satu mangkuk ya!",
+        "gaya": "bercanda"
+      }
+    },
+    {
+      "narasi": "Kulkas bekerja bukan menciptakan dingin, melainkan memindahkan panas keluar lewat sirkulasi.",
+      "suasana": "bijak",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "work",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "stand",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Jangan tempelkan barang di belakang kulkas ya teman-teman!",
+        "gaya": "mengingatkan"
+      }
+    },
+    {
+      "narasi": "Begitulah rahasianya kulkas bekerja. Besok Mbah ceritakan kisah sains lainnya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "wave",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-28T18:24:05+07:00",
+  "published": {},
+  "updated": "2026-12-28T18:24:05+07:00"
+}

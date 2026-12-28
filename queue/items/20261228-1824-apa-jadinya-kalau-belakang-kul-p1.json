@@ -1,0 +1,1608 @@
+{
+  "id": "20261228-1824-apa-jadinya-kalau-belakang-kul-p1",
+  "series": "20261228-1824-apa-jadinya-kalau-belakang-kul",
+  "format": "animasi",
+  "judul": "Apa Jadinya Kalau Belakang Kulkas Dimas Panas?",
+  "genre": "Edukasi",
+  "moral": "Kulkas bekerja dengan memindahkan hawa panas dari dalam ke luar, sehingga bagian belakangnya memerlukan sirkulasi udara yang cukup agar tidak cepat rusak.",
+  "format_konten": "edukasi",
+  "topik_no": 121,
+  "topik": "Penjelasan cara kerja benda di sekitar rumah (kulkas, penyedot debu, mesin cuci)",
+  "part": 1,
+  "parts": 2,
+  "hook": "Kenapa belakang kulkas terasa panas saat makanan di dalam dingin?",
+  "konteks": "Dimas panik karena puding lombanya meleleh di dalam kulkas yang pipa belakangnya panas mendidih.",
+  "pertanyaan_komentar": "Menurutmu kulkas itu membuat dingin atau membuang panas?",
+  "judul_youtube": "Apa Jadinya Kalau Belakang Kulkas Dimas Panas? (Part 1)",
+  "thumb_teks": [
+    "KULKAS RUSAK",
+    "BISA MELEDAK?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "cara kerja kulkas",
+    "sains dapur",
+    "mbah dongeng",
+    "eksperimen seru"
+  ],
+  "cast": {
+    "dimas": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#ff9800",
+      "pants": "#37474f",
+      "build": "kurus",
+      "hairColor": "#212121"
+    },
+    "masjoko": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "hat": "topi",
+      "skin": "#c68642",
+      "shirt": "#1565c0",
+      "pants": "#263238",
+      "hairColor": "#111111",
+      "mustache": true,
+      "outfit": "montir"
+    },
+    "__objects": {
+      "puding": {
+        "nama": "puding",
+        "kata": [
+          "puding",
+          "puding lombaku"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.25,
+              0.3,
+              0.2
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#ff69b4"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.25
+            ],
+            "p": [
+              0,
+              0.25,
+              0
+            ],
+            "c": "#ff1493"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.08
+            ],
+            "p": [
+              0,
+              0.38,
+              0
+            ],
+            "c": "#ffffff",
+            "glow": true
+          }
+        ]
+      },
+      "meja": {
+        "nama": "meja",
+        "kata": [
+          "meja makan"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.2,
+              0.1,
+              0.8
+            ],
+            "p": [
+              0,
+              0.95,
+              0
+            ],
+            "c": "#8b4513"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.9,
+              0.1
+            ],
+            "p": [
+              -0.5,
+              0.45,
+              -0.3
+            ],
+            "c": "#d2b48c"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.9,
+              0.1
+            ],
+            "p": [
+              0.5,
+              0.45,
+              -0.3
+            ],
+            "c": "#d2b48c"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.9,
+              0.1
+            ],
+            "p": [
+              -0.5,
+              0.45,
+              0.3
+            ],
+            "c": "#d2b48c"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.9,
+              0.1
+            ],
+            "p": [
+              0.5,
+              0.45,
+              0.3
+            ],
+            "c": "#d2b48c"
+          }
+        ]
+      },
+      "tabungan": {
+        "nama": "tabungan",
+        "kata": [
+          "tabunganku"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.25,
+              0.25,
+              0.4
+            ],
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "c": "#ff4500"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.26
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#ff6347"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.26
+            ],
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "c": "#ff6347"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.15,
+              0.02,
+              0.04
+            ],
+            "p": [
+              0,
+              0.52,
+              0
+            ],
+            "c": "#000000"
+          }
+        ]
+      },
+      "kulkas": {
+        "nama": "kulkas",
+        "kata": [
+          "kulkas",
+          "kulkas dua pintu",
+          "mesin pendingin",
+          "kulkas keluarganya"
+        ],
+        "skala": "besar",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.8,
+              1.8,
+              0.7
+            ],
+            "p": [
+              0,
+              0.9,
+              0
+            ],
+            "c": "#e0ffff"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.05,
+              0.4,
+              0.05
+            ],
+            "p": [
+              0.35,
+              1.3,
+              0.36
+            ],
+            "c": "#c0c0c0"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.05,
+              0.8,
+              0.05
+            ],
+            "p": [
+              0.35,
+              0.6,
+              0.36
+            ],
+            "c": "#c0c0c0"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.76,
+              0.02,
+              0.66
+            ],
+            "p": [
+              0,
+              1.1,
+              0
+            ],
+            "c": "#ffffff"
+          }
+        ]
+      },
+      "kabel_listrik": {
+        "nama": "kabel listrik",
+        "kata": [
+          "kabel listriknya"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "torus",
+            "d": [
+              0.2,
+              0.05
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#1e90ff"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.15,
+              0.04
+            ],
+            "p": [
+              0.05,
+              0.2,
+              0
+            ],
+            "c": "#1e90ff"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.04,
+              0.04,
+              0.15
+            ],
+            "p": [
+              -0.15,
+              0.15,
+              0
+            ],
+            "c": "#32cd32",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.04,
+              0.04,
+              0.15
+            ],
+            "p": [
+              0.15,
+              0.25,
+              0
+            ],
+            "c": "#ff4500",
+            "glow": true
+          }
+        ]
+      },
+      "lempengan_besi": {
+        "nama": "lempengan besi",
+        "kata": [
+          "lempengan besi",
+          "jeruji besi"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.0,
+              0.08,
+              0.6
+            ],
+            "p": [
+              0,
+              0.04,
+              0
+            ],
+            "c": "#708090"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.1
+            ],
+            "p": [
+              -0.4,
+              0.05,
+              -0.2
+            ],
+            "c": "#2f4f4f"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.1
+            ],
+            "p": [
+              0.4,
+              0.05,
+              -0.2
+            ],
+            "c": "#2f4f4f"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.1
+            ],
+            "p": [
+              -0.4,
+              0.05,
+              0.2
+            ],
+            "c": "#2f4f4f"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.1
+            ],
+            "p": [
+              0.4,
+              0.05,
+              0.2
+            ],
+            "c": "#2f4f4f"
+          }
+        ]
+      },
+      "setrika": {
+        "nama": "setrika",
+        "kata": [
+          "setrika"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.15,
+              0.5
+            ],
+            "p": [
+              0,
+              0.075,
+              0
+            ],
+            "c": "#ff6b81"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.15,
+              0.15
+            ],
+            "p": [
+              0,
+              0.15,
+              0.15
+            ],
+            "c": "#ff4757"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.1,
+              0.03
+            ],
+            "p": [
+              0,
+              0.25,
+              -0.05
+            ],
+            "c": "#2ed573"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.1
+            ],
+            "p": [
+              0,
+              0.2,
+              0.15
+            ],
+            "c": "#ffa502",
+            "glow": true
+          }
+        ]
+      },
+      "kipas_bambu": {
+        "nama": "kipas bambu",
+        "kata": [
+          "kipas",
+          "kipas anyaman bambu"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.03,
+              0.3
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#deb887"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.6,
+              0.4,
+              0.02
+            ],
+            "p": [
+              0,
+              0.45,
+              0
+            ],
+            "c": "#f4a460"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.5,
+              0.3,
+              0.02
+            ],
+            "p": [
+              0,
+              0.45,
+              0.01
+            ],
+            "c": "#ffdead"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.06
+            ],
+            "p": [
+              0,
+              0.3,
+              0
+            ],
+            "c": "#cd853f"
+          }
+        ]
+      },
+      "mangkuk": {
+        "nama": "mangkuk",
+        "kata": [
+          "mangkuknya"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.25,
+              0.2
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#20b2aa"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.25
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#48d1cc"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.22
+            ],
+            "p": [
+              0,
+              0.16,
+              0
+            ],
+            "c": "#ffffff"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.12,
+              0.05
+            ],
+            "p": [
+              0,
+              0.025,
+              0
+            ],
+            "c": "#008b8b"
+          }
+        ]
+      },
+      "es_batu": {
+        "nama": "es batu",
+        "kata": [
+          "es batu",
+          "es batu balok",
+          "es"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.4,
+              0.4
+            ],
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "c": "#e0ffff",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "p": [
+              0.2,
+              0.4,
+              0.2
+            ],
+            "c": "#ffffff",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.35,
+              0.35
+            ],
+            "p": [
+              0.05,
+              0.2,
+              0.05
+            ],
+            "c": "#b0e0e6"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.2,
+              0.2,
+              0.2
+            ],
+            "p": [
+              -0.1,
+              0.3,
+              -0.1
+            ],
+            "c": "#f0ffff"
+          }
+        ]
+      },
+      "pipa_panas": {
+        "nama": "pipa panas",
+        "kata": [
+          "kisi pipa panas",
+          "pipa",
+          "pipa bertekanan tinggi"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.15,
+              0.8
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#ff4500",
+            "glow": true
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.15,
+              0.05
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#ff8c00"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.15,
+              0.05
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#ff8c00"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.15,
+              0.05
+            ],
+            "p": [
+              0,
+              0.7,
+              0
+            ],
+            "c": "#ff8c00"
+          }
+        ]
+      },
+      "uap_air": {
+        "nama": "uap air",
+        "kata": [
+          "uap air"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.12
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#ffffff",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.18
+            ],
+            "p": [
+              0.05,
+              0.25,
+              0
+            ],
+            "c": "#e6e6fa",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.15
+            ],
+            "p": [
+              -0.08,
+              0.4,
+              0.05
+            ],
+            "c": "#ffffff",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "p": [
+              0.05,
+              0.52,
+              0
+            ],
+            "c": "#f0f8ff",
+            "glow": true
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Panci puding mangga Dimas mendadak mencair berantakan di atas meja makan.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "talk",
+            "x": 0,
+            "prop": "kotak",
+            "prop2": "obj:puding",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "meja"
+          },
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Aduh, puding lombaku kenapa lembek mencair begini!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Padahal tiga jam lagi juri lomba memasak tingkat kelurahan datang menilai.",
+      "suasana": "khawatir",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "talk",
+            "x": 0,
+            "prop": "obj:puding",
+            "prop2": "obj:tabungan"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Kalau gagal beku, modal tabunganku seminggu ini hangus sia-sia!",
+        "gaya": "cemas"
+      }
+    },
+    {
+      "narasi": "Dimas bergegas memeriksa kulkas dua pintu di sudut dapur rumahnya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "walk",
+            "x": -1.5,
+            "to_x": 2.5,
+            "prop": "obj:kabel_listrik"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Kabel listriknya padahal terpasang rapi sejak tadi pagi!",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Saat pintu dibuka, hembusan udara di rak kulkas justru terasa hangat.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "talk",
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Wah, ini sih benar-benar tidak masuk akal!",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Dimas penasaran lalu meraba lempengan besi di bagian belakang bodi kulkas.",
+      "suasana": "terkejut",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "point",
+            "x": -0.8,
+            "prop": "obj:setrika"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          },
+          {
+            "id": "lempengan_besi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Waduh, kenapa jeruji besi belakang panas seperti setrika?",
+        "gaya": "kaget"
+      }
+    },
+    {
+      "narasi": "Dimas panik mengira kulkas keluarganya mengalami korsleting parah dan akan terbakar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "talk",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Jangan-jangan mesin pendingin ini sebentar lagi meledak di dapur!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Dimas mengambil kipas anyaman bambu besar dari ruang tengah rumahnya.",
+      "suasana": "terburu-buru",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "pick_up",
+            "x": 0,
+            "prop": "obj:kipas_bambu"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Biar kukipasi sekencang mungkin sampai besinya kembali dingin!",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Sepuluh menit Dimas mengayun kipas sekuat tenaga, punggung kulkas tetap panas.",
+      "suasana": "lelah",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "work",
+            "x": -0.8,
+            "prop": "obj:kipas_bambu"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          },
+          {
+            "id": "lempengan_besi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Tanganku pegal, tapi hawa panasnya tidak mau hilang!",
+        "gaya": "lesu"
+      }
+    },
+    {
+      "narasi": "Rencana pertama gagal total, puding mangga di mangkuknya kian lembek mencair.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "sad",
+            "action": "talk",
+            "x": 0,
+            "prop": "obj:puding",
+            "prop2": "obj:mangkuk"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Sial, aku pasti didiskualifikasi juri lomba nanti sore!",
+        "gaya": "mengeluh"
+      }
+    },
+    {
+      "narasi": "Tanpa pikir panjang, Dimas berlari ke warung kelontong seberang jalan.",
+      "suasana": "terburu-buru",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "run",
+            "x": -1.5,
+            "prop": "obj:es_batu"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Beli es batu balok paling besar sekarang, Bu!",
+        "gaya": "berteriak"
+      }
+    },
+    {
+      "narasi": "Dimas menempelkan es batu dingin tepat pada kisi pipa panas kulkas.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "determined",
+            "action": "work",
+            "x": -0.8,
+            "prop": "obj:es_batu"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          },
+          {
+            "id": "pipa_panas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Rasakan dinginnya es, pasti panasmu langsung padam seketika!",
+        "gaya": "yakin"
+      }
+    },
+    {
+      "narasi": "Bukannya mendingin, es batu mencair deras menggenangi ubin dapur rumahnya.",
+      "suasana": "kecewa",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "look_around",
+            "x": -0.5,
+            "prop": "obj:es_batu"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dimas"
+        }
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Lho, kok esnya malah meleleh dalam sekejap?",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Tiba-tiba tabung kompresor hitam di kolong kulkas bergetar mendengung keras.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "talk",
+            "x": -0.5,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Wah, ini sih benar-benar tidak masuk akal!",
+        "gaya": "takut"
+      }
+    },
+    {
+      "narasi": "Mendengar suara gaduh, Mas Joko sang montir servis melangkah masuk dapur.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "walk",
+            "x": -0.5,
+            "to_x": 3.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "walk",
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "masjoko"
+        }
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Ada apa ribut-ribut Dimas, terdengar sampai teras depan?",
+        "gaya": "bertanya"
+      }
+    },
+    {
+      "narasi": "Dimas melonjak ketakutan sambil menunjuk uap air di belakang kulkas.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "surprised",
+            "action": "jump",
+            "x": -0.5,
+            "prop": "obj:puding",
+            "prop2": "obj:uap_air"
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "look_around",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "dimas"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "dimas",
+        "text": "Tolong Mas Joko, kulkas mau meledak menghancurkan pudingku!",
+        "gaya": "histeris"
+      }
+    },
+    {
+      "narasi": "Mas Joko membungkuk memeriksa pipa, saat tiba-tiba terdengar desisan mendadak.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "worried",
+            "action": "stand",
+            "x": -0.8
+          },
+          {
+            "id": "masjoko",
+            "expression": "nervous",
+            "action": "point",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "masjoko"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          },
+          {
+            "id": "pipa_panas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Awas mundur Dimas, pipa bertekanan tinggi jangan disentuh!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Apakah kulkas dapur Dimas benar meledak, atau menyimpan rahasia sains penting?",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "nervous",
+            "action": "stand",
+            "x": -0.8
+          },
+          {
+            "id": "masjoko",
+            "expression": "calm",
+            "action": "talk",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "masjoko"
+        },
+        "objects": [
+          {
+            "id": "kulkas"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "masjoko",
+        "text": "Menurutmu, kulkas itu membuat dingin atau membuang panas?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Ketik 'membuat' atau 'membuang' di komentar. Besok Mbah ceritakan lanjutannya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "dapur",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "dimas",
+            "expression": "happy",
+            "action": "wave",
+            "x": -0.5
+          },
+          {
+            "id": "masjoko",
+            "expression": "happy",
+            "action": "wave",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-28T18:24:05+07:00",
+  "published": {},
+  "updated": "2026-12-28T18:42:28+07:00",
+  "benda_wajib": [
+    {
+      "ref": "kotak",
+      "nama": "panci puding",
+      "adegan": [
+        1
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:puding",
+      "nama": "puding",
+      "adegan": [
+        1,
+        2,
+        9,
+        15
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:meja",
+      "nama": "meja",
+      "adegan": [
+        1
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:tabungan",
+      "nama": "tabungan",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kulkas",
+      "nama": "kulkas",
+      "adegan": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        11,
+        13,
+        15,
+        16,
+        17
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:kabel_listrik",
+      "nama": "kabel listrik",
+      "adegan": [
+        3
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:lempengan_besi",
+      "nama": "lempengan besi",
+      "adegan": [
+        5,
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:setrika",
+      "nama": "setrika",
+      "adegan": [
+        5
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kipas_bambu",
+      "nama": "kipas bambu",
+      "adegan": [
+        7,
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:mangkuk",
+      "nama": "mangkuk",
+      "adegan": [
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:es_batu",
+      "nama": "es batu",
+      "adegan": [
+        10,
+        11,
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:pipa_panas",
+      "nama": "pipa panas",
+      "adegan": [
+        11,
+        16
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "kotak",
+      "nama": "tabung kompresor",
+      "adegan": [
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:uap_air",
+      "nama": "uap air",
+      "adegan": [
+        15
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
