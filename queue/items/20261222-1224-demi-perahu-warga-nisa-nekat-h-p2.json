@@ -992,8 +992,10 @@
           }
         ],
         "camera": {
-          "shot": "wide",
-          "move": "dolly"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "nisa",
+          "prop": "obj:balok_daur_ulang"
         },
         "objects": [
           {
@@ -1056,7 +1058,7 @@
             "id": "nisa",
             "expression": "worried",
             "action": "stand",
-            "prop": "none",
+            "prop": "obj:balok_daur_ulang",
             "x": -0.5
           },
           {
@@ -1292,8 +1294,9 @@
           }
         ],
         "camera": {
-          "shot": "wide",
-          "move": "pan"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:mesin_pencacah"
         },
         "objects": [
           {
@@ -1440,6 +1443,86 @@
   "state": "scripted",
   "created": "2026-12-22T12:24:09+07:00",
   "published": {},
-  "updated": "2026-12-28T07:37:19+07:00",
-  "benda_wajib": null
+  "updated": "2026-12-28T10:20:42+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:tanggul_plastik",
+      "nama": "tanggul plastik",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:perahu_nelayan",
+      "nama": "perahu nelayan",
+      "adegan": [
+        1,
+        7,
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "karung",
+      "nama": "karung plastik",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:alat_pencetak_manual",
+      "nama": "alat pencetak manual",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:balok_daur_ulang",
+      "nama": "balok daur ulang",
+      "adegan": [
+        3,
+        4,
+        5,
+        11,
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:mesin_pencacah",
+      "nama": "mesin pencacah",
+      "adegan": [
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:tempat_sampah_terpilah",
+      "nama": "tempat sampah terpilah",
+      "adegan": [
+        12
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
 }
