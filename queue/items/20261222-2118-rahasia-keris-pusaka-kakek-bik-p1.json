@@ -925,7 +925,7 @@
   "state": "scripted",
   "created": "2026-12-22T21:18:35+07:00",
   "published": {},
-  "updated": "2026-12-28T07:37:19+07:00",
+  "updated": "2026-12-28T12:28:06+07:00",
   "benda_wajib": [
     {
       "ref": "kotak",
@@ -1004,5 +1004,5 @@
   "cek_naskah": [
     "cocok"
   ],
-  "percobaan_render": 0
+  "percobaan_render": 1
 }
