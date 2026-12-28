@@ -22,6 +22,10 @@ def pick_new(cfg):
         todo = sorted((i for i in items() if i["state"] == "scripted" and i.get("format") == "animasi"),
                       key=lambda x: (x["created"], x["part"]))
         for it in todo:
+            if it.get("percobaan_render", 0) >= 3:    # failed to render 3 times: set aside, never block the queue again
+                it["state"] = "gagal_render"
+                save_item(it)
+                continue
             cek_naskah.fix(it["beats"], it.get("judul", ""), it.get("cast", {}).get("__objects"))
             cek_naskah.fix_names(it["beats"], it.get("judul", ""), it.get("cast", {}).keys())
             cek_naskah.inserts(it["beats"], it.get("judul", ""), objs=it.get("cast", {}).get("__objects"))
@@ -67,6 +71,8 @@ def prep(item_id):
                                   it.get("cast", {}).get("__objects"), it.get("benda_wajib"))
     if masalah:
         raise SystemExit(f"Naskah vs animasi tidak cocok: {masalah}")
+    it["percobaan_render"] = it.get("percobaan_render", 0) + 1     # reset on success (finish); 3 failures -> set aside
+    save_item(it)
     os.environ["PREP_ONLY"] = "1"
     anim.build(anim.narrator_cfg(cfg, it), it["beats"], it["cast"], WORK / item_id)
     it["cek_naskah"] = ["cocok"]

@@ -703,64 +703,9 @@
       }
     }
   ],
-  "state": "perlu_perbaikan",
+  "state": "scripted",
   "created": "2026-12-22T20:45:32+07:00",
   "published": {},
-  "updated": "2026-12-22T21:03:46+07:00",
-  "benda_wajib": [
-    {
-      "ref": "obj:sepeda_ontel",
-      "nama": "sepeda ontel",
-      "adegan": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        10,
-        11,
-        12,
-        15
-      ],
-      "di_judul": true
-    },
-    {
-      "ref": null,
-      "nama": "semangkuk bakso",
-      "adegan": [
-        1,
-        13
-      ],
-      "di_judul": true
-    },
-    {
-      "ref": "obj:papan_tulis",
-      "nama": "papan tulis",
-      "adegan": [
-        8
-      ],
-      "di_judul": false
-    },
-    {
-      "ref": null,
-      "nama": "kapur tulis putih",
-      "adegan": [
-        8
-      ],
-      "di_judul": false
-    },
-    {
-      "ref": "kotak",
-      "nama": "kotak onderdil rongsokan",
-      "adegan": [
-        10
-      ],
-      "di_judul": false
-    }
-  ],
-  "cek_naskah": [
-    "'semangkuk bakso' disebut naskah tapi tidak bisa dibuat wujudnya",
-    "'kapur tulis putih' disebut naskah tapi tidak bisa dibuat wujudnya"
-  ]
+  "updated": "2026-12-28T07:37:19+07:00",
+  "benda_wajib": null
 }

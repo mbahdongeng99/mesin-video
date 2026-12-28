@@ -156,6 +156,12 @@ def run(cfg, beats, cast, judul, thumb=()):
             made = {}
         for k, b in enumerate(perlu):
             m = made.get(b["nama"].lower()) or (list(made.values())[k] if len(made) == len(perlu) else None)
+            if not m:              # not in the batch answer: ask for this one object alone
+                try:
+                    one = _ask(cfg, BUAT.format(daftar=f"{b['nama']} (skala {b.get('skala') or 'kecil'})"), BUAT_SCHEMA).get("benda") or []
+                    m = one[0] if one else None
+                except Exception as e:  # noqa: BLE001
+                    print("Buat wujud", b["nama"], "gagal:", str(e)[:200])
             if m:
                 b["parts"], b["skala"] = m.get("parts"), b.get("skala") or m.get("skala")
     wajib = []
@@ -204,6 +210,8 @@ def ensure(it, cfg) -> None:
     try:
         it["benda_wajib"] = run(cfg, it["beats"], it["cast"], it.get("judul_youtube") or it.get("judul", ""),
                                 it.get("thumb_teks"))
+        from . import cek_naskah     # objects the audit just made: also show them wherever the script names them
+        cek_naskah.show_objects(it["beats"], it["cast"].get("__objects"))
     except Exception as e:  # noqa: BLE001
         print("Audit benda gagal:", str(e)[:300])
 

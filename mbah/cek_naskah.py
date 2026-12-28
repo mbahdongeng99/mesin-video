@@ -111,7 +111,27 @@ def _places(t):
 HAND = {"karung", "keranjang", "ember", "tas", "buku", "payung", "handphone", "kotak", "tongkat"}
 
 
+def clean(beats):
+    """Repair broken scene data from the writer: a character listed twice in one scene, or a position that is not
+    a real number (the renderer cannot read -Infinity/NaN, and one bad scene stopped all posting for 4 days)."""
+    import math
+    for b in beats:
+        sh = b["shot"]; seen = {}
+        for c in sh.get("characters") or []:
+            if c["id"] in seen:
+                first = seen[c["id"]]
+                if first.get("prop", "none") in ("none", "", None) and c.get("prop"):
+                    first["prop"] = c["prop"]
+                continue
+            for k in ("x", "to_x", "z", "facing"):
+                if k in c and not (isinstance(c[k], (int, float)) and math.isfinite(c[k])):
+                    del c[k]
+            seen[c["id"]] = c
+        sh["characters"] = list(seen.values())
+
+
 def fix(beats, judul="", objs=None):
+    clean(beats)
     show_objects(beats, objs)
     core = {PROPS[w] for w in _words(judul) if w in PROPS}
     owners = {p: _owner(beats, p) for p in core}

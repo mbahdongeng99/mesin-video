@@ -526,15 +526,7 @@
             "expression": "worried",
             "action": "run",
             "prop": "tas",
-            "x": -Infinity,
             "prop2": "obj:keris_pusaka"
-          },
-          {
-            "id": "bayu",
-            "expression": "worried",
-            "action": "run",
-            "prop": "tas",
-            "x": 1.5
           }
         ],
         "camera": {
@@ -933,7 +925,7 @@
   "state": "scripted",
   "created": "2026-12-22T21:18:35+07:00",
   "published": {},
-  "updated": "2026-12-28T05:59:41+07:00",
+  "updated": "2026-12-28T07:37:19+07:00",
   "benda_wajib": [
     {
       "ref": "kotak",
@@ -1011,5 +1003,6 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "percobaan_render": 0
 }

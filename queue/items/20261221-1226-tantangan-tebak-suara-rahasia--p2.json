@@ -1373,65 +1373,9 @@
       }
     }
   ],
-  "state": "perlu_perbaikan",
+  "state": "scripted",
   "created": "2026-12-21T12:26:31+07:00",
   "published": {},
-  "updated": "2026-12-21T20:39:18+07:00",
-  "benda_wajib": [
-    {
-      "ref": "obj:es_lilin",
-      "nama": "es lilin",
-      "adegan": [
-        2,
-        12
-      ],
-      "di_judul": false
-    },
-    {
-      "ref": "obj:perahu_kayu",
-      "nama": "perahu kayu",
-      "adegan": [
-        5
-      ],
-      "di_judul": false
-    },
-    {
-      "ref": "obj:batang_bambu",
-      "nama": "batang bambu",
-      "adegan": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        12
-      ],
-      "di_judul": true
-    },
-    {
-      "ref": "obj:terompet_bambu",
-      "nama": "terompet bambu",
-      "adegan": [
-        9,
-        11
-      ],
-      "di_judul": false
-    },
-    {
-      "ref": "obj:katak_sawah",
-      "nama": "katak sawah",
-      "adegan": [
-        10,
-        11
-      ],
-      "di_judul": false
-    }
-  ],
-  "cek_naskah": [
-    "adegan 10: 'terompet bambu' disebut tapi tidak tampil"
-  ]
+  "updated": "2026-12-28T07:37:19+07:00",
+  "benda_wajib": null
 }

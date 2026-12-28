@@ -696,12 +696,9 @@
       }
     }
   ],
-  "state": "perlu_perbaikan",
+  "state": "tahan",
   "created": "2026-12-19T04:00:50+07:00",
   "published": {},
-  "updated": "2026-12-19T04:00:50+07:00",
-  "cek_naskah": [
-    "adegan 3: 'karung' disebut tapi tidak tampil",
-    "adegan 5: 'karung' disebut tapi tidak tampil"
-  ]
+  "updated": "2026-12-28T07:37:37+07:00",
+  "benda_wajib": null
 }

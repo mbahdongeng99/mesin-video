@@ -661,11 +661,9 @@
       }
     }
   ],
-  "state": "perlu_perbaikan",
+  "state": "tahan",
   "created": "2026-12-19T10:03:27+07:00",
   "published": {},
-  "updated": "2026-12-19T10:03:27+07:00",
-  "cek_naskah": [
-    "'ember' (inti cerita) hanya tampil di 5 dari 17 adegan"
-  ]
+  "updated": "2026-12-28T07:37:37+07:00",
+  "benda_wajib": null
 }
