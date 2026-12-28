@@ -1046,10 +1046,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-28T18:24:05+07:00",
   "published": {},
-  "updated": "2026-12-28T20:34:01+07:00",
+  "updated": "2026-12-28T20:47:30+07:00",
   "benda_wajib": [
     {
       "ref": "obj:kulkas",
@@ -1159,5 +1159,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 150.0,
+  "thumb_t": 52.6,
+  "ready_at": "2026-12-28T20:47:30+07:00"
 }
