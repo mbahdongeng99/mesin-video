@@ -1,0 +1,871 @@
+{
+  "id": "20261230-0027-kenapa-uang-jajan-arga-selalu--p1",
+  "series": "20261230-0027-kenapa-uang-jajan-arga-selalu-",
+  "format": "animasi",
+  "judul": "Kenapa Uang Jajan Arga Selalu Habis Sebelum Siang?",
+  "genre": "Komedi Situasi",
+  "moral": "Mengatur keuangan sejak dini dengan membuat skala prioritas akan menghindarkan kita dari kebiasaan boros dan menyesal di kemudian hari.",
+  "format_konten": "lucu",
+  "topik_no": 21,
+  "topik": "Sketsa komedi situasi (sitcom)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Uang jajan Arga lenyap sebelum jam istirahat pertama usai.",
+  "konteks": "Arga selalu kehabisan uang jajan di sekolah padahal baru diberi oleh ibunya pagi tadi.",
+  "pertanyaan_komentar": "Kira-kira apa penyebab uang Arga cepat habis?",
+  "judul_youtube": "Kenapa Uang Jajan Arga Selalu Habis Sebelum Siang?",
+  "thumb_teks": [
+    "UANG JAJAN",
+    "HABIS TERUS?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "komedi",
+    "sekolah",
+    "uang jajan",
+    "cerita lucu"
+  ],
+  "cast": {
+    "arga": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_smp"
+    },
+    "siti": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f5d0b1",
+      "shirt": "#e74c3c",
+      "pants": "#bdc3c7",
+      "glasses": true,
+      "hairColor": "#4a3525",
+      "outfit": "seragam_smp",
+      "skirt": true
+    },
+    "pak_tono": {
+      "age": "old",
+      "gender": "male",
+      "hat": "topi",
+      "skin": "#d4a373",
+      "shirt": "#27ae60",
+      "pants": "#7f8c8d",
+      "beard": true,
+      "build": "gemuk",
+      "hairColor": "#ffffff",
+      "mustache": true,
+      "outfit": "pedagang"
+    },
+    "__objects": {
+      "dompet": {
+        "nama": "Dompet",
+        "kata": [
+          "dompet",
+          "uang",
+          "koin"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.08,
+              0.03
+            ],
+            "c": "#8b4513"
+          }
+        ]
+      },
+      "es_teh": {
+        "nama": "Es Teh",
+        "kata": [
+          "es",
+          "teh",
+          "minuman"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.15
+            ],
+            "c": "#f1c40f"
+          }
+        ]
+      },
+      "sepeda": {
+        "nama": "Sepeda",
+        "kata": [
+          "sepeda"
+        ],
+        "skala": "sedang",
+        "gerak": "maju",
+        "posisi": "tanah",
+        "model": "sepeda",
+        "warna": "#e67e22"
+      },
+      "nasi_uduk": {
+        "nama": "nasi uduk",
+        "kata": [
+          "nasi uduk",
+          "gorengan"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cone",
+            "d": [
+              0.25,
+              0.2
+            ],
+            "p": [
+              0,
+              0.1,
+              0
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.3,
+              0.3,
+              0.1
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#55FF55"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.04,
+              0.05
+            ],
+            "p": [
+              0.08,
+              0.22,
+              0.05
+            ],
+            "c": "#FF9933"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.06,
+              0.03,
+              0.05
+            ],
+            "p": [
+              -0.08,
+              0.2,
+              -0.05
+            ],
+            "c": "#8B4513"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0,
+              0.22,
+              -0.08
+            ],
+            "c": "#FF0000"
+          }
+        ]
+      },
+      "gasing_plastik": {
+        "nama": "gasing plastik",
+        "kata": [
+          "mainan gasing plastik"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cone",
+            "d": [
+              0.15,
+              0.1
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#FF00FF"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.2,
+              0.1
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#00FFFF"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.2,
+              0.15
+            ],
+            "p": [
+              0,
+              0.3,
+              0
+            ],
+            "c": "#FFFF00"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.1
+            ],
+            "p": [
+              0,
+              0.42,
+              0
+            ],
+            "c": "#FF0000"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "p": [
+              0,
+              0.48,
+              0
+            ],
+            "c": "#00FF00",
+            "glow": true
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "sekolah": {
+        "nama": "Halaman Sekolah",
+        "langit": "#87ceeb",
+        "tanah": "#8b5a2b",
+        "dalam_ruangan": false,
+        "jumlah": 1,
+        "benda": [
+          "sepeda"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Semua ini berawal dari Arga yang menatap dompetnya dengan penuh kepanikan luar biasa di kantin.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "dompet"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Padahal bel istirahat baru saja berbunyi nyaring menandakan waktu makan siang telah tiba.",
+      "suasana": "biasa",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 15,
+            "x": 0,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Siti datang menghampiri sambil membawa segelas es teh manis segar untuk diminum bersama.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 30,
+            "x": -1,
+            "prop": "kotak"
+          },
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "walk",
+            "to_x": 1,
+            "x": 2.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:es_teh"
+        },
+        "objects": [
+          {
+            "id": "es_teh"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Siti melihat dompet Arga yang kosong melompong lalu bertanya dengan nada sangat keheranan.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 30,
+            "x": -1,
+            "prop": "kotak",
+            "carry_prop": true
+          },
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "dompet"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Loh, Arga, uang jajanmu sudah habis lagi?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Arga mengangguk lemas karena ia sendiri bingung ke mana perginya lembaran uang kertas itu.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 0,
+            "x": -1,
+            "prop": "obj:dompet",
+            "prop2": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Padahal baru tadi pagi Ibu memberikannya.",
+        "gaya": "lemas"
+      }
+    },
+    {
+      "narasi": "Siti mencoba mengingat kembali apa saja yang dibeli Arga sejak bel masuk berbunyi pagi tadi.",
+      "suasana": "berpikir",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "neutral",
+            "action": "point",
+            "facing": 0,
+            "x": 1,
+            "prop": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Pertama, Arga membeli nasi uduk lengkap dengan gorengan hangat kesukaannya di gerbang sekolah.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0,
+            "prop": "kotak",
+            "prop2": "obj:nasi_uduk",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kedua, Arga membeli mainan gasing plastik warna-warni yang dijajakan oleh pedagang keliling.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "x": 0,
+            "prop": "kotak",
+            "prop2": "obj:gasing_plastik"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Ketiga, Arga memborong es jeruk manis untuk dibagikan kepada teman sekelompok piket.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 0,
+            "x": 0,
+            "prop": "kotak",
+            "prop2": "obj:es_teh",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Supaya mereka senang membantuku piket.",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Siti menggelengkan kepala pelan mendengar alasan Arga yang terlalu dermawan pada orang lain.",
+      "suasana": "gemas",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 0,
+            "x": 1,
+            "prop": "kotak",
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Pantesan saja uangmu langsung ludes sebelum siang.",
+        "gaya": "menasihati"
+      }
+    },
+    {
+      "narasi": "Pak Tono si penjual kantin mendekat sambil membawa catatan utang kecil milik Arga.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_tono",
+            "expression": "happy",
+            "action": "walk",
+            "to_x": 0,
+            "x": 2,
+            "prop": "buku"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Pak Tono mengingatkan bahwa Arga juga sempat memesan tiga porsi siomay saat jam pelajaran olahraga. \"Kamu nambah siomay tiga mangkok, Arga.\"",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -20,
+            "x": -1,
+            "prop": "keranjang",
+            "carry_prop": true
+          },
+          {
+            "id": "pak_tono",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 20,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Arga menepuk jidatnya sendiri karena ia benar-benar lupa telah makan sebanyak itu.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Siti tertawa renyah melihat kepolosan Arga yang hobi makan tapi pelupa masalah dompet.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 0,
+            "x": 1,
+            "prop": "obj:dompet",
+            "prop2": "buku"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Makanya buat catatan pengeluaran harian.",
+        "gaya": "tertawa"
+      }
+    },
+    {
+      "narasi": "Akhirnya Arga berjanji besok akan membawabekal dari rumah agar dompetnya selamat.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:dompet",
+            "prop2": "kotak"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "arga",
+        "text": "Besok aku bawa bekal buatan ibu saja.",
+        "gaya": "bersemangat"
+      }
+    },
+    {
+      "narasi": "Kisah kocak ini mengajarkan kita pentingnya mengelola uang jajan dengan bijak.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:dompet",
+            "prop2": "kotak"
+          },
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "arga",
+          "prop": "obj:dompet"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan kisah lucu lainnya, subscribe Mbah Dongeng ya supaya tidak ketinggalan!",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "arga",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-30T00:27:27+07:00",
+  "published": {},
+  "updated": "2026-12-30T00:31:28+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:dompet",
+      "nama": "dompet",
+      "adegan": [
+        1,
+        4,
+        14,
+        15
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:es_teh",
+      "nama": "es teh manis",
+      "adegan": [
+        3
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "kotak",
+      "nama": "uang kertas",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        16
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:nasi_uduk",
+      "nama": "nasi uduk",
+      "adegan": [
+        7
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:gasing_plastik",
+      "nama": "gasing plastik",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:es_teh",
+      "nama": "es jeruk",
+      "adegan": [
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "buku",
+      "nama": "catatan utang",
+      "adegan": [
+        11,
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "keranjang",
+      "nama": "siomay",
+      "adegan": [
+        12
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "kotak",
+      "nama": "bekal",
+      "adegan": [
+        15
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Gacrux",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
