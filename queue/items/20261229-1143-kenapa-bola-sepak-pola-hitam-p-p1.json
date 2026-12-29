@@ -1,0 +1,666 @@
+{
+  "id": "20261229-1143-kenapa-bola-sepak-pola-hitam-p-p1",
+  "series": "20261229-1143-kenapa-bola-sepak-pola-hitam-p",
+  "format": "animasi",
+  "judul": "Kenapa Bola Sepak Pola Hitam Putih Sejak Dulu?",
+  "genre": "Edukasi Olahraga",
+  "moral": "Rasa ingin tahu terhadap sejarah dan ilmu pengetahuan di balik hal sederhana membantu kita menghargai setiap benda yang kita gunakan sehari-hari.",
+  "format_konten": "edukasi",
+  "topik_no": 91,
+  "topik": "Fakta dan sejarah di balik cabang olahraga populer",
+  "part": 1,
+  "parts": 1,
+  "hook": "Kenapa bola sepak harus hitam putih?",
+  "konteks": "Deni kebingungan saat melihat televisi jaman dulu menyiarkan pertandingan bola dengan layar hitam putih.",
+  "pertanyaan_komentar": "Kira-kira apa alasan utamanya?",
+  "judul_youtube": "Kenapa Bola Sepak Pola Hitam Putih Sejak Dulu?",
+  "thumb_teks": [
+    "KENAPA BOLA",
+    "HITAM PUTIH?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "sepak bola",
+    "sejarah",
+    "fakta unik"
+  ],
+  "cast": {
+    "deni": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f5d0b1",
+      "shirt": "#2244aa",
+      "pants": "#222222",
+      "hairColor": "#332211",
+      "outfit": "pemain_bola"
+    },
+    "coach": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "short",
+      "skin": "#e2b38a",
+      "shirt": "#ffffff",
+      "pants": "#333333",
+      "beard": true,
+      "glasses": true,
+      "hairColor": "#222222",
+      "mustache": true,
+      "outfit": "atlet"
+    },
+    "__objects": {
+      "bolasepak": {
+        "nama": "Bola Sepak",
+        "kata": [
+          "bola",
+          "sepak",
+          "kulit"
+        ],
+        "skala": "kecil",
+        "gerak": "putar",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.5
+            ],
+            "c": "#ffffff"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.15,
+              0.15,
+              0.15
+            ],
+            "c": "#111111",
+            "p": [
+              0,
+              0.4,
+              0
+            ]
+          }
+        ]
+      },
+      "televisi": {
+        "nama": "televisi",
+        "kata": [
+          "televisi",
+          "tv"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.6,
+              0.5,
+              0.4
+            ],
+            "c": "#8B4513"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.5,
+              0.4,
+              0.35
+            ],
+            "c": "#111111",
+            "p": [
+              0,
+              0,
+              0.05
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "lapangan_sepak": {
+        "nama": "Lapangan Sepak Bola Kampung",
+        "langit": "#87ceeb",
+        "tanah": "#55a033",
+        "dalam_ruangan": false,
+        "jumlah": 1,
+        "benda": [
+          "bolasepak"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Deni menatap layar televisi tabung tua di pinggir lapangan dengan rasa penasaran yang besar.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "deni"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          },
+          {
+            "id": "televisi"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Deni tidak sengaja melihat tayangan pertandingan sepak bola jaman dulu yang semuanya tampak serba abu-abu.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "worried",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:bolasepak"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Deni berjalan cepat menghampiri Coach Andi yang sedang merapikan perlengkapan latihan di pinggir lapangan hijau.",
+      "suasana": "bersemangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 1,
+            "x": -1
+          },
+          {
+            "id": "coach",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "deni"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Deni langsung bertanya kepada pelatihnya tentang warna bola yang sangat ikonik itu.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": 0
+          },
+          {
+            "id": "coach",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Coach, kenapa bola sepak warnanya harus hitam dan putih?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Coach Andi tersenyum ramah sambil meletakkan bola di atas rumput hijau yang tertiup angin sore.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "coach",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 1
+          },
+          {
+            "id": "deni",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "coach",
+        "text": "Pertanyaan bagus sekali, Deni. Ini berkaitan dengan teknologi masa lalu.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Coach Andi menjelaskan bahwa dulunya televisi di rumah warga masih menggunakan warna hitam putih saja.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "coach",
+            "expression": "neutral",
+            "action": "point",
+            "facing": -30,
+            "x": 1
+          },
+          {
+            "id": "deni",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          },
+          {
+            "id": "televisi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "coach",
+        "text": "Dulu waktu TV masih hitam putih, bola coklat susah dilihat penonton.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Deni manggut-manggut mendengarkan penjelasan Coach Andi yang sangat masuk akal bagi anak seusianya.",
+      "suasana": "paham",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 30,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          },
+          {
+            "id": "televisi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Oh begitu ya Coach! Jadi biar kelihatan di layar televisi?",
+        "gaya": "tertarik"
+      }
+    },
+    {
+      "narasi": "Coach Andi membenarkan dugaan Deni sambil menunjuk bola sepak berukuran pas di hadapan mereka.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "coach",
+            "expression": "happy",
+            "action": "point",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "coach",
+        "text": "Betul sekali! Warna kontras itu diciptakan agar penonton tidak kehilangan arah bola.",
+        "gaya": "menyetujui"
+      }
+    },
+    {
+      "narasi": "Model bola legendaris itu pertama kali dipopulerkan pada ajang Piala Dunia tahun seribu sembilan ratus tujuh puluh.",
+      "suasana": "informatif",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "coach",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          },
+          {
+            "id": "deni",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Perusahaan televisi satelit saat itu meminta desain khusus agar siaran langsung bisa dinikmati jutaan orang.",
+      "suasana": "seru",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          },
+          {
+            "id": "televisi"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "deni",
+        "text": "Wah, hebat banget penemu jaman dulu ya Coach!",
+        "gaya": "kagum"
+      }
+    },
+    {
+      "narasi": "Deni langsung mengambil bola sepak di tanah dan memainkannya dengan penuh semangat gembira.",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "happy",
+            "action": "kick",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "deni"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Meskipun televisi sekarang sudah berwarna cerah, desain klasik itu tetap dipertahankan hingga hari ini.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "coach",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:televisi"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          },
+          {
+            "id": "televisi"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Deni menendang bola itu ke arah gawang kecil dengan senyuman lebar di wajahnya.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "happy",
+            "action": "run",
+            "facing": 0,
+            "to_x": 1,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "deni"
+        },
+        "objects": [
+          {
+            "id": "bolasepak"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Pengetahuan kecil seperti ini membuat kita semakin menghargai sejarah di balik olahraga favorit.",
+      "suasana": "inspiratif",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "coach",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan fakta seru olahraga lainnya, subscribe biar nggak ketinggalan ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "field",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "deni",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "coach",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-29T11:43:43+07:00",
+  "published": {},
+  "updated": "2026-12-29T11:46:49+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:televisi",
+      "nama": "televisi",
+      "adegan": [
+        1,
+        6
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:bolasepak",
+      "nama": "bola sepak",
+      "adegan": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        13
+      ],
+      "di_judul": true
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}

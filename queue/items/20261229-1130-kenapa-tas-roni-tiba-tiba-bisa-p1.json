@@ -1,0 +1,1032 @@
+{
+  "id": "20261229-1130-kenapa-tas-roni-tiba-tiba-bisa-p1",
+  "series": "20261229-1130-kenapa-tas-roni-tiba-tiba-bisa",
+  "format": "animasi",
+  "judul": "Kenapa Tas Roni Tiba-Tiba Bisa Berjalan Sendiri ke Sekolah?",
+  "genre": "Komedi",
+  "moral": "Kejujuran dan keberanian mengakui kesalahan jauh lebih baik daripada menutupi masalah dengan kepanikan.",
+  "format_konten": "lucu",
+  "topik_no": 130,
+  "topik": "Animasi komedi fisik (slapstick ringan) tanpa dialog yang mengandalkan ekspresi karakter lucu",
+  "part": 1,
+  "parts": 1,
+  "hook": "Tas Roni mendadak melompat-lompat sendiri di tengah jalan desa!",
+  "konteks": "Cerita kocak saat Roni berusaha menyusul tasnya yang berjalan sendiri karena ada rahasia mengejutkan di dalamnya.",
+  "pertanyaan_komentar": "Pernahkah kamu mengalami kejadian paling memalukan di jalan raya? Jawab ya atau tidak!",
+  "judul_youtube": "Kenapa Tas Roni Tiba-Tiba Bisa Berjalan Sendiri ke Sekolah?",
+  "thumb_teks": [
+    "TAS JALAN",
+    "SENDIRI?!"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "komedi",
+    "sekolah",
+    "lucu",
+    "mbah dongeng",
+    "anak"
+  ],
+  "cast": {
+    "roni": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f2c594",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "hairColor": "#2c3e50",
+      "outfit": "seragam_smp"
+    },
+    "siti": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#e0ac69",
+      "shirt": "#e74c3c",
+      "pants": "#7f8c8d",
+      "hairColor": "#4a2810",
+      "outfit": "seragam_smp",
+      "skirt": true
+    },
+    "pak_guru": {
+      "age": "old",
+      "gender": "male",
+      "hat": "peci",
+      "skin": "#d2b48c",
+      "shirt": "#ffffff",
+      "pants": "#34495e",
+      "batik": true,
+      "glasses": true,
+      "hairColor": "#000000",
+      "outfit": "guru"
+    },
+    "__objects": {
+      "tas_sekolah": {
+        "nama": "Tas Sekolah",
+        "kata": [
+          "tas",
+          "ransel",
+          "tas sekolah"
+        ],
+        "skala": "kecil",
+        "gerak": "goyang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.6,
+              0.7,
+              0.3
+            ],
+            "c": "#8e44ad"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.3,
+              0.2
+            ],
+            "c": "#9b59b6",
+            "p": [
+              0,
+              0.2,
+              0.2
+            ]
+          }
+        ]
+      },
+      "sepeda_rusak": {
+        "nama": "Sepeda Ontel",
+        "kata": [
+          "sepeda",
+          "ontel"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "model": "sepeda",
+        "warna": "#d35400"
+      },
+      "potong_ikan": {
+        "nama": "potong ikan",
+        "kata": [
+          "sepotong ikan",
+          "ikan asin"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.25,
+              0.15
+            ],
+            "p": [
+              0,
+              0.125,
+              0
+            ],
+            "c": "#ff7043",
+            "glow": false
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.15,
+              0.25
+            ],
+            "p": [
+              -0.3,
+              0.125,
+              0
+            ],
+            "c": "#ff5722",
+            "glow": false,
+            "r": [
+              0,
+              0,
+              -90
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.1,
+              0.12,
+              0.05
+            ],
+            "p": [
+              0.1,
+              0.22,
+              0
+            ],
+            "c": "#ffccbc",
+            "glow": false,
+            "r": [
+              0,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0.15,
+              0.18,
+              0.08
+            ],
+            "c": "#212121",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.03,
+              0.14
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#ffffff",
+            "glow": false
+          },
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.03,
+              0.14
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#ffffff",
+            "glow": false
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.08,
+              0.05
+            ],
+            "p": [
+              -0.05,
+              0.03,
+              0
+            ],
+            "c": "#ff8a65",
+            "glow": false,
+            "r": [
+              0,
+              0,
+              -30
+            ]
+          }
+        ]
+      },
+      "anak_kucing": {
+        "nama": "anak kucing",
+        "kata": [
+          "kucing",
+          "makhluk misterius",
+          "anak kucing",
+          "kucing kecil",
+          "oren"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.15
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#FFA500"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.25,
+              0.3
+            ],
+            "p": [
+              0,
+              0.12,
+              -0.1
+            ],
+            "c": "#FFA500"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.1
+            ],
+            "p": [
+              -0.08,
+              0.28,
+              0
+            ],
+            "c": "#FF8C00",
+            "r": [
+              0,
+              0,
+              -15
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.06,
+              0.1
+            ],
+            "p": [
+              0.08,
+              0.28,
+              0
+            ],
+            "c": "#FF8C00",
+            "r": [
+              0,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "p": [
+              -0.05,
+              0.16,
+              0.13
+            ],
+            "c": "#00FF00",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.04
+            ],
+            "p": [
+              0.05,
+              0.16,
+              0.13
+            ],
+            "c": "#00FF00",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.02
+            ],
+            "p": [
+              0,
+              0.12,
+              0.15
+            ],
+            "c": "#FFC0CB"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.12
+            ],
+            "p": [
+              -0.08,
+              0.06,
+              0.08
+            ],
+            "c": "#FFA500"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.12
+            ],
+            "p": [
+              0.08,
+              0.06,
+              0.08
+            ],
+            "c": "#FFA500"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.12
+            ],
+            "p": [
+              -0.08,
+              0.06,
+              -0.2
+            ],
+            "c": "#FFA500"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.12
+            ],
+            "p": [
+              0.08,
+              0.06,
+              -0.2
+            ],
+            "c": "#FFA500"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.02,
+              0.3
+            ],
+            "p": [
+              0,
+              0.15,
+              -0.3
+            ],
+            "c": "#FFA500",
+            "r": [
+              45,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "__latar": {
+      "warung": {
+        "nama": "Warung Kampung",
+        "langit": "#87ceeb",
+        "tanah": "#8b4513",
+        "dalam_ruangan": false,
+        "jumlah": 1,
+        "benda": [
+          "sepeda_rusak"
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Semua ini berawal ketika Roni berteriak panik melihat tas sekolahnya kabur sendiri.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "surprised",
+            "action": "run",
+            "facing": 0,
+            "prop": "tas",
+            "to_x": 1,
+            "x": -1,
+            "prop2": "obj:tas_sekolah"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "roni"
+        }
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Tunggu, jangan cepat-cepat, Tas!",
+        "gaya": "kaget"
+      }
+    },
+    {
+      "narasi": "Roni berlari kencang melewati gang sempit sambil membawa sepeda ontel kesayangannya yang rantainya putus.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 0,
+            "prop": "sepeda",
+            "to_x": 2,
+            "x": -2,
+            "prop2": "obj:tas_sekolah"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "roni"
+        },
+        "objects": [
+          {
+            "id": "sepeda_rusak"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Aduh, rantainya malah putus lagi!",
+        "gaya": "lelah"
+      }
+    },
+    {
+      "narasi": "Siti yang sedang menyapu halaman warung mendadak tertawa melihat aksi kejar-kejaran yang sangat konyol.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": 30,
+            "prop": "tas",
+            "x": 1,
+            "prop2": "obj:tas_sekolah"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "siti"
+        }
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Roni, tasmu mau ikut pelajaran olahraga rupanya!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Roni menggeleng kuat-kuat sambil mengatur napasnya yang hampir habis karena berlari tanpa henti.",
+      "suasana": "lelah",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "nervous",
+            "action": "stretch",
+            "facing": 0,
+            "prop": "obj:tas_sekolah",
+            "x": -1,
+            "prop2": "obj:anak_kucing"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Bukan begitu, Siti, ada kucing di dalam sana!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Semua warga kampung langsung keluar rumah melihat tas bergerak yang dikira makhluk misterius.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "surprised",
+            "action": "point",
+            "facing": 0,
+            "prop": "tas",
+            "x": 0,
+            "prop2": "obj:anak_kucing"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "tas_sekolah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Hah, ada kucing di dalam tas sekolahmu?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Roni mengangguk cepat dan menceritakan bagaimana kucing tetangga menyelinap masuk saat dia sarapan pagi.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 0,
+            "prop": "buku",
+            "x": -1,
+            "prop2": "obj:anak_kucing"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Iya tadi malam dia tidur di atas buku matematika!",
+        "gaya": "cerita"
+      }
+    },
+    {
+      "narasi": "Tas itu bergetar lagi, membuat Roni semakin panik dan melompat menghindari tas kesayangannya.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 0,
+            "prop": "none",
+            "to_x": 0,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "roni"
+        },
+        "objects": [
+          {
+            "id": "tas_sekolah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Tuh kan, dia bergerak lagi kawan-kawan!",
+        "gaya": "teriak"
+      }
+    },
+    {
+      "narasi": "Siti mencoba mendekati tas ungu itu dengan hati-hati sambil membawa sepotong ikan sisa sarapan.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "siti",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 0,
+            "prop": "karung",
+            "to_x": 1,
+            "x": -1,
+            "carry_prop": true,
+            "prop2": "obj:potong_ikan"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "tas_sekolah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Tenang Roni, biarkan aku pancing dia keluar.",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Bau ikan asin langsung menyebar, membuat isi tas meronta-ronta semakin kuat dan lucu.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "karung",
+            "x": 1,
+            "carry_prop": true,
+            "prop2": "obj:potong_ikan"
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "tas_sekolah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "siti",
+        "text": "Wah benar dugaanku, dia sangat lapar!",
+        "gaya": "tertawa"
+      }
+    },
+    {
+      "narasi": "Tiba-tiba resleting tas terbuka perlahan dan muncullah seekor anak kucing belang tiga yang menggemaskan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "obj:anak_kucing",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "push_in",
+          "target": "roni"
+        },
+        "objects": [
+          {
+            "id": "tas_sekolah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Eh oren, kamu bikin aku jantungan saja!",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Pak Guru yang kebetulan lewat langsung tersenyum lebar melihat kejadian unik di pagi hari itu. \"Wah Roni, rupanya kamu mau bawa murid baru ke sekolah?\"",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_guru",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "buku",
+            "x": 2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Seluruh warga yang menonton langsung tertawa terbahak-bahak mendengar candaan Pak Guru yang santai.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "laugh",
+            "action": "dance",
+            "facing": 0,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "siti",
+            "expression": "laugh",
+            "action": "dance",
+            "facing": 0,
+            "prop": "tas",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Ampun Pak Guru, dia ikut masuk sendiri kok!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Roni akhirnya menggendong si kucing kecil dengan hati-hati sementara sepedanya dititipkan di warung Siti.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "tas",
+            "to_x": 2,
+            "x": -1,
+            "prop2": "obj:tas_sekolah"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "sepeda_rusak"
+          },
+          {
+            "id": "anak_kucing"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Ayo oren, kita titip kamu ke rumah nenek dulu ya.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Pelajaran penting hari ini: selalu periksa isi tas sebelum berangkat sekolah agar tidak panik di jalan. \"Makanya teliti sebelum berangkat supaya tenang di jalan.\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "kelas",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_guru",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "prop": "buku",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:tas_sekolah"
+        },
+        "objects": [
+          {
+            "id": "tas_sekolah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Kisah lucu pagi ini mengajarkan kita bahwa ketelitian kecil menyelamatkan hari kita dari kekacauan.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "roni",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": -1
+          },
+          {
+            "id": "siti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "tas",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      },
+      "dialog": {
+        "speaker": "roni",
+        "text": "Sampai jumpa di petualangan seru berikutnya teman-teman!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Besok Mbah Dongeng ceritakan kisah yang lebih kocak lagi, subscribe biar nggak ketinggalan ya! \"Sampai jumpa di cerita Mbah Dongeng berikutnya!\"",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_guru",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "perlu_perbaikan",
+  "created": "2026-12-29T11:30:38+07:00",
+  "published": {},
+  "updated": "2026-12-29T11:40:53+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:tas_sekolah",
+      "nama": "tas sekolah",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        14
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:sepeda_rusak",
+      "nama": "sepeda ontel",
+      "adegan": [
+        2,
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "buku",
+      "nama": "buku matematika",
+      "adegan": [
+        6
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:potong_ikan",
+      "nama": "potong ikan",
+      "adegan": [
+        8,
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:anak_kucing",
+      "nama": "anak kucing",
+      "adegan": [
+        4,
+        5,
+        6,
+        10,
+        13
+      ],
+      "di_judul": false
+    }
+  ],
+  "cek_naskah": [
+    "'tas' (inti cerita) hanya tampil di 6 dari 16 adegan"
+  ]
+}
