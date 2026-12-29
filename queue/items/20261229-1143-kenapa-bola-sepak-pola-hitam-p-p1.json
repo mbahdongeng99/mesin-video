@@ -624,10 +624,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-29T11:43:43+07:00",
   "published": {},
-  "updated": "2026-12-29T11:46:49+07:00",
+  "updated": "2026-12-29T12:04:34+07:00",
   "benda_wajib": [
     {
       "ref": "obj:televisi",
@@ -662,5 +662,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 102.4,
+  "thumb_t": 1.94,
+  "ready_at": "2026-12-29T12:04:34+07:00"
 }
