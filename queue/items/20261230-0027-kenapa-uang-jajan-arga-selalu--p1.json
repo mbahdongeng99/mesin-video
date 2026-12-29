@@ -768,10 +768,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-30T00:27:27+07:00",
   "published": {},
-  "updated": "2026-12-30T00:31:28+07:00",
+  "updated": "2026-12-30T00:40:48+07:00",
   "benda_wajib": [
     {
       "ref": "obj:dompet",
@@ -867,5 +867,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 131.6,
+  "thumb_t": 3.11,
+  "ready_at": "2026-12-30T00:40:48+07:00"
 }
