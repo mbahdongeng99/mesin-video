@@ -1,0 +1,733 @@
+{
+  "id": "20261230-2040-kenapa-halaman-sekolah-maya-pe-p1",
+  "series": "20261230-2040-kenapa-halaman-sekolah-maya-pe",
+  "format": "animasi",
+  "judul": "Kenapa Halaman Sekolah Maya Penuh Sampah Plastik?",
+  "genre": "Edukatif",
+  "moral": "Menjaga kebersihan lingkungan sekolah dan menanam pohon adalah tanggung jawab bersama demi masa depan yang asri.",
+  "format_konten": "inspiratif",
+  "topik_no": 122,
+  "topik": "Cerita tentang dampak positif menjaga lingkungan (membuang sampah pada tempatnya, menanam pohon)",
+  "part": 1,
+  "parts": 1,
+  "hook": "Halaman sekolah tiba-tiba tertutup lautan sampah plastik misterius!",
+  "konteks": "Maya dan Budi berusaha mencari tahu penyebab kekacauan ini sebelum jam pelajaran dimulai.",
+  "pertanyaan_komentar": "Siapa yang paling bertanggung jawab atas kebersihan sekolah?",
+  "judul_youtube": "Kenapa Halaman Sekolah Maya Penuh Sampah Plastik?",
+  "thumb_teks": [
+    "SEKOLAH PENUH",
+    "SAMPAH PLASTIK"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "sekolah",
+    "sampah",
+    "lingkungan",
+    "edukasi",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "maya": {
+      "age": "teen",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f5d0b1",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "glasses": true,
+      "hairColor": "#4a2511",
+      "outfit": "seragam_smp",
+      "skirt": true
+    },
+    "budi": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e2b38a",
+      "shirt": "#e74c3c",
+      "pants": "#34495e",
+      "hairColor": "#1b1b1b",
+      "outfit": "seragam_smp"
+    },
+    "pak_tono": {
+      "age": "old",
+      "gender": "male",
+      "hair": "bald_sides",
+      "hat": "topi",
+      "skin": "#c89d7c",
+      "shirt": "#27ae60",
+      "pants": "#7f8c8d",
+      "batik": true,
+      "beard": true,
+      "hairColor": "#aaaaaa",
+      "mustache": true,
+      "outfit": "petugas_kebersihan"
+    },
+    "__objects": {
+      "tempat_sampah": {
+        "nama": "Tempat Sampah",
+        "kata": [
+          "tempat sampah",
+          "tong sampah",
+          "sampah plastik"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.4,
+              0.4,
+              0.8
+            ],
+            "c": "#e74c3c",
+            "p": [
+              0,
+              0.4,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.45,
+              0.45,
+              0.1
+            ],
+            "c": "#2c3e50",
+            "p": [
+              0,
+              0.8,
+              0
+            ]
+          }
+        ]
+      },
+      "bibit_pohon": {
+        "nama": "Bibit Pohon",
+        "kata": [
+          "bibit pohon",
+          "pohon",
+          "tanaman"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.1,
+              0.1,
+              0.4
+            ],
+            "c": "#8e44ad",
+            "p": [
+              0,
+              0.2,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.3
+            ],
+            "c": "#2ecc71",
+            "p": [
+              0,
+              0.5,
+              0
+            ]
+          }
+        ]
+      },
+      "botol_minuman_plastik": {
+        "nama": "botol minuman plastik",
+        "kata": [
+          "botol minuman plastik",
+          "botolnya",
+          "botol",
+          "botol plastik"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.1,
+              0.1,
+              0.3
+            ],
+            "c": "#00FFFF",
+            "glow": false,
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "c": "#FFFFFF",
+            "glow": false,
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Maya menatap halaman sekolah dengan mata terbelalak karena tumpukan sampah berserakan di mana-mana.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Astaga, darimana semua sampah plastik sebanyak ini berasal?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Semua ini berawal dari pagi cerah saat gerbang sekolah baru saja dibuka untuk para siswa.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "neutral",
+            "action": "walk",
+            "to_x": 1,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Budi berjalan santai sambil membawa botol minuman plastik tanpa peduli dengan lingkungan sekitar.",
+      "suasana": "santai",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "to_x": 0,
+            "x": -1,
+            "prop": "obj:botol_minuman_plastik"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Ah, nanti saja buang botolnya kalau sudah dekat kantin.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Maya menegur Budi karena membuang botol plastik sembarangan di dekat taman sekolah.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "angry",
+            "action": "point",
+            "facing": -30,
+            "x": 1
+          },
+          {
+            "id": "budi",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "x": -1,
+            "prop": "obj:botol_minuman_plastik"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Budi, jangan buang sampah di situ! Masukkan ke dalam tempat sampah!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Budi mengabaikan peringatan Maya dan tetap meninggalkan botolnya begitu saja di atas rumput.",
+      "suasana": "kesal",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "neutral",
+            "action": "walk",
+            "facing": 0,
+            "to_x": 2,
+            "x": -1,
+            "prop": "obj:botol_minuman_plastik"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Ah, cuma satu botol ini, tidak akan membuat sekolah jadi kotor.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pak Tono sang petugas kebersihan datang membawa bibit pohon untuk ditanam di halaman sekolah.",
+      "suasana": "ramah",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_tono",
+            "expression": "happy",
+            "action": "carry",
+            "facing": 0,
+            "prop": "karung",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:bibit_pohon"
+        },
+        "objects": [
+          {
+            "id": "bibit_pohon"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Pak Tono menggelengkan kepala melihat kesadaran siswa yang masih sangat rendah tentang kebersihan. \"Kalau kalian terus buang sampah sembarangan, alam akan membalasnya suatu saat.\"",
+      "suasana": "prihatin",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_tono",
+            "expression": "sad",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Maya dan Budi terdiam mendengarkan nasihat bijak dari Pak Tono yang sudah lama bekerja di sekolah.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "neutral",
+            "action": "work",
+            "facing": -30,
+            "x": -1
+          },
+          {
+            "id": "budi",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Namun keesokan harinya, angin kencang bertiup membawa ribuan sampah plastik dari luar menumpuk di halaman.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "obj:tempat_sampah"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Budi berlari panik melihat halaman sekolah kini berubah menjadi lautan sampah yang sangat mengotorkan pandangan.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "crying",
+            "action": "run",
+            "facing": 0,
+            "to_x": 0,
+            "x": -2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Ya ampun, kenapa sampah dari mana-mana bisa berkumpul di sini?!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Maya menunjuk ke arah tumpukan sampah plastik yang menyumbat saluran air di sudut pagar sekolah.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "determined",
+            "action": "point",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Ini karena kita tidak disiplin menjaga kebersihan lingkungan dari hal kecil!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Pak Tono datang membawa kantong besar dan mengajak semua siswa untuk segera membersihkan halaman bersama. \"Ayo anak-anak, kita buang sampah pada tempatnya dan mulai menanam pohon!\"",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "pak_tono",
+            "expression": "happy",
+            "action": "work",
+            "facing": 0,
+            "prop": "karung",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "bibit_pohon"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Budi merasa sangat menyesal dan langsung ikut memungut botol plastik yang berserakan di tanah.",
+      "suasana": "menyesal",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "budi",
+            "expression": "sad",
+            "action": "pick_up",
+            "facing": 0,
+            "x": -1,
+            "prop": "obj:botol_minuman_plastik"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "budi",
+        "text": "Aku berjanji tidak akan pernah membuang sampah sembarangan lagi.",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Maya membantu Budi memasukkan sampah ke dalam tempat sampah besar dengan penuh semangat gotong royong.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "work",
+            "facing": -30,
+            "x": 1
+          },
+          {
+            "id": "budi",
+            "expression": "happy",
+            "action": "work",
+            "facing": 30,
+            "x": -1
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "tempat_sampah"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Mereka bersama-sama menanam bibit pohon di dekat taman sekolah agar lingkungan menjadi hijau kembali.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          },
+          {
+            "id": "pak_tono",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "bibit_pohon"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Part 2 besok, subscribe biar nggak ketinggalan!",
+      "suasana": "ceria",
+      "shot": {
+        "setting": "school",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-30T20:40:50+07:00",
+  "published": {},
+  "updated": "2026-12-30T20:53:50+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:botol_minuman_plastik",
+      "nama": "botol minuman plastik",
+      "adegan": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:tempat_sampah",
+      "nama": "tempat sampah",
+      "adegan": [
+        4,
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:bibit_pohon",
+      "nama": "bibit pohon",
+      "adegan": [
+        6,
+        12,
+        15
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "karung",
+      "nama": "kantong besar",
+      "adegan": [
+        12
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
