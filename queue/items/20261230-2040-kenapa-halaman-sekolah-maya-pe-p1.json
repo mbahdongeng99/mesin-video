@@ -678,10 +678,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-30T20:40:50+07:00",
   "published": {},
-  "updated": "2026-12-30T20:53:50+07:00",
+  "updated": "2026-12-30T21:02:57+07:00",
   "benda_wajib": [
     {
       "ref": "obj:botol_minuman_plastik",
@@ -729,5 +729,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 120.0,
+  "thumb_t": 4.41,
+  "ready_at": "2026-12-30T21:02:57+07:00"
 }
