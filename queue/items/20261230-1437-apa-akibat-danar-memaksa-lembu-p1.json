@@ -1,0 +1,988 @@
+{
+  "id": "20261230-1437-apa-akibat-danar-memaksa-lembu-p1",
+  "series": "20261230-1437-apa-akibat-danar-memaksa-lembu",
+  "format": "animasi",
+  "judul": "Apa Akibat Danar Memaksa Lembur Tanpa Henti?",
+  "genre": "Edukasi",
+  "moral": "Kesehatan mental sama pentingnya dengan kesehatan fisik, kelola cemas dengan teknik relaksasi dan jangan ragu berkonsultasi ke tenaga medis profesional.",
+  "format_konten": "edukasi",
+  "topik_no": 61,
+  "topik": "Cara mengatasi stres, cemas (anxiety), dan burnout",
+  "part": 1,
+  "parts": 1,
+  "hook": "Dada Danar mendadak sesak bukan karena penyakit parah!",
+  "konteks": "Danar mengalami serangan cemas akut di kantor akibat kelelahan dan beban kerja berlebihan.",
+  "pertanyaan_komentar": "Kalian kalau lagi cemas lebih suka atur napas atau jalan santai?",
+  "judul_youtube": "Apa Akibat Danar Memaksa Lembur Tanpa Henti?",
+  "thumb_teks": [
+    "DADA SESAK",
+    "DI KANTOR?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "kesehatan mental",
+    "cara atasi cemas",
+    "burnout kerja",
+    "tips relaksasi"
+  ],
+  "cast": {
+    "danar": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#e5b88f",
+      "shirt": "#2b5c8f",
+      "pants": "#222222",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "kantor"
+    },
+    "maya": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#f2cbab",
+      "shirt": "#ffffff",
+      "pants": "#4a5568",
+      "hairColor": "#2d2d2d",
+      "outfit": "dokter"
+    },
+    "__objects": {
+      "partthickglass": {
+        "nama": "part",
+        "kata": [
+          "botol"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.35,
+              0.35,
+              0.9
+            ],
+            "c": "#b3e5fc",
+            "p": [
+              0,
+              0.45,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.22,
+              0.2
+            ],
+            "c": "#81d4fa",
+            "p": [
+              0,
+              1.0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.06
+            ],
+            "c": "#ffeb3b",
+            "p": [
+              0.1,
+              0.3,
+              0.05
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.05
+            ],
+            "c": "#e91e63",
+            "p": [
+              -0.1,
+              0.6,
+              -0.08
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.07
+            ],
+            "c": "#76ff03",
+            "p": [
+              0.05,
+              0.75,
+              0.1
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.2,
+              0.1
+            ],
+            "c": "#5d4037",
+            "p": [
+              0,
+              1.15,
+              0
+            ]
+          }
+        ]
+      },
+      "layar_komputer": {
+        "nama": "layar komputer",
+        "kata": [
+          "layar komputer"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.5,
+              0.35,
+              0.05
+            ],
+            "p": [
+              0,
+              0.25,
+              0
+            ],
+            "c": "#333333"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.46,
+              0.31,
+              0.02
+            ],
+            "p": [
+              0,
+              0.25,
+              0.03
+            ],
+            "c": "#00BFFF",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.15
+            ],
+            "p": [
+              0,
+              0.07,
+              0
+            ],
+            "c": "#666666"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.02,
+              0.2
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#333333"
+          }
+        ]
+      },
+      "cangkir_kopi": {
+        "nama": "cangkir kopi",
+        "kata": [
+          "kopi",
+          "cangkir"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.1,
+              0.25
+            ],
+            "p": [
+              0,
+              0.12,
+              0
+            ],
+            "c": "#FF5733"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.1,
+              0.08,
+              0.22
+            ],
+            "p": [
+              0,
+              0.13,
+              0
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.08,
+              0.02
+            ],
+            "p": [
+              0.12,
+              0.12,
+              0
+            ],
+            "c": "#FF5733",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.15,
+              0.02
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#FFC300"
+          }
+        ]
+      },
+      "botol_kaca": {
+        "nama": "botol kaca",
+        "kata": [
+          "botol kaca",
+          "botol"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.1,
+              0.1,
+              0.35
+            ],
+            "p": [
+              0,
+              0.18,
+              0
+            ],
+            "c": "#85C1E9",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.04,
+              0.04,
+              0.1
+            ],
+            "p": [
+              0,
+              0.4,
+              0
+            ],
+            "c": "#85C1E9",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.04
+            ],
+            "p": [
+              0,
+              0.46,
+              0
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.07,
+              0.015
+            ],
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "c": "#FF5733"
+          }
+        ]
+      },
+      "naskah_presentasi": {
+        "nama": "naskah presentasi",
+        "kata": [
+          "naskah presentasi"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.02,
+              0.45
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.36,
+              0.022,
+              0.46
+            ],
+            "p": [
+              0,
+              0.03,
+              0
+            ],
+            "c": "#E74C3C"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.005,
+              0.05
+            ],
+            "p": [
+              0,
+              0.042,
+              0.15
+            ],
+            "c": "#3498DB"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.005,
+              0.02
+            ],
+            "p": [
+              0,
+              0.042,
+              0.07
+            ],
+            "c": "#5D6D7E"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.005,
+              0.02
+            ],
+            "p": [
+              0,
+              0.042,
+              0.02
+            ],
+            "c": "#5D6D7E"
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Danar gemetar hebat di meja kerjanya saat layar komputer berkedip menampilkan tenggat waktu presentasi penting sore ini.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "worried",
+            "action": "work",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:layar_komputer"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "danar"
+        },
+        "objects": [
+          {
+            "id": "partthickglass"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "danar",
+        "text": "Aduh, dadaku sesak sekali!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Jika proyek besar ini gagal, karier impian Danar selama tiga tahun di kantor kota akan langsung lenyap seketika.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 15,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Berpikir kopi pekat bisa mengusir lelah, Danar bergegas ke warung sebelah untuk menenggak cangkir ketiganya hari ini.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "nervous",
+            "action": "walk",
+            "facing": 45,
+            "x": -1.5,
+            "to_x": 2.5,
+            "prop": "obj:cangkir_kopi"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      },
+      "dialog": {
+        "speaker": "danar",
+        "text": "Aku harus melek dan fokus!",
+        "gaya": "tergesa-gesa"
+      }
+    },
+    {
+      "narasi": "Bukannya tenang, kafein berlebih justru membuat jantungnya berdegup liar seperti genderang perang yang tak terkendali.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "danar"
+        }
+      }
+    },
+    {
+      "narasi": "Kembali ke meja, Danar mencoba menahan napas sambil mengetik secepat kilat demi mengejar waktu yang menipis.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "nervous",
+            "action": "work",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:layar_komputer"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Usaha keduanya gagal total saat pandangannya mendadak berkunang-kunang karena otak kekurangan pasokan oksigen bersih.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 10,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "danar",
+        "text": "Kenapa kepalaku makin berputar begini?",
+        "gaya": "lemas"
+      }
+    },
+    {
+      "narasi": "Dokter Maya yang bertugas di klinik kantor segera menghampiri Danar yang tampak pucat pasi memegangi dada.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "walk",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Tarik napas perlahan, Danar.",
+        "gaya": "lembut"
+      }
+    },
+    {
+      "narasi": "Maya mengajak Danar ke ruang periksa yang tenang, lalu menunjukkan sebuah botol kaca penuh air keruh berkilau.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.6,
+            "prop": "obj:partthickglass"
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.6,
+            "prop": "obj:botol_kaca"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "danar",
+          "prop": "obj:partthickglass"
+        }
+      }
+    },
+    {
+      "narasi": "Saat botol dikocok kencang, butiran warna melayang kacau, persis seperti pikiran seseorang yang sedang dilanda kecemasan parah.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.6,
+            "prop": "obj:partthickglass"
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "point",
+            "facing": -30,
+            "x": 0.6,
+            "prop": "obj:botol_kaca"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Pikiranmu saat panik mirip ini.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Dokter Maya meletakkan botol itu diam di meja hingga serbuk warna perlahan mengendap jernih ke dasar kaca.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "calm",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.6,
+            "prop": "obj:partthickglass"
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.6,
+            "prop": "obj:botol_kaca"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Saat tubuh diam, pikiran tenang.",
+        "gaya": "bijak"
+      }
+    },
+    {
+      "narasi": "Danar diajari metode pernapasan kotak sederhana, menarik napas empat detik, menahannya, lalu menghembuskannya pelan-pelan melalui mulut.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "calm",
+            "action": "stretch",
+            "facing": 0,
+            "x": -0.5,
+            "prop": "kotak"
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -20,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "danar",
+        "text": "Rasanya dadaku mulai terasa lapang.",
+        "gaya": "lega"
+      }
+    },
+    {
+      "narasi": "Maya juga melatih teknik menyentuh lima benda nyata di sekitar ruangan untuk mengembalikan fokus pikiran ke masa kini.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "happy",
+            "action": "point",
+            "facing": 20,
+            "x": -0.5
+          },
+          {
+            "id": "maya",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -20,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Tubuh manusia bukanlah mesin tanpa batas, kelelahan kronis atau burnout menandakan kita wajib beristirahat sejenak demi memulihkan energi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "maya",
+            "expression": "calm",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "maya",
+        "text": "Minta bantuan ahli jika perlu.",
+        "gaya": "meyakinkan"
+      }
+    },
+    {
+      "narasi": "Dengan pikiran yang kembali jernih dan tenang, Danar berhasil merapikan naskah presentasinya tanpa rasa panik lagi.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "determined",
+            "action": "work",
+            "facing": 0,
+            "x": 0,
+            "prop": "obj:naskah_presentasi"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Di ruang rapat besar, Danar menyampaikan ide gemilangnya dengan senyuman penuh percaya diri di hadapan para manajer.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "danar",
+        "text": "Terima kasih atas dukungannya semua.",
+        "gaya": "bangga"
+      }
+    },
+    {
+      "narasi": "Mengelola cemas dengan teknik pernapasan dan mencari bantuan medis terbukti menyelamatkan tubuh serta masa depan kita.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Kamu lebih suka latihan napas atau jalan santai saat cemas, pilih napas atau jalan? Jangan lupa subscribe Mbah Dongeng ya!",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "danar",
+            "expression": "laugh",
+            "action": "wave",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-30T14:37:23+07:00",
+  "published": {},
+  "updated": "2026-12-30T14:47:25+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:layar_komputer",
+      "nama": "layar komputer",
+      "adegan": [
+        1,
+        5
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:cangkir_kopi",
+      "nama": "cangkir kopi",
+      "adegan": [
+        3
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:botol_kaca",
+      "nama": "botol kaca",
+      "adegan": [
+        8,
+        9,
+        10
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:naskah_presentasi",
+      "nama": "naskah presentasi",
+      "adegan": [
+        14
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
