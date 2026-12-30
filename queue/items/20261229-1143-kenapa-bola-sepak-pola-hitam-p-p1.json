@@ -624,10 +624,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-29T11:43:43+07:00",
-  "published": {},
-  "updated": "2026-12-29T12:04:34+07:00",
+  "published": {
+    "youtube": {
+      "id": "Z13uV4lDTYU",
+      "url": "https://youtube.com/shorts/Z13uV4lDTYU",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1539135888070706",
+      "url": "https://www.facebook.com/1411853605354264/videos/1539135888070706",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A_BS47DEEvggN5l5yHwZ9C9\"}}"
+    }
+  },
+  "updated": "2026-12-30T19:16:25+07:00",
   "benda_wajib": [
     {
       "ref": "obj:televisi",
@@ -665,5 +680,6 @@
   ],
   "duration": 102.4,
   "thumb_t": 1.94,
-  "ready_at": "2026-12-29T12:04:34+07:00"
+  "ready_at": "2026-12-29T12:04:34+07:00",
+  "published_day": "2026-12-30"
 }
