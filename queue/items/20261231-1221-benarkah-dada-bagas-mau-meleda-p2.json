@@ -51,6 +51,791 @@
       "hairColor": "#111827",
       "outfit": "dokter",
       "tambahan": []
+    },
+    "__objects": {
+      "model_peraga_organ_paru_": {
+        "nama": "model peraga organ paru dan jantung",
+        "kata": [
+          "model paru-paru",
+          "jantung peraga",
+          "lampu peraga",
+          "pipa penghubung"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.12,
+              0.12,
+              0.02
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#2C3E50"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.008,
+              0.008,
+              0.38
+            ],
+            "p": [
+              0,
+              0.2,
+              0
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.1
+            ],
+            "p": [
+              0,
+              0.36,
+              0.02
+            ],
+            "c": "#74B9FF"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.055,
+              0.16
+            ],
+            "p": [
+              -0.075,
+              0.26,
+              0.02
+            ],
+            "c": "#FF7675",
+            "r": [
+              0,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.055,
+              0.16
+            ],
+            "p": [
+              0.075,
+              0.26,
+              0.02
+            ],
+            "c": "#FF7675",
+            "r": [
+              0,
+              0,
+              -15
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.045
+            ],
+            "p": [
+              0.01,
+              0.25,
+              0.05
+            ],
+            "c": "#D63031"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.05
+            ],
+            "p": [
+              0.015,
+              0.29,
+              0.045
+            ],
+            "c": "#0984E3",
+            "r": [
+              0,
+              0,
+              20
+            ]
+          }
+        ]
+      },
+      "model_peraga_lambung": {
+        "nama": "model peraga lambung",
+        "kata": [
+          "model lambung"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.1,
+              0.1,
+              0.02
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#34495E"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.008,
+              0.008,
+              0.28
+            ],
+            "p": [
+              0,
+              0.15,
+              0
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.018,
+              0.018,
+              0.08
+            ],
+            "p": [
+              -0.03,
+              0.34,
+              0.02
+            ],
+            "c": "#FAB1A0",
+            "r": [
+              0,
+              0,
+              10
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.06
+            ],
+            "p": [
+              -0.05,
+              0.28,
+              0.02
+            ],
+            "c": "#FF7675"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.065,
+              0.1
+            ],
+            "p": [
+              -0.02,
+              0.21,
+              0.02
+            ],
+            "c": "#E17055",
+            "r": [
+              0,
+              0,
+              -25
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.045,
+              0.08
+            ],
+            "p": [
+              0.05,
+              0.17,
+              0.02
+            ],
+            "c": "#FF7675",
+            "r": [
+              0,
+              0,
+              -75
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.018,
+              0.018,
+              0.07
+            ],
+            "p": [
+              0.1,
+              0.22,
+              0.02
+            ],
+            "c": "#FFEAA7",
+            "r": [
+              0,
+              0,
+              -20
+            ]
+          }
+        ]
+      },
+      "pisang_matang": {
+        "nama": "pisang matang",
+        "kata": [
+          "pisang matang",
+          "pisang"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.015,
+              0.05
+            ],
+            "p": [
+              -0.14,
+              0.18,
+              0
+            ],
+            "c": "#4B6516",
+            "r": [
+              0,
+              0,
+              50
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.026,
+              0.07
+            ],
+            "p": [
+              -0.1,
+              0.14,
+              0
+            ],
+            "c": "#A2D821",
+            "r": [
+              0,
+              0,
+              40
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.035,
+              0.1
+            ],
+            "p": [
+              -0.04,
+              0.08,
+              0
+            ],
+            "c": "#FFDD00",
+            "r": [
+              0,
+              0,
+              18
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.037,
+              0.1
+            ],
+            "p": [
+              0.03,
+              0.06,
+              0
+            ],
+            "c": "#FFE600",
+            "r": [
+              0,
+              0,
+              -8
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.034,
+              0.09
+            ],
+            "p": [
+              0.1,
+              0.09,
+              0
+            ],
+            "c": "#FFDD00",
+            "r": [
+              0,
+              0,
+              -32
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.028,
+              0.05
+            ],
+            "p": [
+              0.15,
+              0.14,
+              0
+            ],
+            "c": "#E0AE00",
+            "r": [
+              0,
+              0,
+              -55
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.01
+            ],
+            "p": [
+              0.175,
+              0.17,
+              0
+            ],
+            "c": "#4E342E"
+          }
+        ]
+      },
+      "segelas_air_hangat": {
+        "nama": "segelas air hangat",
+        "kata": [
+          "segelas air hangat"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.07,
+              0.065,
+              0.02
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#E0F7FA"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.09,
+              0.07,
+              0.22
+            ],
+            "p": [
+              0,
+              0.12,
+              0
+            ],
+            "c": "#B2EBF2"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.088,
+              0.006
+            ],
+            "p": [
+              0,
+              0.23,
+              0
+            ],
+            "c": "#FFFFFF"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.082,
+              0.068,
+              0.18
+            ],
+            "p": [
+              0,
+              0.105,
+              0
+            ],
+            "c": "#4FC3F7"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.083,
+              0.083,
+              0.005
+            ],
+            "p": [
+              0,
+              0.195,
+              0
+            ],
+            "c": "#B3E5FC",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.02
+            ],
+            "p": [
+              -0.02,
+              0.27,
+              0
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.025
+            ],
+            "p": [
+              0.025,
+              0.33,
+              0
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.018
+            ],
+            "p": [
+              -0.015,
+              0.39,
+              0
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          }
+        ]
+      },
+      "peluit_lomba": {
+        "nama": "peluit lomba",
+        "kata": [
+          "peluit lomba",
+          "peluit"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.055
+            ],
+            "p": [
+              0,
+              0.07,
+              0
+            ],
+            "c": "#E74C3C",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.048
+            ],
+            "p": [
+              0,
+              0.07,
+              0.025
+            ],
+            "c": "#C0392B"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.048
+            ],
+            "p": [
+              0,
+              0.07,
+              -0.025
+            ],
+            "c": "#C0392B"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.11,
+              0.038,
+              0.045
+            ],
+            "p": [
+              0.07,
+              0.085,
+              0
+            ],
+            "c": "#E74C3C",
+            "r": [
+              0,
+              0,
+              6
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.022,
+              0.015,
+              0.035
+            ],
+            "p": [
+              0.035,
+              0.098,
+              0
+            ],
+            "c": "#212121"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.02,
+              0.005
+            ],
+            "p": [
+              -0.065,
+              0.07,
+              0
+            ],
+            "c": "#BDC3C7",
+            "r": [
+              0,
+              90,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.16,
+              0.008
+            ],
+            "p": [
+              -0.17,
+              0.12,
+              0
+            ],
+            "c": "#F1C40F",
+            "r": [
+              40,
+              20,
+              15
+            ]
+          }
+        ]
+      },
+      "pita_garis_finis": {
+        "nama": "pita garis finis",
+        "kata": [
+          "pita garis finis"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.16,
+              0.16,
+              0.04
+            ],
+            "p": [
+              -1.2,
+              0.02,
+              0
+            ],
+            "c": "#34495E"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.035,
+              0.035,
+              1.4
+            ],
+            "p": [
+              -1.2,
+              0.72,
+              0
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.055
+            ],
+            "p": [
+              -1.2,
+              1.43,
+              0
+            ],
+            "c": "#E74C3C"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.16,
+              0.16,
+              0.04
+            ],
+            "p": [
+              1.2,
+              0.02,
+              0
+            ],
+            "c": "#34495E"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.035,
+              0.035,
+              1.4
+            ],
+            "p": [
+              1.2,
+              0.72,
+              0
+            ],
+            "c": "#BDC3C7"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.055
+            ],
+            "p": [
+              1.2,
+              1.43,
+              0
+            ],
+            "c": "#E74C3C"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.82,
+              0.12,
+              0.006
+            ],
+            "p": [
+              -0.75,
+              1.05,
+              -0.04
+            ],
+            "c": "#FF1744",
+            "r": [
+              0,
+              6,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.82,
+              0.12,
+              0.006
+            ],
+            "p": [
+              0,
+              1.02,
+              0.01
+            ],
+            "c": "#FF1744"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.82,
+              0.12,
+              0.006
+            ],
+            "p": [
+              0.75,
+              1.05,
+              -0.04
+            ],
+            "c": "#FF1744",
+            "r": [
+              0,
+              -6,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.55,
+              0.08,
+              0.008
+            ],
+            "p": [
+              0,
+              1.02,
+              0.015
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          }
+        ]
+      }
     }
   },
   "beats": [
@@ -102,7 +887,8 @@
             "expression": "happy",
             "action": "point",
             "facing": -30,
-            "x": 1.2
+            "x": 1.2,
+            "prop": "obj:model_peraga_organ_paru_"
           },
           {
             "id": "bagas",
@@ -270,7 +1056,8 @@
             "expression": "happy",
             "action": "pick_up",
             "facing": -30,
-            "x": 0.8
+            "x": 0.8,
+            "prop": "obj:model_peraga_lambung"
           },
           {
             "id": "bagas",
@@ -281,8 +1068,10 @@
           }
         ],
         "camera": {
-          "shot": "medium",
-          "move": "static"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "drsinta",
+          "prop": "obj:model_peraga_lambung"
         }
       }
     },
@@ -334,7 +1123,8 @@
             "expression": "determined",
             "action": "point",
             "facing": -30,
-            "x": 0.8
+            "x": 0.8,
+            "prop": "obj:model_peraga_lambung"
           },
           {
             "id": "bagas",
@@ -405,13 +1195,16 @@
             "expression": "happy",
             "action": "walk",
             "facing": 30,
-            "x": -0.8
+            "x": -0.8,
+            "prop": "obj:pisang_matang",
+            "prop2": "obj:segelas_air_hangat"
           }
         ],
         "camera": {
-          "shot": "wide",
-          "move": "follow",
-          "target": "bagas"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bagas",
+          "prop": "obj:pisang_matang"
         }
       }
     },
@@ -463,7 +1256,8 @@
             "expression": "laugh",
             "action": "run",
             "facing": 30,
-            "x": 0
+            "x": 0,
+            "prop": "obj:peluit_lomba"
           }
         ],
         "camera": {
@@ -493,7 +1287,12 @@
           "shot": "wide",
           "move": "static",
           "target": "bagas"
-        }
+        },
+        "objects": [
+          {
+            "id": "pita_garis_finis"
+          }
+        ]
       },
       "dialog": {
         "speaker": "bagas",
@@ -598,5 +1397,64 @@
   "state": "scripted",
   "created": "2026-12-31T12:21:14+07:00",
   "published": {},
-  "updated": "2026-12-31T12:21:14+07:00"
+  "updated": "2026-12-31T20:22:24+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:model_peraga_organ_paru_",
+      "nama": "model peraga organ paru dan jantung",
+      "adegan": [
+        2
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:model_peraga_lambung",
+      "nama": "model peraga lambung",
+      "adegan": [
+        7,
+        9
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:pisang_matang",
+      "nama": "pisang matang",
+      "adegan": [
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:segelas_air_hangat",
+      "nama": "segelas air hangat",
+      "adegan": [
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:peluit_lomba",
+      "nama": "peluit lomba",
+      "adegan": [
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:pita_garis_finis",
+      "nama": "pita garis finis",
+      "adegan": [
+        14
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Leda",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
 }
