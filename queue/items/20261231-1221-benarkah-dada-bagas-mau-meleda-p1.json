@@ -1,0 +1,1559 @@
+{
+  "id": "20261231-1221-benarkah-dada-bagas-mau-meleda-p1",
+  "series": "20261231-1221-benarkah-dada-bagas-mau-meleda",
+  "format": "animasi",
+  "judul": "Benarkah Dada Bagas Mau Meledak Saat Lari Maraton?",
+  "genre": "edukasi",
+  "moral": "Tubuh manusia bekerja seperti mesin canggih tempat jantung, paru-paru, dan lambung saling bekerja sama menjaga energi kita.",
+  "format_konten": "edukasi",
+  "topik_no": 1,
+  "topik": "Cara kerja organ tubuh manusia",
+  "part": 1,
+  "parts": 2,
+  "hook": "Benarkah dada kita bisa meledak saat berlari sangat kencang?",
+  "konteks": "Bagas panik mengira jantungnya bermasalah saat latihan maraton di pelabuhan.",
+  "pertanyaan_komentar": "Kira-kira organ mana yang paling cepat bekerja saat kita panik?",
+  "judul_youtube": "Benarkah Dada Bagas Mau Meledak Saat Lari Maraton? P1",
+  "thumb_teks": [
+    "DADA MAU",
+    "MELEDAK KARENA",
+    "LARI KENCANG?"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "organ tubuh",
+    "sains anak",
+    "kesehatan",
+    "jantung",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bagas": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#e2b38a",
+      "shirt": "#2563eb",
+      "pants": "#1e293b",
+      "build": "kurus",
+      "hairColor": "#1f2937",
+      "outfit": "atlet",
+      "tambahan": []
+    },
+    "drsinta": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#f5d0b5",
+      "shirt": "#ffffff",
+      "pants": "#475569",
+      "glasses": true,
+      "hairColor": "#111827",
+      "outfit": "dokter",
+      "tambahan": []
+    },
+    "__objects": {
+      "sepeda_motor": {
+        "nama": "sepeda motor",
+        "kata": [
+          "motorku"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.32,
+              0.32,
+              0.14
+            ],
+            "p": [
+              0,
+              0.32,
+              0.7
+            ],
+            "c": "#222222",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              0.15
+            ],
+            "p": [
+              0,
+              0.32,
+              0.7
+            ],
+            "c": "#E0E0E0",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.32,
+              0.32,
+              0.14
+            ],
+            "p": [
+              0,
+              0.32,
+              -0.7
+            ],
+            "c": "#222222",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              0.15
+            ],
+            "p": [
+              0,
+              0.32,
+              -0.7
+            ],
+            "c": "#E0E0E0",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.36,
+              0.55
+            ],
+            "p": [
+              0,
+              0.46,
+              -0.05
+            ],
+            "c": "#333333"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.18,
+              0.55
+            ],
+            "p": [
+              0,
+              0.74,
+              0.12
+            ],
+            "c": "#FF2A42",
+            "r": [
+              75,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.08,
+              0.46
+            ],
+            "p": [
+              0,
+              0.72,
+              -0.4
+            ],
+            "c": "#1A1A1A",
+            "r": [
+              -10,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.72
+            ],
+            "p": [
+              0,
+              0.96,
+              0.48
+            ],
+            "c": "#CCCCCC",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "p": [
+              0,
+              0.82,
+              0.72
+            ],
+            "c": "#FFF566",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.65
+            ],
+            "p": [
+              0.18,
+              0.28,
+              -0.4
+            ],
+            "c": "#C0C0C0",
+            "glow": true,
+            "r": [
+              85,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.18,
+              0.08,
+              0.38
+            ],
+            "p": [
+              0,
+              0.52,
+              0.68
+            ],
+            "c": "#FF2A42",
+            "r": [
+              25,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "model_jantung_manusia": {
+        "nama": "model jantung manusia",
+        "kata": [
+          "model jantung manusia",
+          "benda merah berdenyut",
+          "jantung",
+          "organ itu",
+          "pompa"
+        ],
+        "skala": "sedang",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.3,
+              0.3,
+              0.05
+            ],
+            "p": [
+              0,
+              0.025,
+              0
+            ],
+            "c": "#2B2D42"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.03,
+              0.03,
+              0.45
+            ],
+            "p": [
+              0,
+              0.25,
+              0
+            ],
+            "c": "#8D99AE"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.32,
+              0.42
+            ],
+            "p": [
+              -0.04,
+              0.38,
+              0
+            ],
+            "c": "#E63946",
+            "r": [
+              180,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.35
+            ],
+            "p": [
+              -0.03,
+              0.65,
+              0
+            ],
+            "c": "#E63946"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.22
+            ],
+            "p": [
+              0.2,
+              0.75,
+              0.05
+            ],
+            "c": "#3A86FF"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.07,
+              0.07,
+              0.32
+            ],
+            "p": [
+              0.22,
+              0.95,
+              0.02
+            ],
+            "c": "#1D3557"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.16,
+              0.07
+            ],
+            "p": [
+              -0.02,
+              0.92,
+              0
+            ],
+            "c": "#D90429",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              45
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.06,
+              0.06,
+              0.32
+            ],
+            "p": [
+              0.06,
+              0.8,
+              0.16
+            ],
+            "c": "#4361EE",
+            "r": [
+              0,
+              45,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.38
+            ],
+            "p": [
+              0,
+              0.55,
+              0.28
+            ],
+            "c": "#FFD166",
+            "glow": true,
+            "r": [
+              35,
+              20,
+              -25
+            ]
+          }
+        ]
+      },
+      "spons_karet_basah": {
+        "nama": "spons karet basah",
+        "kata": [
+          "spons karet basah",
+          "spons"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.2,
+              0.2,
+              0.008
+            ],
+            "p": [
+              0,
+              0.004,
+              0
+            ],
+            "c": "#48CAE4",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.09,
+              0.15
+            ],
+            "p": [
+              0,
+              0.055,
+              0
+            ],
+            "c": "#FFD166"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.25,
+              0.03,
+              0.15
+            ],
+            "p": [
+              0,
+              0.115,
+              0
+            ],
+            "c": "#06D6A0"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.022
+            ],
+            "p": [
+              -0.06,
+              0.06,
+              0.076
+            ],
+            "c": "#E0A526"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.018
+            ],
+            "p": [
+              0.05,
+              0.07,
+              -0.076
+            ],
+            "c": "#E0A526"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0.06,
+              0.155,
+              0.02
+            ],
+            "c": "#E0FBFC",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.022
+            ],
+            "p": [
+              0.09,
+              0.145,
+              -0.03
+            ],
+            "c": "#E0FBFC",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.016
+            ],
+            "p": [
+              -0.07,
+              0.142,
+              0.04
+            ],
+            "c": "#E0FBFC",
+            "glow": true
+          }
+        ]
+      },
+      "sekat_ruangan": {
+        "nama": "sekat ruangan",
+        "kata": [
+          "sekat ruangan"
+        ],
+        "skala": "sedang",
+        "gerak": "maju",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.42,
+              1.35,
+              0.04
+            ],
+            "p": [
+              -0.4,
+              0.71,
+              0.08
+            ],
+            "c": "#8D5B4C",
+            "r": [
+              0,
+              22,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.34,
+              1.15,
+              0.02
+            ],
+            "p": [
+              -0.4,
+              0.71,
+              0.08
+            ],
+            "c": "#FFE3A8",
+            "r": [
+              0,
+              22,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.42,
+              1.35,
+              0.04
+            ],
+            "p": [
+              0,
+              0.71,
+              0
+            ],
+            "c": "#8D5B4C",
+            "r": [
+              0,
+              -8,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.34,
+              1.15,
+              0.02
+            ],
+            "p": [
+              0,
+              0.71,
+              0
+            ],
+            "c": "#FFE3A8",
+            "r": [
+              0,
+              -8,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.42,
+              1.35,
+              0.04
+            ],
+            "p": [
+              0.4,
+              0.71,
+              0.08
+            ],
+            "c": "#8D5B4C",
+            "r": [
+              0,
+              -22,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.34,
+              1.15,
+              0.02
+            ],
+            "p": [
+              0.4,
+              0.71,
+              0.08
+            ],
+            "c": "#FFE3A8",
+            "r": [
+              0,
+              -22,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.08
+            ],
+            "p": [
+              -0.2,
+              0.95,
+              0.04
+            ],
+            "c": "#FFD700",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.08
+            ],
+            "p": [
+              -0.2,
+              0.45,
+              0.04
+            ],
+            "c": "#FFD700",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.08
+            ],
+            "p": [
+              0.2,
+              0.95,
+              0.04
+            ],
+            "c": "#FFD700",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.08
+            ],
+            "p": [
+              0.2,
+              0.45,
+              0.04
+            ],
+            "c": "#FFD700",
+            "glow": true
+          }
+        ]
+      },
+      "model_paru_paru_raksasa": {
+        "nama": "model paru-paru raksasa",
+        "kata": [
+          "model organ kedua",
+          "model paru-paru raksasa",
+          "paru-paru"
+        ],
+        "skala": "sedang",
+        "gerak": "denyut",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.35,
+              0.35,
+              0.05
+            ],
+            "p": [
+              0,
+              0.025,
+              0
+            ],
+            "c": "#2B2D42"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.035,
+              0.035,
+              0.65
+            ],
+            "p": [
+              0,
+              0.375,
+              0
+            ],
+            "c": "#8D99AE"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.44,
+              0.18
+            ],
+            "p": [
+              0,
+              0.54,
+              0
+            ],
+            "c": "#F9C74F",
+            "r": [
+              180,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.2,
+              0.52
+            ],
+            "p": [
+              0.25,
+              0.8,
+              0
+            ],
+            "c": "#FF6B8B",
+            "r": [
+              0,
+              0,
+              -14
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.18,
+              0.48
+            ],
+            "p": [
+              -0.24,
+              0.8,
+              0
+            ],
+            "c": "#FF6B8B",
+            "r": [
+              0,
+              0,
+              14
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.065,
+              0.065,
+              0.38
+            ],
+            "p": [
+              0,
+              1.15,
+              0
+            ],
+            "c": "#F4F1DE"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.075,
+              0.014
+            ],
+            "p": [
+              0,
+              1.2,
+              0
+            ],
+            "c": "#E07A5F"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.075,
+              0.014
+            ],
+            "p": [
+              0,
+              1.1,
+              0
+            ],
+            "c": "#E07A5F"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.045,
+              0.035,
+              0.22
+            ],
+            "p": [
+              0.1,
+              0.94,
+              0
+            ],
+            "c": "#F4F1DE",
+            "r": [
+              0,
+              0,
+              -38
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.045,
+              0.035,
+              0.22
+            ],
+            "p": [
+              -0.1,
+              0.94,
+              0
+            ],
+            "c": "#F4F1DE",
+            "r": [
+              0,
+              0,
+              38
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.055
+            ],
+            "p": [
+              0.26,
+              0.86,
+              0.14
+            ],
+            "c": "#FFE3E8",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.05
+            ],
+            "p": [
+              -0.24,
+              0.84,
+              0.14
+            ],
+            "c": "#FFE3E8",
+            "glow": true
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Dada Bagas berdegup luar biasa kencang!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "worried",
+            "action": "squat",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Aduh, dadaku seperti mau copot dan meledak sekarang!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Remaja kurus itu langsung terduduk lemas di dermaga kayu pelabuhan setelah sprint ratusan meter tanpa henti.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly",
+          "target": "bagas"
+        }
+      }
+    },
+    {
+      "narasi": "Taruhan maraton antar pemuda sore ini bakal hancur lebur kalau tubuhnya mendadak tumbang sebelum garis finis.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bagas"
+        },
+        "objects": [
+          {
+            "id": "sepeda_motor"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Tolong, motorku bisa melayang kalau aku kalah taruhan lari!",
+        "gaya": "mengeluh"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta yang sedang memeriksa posko kesehatan dermaga bergegas menghampiri pemuda yang tampak kehabisan seluruh napasnya.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "determined",
+            "action": "walk",
+            "facing": -30,
+            "x": 2.5,
+            "to_x": 6.5
+          },
+          {
+            "id": "bagas",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "drsinta"
+        }
+      }
+    },
+    {
+      "narasi": "Sambil tersenyum tenang, sang dokter meraba pergelangan tangan Bagas untuk menghitung kecepatan denyut nadinya yang memuncak.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "squat",
+            "facing": -30,
+            "x": 0.5
+          },
+          {
+            "id": "bagas",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "drsinta"
+        }
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Tenang anak muda, dadamu tidak rusak, ayo ikut ke klinik!",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Mereka berdua berjalan perlahan melintasi warung kelontong pelabuhan menuju posko medis darurat di sudut gang ramai.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "worried",
+            "action": "walk",
+            "facing": 30,
+            "x": -1.5,
+            "to_x": 2.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 30,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "bagas"
+        }
+      }
+    },
+    {
+      "narasi": "Di dalam ruangan klinik kesehatan, sebuah model jantung manusia berukuran besar langsung menarik perhatian mata Bagas.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "model_jantung_manusia"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Benda merah berdenyut itu beneran mirip jantung asli manusia ya?",
+        "gaya": "heran"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta menunjuk bagian bilik organ itu yang tampak berdenyut membuka dan menutup secara bergantian berirama.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "point",
+            "facing": -30,
+            "x": 1.2
+          },
+          {
+            "id": "bagas",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "model_jantung_manusia"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Jantung adalah pompa tangguh berotot tebal seukuran genggaman tanganmu sendiri.",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Bagas menatap takjub sambil mencoba mengepalkan tangan kanannya sendiri tepat di depan dada bidang yang basah.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Sekecil ini tapi sanggup memompa darah ke seluruh ujung kaki?",
+        "gaya": "bingung"
+      }
+    },
+    {
+      "narasi": "Percobaan pertama dimulai saat dokter meminta Bagas memeras spons karet basah secepat mungkin selama satu menit.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "determined",
+            "action": "work",
+            "facing": 30,
+            "x": -0.8,
+            "prop": "obj:spons_karet_basah"
+          },
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bagas",
+          "prop": "obj:spons_karet_basah"
+        }
+      }
+    },
+    {
+      "narasi": "Belum genap tiga puluh detik, jari-jemari Bagas sudah kram kesakitan hingga remasan tangannya gagal mengeluarkan tetesan air.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "nervous",
+            "action": "wave",
+            "facing": 30,
+            "x": -0.8,
+            "prop": "obj:spons_karet_basah"
+          },
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bagas"
+        },
+        "objects": [
+          {
+            "id": "model_jantung_manusia"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Ampun Dok, tanganku pegal sekali, kenapa jantung tidak capek?",
+        "gaya": "meringis"
+      }
+    },
+    {
+      "narasi": "Otot jantung manusia memiliki sel khusus berenergi luar biasa yang terus bekerja otomatis tanpa pernah meminta istirahat.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "work",
+            "facing": -30,
+            "x": 1.2
+          },
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "drsinta"
+        },
+        "objects": [
+          {
+            "id": "model_jantung_manusia"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Ototnya dirancang istimewa berdenyut seratus ribu kali dalam sehari penuh.",
+        "gaya": "tersenyum"
+      }
+    },
+    {
+      "narasi": "Namun kebingungan Bagas belum terjawab karena rasa sesak di tenggorokannya tadi masih menyisakan kekhawatiran besar.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "worried",
+            "action": "point",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Tapi kenapa saat lari kencang napasku rasanya mau habis?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta tersenyum lalu menggeser sekat ruangan dan memperlihatkan model organ kedua berwarna merah muda cerah.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "x": 0.5,
+            "to_x": 4.5,
+            "prop": "obj:sekat_ruangan"
+          },
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "drsinta",
+          "prop": "obj:sekat_ruangan"
+        },
+        "objects": [
+          {
+            "id": "model_paru_paru_raksasa"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Model paru-paru raksasa itu mengembang dan mengempis persis seperti sepasang kantong udara yang menghirup hembusan angin.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "determined",
+            "action": "point",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "model_paru_paru_raksasa"
+          },
+          {
+            "id": "model_jantung_manusia"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Ternyata paru-parumu dan jantung sedang berebut sesuatu yang penting!",
+        "gaya": "serius"
+      }
+    },
+    {
+      "narasi": "Bagas membelalakkan mata kaget mendengar rahasia mengejutkan yang baru saja dibocorkan oleh dokter tersebut.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Apa? Mereka berdua berebut di dalam dadaku sendiri?",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Apa yang sebenarnya diperebutkan organ tubuh Bagas? Part dua besok, subscribe biar nggak ketinggalan!",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.8
+          },
+          {
+            "id": "bagas",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 0,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-31T12:21:14+07:00",
+  "published": {},
+  "updated": "2026-12-31T12:23:41+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:sepeda_motor",
+      "nama": "sepeda motor",
+      "adegan": [
+        3
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:model_jantung_manusia",
+      "nama": "model jantung manusia",
+      "adegan": [
+        7,
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:spons_karet_basah",
+      "nama": "spons karet basah",
+      "adegan": [
+        10,
+        11
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:sekat_ruangan",
+      "nama": "sekat ruangan",
+      "adegan": [
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:model_paru_paru_raksasa",
+      "nama": "model paru-paru raksasa",
+      "adegan": [
+        14,
+        15
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Charon",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}

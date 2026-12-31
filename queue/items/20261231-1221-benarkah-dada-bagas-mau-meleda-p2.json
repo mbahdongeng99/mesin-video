@@ -1,0 +1,602 @@
+{
+  "id": "20261231-1221-benarkah-dada-bagas-mau-meleda-p2",
+  "series": "20261231-1221-benarkah-dada-bagas-mau-meleda",
+  "format": "animasi",
+  "judul": "Benarkah Dada Bagas Mau Meledak Saat Lari Maraton?",
+  "genre": "edukasi",
+  "moral": "Tubuh manusia bekerja seperti mesin canggih tempat jantung, paru-paru, dan lambung saling bekerja sama menjaga energi kita.",
+  "format_konten": "edukasi",
+  "topik_no": 1,
+  "topik": "Cara kerja organ tubuh manusia",
+  "part": 2,
+  "parts": 2,
+  "hook": "Dua organ utama manusia ternyata bekerja sama layaknya mesin kapal!",
+  "konteks": "Dokter Sinta mengungkap hubungan ajaib antara jantung, paru-paru, dan lambung sebelum lomba lari.",
+  "pertanyaan_komentar": "Kalian kalau habis olahraga biasanya minum air hangat atau dingin?",
+  "judul_youtube": "Benarkah Dada Bagas Mau Meledak Saat Lari Maraton? P2",
+  "thumb_teks": [
+    "RAHASIA NAFAS",
+    "DAN JANTUNG",
+    "TERBONGKAR!"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "cara kerja tubuh",
+    "organ manusia",
+    "belajar biologi",
+    "tips olahraga",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bagas": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "curly",
+      "skin": "#e2b38a",
+      "shirt": "#2563eb",
+      "pants": "#1e293b",
+      "build": "kurus",
+      "hairColor": "#1f2937",
+      "outfit": "atlet",
+      "tambahan": []
+    },
+    "drsinta": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "skin": "#f5d0b5",
+      "shirt": "#ffffff",
+      "pants": "#475569",
+      "glasses": true,
+      "hairColor": "#111827",
+      "outfit": "dokter",
+      "tambahan": []
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kemarin Bagas panik mengira jantungnya mau meledak saat bersiap maraton di pelabuhan.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "harbor",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          },
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "stand",
+            "facing": -30,
+            "x": 1.2
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Dokter, tolong jelaskan apa yang diperebutkan organ dadaku!",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta langsung menyalakan lampu peraga pada model paru-paru dan pipa penghubung menuju jantung peraga.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "point",
+            "facing": -30,
+            "x": 1.2
+          },
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Bukan bertengkar Bagas, mereka justru berebut mengantarkan pasokan oksigen!",
+        "gaya": "menjelaskan"
+      }
+    },
+    {
+      "narasi": "Saat kita berlari sangat kencang, miliaran sel otot kaki kita berteriak kelaparan meminta asupan gas oksigen segar.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "determined",
+            "action": "run",
+            "facing": -30,
+            "x": 1.2
+          },
+          {
+            "id": "bagas",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "drsinta"
+        }
+      }
+    },
+    {
+      "narasi": "Paru-paru bekerja keras menghirup udara luar, lalu jantung memompa darah kaya oksigen itu secepat kilat.",
+      "suasana": "terang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "point",
+            "facing": -30,
+            "x": 1.2
+          },
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Jadi jantung berdetak kencang demi menyelamatkan otot kakiku?",
+        "gaya": "kagum"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta mengangguk mantap sambil menepuk pundak sang pemuda yang mulai tersenyum penuh rasa kagum.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "bagas",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "drsinta"
+        }
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Benar sekali, detak kencang itu tanda tubuhmu sangat sehat!",
+        "gaya": "pasti"
+      }
+    },
+    {
+      "narasi": "Tetapi mendadak perut Bagas berbunyi nyaring hingga terdengar menggema ke seluruh sudut ruangan klinik posko.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "shy",
+            "action": "squat",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "laugh",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Waduh, perutku perih melilit mendadak seperti ditusuk jarum!",
+        "gaya": "malu"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta tertawa renyah lalu mengeluarkan model lambung berwarna oranye kemerahan dari bawah meja periksa.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "pick_up",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Bagas mengaku sejak pagi hari sengaja mengosongkan perutnya agar berat badannya terasa lebih enteng saat maraton.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "nervous",
+            "action": "talk",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "worried",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Aku sengaja belum sarapan supaya lariku bisa melesat ringan.",
+        "gaya": "mengaku"
+      }
+    },
+    {
+      "narasi": "Dokter Sinta menggelengkan kepala seraya menunjuk dinding bagian dalam lambung yang menghasilkan cairan asam pelarut.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "determined",
+            "action": "point",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "bagas",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Itu kesalahan fatal Bagas, lambungmu butuh bahan bakar makanan!",
+        "gaya": "tegas"
+      }
+    },
+    {
+      "narasi": "Jika perut kosong, asam lambung akan melukai dindingnya sendiri dan tubuh kehilangan glukosa penopang tenaga lari.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "room",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "calm",
+            "action": "run",
+            "facing": -30,
+            "x": 0.8
+          },
+          {
+            "id": "bagas",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "drsinta"
+        }
+      }
+    },
+    {
+      "narasi": "Dokter segera memberikan pisang matang dan segelas air hangat agar organ lambung Bagas kembali terisi nutrisi.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "carry",
+            "facing": -30,
+            "x": 0.5
+          },
+          {
+            "id": "bagas",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "x": -0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow",
+          "target": "bagas"
+        }
+      }
+    },
+    {
+      "narasi": "Dengan perut terisi dan teknik pernapasan perut teratur, Bagas melangkah gagah kembali ke area dermaga pelabuhan.",
+      "suasana": "bersemangat",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "determined",
+            "action": "stretch",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "x": 1.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Sekarang seluruh mesin tubuhku siap tancap gas juara!",
+        "gaya": "semangat"
+      }
+    },
+    {
+      "narasi": "Saat peluit lomba ditiup kencang, Bagas melesat lari penuh percaya diri tanpa rasa takut dadanya bakal meledak.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "harbor_busy",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "laugh",
+            "action": "run",
+            "facing": 30,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow",
+          "target": "bagas"
+        }
+      }
+    },
+    {
+      "narasi": "Bagas akhirnya menembus pita garis finis paling pertama sambil disambut tepuk tangan riuh para nelayan setempat.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "seaside",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static",
+          "target": "bagas"
+        }
+      },
+      "dialog": {
+        "speaker": "bagas",
+        "text": "Terima kasih jantung dan paru-paruku, kalian mesin terhebat dunia!",
+        "gaya": "senang"
+      }
+    },
+    {
+      "narasi": "Tubuh kita bukan musuh, melainkan sahabat terbaik yang selalu saling melengkapi setiap tarikan napas kita.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 30,
+            "x": -0.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bagas"
+        }
+      }
+    },
+    {
+      "narasi": "Jaga kesehatan organ tubuhmu dengan makan teratur dan rutin berolahraga setiap hari ya teman-teman semua.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "x": 0.5
+          },
+          {
+            "id": "bagas",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "drsinta",
+        "text": "Tulis di komentar, siapa yang rajin jalan pagi?",
+        "gaya": "ramah"
+      }
+    },
+    {
+      "narasi": "Besok Mbah ceritakan rahasia alam yang jauh lebih menakjubkan, jangan lupa subscribe saluran Mbah Dongeng ya!",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "seaside",
+        "time": "dusk",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bagas",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": -0.5
+          },
+          {
+            "id": "drsinta",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2026-12-31T12:21:14+07:00",
+  "published": {},
+  "updated": "2026-12-31T12:21:14+07:00"
+}
