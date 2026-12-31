@@ -1499,10 +1499,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-31T12:21:14+07:00",
   "published": {},
-  "updated": "2026-12-31T12:23:41+07:00",
+  "updated": "2026-12-31T12:34:18+07:00",
   "benda_wajib": [
     {
       "ref": "obj:sepeda_motor",
@@ -1555,5 +1555,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 150.1,
+  "thumb_t": 48.67,
+  "ready_at": "2026-12-31T12:34:18+07:00"
 }
