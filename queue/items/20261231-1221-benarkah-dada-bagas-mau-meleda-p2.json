@@ -1394,10 +1394,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2026-12-31T12:21:14+07:00",
   "published": {},
-  "updated": "2026-12-31T20:22:24+07:00",
+  "updated": "2026-12-31T20:33:19+07:00",
   "benda_wajib": [
     {
       "ref": "obj:model_peraga_organ_paru_",
@@ -1456,5 +1456,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 145.2,
+  "thumb_t": 13.91,
+  "ready_at": "2026-12-31T20:33:19+07:00"
 }
