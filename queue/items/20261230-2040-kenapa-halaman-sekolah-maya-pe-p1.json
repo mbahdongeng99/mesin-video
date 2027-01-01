@@ -678,10 +678,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2026-12-30T20:40:50+07:00",
-  "published": {},
-  "updated": "2026-12-30T21:02:57+07:00",
+  "published": {
+    "youtube": {
+      "id": "P3iss1NYn8s",
+      "url": "https://youtube.com/shorts/P3iss1NYn8s",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "1741560174422003",
+      "url": "https://www.facebook.com/1411853605354264/videos/1741560174422003",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AjBv2Fj0lWnBE0qiLlerEHo\"}}"
+    }
+  },
+  "updated": "2027-01-01T19:16:33+07:00",
   "benda_wajib": [
     {
       "ref": "obj:botol_minuman_plastik",
@@ -732,5 +747,6 @@
   ],
   "duration": 120.0,
   "thumb_t": 4.41,
-  "ready_at": "2026-12-30T21:02:57+07:00"
+  "ready_at": "2026-12-30T21:02:57+07:00",
+  "published_day": "2027-01-01"
 }
