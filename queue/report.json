@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T19:16:37+07:00",
+  "updated": "2027-01-01T11:16:07+07:00",
   "budget": {
-    "spent_usd_month": 0.01,
+    "spent_usd_month": 0,
     "cap_usd_month": 8.6,
     "percent": 0,
     "estimate_idr_with_tax": 0.0,
