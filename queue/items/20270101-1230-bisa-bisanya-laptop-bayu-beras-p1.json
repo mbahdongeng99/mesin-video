@@ -1424,10 +1424,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2027-01-01T12:30:22+07:00",
   "published": {},
-  "updated": "2027-01-01T12:37:53+07:00",
+  "updated": "2027-01-01T12:49:25+07:00",
   "benda_wajib": [
     {
       "ref": "obj:laptop",
@@ -1498,5 +1498,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 128.9,
+  "thumb_t": 3.49,
+  "ready_at": "2027-01-01T12:49:25+07:00"
 }
