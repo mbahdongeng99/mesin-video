@@ -1,0 +1,1502 @@
+{
+  "id": "20270101-1230-bisa-bisanya-laptop-bayu-beras-p1",
+  "series": "20270101-1230-bisa-bisanya-laptop-bayu-beras",
+  "format": "animasi",
+  "judul": "Bisa-Bisanya Laptop Bayu Berasap di Warung Kopi?",
+  "genre": "komedi",
+  "moral": "Rawatlah sarana kerja secara berkala dan kelola beban tugas dengan tenang agar terhindar dari kepanikan yang sia-sia.",
+  "format_konten": "lucu",
+  "topik_no": 32,
+  "topik": "Keluh kesah kehidupan pekerja kantoran",
+  "part": 1,
+  "parts": 2,
+  "hook": "Bisa-bisanya laptop kerja mendadak ngebul di warung kopi?",
+  "konteks": "Bayu panik luar biasa saat laptop berisi revisi laporan kantor mendadak berasap di warung kopi Mpok Siti.",
+  "pertanyaan_komentar": "Kira-kira apa isi telepon bos, marah atau batal?",
+  "judul_youtube": "Bisa-Bisanya Laptop Bayu Berasap di Warung Kopi? P1",
+  "thumb_teks": [
+    "LAPTOP BAYU",
+    "BERASAP DI WARUNG"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "pekerja kantor",
+    "cerita lucu",
+    "senin pagi",
+    "warung kopi",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bayu": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#d4a373",
+      "shirt": "#ffffff",
+      "pants": "#1d3557",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "kantor"
+    },
+    "mpok_siti": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#c68642",
+      "shirt": "#e76f51",
+      "pants": "#264653",
+      "build": "gemuk",
+      "hairColor": "#1a1a1a",
+      "outfit": "pedagang",
+      "skirt": true,
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "laptop": {
+        "nama": "Laptop Kantor",
+        "kata": [
+          "laptop",
+          "mesin",
+          "komputer"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.02,
+              0.25
+            ],
+            "c": "#333333",
+            "glow": false,
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.25,
+              0.02
+            ],
+            "c": "#222222",
+            "glow": false,
+            "p": [
+              0,
+              0.12,
+              -0.12
+            ],
+            "r": [
+              -15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.32,
+              0.22,
+              0.01
+            ],
+            "c": "#00b4d8",
+            "glow": true,
+            "p": [
+              0,
+              0.12,
+              -0.11
+            ],
+            "r": [
+              -15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.01,
+              0.15
+            ],
+            "c": "#555555",
+            "glow": false,
+            "p": [
+              0,
+              0.015,
+              0.03
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "secangkir_kopi_hitam": {
+        "nama": "secangkir kopi hitam",
+        "kata": [
+          "secangkir kopi hitam",
+          "gelas kopi hitam",
+          "cairan kopi pekat"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.22,
+              0.2,
+              0.03
+            ],
+            "p": [
+              0,
+              0.015,
+              0
+            ],
+            "c": "#F1F2F6"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.11,
+              0.2
+            ],
+            "p": [
+              0,
+              0.13,
+              0
+            ],
+            "c": "#FF4757"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.15,
+              0.015
+            ],
+            "p": [
+              0,
+              0.23,
+              0
+            ],
+            "c": "#FF4757"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.14,
+              0.14,
+              0.02
+            ],
+            "p": [
+              0,
+              0.21,
+              0
+            ],
+            "c": "#2F1E16",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.03
+            ],
+            "p": [
+              0.05,
+              0.22,
+              0.02
+            ],
+            "c": "#533324"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.07,
+              0.02
+            ],
+            "p": [
+              0.16,
+              0.13,
+              0
+            ],
+            "c": "#FF4757",
+            "r": [
+              0,
+              90,
+              0
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.025
+            ],
+            "p": [
+              -0.03,
+              0.28,
+              0
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.035
+            ],
+            "p": [
+              -0.01,
+              0.35,
+              0
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.02
+            ],
+            "p": [
+              0.02,
+              0.42,
+              0
+            ],
+            "c": "#FFFFFF",
+            "glow": true
+          }
+        ]
+      },
+      "jam_dinding": {
+        "nama": "jam dinding",
+        "kata": [
+          "jarum jam dinding"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.24,
+              0.24,
+              0.04
+            ],
+            "p": [
+              0,
+              0.25,
+              0
+            ],
+            "c": "#2ED573",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.24,
+              0.02
+            ],
+            "p": [
+              0,
+              0.25,
+              0.02
+            ],
+            "c": "#1E90FF"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.22,
+              0.22,
+              0.02
+            ],
+            "p": [
+              0,
+              0.25,
+              0.015
+            ],
+            "c": "#FFFFFF",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.015
+            ],
+            "p": [
+              0,
+              0.25,
+              0.035
+            ],
+            "c": "#2F3542",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.02,
+              0.09,
+              0.01
+            ],
+            "p": [
+              0.03,
+              0.27,
+              0.03
+            ],
+            "c": "#2F3542",
+            "r": [
+              0,
+              0,
+              -45
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.015,
+              0.15,
+              0.01
+            ],
+            "p": [
+              -0.02,
+              0.3,
+              0.032
+            ],
+            "c": "#FF4757",
+            "r": [
+              0,
+              0,
+              30
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.006,
+              0.16,
+              0.005
+            ],
+            "p": [
+              0.05,
+              0.22,
+              0.034
+            ],
+            "c": "#FFA502",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              -110
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.015,
+              0.03,
+              0.005
+            ],
+            "p": [
+              0,
+              0.42,
+              0.026
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.015,
+              0.03,
+              0.005
+            ],
+            "p": [
+              0,
+              0.08,
+              0.026
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.03,
+              0.015,
+              0.005
+            ],
+            "p": [
+              0.17,
+              0.25,
+              0.026
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.03,
+              0.015,
+              0.005
+            ],
+            "p": [
+              -0.17,
+              0.25,
+              0.026
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.22,
+              0.22,
+              0.005
+            ],
+            "p": [
+              0,
+              0.25,
+              0.04
+            ],
+            "c": "#70A1FF",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "kipas_bambu_lebar": {
+        "nama": "kipas bambu lebar",
+        "kata": [
+          "kipas bambu lebar",
+          "kipas bambu"
+        ],
+        "skala": "kecil",
+        "gerak": "goyang",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.015,
+              0.015,
+              0.25
+            ],
+            "p": [
+              0,
+              0.125,
+              0
+            ],
+            "c": "#ECCC68"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.018,
+              0.06
+            ],
+            "p": [
+              0,
+              0.23,
+              0.005
+            ],
+            "c": "#BA8C4A",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.28,
+              0.22,
+              0.01
+            ],
+            "p": [
+              0,
+              0.35,
+              0
+            ],
+            "c": "#F1D18A"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.18,
+              0.01
+            ],
+            "p": [
+              -0.15,
+              0.35,
+              0
+            ],
+            "c": "#E5C07B",
+            "r": [
+              0,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.08,
+              0.18,
+              0.01
+            ],
+            "p": [
+              0.15,
+              0.35,
+              0
+            ],
+            "c": "#E5C07B",
+            "r": [
+              0,
+              0,
+              -15
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              0.01
+            ],
+            "p": [
+              0,
+              0.44,
+              0
+            ],
+            "c": "#F1D18A",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.19,
+              0.01
+            ],
+            "p": [
+              0,
+              0.44,
+              0
+            ],
+            "c": "#FF6B81",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.02,
+              0.01
+            ],
+            "p": [
+              0,
+              0.04,
+              0
+            ],
+            "c": "#FF4757"
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.02,
+              0.05
+            ],
+            "p": [
+              0,
+              0.01,
+              0
+            ],
+            "c": "#FF6348",
+            "r": [
+              180,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "kabel_charger": {
+        "nama": "kabel charger",
+        "kata": [
+          "kabel chargermu",
+          "kabel"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.12,
+              0.1,
+              0.08
+            ],
+            "p": [
+              -0.12,
+              0.05,
+              0
+            ],
+            "c": "#3742FA"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.008,
+              0.008,
+              0.04
+            ],
+            "p": [
+              -0.15,
+              0.05,
+              -0.06
+            ],
+            "c": "#CED6E0",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.008,
+              0.008,
+              0.04
+            ],
+            "p": [
+              -0.09,
+              0.05,
+              -0.06
+            ],
+            "c": "#CED6E0",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.03,
+              0.015,
+              0.01
+            ],
+            "p": [
+              -0.12,
+              0.05,
+              0.042
+            ],
+            "c": "#2F3542"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.025,
+              0.012,
+              0.04
+            ],
+            "p": [
+              -0.12,
+              0.05,
+              0.065
+            ],
+            "c": "#CED6E0",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.012,
+              0.012,
+              0.03
+            ],
+            "p": [
+              -0.12,
+              0.05,
+              0.1
+            ],
+            "c": "#70A1FF",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.1,
+              0.014
+            ],
+            "p": [
+              0.08,
+              0.015,
+              0
+            ],
+            "c": "#FFFFFF",
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.09,
+              0.014
+            ],
+            "p": [
+              0.08,
+              0.03,
+              0.01
+            ],
+            "c": "#FFFFFF",
+            "r": [
+              85,
+              15,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.05,
+              0.05,
+              0.03
+            ],
+            "p": [
+              0.08,
+              0.025,
+              0.09
+            ],
+            "c": "#FF4757",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.01,
+              0.08
+            ],
+            "p": [
+              0.18,
+              0.02,
+              -0.08
+            ],
+            "c": "#FFFFFF",
+            "r": [
+              0,
+              45,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.022,
+              0.012,
+              0.04
+            ],
+            "p": [
+              0.22,
+              0.02,
+              -0.12
+            ],
+            "c": "#70A1FF",
+            "r": [
+              0,
+              45,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.014,
+              0.006,
+              0.02
+            ],
+            "p": [
+              0.24,
+              0.02,
+              -0.14
+            ],
+            "c": "#ECCC68",
+            "glow": true,
+            "r": [
+              0,
+              45,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Asap putih mendadak mengepul pekat dari laptop tua milik Bayu.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.5
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "surprised",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Aduh, gawat, laporan penting bos ada di dalam situ!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Semua kekacauan ini berawal dari hari Senin yang begitu melelahkan bagi Bayu.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": 30,
+            "prop": "obj:laptop",
+            "x": -0.5
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Mas Bayu, mukamu pucat seperti belum tidur tiga hari berturut-turut!",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Sebagai pekerja kantoran pemula, Bayu harus mengirimkan berkas sebelum pukul delapan pagi.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:laptop",
+            "x": -0.5
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Koneksi internet kos mati total, cuma warung ini penyelamatku, Mpok.",
+        "gaya": "lemas"
+      }
+    },
+    {
+      "narasi": "Bayu mengetik tergesa-gesa sambil menenggak secangkir kopi hitam panas yang baru diseduh.",
+      "suasana": "gugup",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "work",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.5,
+            "prop2": "obj:secangkir_kopi_hitam"
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "worried",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Hati-hati tumpah, meja kayu ini agak miring ke sebelah kiri!",
+        "gaya": "memperingatkan"
+      }
+    },
+    {
+      "narasi": "Mata Bayu berkejaran dengan jarum jam dinding yang terus berdetik tanpa ampun.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "work",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.5,
+            "prop2": "obj:jam_dinding"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "obj:jam_dinding"
+        }
+      }
+    },
+    {
+      "narasi": "Tiba-tiba layar laptop berkedip merah dan mengeluarkan bunyi derit yang memekakkan telinga.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.5
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Jangan ngambek sekarang, revisi dokumen ini belum sempat kusimpan sama sekali!",
+        "gaya": "meratap"
+      }
+    },
+    {
+      "narasi": "Kipas pendingin di dalam laptop terdengar meraung keras seakan mesin hendak terbang.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "stand",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "obj:laptop"
+        }
+      }
+    },
+    {
+      "narasi": "Mpok Siti buru-buru menyodorkan sebuah kipas bambu lebar ke arah pangkuan Bayu.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "mpok_siti",
+            "expression": "worried",
+            "action": "walk",
+            "facing": -30,
+            "prop": "obj:kipas_bambu_lebar",
+            "x": 1.2,
+            "to_x": 5.2
+          },
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "sit",
+            "facing": 30,
+            "prop": "obj:laptop",
+            "x": -0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Cepat kipasi mesinnya, Mas, jangan sampai warungku ikut terbakar hangus!",
+        "gaya": "teriak"
+      }
+    },
+    {
+      "narasi": "Bukannya mendingin, tombol spasi laptop malah macet dan terus mengetik sendiri tiada henti.",
+      "suasana": "kacau",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "jump",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Aduh, jariku terjepit sela tombol yang mendadak panas membara begini!",
+        "gaya": "kesakitan"
+      }
+    },
+    {
+      "narasi": "Pelanggan warung lain menoleh kaget melihat asap tipis mulai membubung ke atap.",
+      "suasana": "ramai",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Taruhannya sangat besar, jika laporan terlambat, Bayu terancam kena teguran keras pimpinan.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Gaji pertamaku bisa dipotong kalau fail proyek besar ini lenyap!",
+        "gaya": "keluh"
+      }
+    },
+    {
+      "narasi": "Dengan panik, Bayu mengangkat laptop itu tinggi-tinggi mencari angin segar di pintu warung.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 30,
+            "prop": "obj:laptop",
+            "x": -0.8,
+            "to_x": 3.2,
+            "prop2": "obj:kabel_charger"
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "surprised",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 1
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Jangan lari keluar, kabel chargermu masih menancap erat di colokan dinding!",
+        "gaya": "teriak"
+      }
+    },
+    {
+      "narasi": "Tarikan kabel yang mendadak membuat gelas kopi hitam tersenggol dan oleng seketika.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.2,
+            "prop2": "obj:secangkir_kopi_hitam"
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "bayu",
+          "prop": "obj:secangkir_kopi_hitam"
+        },
+        "objects": [
+          {
+            "id": "kabel_charger"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Cairan kopi pekat memercik tepat ke arah ventilasi udara laptop yang sedang mendidih.",
+      "suasana": "kacau",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "talk",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -0.2,
+            "prop2": "obj:secangkir_kopi_hitam"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Awas, jangan sampai kena sirkuit listrik di bagian mesin samping itu!",
+        "gaya": "panik"
+      }
+    },
+    {
+      "narasi": "Percikan api kecil menyala diiringi suara letupan kencang yang mengejutkan seisi gang perkampungan.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Layar laptop padam total bersamaan dengan bunyi ponsel Bayu yang berdering nyaring dari kantor.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "phone",
+            "facing": 30,
+            "prop": "handphone",
+            "x": -0.4,
+            "prop2": "obj:laptop"
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "worried",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Itu telepon dari bosmu ya, Mas, mukamu langsung pucat pasi begitu?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Mampukah Bayu menyelamatkan berkas sebelum bos marah? Tulis di komentar, besok Mbah ceritakan lanjutannya, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "wave",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2027-01-01T12:30:22+07:00",
+  "published": {},
+  "updated": "2027-01-01T12:37:53+07:00",
+  "benda_wajib": [
+    {
+      "ref": "obj:laptop",
+      "nama": "laptop tua",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        12,
+        14,
+        16
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:secangkir_kopi_hitam",
+      "nama": "secangkir kopi hitam",
+      "adegan": [
+        4,
+        13,
+        14
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:jam_dinding",
+      "nama": "jam dinding",
+      "adegan": [
+        5
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kipas_bambu_lebar",
+      "nama": "kipas bambu lebar",
+      "adegan": [
+        8
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kabel_charger",
+      "nama": "kabel charger",
+      "adegan": [
+        12,
+        13
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "handphone",
+      "nama": "ponsel Bayu",
+      "adegan": [
+        16
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Achird",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}

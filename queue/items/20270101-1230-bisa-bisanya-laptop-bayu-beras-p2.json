@@ -1,0 +1,678 @@
+{
+  "id": "20270101-1230-bisa-bisanya-laptop-bayu-beras-p2",
+  "series": "20270101-1230-bisa-bisanya-laptop-bayu-beras",
+  "format": "animasi",
+  "judul": "Bisa-Bisanya Laptop Bayu Berasap di Warung Kopi?",
+  "genre": "komedi",
+  "moral": "Rawatlah sarana kerja secara berkala dan kelola beban tugas dengan tenang agar terhindar dari kepanikan yang sia-sia.",
+  "format_konten": "lucu",
+  "topik_no": 32,
+  "topik": "Keluh kesah kehidupan pekerja kantoran",
+  "part": 2,
+  "parts": 2,
+  "hook": "Bisa-bisanya laptop meledak tapi datanya masih selamat?",
+  "konteks": "Bayu berpacu melawan waktu sepuluh menit untuk menyelamatkan data kerjaan sebelum ditelepon ulang oleh bos.",
+  "pertanyaan_komentar": "Komen kantor atau warung?",
+  "judul_youtube": "Bisa-Bisanya Laptop Bayu Berasap di Warung Kopi? P2",
+  "thumb_teks": [
+    "DATA HANGUS",
+    "BOS MENGAMUK?"
+  ],
+  "thumb_label": "PANIK TOTAL!",
+  "tags": [
+    "pekerja kantor",
+    "senin berkah",
+    "laptop rusak",
+    "komedi kantor",
+    "mbah dongeng"
+  ],
+  "cast": {
+    "bayu": {
+      "age": "adult",
+      "gender": "male",
+      "hair": "side_part",
+      "skin": "#d4a373",
+      "shirt": "#ffffff",
+      "pants": "#1d3557",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "kantor"
+    },
+    "mpok_siti": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "bun",
+      "hat": "kerudung",
+      "skin": "#c68642",
+      "shirt": "#e76f51",
+      "pants": "#264653",
+      "build": "gemuk",
+      "hairColor": "#1a1a1a",
+      "outfit": "pedagang",
+      "skirt": true,
+      "hatColor": "#c96b8f"
+    },
+    "__objects": {
+      "laptop": {
+        "nama": "Laptop Kantor",
+        "kata": [
+          "laptop",
+          "mesin",
+          "komputer"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.02,
+              0.25
+            ],
+            "c": "#333333",
+            "glow": false,
+            "p": [
+              0,
+              0,
+              0
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.35,
+              0.25,
+              0.02
+            ],
+            "c": "#222222",
+            "glow": false,
+            "p": [
+              0,
+              0.12,
+              -0.12
+            ],
+            "r": [
+              -15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.32,
+              0.22,
+              0.01
+            ],
+            "c": "#00b4d8",
+            "glow": true,
+            "p": [
+              0,
+              0.12,
+              -0.11
+            ],
+            "r": [
+              -15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.3,
+              0.01,
+              0.15
+            ],
+            "c": "#555555",
+            "glow": false,
+            "p": [
+              0,
+              0.015,
+              0.03
+            ],
+            "r": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kemarin, laptop Bayu meletup di warung kopi tepat saat bos kantor menelepon panik.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "phone",
+            "facing": 0,
+            "prop": "handphone",
+            "x": -0.3,
+            "prop2": "obj:laptop"
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Halo Pak, saya siap meluncur ke kantor membawa laporan lengkap sekarang!",
+        "gaya": "gemetar"
+      }
+    },
+    {
+      "narasi": "Pak Hendra di seberang telepon berteriak menuntut berkas presentasi dikirim dalam sepuluh menit.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "prop": "handphone",
+            "x": -0.3,
+            "prop2": "obj:laptop"
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "bayu"
+        }
+      }
+    },
+    {
+      "narasi": "Bayu memandangi bangkai laptopnya yang masih mengeluarkan bau gosong seperti kerak nasi gosong.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "crying",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "obj:laptop",
+            "x": -0.4
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "happy",
+            "action": "point",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Tenang Mas, adikku punya servis komputer keliling di ujung jalan sana!",
+        "gaya": "menghibur"
+      }
+    },
+    {
+      "narasi": "Bayu langsung menyambar laptop dan berlari kencang menerobos gang sempit pemukiman warga desa.",
+      "suasana": "terburu-buru",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "run",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Permisi semuanya, karyawan lembur numpang lewat demi menyambung hidup bulanan!",
+        "gaya": "teriak"
+      }
+    },
+    {
+      "narasi": "Di tengah jalan beraspal, segerombolan ayam melintas santai menghalangi langkah kaki Bayu yang terburu-buru.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "walk",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": -1,
+            "to_x": 3
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pan"
+        }
+      }
+    },
+    {
+      "narasi": "Bayu melompat lincah menghindari ayam sambil mendekap erat laptop hangat di dadanya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "jump",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Jangan halangi jalanku ayam, masa depan karierku sedang dipertaruhkan hari ini!",
+        "gaya": "marah"
+      }
+    },
+    {
+      "narasi": "Sampai di bengkel servis, teknisi memeriksa komponen dalam laptop dengan kaca pembesar bulat.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Ternyata ventilasi laptop tersumbat tumpukan debu tebal dan remah biskuit camilan lembur semalam.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "shy",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static",
+          "target": "bayu"
+        }
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Pantas saja udaranya tersumbat, semalam aku ngemil sambil mengetik sampai subuh!",
+        "gaya": "malu"
+      }
+    },
+    {
+      "narasi": "Teknisi segera mencabut lempengan penyimpan data kecil yang ternyata masih utuh dan selamat.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "stand",
+            "facing": 0,
+            "prop": "obj:laptop",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Lempengan memori itu dipasang ke dalam wadah pembaca portabel yang tersambung kabel ponsel.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "laugh",
+            "action": "work",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Luar biasa, semua data ketikan semalam ternyata tersimpan rapi tanpa cacat!",
+        "gaya": "antusias"
+      }
+    },
+    {
+      "narasi": "Bayu langsung memencet tombol kirim lewat jaringan internet ponselnya yang mendadak lancar kembali.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "city",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "determined",
+            "action": "work",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Tepat menit kesembilan, nada denting tanda surel terkirim sukses berbunyi sangat merdu di layar.",
+      "suasana": "gembira",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "prop": "handphone",
+            "x": 0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Berhasil terkirim, akhirnya aku selamat dari murka bos besar kantor pusat!",
+        "gaya": "bersorak"
+      }
+    },
+    {
+      "narasi": "Bayu berjalan gontai kembali ke warung Mpok Siti dengan senyum lega terkembang lebar.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "office",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.5,
+            "to_x": 3.5
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Bagaimana Mas, selamat kan gajimu dari ancaman potong tunjangan kantor tadi?",
+        "gaya": "penasaran"
+      }
+    },
+    {
+      "narasi": "Namun tiba-tiba ponsel Bayu kembali berdering kencang menampilkan nama Pak Hendra di layar.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "phone",
+            "facing": 0,
+            "prop": "handphone",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static",
+          "target": "bayu"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      }
+    },
+    {
+      "narasi": "Dengan gemetar Bayu mengangkat telepon sambil menahan napas dalam kecemasan yang mendalam.",
+      "suasana": "cemas",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "nervous",
+            "action": "carry",
+            "facing": 0,
+            "prop": "handphone",
+            "x": -0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "bayu",
+        "text": "Halo Pak, laporan sudah masuk ke surel bapak tepat waktu kan?",
+        "gaya": "gemetar"
+      }
+    },
+    {
+      "narasi": "Pak Hendra tertawa renyah mengabarkan bahwa rapat pagi dibatalkan karena bos sedang liburan.",
+      "suasana": "kocak",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "handphone",
+            "x": -0.4
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "mpok_siti",
+        "text": "Aduh Mas Bayu, sudah panik setengah mati ternyata kantornya malah libur!",
+        "gaya": "tertawa"
+      }
+    },
+    {
+      "narasi": "Bekerja keras itu wajib, namun jangan lupa merawat alat kerja dan menjaga kesehatan pikiran. Menurutmu enakan kerja kantor atau buka warung? Komen kantor atau warung, besok Mbah ceritakan kisah seru lagi, subscribe ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "warung",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "bayu",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 20,
+            "prop": "none",
+            "x": -0.3
+          },
+          {
+            "id": "mpok_siti",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -20,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        },
+        "objects": [
+          {
+            "id": "laptop"
+          }
+        ]
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2027-01-01T12:30:22+07:00",
+  "published": {},
+  "updated": "2027-01-01T12:30:22+07:00"
+}
