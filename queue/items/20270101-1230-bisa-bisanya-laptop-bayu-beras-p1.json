@@ -1424,10 +1424,25 @@
       }
     }
   ],
-  "state": "approved",
+  "state": "published",
   "created": "2027-01-01T12:30:22+07:00",
-  "published": {},
-  "updated": "2027-01-01T12:49:25+07:00",
+  "published": {
+    "youtube": {
+      "id": "YIzAxJqhEhU",
+      "url": "https://youtube.com/shorts/YIzAxJqhEhU",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "komentar": "ok",
+      "thumbnail": "ok",
+      "thumbnail_ulang": "ok"
+    },
+    "facebook": {
+      "id": "2356878914857352",
+      "url": "https://www.facebook.com/1411853605354264/videos/2356878914857352",
+      "komentar": "403: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AGm0hEio-i-0dvAHA6i0AHD\"}}"
+    }
+  },
+  "updated": "2027-01-02T19:16:37+07:00",
   "benda_wajib": [
     {
       "ref": "obj:laptop",
@@ -1501,5 +1516,6 @@
   ],
   "duration": 128.9,
   "thumb_t": 3.49,
-  "ready_at": "2027-01-01T12:49:25+07:00"
+  "ready_at": "2027-01-01T12:49:25+07:00",
+  "published_day": "2027-01-02"
 }
