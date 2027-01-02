@@ -1167,10 +1167,10 @@
       }
     }
   ],
-  "state": "scripted",
+  "state": "approved",
   "created": "2027-01-02T12:07:28+07:00",
   "published": {},
-  "updated": "2027-01-02T12:11:03+07:00",
+  "updated": "2027-01-02T12:20:45+07:00",
   "benda_wajib": [
     {
       "ref": "kotak",
@@ -1233,5 +1233,8 @@
   },
   "cek_naskah": [
     "cocok"
-  ]
+  ],
+  "duration": 120.0,
+  "thumb_t": 2.62,
+  "ready_at": "2027-01-02T12:20:45+07:00"
 }
