@@ -1,0 +1,622 @@
+{
+  "id": "20270102-1207-apa-sebab-kucing-tomi-ngotot-m-p2",
+  "series": "20270102-1207-apa-sebab-kucing-tomi-ngotot-m",
+  "format": "animasi",
+  "judul": "Apa Sebab Kucing Tomi Ngotot Masuk Kardus Sempit?",
+  "genre": "Edukasi Hewan",
+  "moral": "Kasih sayang sejati kepada hewan peliharaan diwujudkan dengan memahami naluri alaminya, bukan sekadar memaksakan kemewahan materi.",
+  "format_konten": "edukasi",
+  "topik_no": 102,
+  "topik": "Alasan unik di balik kebiasaan hewan (kenapa kucing suka masuk kardus, kenapa anjing menggoyangkan ekor)",
+  "part": 2,
+  "parts": 2,
+  "hook": "Ternyata kardus sempit punya rahasia sains penyelamat nyawa bagi kucing!",
+  "konteks": "Dokter Nina membongkar rahasia ilmiah di balik insting alami kucing yang gemar bersembunyi di kardus.",
+  "pertanyaan_komentar": "Kucing kalian di rumah tim kardus atau tim kasur empuk?",
+  "judul_youtube": "Apa Sebab Kucing Tomi Ngotot Masuk Kardus Sempit? P2",
+  "thumb_teks": [
+    "RAHASIA KARDUS",
+    "AKHIRNYA TERBONGKAR"
+  ],
+  "thumb_label": "TERNYATA...",
+  "tags": [
+    "fakta kucing",
+    "sains kucing",
+    "kenapa kucing",
+    "tips hewan"
+  ],
+  "cast": {
+    "riko": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f2c199",
+      "shirt": "#e65c00",
+      "pants": "#2b2b2b",
+      "hairColor": "#222222"
+    },
+    "nina": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f5cca0",
+      "shirt": "#008080",
+      "pants": "#f0f0f0",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "dokter"
+    },
+    "tomi": {
+      "age": "adult",
+      "gender": "male",
+      "skin": "#e67300",
+      "shirt": "#ffffff",
+      "pants": "#e67300",
+      "hairColor": "#e67300",
+      "species": "kucing"
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kemarin Tomi hampir celaka di pinggir jalan raya hanya demi mempertahankan kotak kardus sempit kesayangannya.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          },
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      }
+    },
+    {
+      "narasi": "Untunglah seorang dokter hewan sigap menghadang kardus itu sebelum terperosok ke aspal jalan raya.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nina",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.2
+          },
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.8,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "nina",
+        "text": "Kucingmu tidak gila, dia hanya merasa ketakutan!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dokter Nina membawa Riko dan Tomi beristirahat di teras rumah yang teduh dan berangin.",
+      "suasana": "tenang",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.6
+          },
+          {
+            "id": "nina",
+            "expression": "calm",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Kenapa kasur mewah kalah dari kardus rongsokan, Dok?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dokter Nina tersenyum ramah lalu meletakkan dua termometer kecil di dekat lantai ubin terbuka.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nina",
+            "expression": "happy",
+            "action": "work",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.3
+          },
+          {
+            "id": "riko",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": -30,
+            "prop": "kotak",
+            "x": -0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "dolly"
+        }
+      }
+    },
+    {
+      "narasi": "Ternyata ruang di dalam kardus karton mampu menahan suhu hangat tubuh kucing secara optimal.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nina",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "nina",
+        "text": "Kucing menyukai suhu hangat sekitar tiga puluh empat derajat!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Kasur terbuka membuat panas tubuh kucing cepat menguap terbawa semilir angin luar yang dingin.",
+      "suasana": "serius",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "neutral",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.6
+          },
+          {
+            "id": "tomi",
+            "expression": "worried",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Selain kehangatan, dinding kardus yang kokoh memberikan perlindungan penuh dari segala potensi ancaman predator.",
+      "suasana": "edukatif",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nina",
+            "expression": "determined",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "riko",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "nina",
+        "text": "Kardus menutupi punggungnya sehingga Tomi merasa sangat aman!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Naluri liar kucing purba selalu mencari tempat sempit untuk mengamati mangsa tanpa terlihat musuh.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tomi",
+            "expression": "determined",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "close",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Penelitian membuktikan bahwa berada di dalam kotak tertutup sanggup menurunkan hormon stres hewan seketika.",
+      "suasana": "kagum",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.6,
+            "carry_prop": true
+          },
+          {
+            "id": "nina",
+            "expression": "happy",
+            "action": "stand",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Berarti Tomi masuk kardus bukan karena membenci kasurnya?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Dokter Nina mengangguk mantap sambil memberikan gunting kecil kepada Riko yang masih merasa penasaran.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "nina",
+            "expression": "happy",
+            "action": "talk",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          },
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "pick_up",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "nina",
+        "text": "Coba potong kardus ini dan letakkan kasurnya masuk!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko segera menggunting sisi kardus bekas lalu menyelipkan kasur beludru mewah ke dalamnya.",
+      "suasana": "fokus",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "work",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.4
+          },
+          {
+            "id": "tomi",
+            "expression": "neutral",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Tomi yang tadinya ragu perlahan melangkah masuk mencium perpaduan dinding kardus dan bantalan empuk.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "tomi",
+            "expression": "happy",
+            "action": "walk",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.6
+          },
+          {
+            "id": "riko",
+            "expression": "calm",
+            "action": "walk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.7,
+            "to_x": 3.3,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Kucing belang itu langsung merebahkan badannya dengan nyaman sambil mendengkur begitu keras dan bahagia.",
+      "suasana": "bahagia",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "laugh",
+            "action": "talk",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.6,
+            "carry_prop": true
+          },
+          {
+            "id": "tomi",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Lihat Dok, dia tidur pulas di kasur impiannya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko tertawa lega karena uang tabungannya tidak sia-sia dan ibunya tidak akan memarahinya lagi.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "laugh",
+            "action": "jump",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.4
+          },
+          {
+            "id": "nina",
+            "expression": "happy",
+            "action": "wave",
+            "facing": -30,
+            "prop": "none",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Ternyata rasa aman dan hangat jauh lebih berharga bagi hewan peliharaan dibanding kemewahan manusia.",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "calm",
+            "action": "stand",
+            "facing": 30,
+            "prop": "kotak",
+            "x": -0.5,
+            "carry_prop": true
+          },
+          {
+            "id": "tomi",
+            "expression": "calm",
+            "action": "sit",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.3
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Menurut kalian, kucing kalian di rumah lebih suka kasur atau kardus? Tulis di komentar!",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "talk",
+            "facing": 0,
+            "prop": "kotak",
+            "x": 0.0,
+            "carry_prop": true
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Pahami kebutuhan hewan kesayanganmu dengan ilmu. Besok Mbah ceritakan rahasia lainnya, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -0.4
+          },
+          {
+            "id": "nina",
+            "expression": "happy",
+            "action": "wave",
+            "facing": 0,
+            "prop": "none",
+            "x": 0.4
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2027-01-02T12:07:28+07:00",
+  "published": {},
+  "updated": "2027-01-02T12:07:28+07:00"
+}

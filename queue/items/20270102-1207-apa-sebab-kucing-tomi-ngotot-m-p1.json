@@ -1,0 +1,1237 @@
+{
+  "id": "20270102-1207-apa-sebab-kucing-tomi-ngotot-m-p1",
+  "series": "20270102-1207-apa-sebab-kucing-tomi-ngotot-m",
+  "format": "animasi",
+  "judul": "Apa Sebab Kucing Tomi Ngotot Masuk Kardus Sempit?",
+  "genre": "Edukasi Hewan",
+  "moral": "Kasih sayang sejati kepada hewan peliharaan diwujudkan dengan memahami naluri alaminya, bukan sekadar memaksakan kemewahan materi.",
+  "format_konten": "edukasi",
+  "topik_no": 102,
+  "topik": "Alasan unik di balik kebiasaan hewan (kenapa kucing suka masuk kardus, kenapa anjing menggoyangkan ekor)",
+  "part": 1,
+  "parts": 2,
+  "hook": "Kenapa kucing lebih pilih kardus rombeng dibanding kasur mahal ratusan ribu?",
+  "konteks": "Riko panik kasur kucing mahalnya ditolak Tomi yang ngotot meringkuk di kardus bekas sempit.",
+  "pertanyaan_komentar": "Kucing kalian di rumah tim kardus atau tim kasur empuk?",
+  "judul_youtube": "Apa Sebab Kucing Tomi Ngotot Masuk Kardus Sempit? P1",
+  "thumb_teks": [
+    "TOLAK KASUR MAHAL",
+    "PILIH KARDUS SEMPIT"
+  ],
+  "thumb_label": "KOK BISA?",
+  "tags": [
+    "kucing",
+    "perilaku hewan",
+    "edukasi kucing",
+    "sains hewan"
+  ],
+  "cast": {
+    "riko": {
+      "age": "teen",
+      "gender": "male",
+      "hair": "spiky",
+      "skin": "#f2c199",
+      "shirt": "#e65c00",
+      "pants": "#2b2b2b",
+      "hairColor": "#222222"
+    },
+    "nina": {
+      "age": "adult",
+      "gender": "female",
+      "hair": "ponytail",
+      "skin": "#f5cca0",
+      "shirt": "#008080",
+      "pants": "#f0f0f0",
+      "build": "kurus",
+      "glasses": true,
+      "hairColor": "#1a1a1a",
+      "outfit": "dokter"
+    },
+    "tomi": {
+      "age": "adult",
+      "gender": "male",
+      "skin": "#e67300",
+      "shirt": "#ffffff",
+      "pants": "#e67300",
+      "hairColor": "#e67300",
+      "species": "kucing"
+    },
+    "__objects": {
+      "kasur_beludru_mewah": {
+        "nama": "kasur beludru mewah",
+        "kata": [
+          "kasur",
+          "kasur barumu",
+          "kasur beludru empuk",
+          "kasur mewah",
+          "kasurmu",
+          "kasur mahal"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              0.42,
+              0.06,
+              0.52
+            ],
+            "p": [
+              0,
+              0.07,
+              0
+            ],
+            "c": "#d97706"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.015,
+              0.06
+            ],
+            "p": [
+              -0.18,
+              0.03,
+              -0.23
+            ],
+            "c": "#f59e0b",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.015,
+              0.06
+            ],
+            "p": [
+              0.18,
+              0.03,
+              -0.23
+            ],
+            "c": "#f59e0b",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.015,
+              0.06
+            ],
+            "p": [
+              -0.18,
+              0.03,
+              0.23
+            ],
+            "c": "#f59e0b",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.015,
+              0.06
+            ],
+            "p": [
+              0.18,
+              0.03,
+              0.23
+            ],
+            "c": "#f59e0b",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.38,
+              0.1,
+              0.48
+            ],
+            "p": [
+              0,
+              0.15,
+              0.01
+            ],
+            "c": "#831843"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.44,
+              0.28,
+              0.05
+            ],
+            "p": [
+              0,
+              0.24,
+              -0.24
+            ],
+            "c": "#9d174d"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.12,
+              0.02
+            ],
+            "p": [
+              0,
+              0.36,
+              -0.24
+            ],
+            "c": "#fbbf24",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.39,
+              0.04,
+              0.3
+            ],
+            "p": [
+              0,
+              0.21,
+              0.1
+            ],
+            "c": "#be185d"
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.04,
+              0.12
+            ],
+            "p": [
+              -0.1,
+              0.23,
+              -0.14
+            ],
+            "c": "#fef08a",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "capsule",
+            "d": [
+              0.04,
+              0.12
+            ],
+            "p": [
+              0.1,
+              0.23,
+              -0.14
+            ],
+            "c": "#fef08a",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          }
+        ]
+      },
+      "sepotong_ikan_tongkol": {
+        "nama": "sepotong ikan tongkol",
+        "kata": [
+          "sepotong ikan tongkol",
+          "ikan tongkol",
+          "ikan",
+          "ikan enak"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.15,
+              0.15,
+              0.07
+            ],
+            "p": [
+              0,
+              0.035,
+              0
+            ],
+            "c": "#1e293b"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.142,
+              0.142,
+              0.072
+            ],
+            "p": [
+              0,
+              0.035,
+              0
+            ],
+            "c": "#f43f5e"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.04,
+              0.074,
+              0.12
+            ],
+            "p": [
+              -0.07,
+              0.035,
+              0
+            ],
+            "c": "#881337"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.04,
+              0.074,
+              0.12
+            ],
+            "p": [
+              0.07,
+              0.035,
+              0
+            ],
+            "c": "#881337"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.022,
+              0.022,
+              0.075
+            ],
+            "p": [
+              0,
+              0.035,
+              0
+            ],
+            "c": "#fef9c3"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.008,
+              0.008,
+              0.076
+            ],
+            "p": [
+              0,
+              0.035,
+              0
+            ],
+            "c": "#ffffff"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.02,
+              0.073,
+              0.14
+            ],
+            "p": [
+              0,
+              0.035,
+              0.13
+            ],
+            "c": "#94a3b8",
+            "glow": true
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.02,
+              0.06
+            ],
+            "p": [
+              0,
+              0.035,
+              -0.16
+            ],
+            "c": "#0f172a",
+            "r": [
+              -90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "kendaraan_jalan_raya": {
+        "nama": "kendaraan jalan raya",
+        "kata": [
+          "kendaraan"
+        ],
+        "skala": "sedang",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "box",
+            "d": [
+              1.4,
+              0.5,
+              2.6
+            ],
+            "p": [
+              0,
+              0.55,
+              0
+            ],
+            "c": "#facc15"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.2,
+              0.45,
+              1.4
+            ],
+            "p": [
+              0,
+              1.0,
+              -0.1
+            ],
+            "c": "#facc15"
+          },
+          {
+            "s": "box",
+            "d": [
+              1.12,
+              0.38,
+              0.04
+            ],
+            "p": [
+              0,
+              1.0,
+              0.61
+            ],
+            "c": "#38bdf8",
+            "r": [
+              -15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              1.12,
+              0.38,
+              0.04
+            ],
+            "p": [
+              0,
+              1.0,
+              -0.81
+            ],
+            "c": "#38bdf8",
+            "r": [
+              15,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.28,
+              0.28,
+              0.18
+            ],
+            "p": [
+              -0.72,
+              0.28,
+              0.75
+            ],
+            "c": "#1e293b",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.28,
+              0.28,
+              0.18
+            ],
+            "p": [
+              0.72,
+              0.28,
+              0.75
+            ],
+            "c": "#1e293b",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.28,
+              0.28,
+              0.18
+            ],
+            "p": [
+              -0.72,
+              0.28,
+              -0.75
+            ],
+            "c": "#1e293b",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.28,
+              0.28,
+              0.18
+            ],
+            "p": [
+              0.72,
+              0.28,
+              -0.75
+            ],
+            "c": "#1e293b",
+            "r": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.12
+            ],
+            "p": [
+              -0.45,
+              0.55,
+              1.3
+            ],
+            "c": "#fef08a",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.12
+            ],
+            "p": [
+              0.45,
+              0.55,
+              1.3
+            ],
+            "c": "#fef08a",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "p": [
+              -0.48,
+              0.55,
+              -1.3
+            ],
+            "c": "#ef4444",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.1
+            ],
+            "p": [
+              0.48,
+              0.55,
+              -1.3
+            ],
+            "c": "#ef4444",
+            "glow": true
+          },
+          {
+            "s": "box",
+            "d": [
+              0.4,
+              0.12,
+              0.2
+            ],
+            "p": [
+              0,
+              1.28,
+              -0.1
+            ],
+            "c": "#ffffff",
+            "glow": true
+          }
+        ]
+      }
+    }
+  },
+  "beats": [
+    {
+      "narasi": "Kardus bekas kotor ini mendadak jadi rebutan sengit!",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "angry",
+            "action": "point",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "surprised",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in",
+          "target": "riko"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Tomi, kasur barumu jauh lebih mahal!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tabungan berbulan-bulan Riko ludes demi kasur beludru empuk, tapi Tomi malah menolaknya mentah-mentah.",
+      "suasana": "sedih",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "sad",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "calm",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Uang tabunganku habis demi kasur ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Ibunya memberi batas waktu sampai sore, jika kasur tidak dipakai maka harus segera dikembalikan.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Tolonglah Tomi, jangan bikin aku malu sore ini!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko mengangkat kasur mewah berbulu lembut itu tinggi-tinggi tepat di depan hidung kucing kesayangannya.",
+      "suasana": "semangat",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "carry",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.6
+          },
+          {
+            "id": "tomi",
+            "expression": "neutral",
+            "action": "carry",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "riko",
+          "prop": "obj:kasur_beludru_mewah"
+        }
+      }
+    },
+    {
+      "narasi": "Bukannya mendekat, Tomi justru melompat santai lalu meringkuk nyaman di dalam kardus mi instan.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "happy",
+            "action": "jump",
+            "facing": 0,
+            "prop": "kotak",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "tomi",
+          "prop": "kotak"
+        }
+      }
+    },
+    {
+      "narasi": "Riko memancing dengan sepotong ikan tongkol lezat yang sengaja ditaruh di tengah kasur barunya.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.6,
+            "prop2": "obj:sepotong_ikan_tongkol"
+          },
+          {
+            "id": "tomi",
+            "expression": "neutral",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Ayo keluar Tomi, ada ikan enak menunggu di kasur!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tomi hanya menjulurkan kepala sedetik, menyambar cepat ikan itu, lalu bergegas masuk kardus lagi.",
+      "suasana": "lucu",
+      "shot": {
+        "setting": "house_front",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.8,
+            "prop2": "obj:sepotong_ikan_tongkol"
+          },
+          {
+            "id": "tomi",
+            "expression": "laugh",
+            "action": "pick_up",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "insert",
+          "move": "push_in",
+          "target": "riko",
+          "prop": "obj:sepotong_ikan_tongkol"
+        }
+      }
+    },
+    {
+      "narasi": "Rasa penasaran campur jengkel membuat Riko nekat membawa Tomi berjalan menuju gang pemukiman padat.",
+      "suasana": "penasaran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "walk",
+            "facing": 0,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -1.5
+          },
+          {
+            "id": "tomi",
+            "expression": "worried",
+            "action": "carry",
+            "facing": 0,
+            "prop": "kotak",
+            "x": -1.2
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Di lorong gang desa yang teduh, Tomi terus mengeong panik sambil berusaha meronta melompat.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "nervous",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.5
+          },
+          {
+            "id": "tomi",
+            "expression": "worried",
+            "action": "jump",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "static"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Tenang Tomi, kita cari udara segar di luar sebentar!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko melepaskannya perlahan di atas lantai ubin yang bersih agar kucingnya merasa jauh lebih tenang.",
+      "suasana": "lega",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "calm",
+            "action": "squat",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.6
+          },
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    },
+    {
+      "narasi": "Bukannya santai, kucing oranye itu malah pontang-panting menyusup ke sela tumpukan kardus toko sempit.",
+      "suasana": "panik",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "stand",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.9
+          },
+          {
+            "id": "tomi",
+            "expression": "nervous",
+            "action": "run",
+            "facing": 0,
+            "prop": "kotak",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        }
+      }
+    },
+    {
+      "narasi": "Tomi mendengkur puas setelah seluruh tubuhnya terjepit rapat di ruang kardus yang luar biasa sesak.",
+      "suasana": "heran",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "talk",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.6
+          },
+          {
+            "id": "tomi",
+            "expression": "happy",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.7
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "dolly"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Aneh sekali, kenapa tempat sesak begini bikin kamu nyaman?",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Riko menggaruk kepalanya bingung menyaksikan tingkah aneh kucing peliharaannya yang menolak fasilitas serba mewah.",
+      "suasana": "bingung",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "nervous",
+            "action": "look_around",
+            "facing": 0,
+            "prop": "none",
+            "x": -0.5
+          },
+          {
+            "id": "tomi",
+            "expression": "calm",
+            "action": "sit",
+            "facing": 0,
+            "prop": "kotak",
+            "x": 0.8
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Riko mencoba menarik tubuh Tomi keluar, namun cakar kucing itu mencengkeram erat pinggiran kardus tersebut.",
+      "suasana": "tegang",
+      "shot": {
+        "setting": "dense_village",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "determined",
+            "action": "talk",
+            "facing": 30,
+            "prop": "obj:kasur_beludru_mewah",
+            "x": -0.3
+          },
+          {
+            "id": "tomi",
+            "expression": "angry",
+            "action": "sit",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.5
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "push_in"
+        }
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Jangan keras kepala Tomi, kasurmu jauh lebih empuk!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Tiba-tiba seorang kurir paket melemparkan tumpukan kotak karton baru persis ke arah persembunyian Tomi.",
+      "suasana": "kaget",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "look_around",
+            "facing": 30,
+            "prop": "none",
+            "x": -0.8
+          },
+          {
+            "id": "tomi",
+            "expression": "surprised",
+            "action": "jump",
+            "facing": -30,
+            "prop": "kotak",
+            "x": 0.6
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "static"
+        }
+      }
+    },
+    {
+      "narasi": "Kardus tempat Tomi bersembunyi terguling deras ke pinggir jalan raya yang dipenuhi kendaraan melintas.",
+      "suasana": "sangat tegang",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "surprised",
+            "action": "run",
+            "facing": 30,
+            "prop": "none",
+            "x": -1.2
+          },
+          {
+            "id": "tomi",
+            "expression": "worried",
+            "action": "jump",
+            "facing": 30,
+            "prop": "kotak",
+            "x": 0.9
+          }
+        ],
+        "camera": {
+          "shot": "medium",
+          "move": "follow"
+        },
+        "objects": [
+          {
+            "id": "kendaraan_jalan_raya"
+          }
+        ]
+      },
+      "dialog": {
+        "speaker": "riko",
+        "text": "Awas Tomi, kardusmu menggelinding cepat ke arah jalan raya!",
+        "gaya": ""
+      }
+    },
+    {
+      "narasi": "Bisakah Tomi selamat dan apa rahasia kardus itu? Lanjutannya besok, subscribe Mbah Dongeng ya!",
+      "suasana": "hangat",
+      "shot": {
+        "setting": "road",
+        "time": "day",
+        "weather": "clear",
+        "characters": [
+          {
+            "id": "riko",
+            "expression": "worried",
+            "action": "wave",
+            "facing": 0,
+            "prop": "kotak",
+            "x": 0.0
+          }
+        ],
+        "camera": {
+          "shot": "wide",
+          "move": "pull_out"
+        }
+      }
+    }
+  ],
+  "state": "scripted",
+  "created": "2027-01-02T12:07:28+07:00",
+  "published": {},
+  "updated": "2027-01-02T12:11:03+07:00",
+  "benda_wajib": [
+    {
+      "ref": "kotak",
+      "nama": "kardus sempit",
+      "adegan": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:kasur_beludru_mewah",
+      "nama": "kasur beludru mewah",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        14
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:sepotong_ikan_tongkol",
+      "nama": "sepotong ikan tongkol",
+      "adegan": [
+        6,
+        7
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:kendaraan_jalan_raya",
+      "nama": "kendaraan jalan raya",
+      "adegan": [
+        16
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Iapetus",
+    "jenis": "laki-laki"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
+}
