@@ -55,6 +55,469 @@
       "pants": "#e67300",
       "hairColor": "#e67300",
       "species": "kucing"
+    },
+    "__objects": {
+      "kasur_kucing_mewah": {
+        "nama": "kasur kucing mewah",
+        "kata": [
+          "kasur mewah",
+          "kasur terbuka",
+          "kasurnya",
+          "kasur beludru mewah",
+          "bantalan empuk",
+          "kasur impiannya",
+          "kasur"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.25,
+              0.25,
+              0.08
+            ],
+            "p": [
+              0,
+              0.04,
+              0
+            ],
+            "c": "#7b1fa2"
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.22,
+              0.055
+            ],
+            "p": [
+              0,
+              0.11,
+              0
+            ],
+            "c": "#9c27b0"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.18,
+              0.18,
+              0.06
+            ],
+            "p": [
+              0,
+              0.06,
+              0
+            ],
+            "c": "#f48fb1"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.14,
+              0.14,
+              0.025
+            ],
+            "p": [
+              0,
+              0.21,
+              -0.2
+            ],
+            "c": "#ffd700",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.02
+            ],
+            "p": [
+              0,
+              0.29,
+              -0.2
+            ],
+            "c": "#ffeb3b",
+            "glow": true
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.04,
+              0.08
+            ],
+            "p": [
+              -0.14,
+              0.18,
+              -0.14
+            ],
+            "c": "#ba68c8",
+            "r": [
+              -10,
+              0,
+              20
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.04,
+              0.08
+            ],
+            "p": [
+              0.14,
+              0.18,
+              -0.14
+            ],
+            "c": "#ba68c8",
+            "r": [
+              -10,
+              0,
+              -20
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.025,
+              0.06
+            ],
+            "p": [
+              -0.135,
+              0.175,
+              -0.13
+            ],
+            "c": "#f8bbd0",
+            "r": [
+              -10,
+              0,
+              20
+            ]
+          },
+          {
+            "s": "cone",
+            "d": [
+              0.025,
+              0.06
+            ],
+            "p": [
+              0.135,
+              0.175,
+              -0.13
+            ],
+            "c": "#f8bbd0",
+            "r": [
+              -10,
+              0,
+              -20
+            ]
+          }
+        ]
+      },
+      "termometer_kecil": {
+        "nama": "termometer kecil",
+        "kata": [
+          "dua termometer kecil",
+          "termometer kecil"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "sphere",
+            "d": [
+              0.048
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#e1f5fe"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.038
+            ],
+            "p": [
+              0,
+              0.05,
+              0
+            ],
+            "c": "#ff1744",
+            "glow": true
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.028,
+              0.028,
+              0.35
+            ],
+            "p": [
+              0,
+              0.24,
+              0
+            ],
+            "c": "#b2ebf2"
+          },
+          {
+            "s": "cylinder",
+            "d": [
+              0.014,
+              0.014,
+              0.24
+            ],
+            "p": [
+              0,
+              0.17,
+              0
+            ],
+            "c": "#ff1744",
+            "glow": true
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.028
+            ],
+            "p": [
+              0,
+              0.415,
+              0
+            ],
+            "c": "#b2ebf2"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.032,
+              0.005,
+              0.006
+            ],
+            "p": [
+              0,
+              0.14,
+              0.026
+            ],
+            "c": "#37474f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.042,
+              0.005,
+              0.006
+            ],
+            "p": [
+              0,
+              0.2,
+              0.026
+            ],
+            "c": "#37474f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.032,
+              0.005,
+              0.006
+            ],
+            "p": [
+              0,
+              0.26,
+              0.026
+            ],
+            "c": "#37474f"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.042,
+              0.006,
+              0.006
+            ],
+            "p": [
+              0,
+              0.32,
+              0.026
+            ],
+            "c": "#d50000"
+          }
+        ]
+      },
+      "gunting_kecil": {
+        "nama": "gunting kecil",
+        "kata": [
+          "gunting kecil"
+        ],
+        "skala": "kecil",
+        "gerak": "diam",
+        "posisi": "tanah",
+        "parts": [
+          {
+            "s": "cylinder",
+            "d": [
+              0.02,
+              0.02,
+              0.03
+            ],
+            "p": [
+              0,
+              0.18,
+              0
+            ],
+            "c": "#ffd600",
+            "glow": true,
+            "r": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.025,
+              0.18,
+              0.008
+            ],
+            "p": [
+              0.032,
+              0.26,
+              0.006
+            ],
+            "c": "#eceff1",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              -12
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.025,
+              0.18,
+              0.008
+            ],
+            "p": [
+              -0.032,
+              0.26,
+              -0.006
+            ],
+            "c": "#cfd8dc",
+            "glow": true,
+            "r": [
+              0,
+              0,
+              12
+            ]
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.016
+            ],
+            "p": [
+              0.05,
+              0.35,
+              0.006
+            ],
+            "c": "#00e676"
+          },
+          {
+            "s": "sphere",
+            "d": [
+              0.016
+            ],
+            "p": [
+              -0.05,
+              0.35,
+              -0.006
+            ],
+            "c": "#00e676"
+          },
+          {
+            "s": "box",
+            "d": [
+              0.024,
+              0.08,
+              0.018
+            ],
+            "p": [
+              -0.035,
+              0.12,
+              0
+            ],
+            "c": "#00e676",
+            "r": [
+              0,
+              0,
+              18
+            ]
+          },
+          {
+            "s": "box",
+            "d": [
+              0.024,
+              0.08,
+              0.018
+            ],
+            "p": [
+              0.035,
+              0.12,
+              0
+            ],
+            "c": "#00e676",
+            "r": [
+              0,
+              0,
+              -18
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.045,
+              0.013
+            ],
+            "p": [
+              -0.065,
+              0.06,
+              0
+            ],
+            "c": "#00e676",
+            "r": [
+              0,
+              0,
+              15
+            ]
+          },
+          {
+            "s": "torus",
+            "d": [
+              0.045,
+              0.013
+            ],
+            "p": [
+              0.065,
+              0.06,
+              0
+            ],
+            "c": "#00e676",
+            "r": [
+              0,
+              0,
+              -15
+            ]
+          }
+        ]
+      }
     }
   },
   "beats": [
@@ -141,7 +604,8 @@
             "action": "carry",
             "facing": 30,
             "prop": "kotak",
-            "x": -0.6
+            "x": -0.6,
+            "prop2": "obj:kasur_kucing_mewah"
           },
           {
             "id": "nina",
@@ -176,7 +640,7 @@
             "expression": "happy",
             "action": "work",
             "facing": 0,
-            "prop": "none",
+            "prop": "obj:termometer_kecil",
             "x": 0.3
           },
           {
@@ -189,8 +653,10 @@
           }
         ],
         "camera": {
-          "shot": "wide",
-          "move": "dolly"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "nina",
+          "prop": "obj:termometer_kecil"
         }
       }
     },
@@ -245,7 +711,8 @@
             "action": "look_around",
             "facing": 30,
             "prop": "kotak",
-            "x": -0.6
+            "x": -0.6,
+            "prop2": "obj:kasur_kucing_mewah"
           },
           {
             "id": "tomi",
@@ -337,7 +804,8 @@
             "facing": 30,
             "prop": "kotak",
             "x": -0.6,
-            "carry_prop": true
+            "carry_prop": true,
+            "prop2": "obj:kasur_kucing_mewah"
           },
           {
             "id": "nina",
@@ -372,7 +840,7 @@
             "expression": "happy",
             "action": "talk",
             "facing": -30,
-            "prop": "none",
+            "prop": "obj:kasur_kucing_mewah",
             "x": 0.5
           },
           {
@@ -381,7 +849,8 @@
             "action": "pick_up",
             "facing": 30,
             "prop": "kotak",
-            "x": -0.5
+            "x": -0.5,
+            "prop2": "obj:gunting_kecil"
           }
         ],
         "camera": {
@@ -409,20 +878,23 @@
             "action": "work",
             "facing": 0,
             "prop": "kotak",
-            "x": -0.4
+            "x": -0.4,
+            "prop2": "obj:kasur_kucing_mewah"
           },
           {
             "id": "tomi",
             "expression": "neutral",
             "action": "stand",
             "facing": 30,
-            "prop": "none",
+            "prop": "obj:gunting_kecil",
             "x": 0.8
           }
         ],
         "camera": {
-          "shot": "medium",
-          "move": "static"
+          "shot": "insert",
+          "move": "push_in",
+          "target": "riko",
+          "prop": "obj:kasur_kucing_mewah"
         }
       }
     },
@@ -439,7 +911,7 @@
             "expression": "happy",
             "action": "walk",
             "facing": 0,
-            "prop": "none",
+            "prop": "obj:kasur_kucing_mewah",
             "x": 0.6
           },
           {
@@ -474,7 +946,8 @@
             "facing": 30,
             "prop": "kotak",
             "x": -0.6,
-            "carry_prop": true
+            "carry_prop": true,
+            "prop2": "obj:kasur_kucing_mewah"
           },
           {
             "id": "tomi",
@@ -574,7 +1047,8 @@
             "facing": 0,
             "prop": "kotak",
             "x": 0.0,
-            "carry_prop": true
+            "carry_prop": true,
+            "prop2": "obj:kasur_kucing_mewah"
           }
         ],
         "camera": {
@@ -618,5 +1092,65 @@
   "state": "scripted",
   "created": "2027-01-02T12:07:28+07:00",
   "published": {},
-  "updated": "2027-01-02T12:07:28+07:00"
+  "updated": "2027-01-02T20:15:35+07:00",
+  "benda_wajib": [
+    {
+      "ref": "kotak",
+      "nama": "kotak kardus",
+      "adegan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "di_judul": true
+    },
+    {
+      "ref": "obj:kasur_kucing_mewah",
+      "nama": "kasur kucing mewah",
+      "adegan": [
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:termometer_kecil",
+      "nama": "termometer kecil",
+      "adegan": [
+        4
+      ],
+      "di_judul": false
+    },
+    {
+      "ref": "obj:gunting_kecil",
+      "nama": "gunting kecil",
+      "adegan": [
+        10,
+        11
+      ],
+      "di_judul": false
+    }
+  ],
+  "percobaan_render": 1,
+  "narator": {
+    "nama": "Aoede",
+    "jenis": "perempuan"
+  },
+  "cek_naskah": [
+    "cocok"
+  ]
 }
